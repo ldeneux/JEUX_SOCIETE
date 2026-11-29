@@ -112,7 +112,7 @@ export interface ActionJoueur {
  * donc un nouveau jeu n'impose aucun nouveau composant mobile pour les cas courants.
  */
 export type Descripteur =
-  | { id: string; type: 'joueurs'; libelle: string; candidats: JoueurId[]; min: number; max: number }
+  | { id: string; type: 'joueurs'; libelle: string; candidats: JoueurId[]; min: number; max: number; libelles?: Record<string, string> }
   | { id: string; type: 'choix'; libelle: string; options: { valeur: string; libelle: string }[] }
   | { id: string; type: 'confirmer'; libelle: string; secondaire?: string }
   | { id: string; type: 'texte'; libelle: string; maxLongueur: number };
@@ -172,13 +172,6 @@ export interface SetupCtx<Config> {
 
 export interface JeuModule<Etat = unknown, Config = unknown> {
   manifeste: Manifeste;
-
-  /** Si défini, les tours d'IA sont espacés de ce nombre de secondes (une diffusion par joueur d'IA) pour rester lisibles. */
-  pauseIASecondes?: number;
-  /** Rythme IA : instant (ms) avant lequel aucune IA ne doit rejouer, mémorisé dans l'état. */
-  prochaineIA?(etat: Etat): number | undefined;
-  /** Rythme IA : renvoie l'état avec l'instant (ms) à partir duquel l'IA peut rejouer. */
-  planifierIA?(etat: Etat, quand: number): Etat;
 
   /** Valide et complète les options saisies sur la console (valeurs par défaut incluses). */
   configSchema: ZodType<Config>;

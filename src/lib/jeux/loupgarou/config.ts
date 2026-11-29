@@ -16,8 +16,6 @@ export const configSchema = z.object({
   votePublic: z.boolean().default(true),
   narrationVocale: z.boolean().default(true),
   reveleRoleDesMorts: z.boolean().default(true),
-  /** Nombre de loups imposé (par défaut : automatique, environ 1 pour 5 joueurs). */
-  nbLoups: z.number().int().min(1).max(15).optional(),
   rolesImposes: z.array(z.string()).optional(), // mode 'personnalise'
   /** Injecté par la route serveur depuis loupgarou_fraicheur. */
   fraicheur: z.record(z.string(), z.number()).optional(),

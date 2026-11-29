@@ -66,10 +66,6 @@ export interface EtatLG {
   secondVote: boolean;
   chatLoups: MessageLoups[];
   dernierVote: { votant: string; cible: string }[] | null;
-  /** Votes publics de tous les jours (id votant → id cible), pour la matrice croisée des téléphones. */
-  /** Chronique publique de la partie (écran partagé), de la plus ancienne à la plus récente. */
-  chronique?: { titre: string; texte: string }[];
-  historiqueVotes?: { jour: number; votant: JoueurId; cible: JoueurId }[];
   vainqueur: Vainqueur | null;
   mode: string;
   config: Config;
@@ -117,13 +113,6 @@ export function choisirJoueurs(id: string, libelle: string, cands: readonly Joue
 // ------------------------------------------------------------------ Contexte d'exécution
 
 export interface Ctx { d: EtatLG; ev: Evenement[]; rng: Rng }
-
-/** Ajoute une entrée à la chronique publique. */
-export function chroniquer(d: EtatLG, titre: string, texte: string) {
-  const l = (d.chronique ??= []);
-  l.push({ titre, texte });
-  if (l.length > 80) l.splice(0, l.length - 80);
-}
 
 export const pub = (c: Ctx, type: string, donnees: Record<string, unknown> = {}) =>
   c.ev.push({ type, visibilite: { type: 'public' }, donnees });

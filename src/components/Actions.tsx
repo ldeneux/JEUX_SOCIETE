@@ -36,7 +36,7 @@ function Action({ code, a, pseudos }: { code: string; a: Descripteur; pseudos: R
 
   if (etat === 'envoye') return <div className="message">✓ Choix envoyé. En attente des autres…</div>;
   const occupe = etat === 'envoi';
-  const nom = (id: string) => pseudos[id] ?? '…';
+  const nom = (id: string) => (a.type === 'joueurs' ? a.libelles?.[id] : undefined) ?? pseudos[id] ?? '…';
 
   return (
     <div>

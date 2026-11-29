@@ -47,7 +47,6 @@ POUVOIRS.medium = {
   appliquer(c, a, cible) {
     a.secret.mediumUtilise = true;
     info(c, a, 'Médium', `${cible.pseudo} était ${parCode(cible.role).nom}.`);
-    (a.secret.connus ??= {})[cible.id] = cible.role;
   },
 };
 

@@ -69,7 +69,7 @@ export default function Console() {
 
   return (
     <>
-      <div className="fond vote" />
+      <div className="fond leger" />
       <Nav />
       <main className="conteneur section" style={{ maxWidth: 720 }}>
         <div className="etiquette">Console</div>

@@ -7,7 +7,7 @@ import type { ActionJoueur, Attente, Descripteur, Validation } from '../contract
 import { parCode } from './roles';
 import { collecterAttaques, issue } from './attaques';
 import {
-  annoncer, campEffectif, chroniquer, choisirJoueurs, info, joueur, prive, pub, victoire, vivants, voisins, votants,
+  annoncer, campEffectif, choisirJoueurs, info, joueur, prive, pub, victoire, vivants, voisins, votants,
   type Ctx, type Decision, type EtatLG, type JoueurLG,
 } from './etat';
 import { validerValeur } from '../descripteurs';
@@ -44,7 +44,6 @@ export function nouvelleNuit(c: Ctx) {
   d.dernierVote = null;
   d.reveil = { ordre: construireOrdre(d), index: 0 };
   d.phase = 'nuit';
-  chroniquer(d, `Nuit ${d.nuit}`, 'La nuit tombe sur Ravensburg. Le village dort : la meute choisit sa proie et les rôles nocturnes agissent, chacun à son tour, sous couvert de faux réveils.');
   pub(c, 'nuit', { nuit: d.nuit });
 }
 
@@ -225,7 +224,6 @@ export function tuer(c: Ctx, id: string, cause: string) {
 function terminer(c: Ctx, v: NonNullable<EtatLG['vainqueur']>) {
   c.d.vainqueur = v;
   c.d.phase = 'fin';
-  chroniquer(c.d, 'Fin de partie', v.titre);
   pub(c, 'fin', { camp: v.camp, titre: v.titre });
 }
 
@@ -354,7 +352,6 @@ export function resoudreNuit(c: Ctx) {
 
   d.phase = 'annonce';
   d.suite = 'jour';
-  chroniquer(d, `Jour ${d.nuit} · Le village se réveille`, d.annonces.join(' '));
 }
 
 // ------------------------------------------------------------------ Jour : élection et vote
@@ -370,7 +367,6 @@ function resoudreElection(c: Ctx) {
   const maire = joueur(d, c.rng.tirer(ex))!;
   maire.maire = true;
   annoncer(c, `${maire.pseudo} est élu maire de Ravensburg (voix double).`);
-  chroniquer(d, `Jour ${d.nuit} · Élection`, `${maire.pseudo} est élu maire de Ravensburg (voix double).`);
   d.votes = {};
   d.pretsVote = [];
   d.phase = 'discussion';
@@ -392,7 +388,6 @@ function eliminerParVote(c: Ctx, id: string) {
   }
   d.phase = 'annonce';
   d.suite = 'nuit';
-  chroniquer(d, `Jour ${d.nuit} · Le village a parlé`, [d.dernierVote?.length ? `Votes : ${d.dernierVote.map((v) => `${v.votant} → ${v.cible}`).join(' · ')}.` : '', ...d.annonces].filter(Boolean).join(' '));
 }
 
 function resoudreVote(c: Ctx) {
@@ -405,7 +400,6 @@ function resoudreVote(c: Ctx) {
     if (!v?.vivant || !cible?.vivant) continue;
     poids[cible.id] = (poids[cible.id] ?? 0) + (v.maire ? 2 : 1);
     detail.push({ votant: v.pseudo, cible: cible.pseudo });
-    if (d.config.votePublic) (d.historiqueVotes ??= []).push({ jour: d.nuit, votant: v.id, cible: cible.id });
   }
   if (d.corbeauCible && joueur(d, d.corbeauCible)?.vivant) poids[d.corbeauCible] = (poids[d.corbeauCible] ?? 0) + 2;
   d.dernierVote = d.config.votePublic ? detail : null;
