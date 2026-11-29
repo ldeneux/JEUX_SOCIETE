@@ -66,6 +66,8 @@ export interface EtatLG {
   secondVote: boolean;
   chatLoups: MessageLoups[];
   dernierVote: { votant: string; cible: string }[] | null;
+  /** Votes publics de tous les jours (id votant → id cible), pour la matrice croisée des téléphones. */
+  historiqueVotes?: { jour: number; votant: JoueurId; cible: JoueurId }[];
   vainqueur: Vainqueur | null;
   mode: string;
   config: Config;

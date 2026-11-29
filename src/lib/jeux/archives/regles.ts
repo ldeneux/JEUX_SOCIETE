@@ -45,6 +45,8 @@ export interface Solution { suspect: string; artefact: string; lieu: string; mob
 export interface Hypothese extends Solution { auteur: JoueurId; refutePar: JoueurId | null; manche: number }
 
 export interface EtatAR {
+  /** Rythme des IA : instant (ms) avant lequel aucune IA ne rejoue (voir moteur.jouerIA). */
+  iaPretA?: number;
   phase: 'tour' | 'refutation' | 'fin';
   manche: number;
   toursMax: number;

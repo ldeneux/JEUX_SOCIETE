@@ -46,6 +46,19 @@ export default function ConsolePartie() {
     return () => clearTimeout(timer);
   }, [diff.echeance, diff.version, diff.vue, code, salon?.statut]);
 
+  // Tours d'IA espacés : un appel serveur est borné en durée, la console relance donc régulièrement (idempotent).
+  const aDesIA = joueurs.some((j) => j.est_ia);
+  useEffect(() => {
+    if (!diff.vue || !aDesIA || salon?.statut === 'terminee') return;
+    let enCours = false;
+    const id = setInterval(() => {
+      if (enCours) return;
+      enCours = true;
+      appeler(`/api/salons/${code}/tick`, { method: 'POST', corps: {} }).catch(() => {}).finally(() => { enCours = false; });
+    }, 6000);
+    return () => clearInterval(id);
+  }, [!!diff.vue, aDesIA, code, salon?.statut]);
+
   // Narration vocale (Web Speech API). Nécessite un geste utilisateur préalable : le bouton « Lancer » en est un.
   const dernier = useRef(-1);
   useEffect(() => {

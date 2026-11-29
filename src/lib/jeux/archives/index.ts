@@ -58,5 +58,7 @@ export const archives: JeuModule<EtatAR, Config> = {
   vueJoueur: vueJoueurAR,
   resultat,
   ia: iaAR,
-  pauseIASecondes: 3,
+  pauseIASecondes: 8,
+  prochaineIA: (d) => d.iaPretA,
+  planifierIA: (d, quand) => ({ ...d, iaPretA: quand }),
 };

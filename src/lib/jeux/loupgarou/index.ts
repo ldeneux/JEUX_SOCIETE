@@ -77,6 +77,7 @@ function setup({ joueurs, mode, config, rng }: SetupCtx<Config>): Transition<Eta
     secondVote: false,
     chatLoups: [],
     dernierVote: null,
+    historiqueVotes: [],
     vainqueur: null,
     mode,
     config,

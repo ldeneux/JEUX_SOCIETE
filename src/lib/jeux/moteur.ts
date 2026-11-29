@@ -203,6 +203,22 @@ export async function jouerIA(deps: Deps, salonId: string): Promise<number> {
     if (!mod.ia || mod.resultat(s.etat)) break;
     const bots = new Set((await deps.depot.joueurs(salonId)).filter((j) => j.ia).map((j) => j.id));
     if (bots.size === 0) break;
+    // Rythme : actif seulement si le module le demande ET que l'appelant sait attendre (absent en test).
+    const rythme = mod.pauseIASecondes && deps.pause && mod.prochaineIA && mod.planifierIA ? mod.pauseIASecondes * 1000 : 0;
+    const maintenant = deps.maintenant?.() ?? Date.now();
+
+    if (rythme) {
+      const pretA = mod.prochaineIA!(s.etat) ?? 0;
+      if (pretA > maintenant) {
+        // Un tour d'IA vient d'être joué : on laisse le temps de le lire. Sinon on rendra la main (la console relance périodiquement).
+        if (!mod.attente(s.etat).attendus.some((id) => bots.has(id))) break;
+        if (pretA - debut < 45_000) {
+          await deps.pause!(pretA - maintenant);
+          continue;
+        }
+        break;
+      }
+    }
 
     let etat = s.etat;
     const evenements: Evenement[] = [];
@@ -221,12 +237,15 @@ export async function jouerIA(deps: Deps, salonId: string): Promise<number> {
         agi++;
         joue = true;
         // Rythme : on sauvegarde (donc on diffuse) à chaque changement de joueur pour que les humains voient chaque tour d'IA.
-        if (mod.pauseIASecondes && deps.pause && !mod.attente(etat).attendus.includes(id)) fin = true;
+        if (rythme && !mod.attente(etat).attendus.includes(id)) fin = true;
         break;
       }
       if (!joue || fin) break;
     }
     if (agi === 0) break;
+    if (rythme && !mod.resultat(etat) && mod.attente(etat).attendus.some((id) => bots.has(id))) {
+      etat = mod.planifierIA!(etat, maintenant + rythme) as typeof etat;
+    }
     try {
       await persister(deps, salonId, mod, s, { etat, evenements });
     } catch (e) {
@@ -234,11 +253,6 @@ export async function jouerIA(deps: Deps, salonId: string): Promise<number> {
       throw e;
     }
     total += agi;
-    // Laisse le temps de lire ce que l'IA vient de faire avant d'enchaîner (budget borné pour tenir dans la durée de la fonction).
-    if (mod.pauseIASecondes && deps.pause && !mod.resultat(etat) && (deps.maintenant?.() ?? Date.now()) - debut < 40_000
-      && mod.attente(etat).attendus.some((id) => bots.has(id))) {
-      await deps.pause(mod.pauseIASecondes * 1000);
-    }
   }
   return total;
 }

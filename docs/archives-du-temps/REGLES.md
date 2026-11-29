@@ -46,4 +46,4 @@ Modes Coopération et Traître caché, 50+ artefacts, ailes par civilisation (la
 
 
 ## Rythme des IA
-Les tours des IA sont espacés d'environ 3 secondes et diffusés un par un ; l'écran « Camp de base » affiche les dernières nouvelles et l'historique des hypothèses (qui a proposé quoi, qui a réfuté).
+Les tours des IA sont espacés d'environ 8 secondes et diffusés un par un ; l'écran « Camp de base » affiche les dernières nouvelles et l'historique des hypothèses (qui a proposé quoi, qui a réfuté).

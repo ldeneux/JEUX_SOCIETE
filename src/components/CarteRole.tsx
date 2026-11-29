@@ -23,6 +23,12 @@ export function CarteRole({ code, grande = false }: { code: string; grande?: boo
   );
 }
 
+/** Dos de carte (joueur dont le rôle n'est pas connu). */
 export function DosCarte({ grande = false }: { grande?: boolean }) {
-  return <div className={`carte-role dos${grande ? ' grande' : ''}`} aria-hidden>🌕</div>;
+  return (
+    <div className={`carte-role dos${grande ? ' grande' : ''}`} aria-hidden>
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img src="/ravensburg/dos.webp" alt="" loading="lazy" decoding="async" width={1024} height={1536} />
+    </div>
+  );
 }

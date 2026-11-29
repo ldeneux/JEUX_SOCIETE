@@ -289,11 +289,14 @@ describe('moteur générique + Archives (dépôt en mémoire, horloge simulée)'
       },
       joueurs: async () => joueurs, joueurDeUser: async () => null, journaliser: async () => {},
     };
-    let pauses = 0; let diffusions = 0;
-    const deps: Deps = { depot, pause: async () => { pauses++; }, diffuseur: { console: async () => { diffusions++; }, joueur: async () => {} } };
+    let pauses = 0; let diffusions = 0; let horloge = 1_000_000;
+    const deps: Deps = { depot, maintenant: () => horloge, pause: async (ms) => { pauses++; horloge += ms; }, diffuseur: { console: async () => { diffusions++; }, joueur: async () => {} } };
     await demarrerPartie(deps, 'r1', 'archives', 'classique', { toursMax: 30 });
-    await jouerIA(deps, 'r1');
-    expect(pauses).toBeGreaterThan(5);
+    // Un appel est borné en durée : la console relance périodiquement (ici toutes les 6 s simulées).
+    let appels = 0;
+    while (archives.resultat((stocke as unknown as EtatStocke).etat as EtatAR) === null && appels++ < 400) { await jouerIA(deps, 'r1'); horloge += 6000; }
+    expect(pauses).toBeGreaterThan(2);
+    expect(horloge - 1_000_000).toBeGreaterThanOrEqual(pauses * 8000); // 8 s entre deux tours d'IA
     expect(diffusions).toBeGreaterThan(pauses); // une diffusion par tour d'IA, pas une seule pour toute la table
     expect(archives.resultat((stocke as unknown as EtatStocke).etat as EtatAR)).not.toBeNull();
   }, 60_000);

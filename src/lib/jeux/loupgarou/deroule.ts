@@ -400,6 +400,7 @@ function resoudreVote(c: Ctx) {
     if (!v?.vivant || !cible?.vivant) continue;
     poids[cible.id] = (poids[cible.id] ?? 0) + (v.maire ? 2 : 1);
     detail.push({ votant: v.pseudo, cible: cible.pseudo });
+    if (d.config.votePublic) (d.historiqueVotes ??= []).push({ jour: d.nuit, votant: v.id, cible: cible.id });
   }
   if (d.corbeauCible && joueur(d, d.corbeauCible)?.vivant) poids[d.corbeauCible] = (poids[d.corbeauCible] ?? 0) + 2;
   d.dernierVote = d.config.votePublic ? detail : null;

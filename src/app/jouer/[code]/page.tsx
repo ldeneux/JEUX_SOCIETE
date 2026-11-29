@@ -7,6 +7,7 @@ import { useCompteARebours, useSalon, useVue } from '@/lib/client/hooks';
 import { Actions } from '@/components/Actions';
 import { CarteRole } from '@/components/CarteRole';
 import { ArchivesJoueur } from '@/components/ArchivesJoueur';
+import { LoupGarouJoueur } from '@/components/LoupGarouJoueur';
 import { CAMPS, ROLES_INFO } from '@/lib/jeux/loupgarou/roles-info';
 import { parCode } from '@/lib/jeux/loupgarou/roles';
 
@@ -61,6 +62,18 @@ export default function Telephone() {
         <div className="fond archives" />
         <main className="tel tel-archives">
           <ArchivesJoueur code={code} vue={vue} version={diff.version} pseudos={pseudos} secondes={secondes} pseudo={moi ?? ''} />
+        </main>
+      </>
+    );
+  }
+
+  // Loup-Garou : interface « table » (rôle secret, matrice des votes, cartographie, mode furtif).
+  if (vue && !archives && vue.donnees && (vue.donnees as { table?: unknown }).table) {
+    return (
+      <>
+        <div className="fond leger" />
+        <main className="tel tel-lg">
+          <LoupGarouJoueur code={code} vue={vue} version={diff.version} pseudos={pseudos} secondes={secondes} pseudo={moi ?? ''} />
         </main>
       </>
     );
