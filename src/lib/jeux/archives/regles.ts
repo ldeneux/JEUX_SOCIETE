@@ -90,7 +90,9 @@ export const joueur = (d: EtatAR, id: JoueurId | null | undefined) => d.joueurs.
 export const joueurActif = (d: EtatAR) => joueur(d, d.ordre[d.actif])!;
 export const nomCarte = (id: string) => CARTE_PAR_ID[id]?.nom ?? id;
 const nomNoeud = (id: string) => NOEUD_PAR_ID[id].nom;
+/** Portée d'un trajet, en jours : 3 pour tous, 4 pour l'Explorateur. */
 const pasDe = (d: EtatAR, p: JoueurAR) => d.config.pas + (p.perso === 'explorateur' ? 1 : 0);
+export const porteeDe = pasDe;
 const aPouvoirActif = (p: JoueurAR) => (p.perso === 'cartographe' || p.perso === 'agent_temporel') && !p.pouvoirUtilise;
 const cartesDeLHypothese = (h: Solution) => [h.suspect, h.artefact, h.lieu, h.mobile];
 
@@ -277,8 +279,8 @@ function finTour(c: Ctx) {
 function arriver(c: Ctx, p: JoueurAR, noeudId: string, coutImpose?: number) {
   const { d } = c;
   const n = NOEUD_PAR_ID[noeudId];
-  // Un voyage coûte autant de jours que de trajets (1 à 3) ; rester sur place pour enquêter coûte 1 jour.
-  const cout = coutImpose ?? Math.max(1, distances(p.noeud, accesAtlantide(p) ? d.fermes : [...d.fermes, 'atlantide']).get(noeudId) ?? 1);
+  // Un voyage coûte la durée en jours du trajet le plus court (1 à 3, 4 pour l'Explorateur) ; rester sur place pour enquêter coûte 1 jour.
+  const cout = coutImpose ?? Math.max(1, trajetsDe(d, p).get(noeudId) ?? 1);
   const avant = p.noeud;
   p.jours = Math.min(d.toursMax, p.jours + cout);
   d.aBouge = true;
@@ -329,7 +331,7 @@ export const enFinDeSablier = (d: EtatAR, p: JoueurAR) => p.jours >= d.toursMax;
 /** Atlantide est fermée au départ : Fragment atlantéen en main, Marin ou Cartographe (PNJ) consultés, ou Cartographe (enquêteur). */
 export const accesAtlantide = (p: JoueurAR) => p.noeud === 'atlantide' || p.main.includes('fragment') || p.vusPNJ.includes('marin') || p.vusPNJ.includes('cartographe_globe') || p.perso === 'cartographe';
 
-/** Paliers du Sablier des Archives (30 / 20 / 10 / 5 jours pour 40 jours). */
+/** Paliers du Sablier des Archives, proportionnels à sa durée : 60 / 40 / 20 / 10 jours pour 80 jours (75 % / 50 % / 25 % / 12,5 %). */
 function palierSablier(c: Ctx, restants: number) {
   const { d } = c;
   const paliers: [number, string][] = [
@@ -472,13 +474,32 @@ function optionsCartes(cat: Categorie, j?: JoueurAR) {
   return (utiles.length ? utiles : toutes).map((k) => ({ valeur: k.id, libelle: k.nom }));
 }
 
+/** Sites que ce joueur ne peut pas traverser ni rejoindre ce tour-ci : sites fermés par une faille, et Atlantide tant qu'elle lui est fermée. */
+export const sitesBloques = (d: EtatAR, p: JoueurAR) => (accesAtlantide(p) ? d.fermes : [...d.fermes, 'atlantide']);
+
+/** Durée (en jours) du trajet le plus court vers chaque monument atteignable, sites bloqués exclus. */
+export const trajetsDe = (d: EtatAR, p: JoueurAR) => distances(p.noeud, sitesBloques(d, p));
+
+/**
+ * Où ce joueur peut-il aller ce tour-ci ? Seulement ce qui est à 1 à 3 jours de trajet (4 pour l'Explorateur), plus rester sur place.
+ * Voie de secours : si rien d'autre n'est à portée (ex. à Atlantide, dont toutes les routes durent 4 jours ou plus), on propose les sites
+ * les plus proches pour ne jamais rester prisonnier d'un lieu.
+ */
 export function destinations(d: EtatAR, p: JoueurAR) {
-  const dist = distances(p.noeud, accesAtlantide(p) ? d.fermes : [...d.fermes, 'atlantide']);
+  const dist = trajetsDe(d, p);
   const pas = pasDe(d, p);
-  return NOEUDS.filter((n) => (dist.get(n.id) ?? 99) <= pas)
-    .map((n) => ({ n, dist: dist.get(n.id)! }))
-    .sort((a, b) => a.dist - b.dist || a.n.nom.localeCompare(b.n.nom, 'fr'));
+  const tous = NOEUDS.filter((n) => dist.has(n.id)).map((n) => ({ n, dist: dist.get(n.id)! }));
+  let ok = tous.filter((x) => x.dist <= pas);
+  if (!ok.some((x) => x.dist > 0)) {
+    const autres = tous.filter((x) => x.dist > 0);
+    const mini = Math.min(...autres.map((x) => x.dist));
+    ok = [...ok, ...autres.filter((x) => x.dist === mini)];
+  }
+  return ok.sort((a, b) => a.dist - b.dist || a.n.nom.localeCompare(b.n.nom, 'fr'));
 }
+
+/** Raccourci temporel du Cartographe : n'importe quel site, sauf les sites fermés et Atlantide tant qu'elle est bloquée. */
+export const destinationsRaccourci = (d: EtatAR, p: JoueurAR) => NOEUDS.filter((n) => n.id !== p.noeud && !sitesBloques(d, p).includes(n.id));
 
 export function descripteursAR(d: EtatAR, j: JoueurAR): Descripteur[] {
   if (d.phase === 'fin') return [];
@@ -500,13 +521,13 @@ export function descripteursAR(d: EtatAR, j: JoueurAR): Descripteur[] {
     case 'raccourci':
       return [{
         id: 'dest', type: 'choix', libelle: 'Où le raccourci temporel te mène-t-il ?',
-        options: NOEUDS.filter((n) => n.id !== j.noeud && !d.fermes.includes(n.id)).map((n) => ({ valeur: n.id, libelle: `${n.nom} (${n.type === 'lieu' ? 'enquête' : 'témoin'}) · 1 jour` })),
+        options: destinationsRaccourci(d, j).map((n) => ({ valeur: n.id, libelle: `${n.nom} (${n.type === 'lieu' ? 'enquête' : 'témoin'}) · 1 jour` })),
       }];
     case 'detection':
       return [{ id: 'categorie', type: 'choix', libelle: 'Quelle catégorie sonder ?', options: CATEGORIES.map((x) => ({ valeur: x.cat, libelle: x.titre })) }];
     case 'deplacement':
       return [{
-        id: 'dest', type: 'choix', libelle: `Où vas-tu ? (voyage de 1 à ${pasDe(d, j)} jours)`,
+        id: 'dest', type: 'choix', libelle: `Où vas-tu ? (trajets de 1 à ${pasDe(d, j)} jours)`,
         options: destinations(d, j).map(({ n, dist }) => ({
           valeur: n.id,
           libelle: `${dist === 0 ? 'Rester à ' : ''}${n.nom} · ${n.type === 'lieu' ? 'enquête' : j.vusPNJ.includes(n.pnj!) ? 'témoin déjà consulté' : 'témoin'} · ${Math.max(1, dist)} jour${dist > 1 ? 's' : ''}`,

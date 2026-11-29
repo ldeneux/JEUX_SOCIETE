@@ -106,7 +106,7 @@ export default function Console() {
               ))}
             </div>
             <div className="ligne-ia">
-              <div><strong>Joueurs IA</strong><small>Complètent la table. Les humains sont toujours prioritaires ; 0 pour jouer entre humains.</small></div>
+              <div><strong>Joueurs IA</strong><small>{jeu.code === 'eldoria' ? 'Complètent les factions.' : 'Complètent la table.'} Les humains sont toujours prioritaires ; 0 pour jouer entre humains.</small></div>
               <CompteurIA valeur={ia} max={jeu.joueurs.max} onChange={setIa} />
             </div>
             <details>

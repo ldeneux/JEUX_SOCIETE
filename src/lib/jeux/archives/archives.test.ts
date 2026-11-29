@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { creerRng, type Descripteur } from '../contract';
 import { archives, type EtatAR } from './index';
-import { CARTES, CARTES_PAR_CAT, DEPART, NOEUDS, NOEUD_PAR_ID, PERSOS, PNJS, PNJ_PAR_CODE, VOISINS, distances } from './donnees';
+import { CARTES, CARTES_PAR_CAT, DEPART, NOEUDS, NOEUD_PAR_ID, PERSOS, PNJS, PNJ_PAR_CODE, VOISINS, LIAISONS, distances } from './donnees';
 import { candidats } from './ia';
 
 type Mode = 'classique' | 'course' | 'vivantes';
@@ -89,7 +89,25 @@ describe('données du plateau', () => {
     }
     const d = distances(DEPART);
     expect(d.size).toBe(NOEUDS.length);
-    expect(Math.max(...d.values())).toBeLessThanOrEqual(6);
+    expect(Math.max(...d.values())).toBeLessThanOrEqual(12); // en jours
+  });
+  it('les liaisons sont pondérées en jours (maquette) : trajet le plus court = somme des jours', () => {
+    expect(LIAISONS.every(([, , j]) => j >= 1 && j <= 5)).toBe(true);
+    const e = distances('eiffel');
+    expect(e.get('stonehenge')).toBe(1);
+    expect(e.get('bigben')).toBe(2); // direct 2 j = via Stonehenge 1 + 1
+    expect(e.get('pyramides')).toBe(3); // Alexandrie 2 + 1
+    expect(e.get('atlantide')).toBe(7);
+    expect(distances('liberte').get('bigben')).toBe(4);
+    // un site fermé n'est pas traversé
+    expect(distances('eiffel', ['alexandrie']).get('pyramides')).toBeGreaterThan(3);
+  });
+  it('toute la carte reste joignable sans Atlantide, et Atlantide ne s’atteint qu’en 4 jours ou plus', () => {
+    for (const n of NOEUDS) {
+      if (n.id === 'atlantide') continue;
+      expect(distances(n.id, ['atlantide']).size).toBe(NOEUDS.length - 1);
+      expect(distances(n.id).get('atlantide')!).toBeGreaterThanOrEqual(4);
+    }
   });
 });
 
@@ -318,8 +336,8 @@ describe('règles', () => {
     expect(v.actions[0].libelle).toContain('jours');
     expect(opt.some((o) => / · 3 jours$/.test(o.libelle))).toBe(true);
     expect(opt.every((o) => !/ pas$/.test(o.libelle))).toBe(true);
-    d = archives.appliquer(d, id, { id: 'dest', valeur: 'pyramides' }, creerRng('m')).etat as EtatAR; // eiffel → pyramides : 1 trajet
-    expect(p().jours).toBe(1);
+    d = archives.appliquer(d, id, { id: 'dest', valeur: 'pyramides' }, creerRng('m')).etat as EtatAR; // eiffel → pyramides : 3 jours (Alexandrie 2 + 1)
+    expect(p().jours).toBe(3);
     d.etape = 'deplacement'; p().noeud = 'eiffel';
     expect(archives.valider(d, id, { id: 'dest', valeur: 'atlantide' }).ok).toBe(false); // Atlantide fermée
   });
@@ -389,6 +407,61 @@ describe('règles', () => {
     expect(desc).toBeDefined();
     const loin = NOEUDS.find((n) => (distances(p.noeud).get(n.id) ?? 0) > 4);
     if (loin && desc.type === 'choix' && desc.id === 'dest') expect(desc.options.map((o) => o.valeur)).not.toContain(loin.id);
+  });
+});
+
+describe('trajets en jours, portée, raccourci et sablier de 80 jours', () => {
+  const prepare = (seed: string, perso: string, noeud: string) => {
+    const joueurs = [0, 1, 2].map((i) => ({ id: `j${i}`, pseudo: `P${i}`, place: i }));
+    const { etat } = archives.setup({ joueurs, mode: 'classique', config: archives.configSchema.parse({}), rng: creerRng(seed) });
+    const d = structuredClone(etat as EtatAR);
+    const id = d.ordre[d.actif];
+    const p = () => d.joueurs.find((x) => x.id === id)!;
+    p().debut = false; p().perso = perso; p().noeud = noeud; p().main = p().main.filter((k) => k !== 'fragment'); p().vusPNJ = []; d.etape = 'deplacement';
+    const dests = () => { const a = archives.vueJoueur(d, id).actions[0]; return a.type === 'choix' ? a.options.map((o) => o.valeur) : []; };
+    return { d, id, p, dests };
+  };
+
+  it('le sablier dure 80 jours par défaut et les paliers suivent (60 / 40 / 20 / 10)', () => {
+    expect(archives.configSchema.parse({}).toursMax).toBe(80);
+    const { d } = prepare('j80', 'archeologue', 'eiffel');
+    expect(d.toursMax).toBe(80);
+    expect([0.75, 0.5, 0.25, 0.125].map((r) => Math.round(d.toursMax * r))).toEqual([60, 40, 20, 10]);
+  });
+
+  it('un enquêteur standard ne va qu’à 1 à 3 jours ; l’Explorateur jusqu’à 4 jours', () => {
+    const std = prepare('std', 'archeologue', 'eiffel');
+    expect(std.dests().sort()).toEqual(['alexandrie', 'bigben', 'colisee', 'eiffel', 'petra', 'pyramides', 'stonehenge']);
+    const exp = prepare('exp', 'explorateur', 'eiffel');
+    // à 4 jours d'Eiffel : rien de plus (Liberté 5, Chichén 5) ; depuis Stonehenge, Liberté (4) et Chichén (4) deviennent accessibles
+    const loin = prepare('exp2', 'explorateur', 'stonehenge');
+    expect(loin.dests()).toContain('chichen');
+    const court = prepare('std2', 'archeologue', 'stonehenge');
+    expect(court.dests()).not.toContain('chichen');
+    expect(exp.dests()).not.toContain('liberte');
+  });
+
+  it('le Cartographe (raccourci) va partout pour 1 jour, sauf sites fermés et Atlantide tant qu’elle est bloquée', () => {
+    const { d, p, dests } = prepare('rac', 'archeologue', 'eiffel');
+    d.etape = 'raccourci';
+    p().perso = 'cartographe';
+    p().vusPNJ = []; p().main = p().main.filter((k) => k !== 'fragment');
+    d.fermes = ['muraille'];
+    expect(dests()).toContain('moai');
+    expect(dests()).toContain('opera');
+    expect(dests()).not.toContain('muraille');
+    expect(dests()).not.toContain('eiffel');
+    // Atlantide ouverte pour le Cartographe enquêteur (règle existante) ; bloquée pour qui n'y a pas droit
+    expect(dests()).toContain('atlantide');
+    p().perso = 'agent_temporel';
+    expect(dests()).not.toContain('atlantide');
+  });
+
+  it('voie de secours : à Atlantide (routes de 4 jours ou plus), un enquêteur standard peut quand même repartir', () => {
+    const { dests } = prepare('atl', 'archeologue', 'atlantide');
+    const o = dests().filter((x) => x !== 'atlantide');
+    expect(o.length).toBeGreaterThan(0);
+    expect(o.every((x) => ['machu', 'moai', 'pyramides'].includes(x))).toBe(true);
   });
 });
 

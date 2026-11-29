@@ -1,6 +1,6 @@
 import type { VueConsole, VueJoueur } from '../contract';
 import { CATEGORIES, CARTES_PAR_CAT, NOEUD_PAR_ID, NOEUDS, PERSO_PAR_CODE, PNJS, pnjDe } from './donnees';
-import { QUOTA_HYPOTHESES, accesAtlantide, descripteursAR, destinations, joueur, joueurActif, joursRestants, enFinDeSablier, nbEcartees, nomCarte, pVrai, type EtatAR, type JoueurAR } from './regles';
+import { QUOTA_HYPOTHESES, accesAtlantide, descripteursAR, destinations, destinationsRaccourci, joueur, joueurActif, joursRestants, enFinDeSablier, nbEcartees, nomCarte, pVrai, porteeDe, sitesBloques, trajetsDe, type EtatAR, type JoueurAR } from './regles';
 
 export interface LigneCarnet { id: string; nom: string; statut: 'main' | 'montree' | 'innocente' | 'inconnue'; detail?: string }
 
@@ -32,9 +32,12 @@ function donneesJoueur(d: EtatAR, j: JoueurAR, perso: (typeof PERSO_PAR_CODE)[st
   const peutBouger = monTour && (d.etape === 'deplacement' || d.etape === 'raccourci');
   const dests: Record<string, number> = {};
   if (peutBouger) {
-    if (d.etape === 'raccourci') for (const n of NOEUDS) { if (n.id !== j.noeud && !d.fermes.includes(n.id)) dests[n.id] = 0; }
+    if (d.etape === 'raccourci') for (const n of destinationsRaccourci(d, j)) dests[n.id] = 0;
     else for (const { n, dist } of destinations(d, j)) dests[n.id] = dist;
   }
+  // Durée du trajet le plus court vers chaque monument (visible même hors de ton tour, pour préparer ton prochain déplacement).
+  const trajets: Record<string, number> = {};
+  for (const [id, jours] of trajetsDe(d, j)) trajets[id] = jours;
   return {
     carnet: carnetDe(d, j),
     alternatives: j.alternatives.map((a) => `${nomCarte(a.a)} ou ${nomCarte(a.b)}`),
@@ -68,6 +71,9 @@ function donneesJoueur(d: EtatAR, j: JoueurAR, perso: (typeof PERSO_PAR_CODE)[st
     })),
     dests,
     destsMode: d.etape === 'raccourci' ? 'raccourci' : 'pas',
+    trajets,
+    portee: porteeDe(d, j),
+    bloques: sitesBloques(d, j),
     noeuds: NOEUDS.map((n) => ({
       id: n.id, nom: n.nom, type: n.type, x: n.x, y: n.y, region: n.region, epoque: n.epoque, role: n.role, ferme: d.fermes.includes(n.id),
       visite: j.lieuxVisites.includes(n.id), pnj: n.pnj ?? null,

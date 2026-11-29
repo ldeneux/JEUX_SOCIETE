@@ -70,7 +70,7 @@ export default function Telephone() {
   }
 
   // Loup-Garou : interface « table » (rôle secret, matrice des votes, cartographie, mode furtif).
-  if (vue && !archives && vue.donnees && (vue.donnees as { table?: unknown }).table) {
+  if (vue && !archives && !eld && vue.donnees && (vue.donnees as { table?: unknown }).table) {
     return (
       <>
         <div className="fond leger" />
@@ -86,7 +86,7 @@ export default function Telephone() {
       <div className={`fond ${archives ? 'archives' : 'leger'}`} />
       <main className={`tel${eld ? ' large' : ''}`}>
         <div className="tel-haut">
-          <span className="tel-pseudo">{moi || (archives ? 'Archives du Temps' : 'Ravensburg')}</span>
+          <span className="tel-pseudo">{moi || (archives ? 'Archives du Temps' : eld ? 'Eldoria' : 'Ravensburg')}</span>
           <span className={`mini-chrono${urgent ? ' urgent' : ''}`}>{secondes !== null && vue && vue.ecran !== 'fin' ? `${secondes}s` : ''}</span>
         </div>
 
@@ -94,8 +94,8 @@ export default function Telephone() {
           {!vue && (
             <>
               <div className="lune-grande">{archives ? '⏳' : '🌕'}</div>
-              <h1>{archives ? 'Ton dossier est prêt' : 'Tu es dans le village'}</h1>
-              <p style={{ color: 'var(--doux)' }}>Salon <strong style={{ color: 'var(--or-clair)', letterSpacing: '.2em' }}>{code}</strong> · {joueurs.length} {archives ? 'enquêteur(s)' : 'habitant(s)'}.<br />
+              <h1>{archives ? 'Ton dossier est prêt' : eld ? 'Ton royaume t’attend' : 'Tu es dans le village'}</h1>
+              <p style={{ color: 'var(--doux)' }}>Salon <strong style={{ color: 'var(--or-clair)', letterSpacing: '.2em' }}>{code}</strong> · {joueurs.length} {archives ? 'enquêteur(s)' : eld ? 'seigneur(s)' : 'habitant(s)'}.<br />
                 {salon?.statut === 'en_cours' ? 'La partie démarre…' : 'En attente du lancement par la console.'}</p>
             </>
           )}

@@ -3,8 +3,8 @@
  * ses indices, et l'historique PUBLIC des hypothèses (qui a tenté quoi, qui a réfuté).
  */
 import type { ActionJoueur, Rng } from '../contract';
-import { CARTES_PAR_CAT, CATEGORIES, NOEUD_PAR_ID, distances, pnjDe, type Categorie } from './donnees';
-import { descripteursAR, joueur, type EtatAR, type JoueurAR } from './regles';
+import { CARTES_PAR_CAT, CATEGORIES, NOEUD_PAR_ID, pnjDe, type Categorie } from './donnees';
+import { descripteursAR, joueur, trajetsDe, type EtatAR, type JoueurAR } from './regles';
 
 /** Cartes encore possibles dans la solution pour une catégorie, selon ce que ce joueur sait. */
 export function candidats(d: EtatAR, p: JoueurAR, cat: Categorie): string[] {
@@ -47,7 +47,7 @@ export function iaAR(d: EtatAR, id: string, rng: Rng): ActionJoueur | null {
       return rep(meilleure);
     }
     case 'dest': {
-      const dist = distances(p.noeud, d.fermes);
+      const dist = trajetsDe(d, p);
       const lieuxPossibles = candidats(d, p, 'lieu');
       let meilleur = valeurs[0];
       let score = -Infinity;

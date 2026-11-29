@@ -20,6 +20,7 @@ export default function Rejoindre() {
     return () => { ok = false; };
   }, [code]);
   const archives = jeu === 'archives';
+  const eld = jeu === 'eldoria';
 
   useEffect(() => {
     const p = new URLSearchParams(window.location.search).get('code');
@@ -49,7 +50,7 @@ export default function Rejoindre() {
       <Nav />
       <main className="conteneur section" style={{ maxWidth: 460 }}>
         <div className="etiquette">{archives ? 'Poste d’enquête' : 'Téléphone'}</div>
-        <h2>{archives ? 'Rejoindre l’enquête' : 'Rejoindre le village'}</h2>
+        <h2>{archives ? 'Rejoindre l’enquête' : eld ? 'Rejoindre le royaume' : 'Rejoindre le village'}</h2>
         <form className="panneau" onSubmit={rejoindre}>
           <label className="champ"><span>Code de la partie</span>
             <input className="code-saisie" type="text" inputMode="text" autoCapitalize="characters" autoComplete="off" maxLength={5} value={code} onChange={(e) => setCode(e.target.value.toUpperCase())} required />
@@ -58,7 +59,7 @@ export default function Rejoindre() {
             <input type="text" value={pseudo} maxLength={16} onChange={(e) => setPseudo(e.target.value)} autoComplete="nickname" required />
           </label>
           {erreur && <div className="erreur">{erreur}</div>}
-          <button className="btn btn-or btn-bloc btn-grand" disabled={occupe || code.length < 5 || pseudo.trim().length < 2}>{archives ? 'Entrer aux Archives du Temps' : 'Entrer à Ravensburg'}</button>
+          <button className="btn btn-or btn-bloc btn-grand" disabled={occupe || code.length < 5 || pseudo.trim().length < 2}>{archives ? 'Entrer aux Archives du Temps' : eld ? 'Entrer en Eldoria' : 'Entrer à Ravensburg'}</button>
         </form>
       </main>
     </>

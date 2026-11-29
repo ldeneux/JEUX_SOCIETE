@@ -586,3 +586,40 @@ div.ap-pill { cursor: default; }
 .eld-joueur .ligne { font-size: .85rem; display: flex; flex-wrap: wrap; gap: .3rem; margin: .25rem 0; }
 .eld-joueur .ep { opacity: .5; text-decoration: line-through; }
 .tel.large { max-width: 1100px; }
+
+/* ---------- Archives : trajets par durée (code couleur 1 / 2 / 3 / 4 jours), filtres et grille des distances ---------- */
+:root { --j1: #4ca973; --j2: #5ba4e5; --j3: #e0b14a; --j4: #e5a93c; }
+.ap-filtres { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; margin-bottom: .6rem; }
+.ap-filtres > .ap-doux { margin: 0 .3rem 0 0; }
+.ap-filtre { min-height: 34px; padding: .25rem .75rem; border-radius: 999px; border: 1px solid; background: rgba(9,13,22,.7); font: 700 .74rem system-ui, sans-serif; cursor: pointer; opacity: .55; }
+.ap-filtre.actif { opacity: 1; color: #090d16; }
+.ap-filtre.j1 { border-color: var(--j1); color: #c7f7da; } .ap-filtre.j1.actif { background: var(--j1); color: #06210f; }
+.ap-filtre.j2 { border-color: var(--j2); color: #cde6ff; } .ap-filtre.j2.actif { background: var(--j2); color: #06182b; }
+.ap-filtre.j3 { border-color: var(--j3); color: var(--laiton-clair); } .ap-filtre.j3.actif { background: var(--j3); color: #1f1609; }
+.ap-filtre.j4 { border-color: var(--j4); color: #ffe3a3; } .ap-filtre.j4.actif { background: var(--j4); color: #1f1609; }
+.ap-rep.dest.j1 { border-color: var(--j1); box-shadow: 0 0 0 2px rgba(0,0,0,.5), 0 0 14px rgba(76,169,115,.9); }
+.ap-rep.dest.j2 { border-color: var(--j2); box-shadow: 0 0 0 2px rgba(0,0,0,.5), 0 0 14px rgba(91,164,229,.9); }
+.ap-rep.dest.j3 { border-color: var(--j3); box-shadow: 0 0 0 2px rgba(0,0,0,.5), 0 0 14px rgba(224,177,74,.9); }
+.ap-rep.dest.j4 { border-color: var(--j4); background: rgba(229,169,60,.3); box-shadow: 0 0 0 2px rgba(0,0,0,.5), 0 0 14px rgba(229,169,60,.9); }
+.ap-rep-jours { position: absolute; top: -9px; right: -9px; min-width: 15px; height: 15px; padding: 0 3px; border-radius: 8px; background: #090d16; color: #fff; font: 800 .62rem/15px system-ui, sans-serif; text-align: center; border: 1px solid rgba(255,255,255,.35); pointer-events: none; }
+.ap-trajets { list-style: none; margin: .6rem 0 0; padding: 0; display: grid; gap: .35rem; max-height: 260px; overflow-y: auto; }
+.ap-trajet { width: 100%; display: flex; justify-content: space-between; align-items: center; gap: .5rem; padding: .45rem .7rem; border-radius: 12px; background: rgba(9,13,22,.7); border: 1px solid rgba(255,255,255,.1); color: var(--texte); font: inherit; text-align: left; cursor: pointer; }
+.ap-trajet small { display: block; color: var(--doux); font-size: .68rem; }
+.ap-trajet.j1 { border-color: rgba(76,169,115,.6); } .ap-trajet.j2 { border-color: rgba(91,164,229,.6); } .ap-trajet.j3 { border-color: rgba(224,177,74,.65); } .ap-trajet.j4 { border-color: rgba(229,169,60,.8); background: rgba(229,169,60,.1); }
+.ap-trajet.inspecte { outline: 2px solid #fff; outline-offset: 1px; }
+.ap-badge { padding: .12rem .55rem; border-radius: 999px; font-size: .72rem; border: 1px solid; white-space: nowrap; }
+.ap-badge.j1 { background: rgba(76,169,115,.2); color: #c7f7da; border-color: var(--j1); } .ap-badge.j2 { background: rgba(91,164,229,.2); color: #cde6ff; border-color: var(--j2); }
+.ap-badge.j3 { background: rgba(224,177,74,.2); color: var(--laiton-clair); border-color: var(--j3); } .ap-badge.j4 { background: rgba(229,169,60,.25); color: #ffe3a3; border-color: var(--j4); }
+.ap-btn-grille { margin-top: .7rem; font-size: .8rem; }
+.ap-grille-defil { overflow: auto; max-height: 560px; border-radius: 12px; border: 1px solid rgba(255,255,255,.1); }
+.ap-grille { width: 100%; border-collapse: collapse; font-size: .7rem; text-align: center; }
+.ap-grille th, .ap-grille td { border: 1px solid rgba(255,255,255,.08); padding: .3rem .25rem; min-width: 40px; }
+.ap-grille thead th { position: sticky; top: 0; z-index: 3; background: #1a2336; color: var(--laiton-clair); writing-mode: vertical-rl; transform: rotate(180deg); height: 120px; text-align: left; font-weight: 700; }
+.ap-grille thead th:first-child { writing-mode: horizontal-tb; transform: none; height: auto; left: 0; z-index: 4; min-width: 150px; text-align: left; padding-left: .5rem; }
+.ap-grille tbody th { position: sticky; left: 0; z-index: 2; background: #17202c; text-align: left; padding-left: .5rem; min-width: 150px; cursor: pointer; font-weight: 700; }
+.ap-grille tbody tr { cursor: pointer; }
+.ap-grille tr.ici th { background: rgba(224,177,74,.25); color: var(--laiton-clair); }
+.ap-grille td.soi { background: rgba(255,255,255,.04); color: var(--doux); }
+.ap-grille td.j1 { background: rgba(76,169,115,.24); color: #c7f7da; font-weight: 800; } .ap-grille td.j2 { background: rgba(91,164,229,.22); color: #cde6ff; font-weight: 800; }
+.ap-grille td.j3 { background: rgba(224,177,74,.22); color: var(--laiton-clair); font-weight: 800; } .ap-grille td.j4 { background: rgba(229,169,60,.26); color: #ffe3a3; font-weight: 800; }
+.ap-grille td.loin { color: rgba(255,255,255,.32); } .ap-grille td.bloque { background: rgba(200,75,67,.16); color: #ffb4ae; }

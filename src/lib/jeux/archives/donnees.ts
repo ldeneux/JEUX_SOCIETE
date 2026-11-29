@@ -125,31 +125,56 @@ export const NOEUDS: Noeud[] = [
 export const NOEUD_PAR_ID = Object.fromEntries(NOEUDS.map((n) => [n.id, n])) as Record<string, Noeud>;
 export const pnjDe = (noeudId: string): Pnj | undefined => { const c = NOEUD_PAR_ID[noeudId]?.pnj; return c ? PNJ_PAR_CODE[c] : undefined; };
 
-const ARETES: [string, string][] = [
-  ['liberte', 'bigben'], ['liberte', 'chichen'], ['bigben', 'eiffel'], ['bigben', 'stonehenge'], ['stonehenge', 'eiffel'], ['stonehenge', 'chichen'],
-  ['eiffel', 'colisee'], ['eiffel', 'alexandrie'], ['eiffel', 'pyramides'], ['chichen', 'pyramides'], ['chichen', 'machu'],
-  ['colisee', 'muraille'], ['colisee', 'petra'], ['colisee', 'alexandrie'], ['muraille', 'torii'], ['muraille', 'taj'],
-  ['torii', 'taj'], ['torii', 'opera'], ['taj', 'petra'], ['taj', 'angkor'], ['petra', 'alexandrie'], ['alexandrie', 'pyramides'],
-  ['pyramides', 'atlantide'], ['pyramides', 'angkor'], ['machu', 'atlantide'], ['machu', 'moai'], ['atlantide', 'angkor'],
-  ['atlantide', 'opera'], ['angkor', 'opera'],
+/**
+ * Liaisons directes entre monuments, avec leur durée en JOURS (d'après la maquette « grille des distances »).
+ * Un trajet entre deux lieux non reliés est le plus court chemin (somme des jours) : on n'accède donc pas à tout depuis partout.
+ * Seuls les trajets de 1 à 3 jours sont permis (4 pour l'Explorateur) ; voir `destinations()` dans regles.ts.
+ */
+export const LIAISONS: [string, string, number][] = [
+  ['liberte', 'bigben', 4], ['liberte', 'chichen', 2], ['liberte', 'stonehenge', 4],
+  ['bigben', 'stonehenge', 1], ['bigben', 'eiffel', 2], ['bigben', 'colisee', 4],
+  ['stonehenge', 'eiffel', 1], ['stonehenge', 'chichen', 4], ['stonehenge', 'pyramides', 3],
+  ['eiffel', 'colisee', 2], ['eiffel', 'alexandrie', 2],
+  ['colisee', 'alexandrie', 2], ['colisee', 'muraille', 4],
+  ['chichen', 'machu', 3], ['chichen', 'pyramides', 4],
+  ['machu', 'moai', 3], ['machu', 'atlantide', 4],
+  ['moai', 'atlantide', 4],
+  ['atlantide', 'pyramides', 4], ['atlantide', 'angkor', 5], ['atlantide', 'opera', 5],
+  ['pyramides', 'alexandrie', 1],
+  ['alexandrie', 'petra', 1],
+  ['petra', 'taj', 3], ['petra', 'angkor', 3],
+  ['taj', 'muraille', 3], ['taj', 'torii', 3], ['taj', 'angkor', 2],
+  ['muraille', 'torii', 2],
+  ['angkor', 'torii', 4], ['angkor', 'opera', 3],
 ];
 
+/** Paires reliées (sans la durée), pour le tracé et les tests. */
+const ARETES: [string, string][] = LIAISONS.map(([a, b]) => [a, b]);
+
 export const VOISINS: Record<string, string[]> = Object.fromEntries(NOEUDS.map((n) => [n.id, [] as string[]]));
-for (const [a, b] of ARETES) { VOISINS[a].push(b); VOISINS[b].push(a); }
+export const JOURS_LIAISON = new Map<string, number>();
+for (const [a, b, j] of LIAISONS) { VOISINS[a].push(b); VOISINS[b].push(a); JOURS_LIAISON.set(`${a}|${b}`, j); JOURS_LIAISON.set(`${b}|${a}`, j); }
 export { ARETES };
 
 export const DEPART = 'eiffel';
 
-/** Distances en pas depuis `depart`, sans traverser les sites fermés. */
+/**
+ * Durée en jours du trajet le plus court depuis `depart` vers chaque monument (Dijkstra), sans traverser les sites fermés.
+ * Les lieux inatteignables sont absents du résultat.
+ */
 export function distances(depart: string, fermes: readonly string[] = []): Map<string, number> {
   const d = new Map<string, number>([[depart, 0]]);
-  const file = [depart];
-  while (file.length) {
-    const n = file.shift()!;
-    for (const v of VOISINS[n]) {
-      if (d.has(v) || fermes.includes(v)) continue;
-      d.set(v, d.get(n)! + 1);
-      file.push(v);
+  const fait = new Set<string>();
+  for (;;) {
+    let cur: string | null = null;
+    let min = Infinity;
+    for (const [id, v] of d) if (!fait.has(id) && v < min) { min = v; cur = id; }
+    if (cur === null) break;
+    fait.add(cur);
+    for (const v of VOISINS[cur]) {
+      if (fermes.includes(v)) continue;
+      const nd = min + JOURS_LIAISON.get(`${cur}|${v}`)!;
+      if (nd < (d.get(v) ?? Infinity)) d.set(v, nd);
     }
   }
   return d;

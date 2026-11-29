@@ -6,7 +6,7 @@ import { Actions } from '@/components/Actions';
 import { CarnetArchives, type DonneesCarnet } from '@/components/CarnetArchives';
 import { CartePerso } from '@/components/CartePerso';
 import { imgLieu, imgPerso, imgPnj } from '@/lib/jeux/archives/images';
-import { CARTE_PAR_ID, PERSO_PAR_CODE } from '@/lib/jeux/archives/donnees';
+import { CARTE_PAR_ID, PERSO_PAR_CODE, distances } from '@/lib/jeux/archives/donnees';
 import { imgCarte } from '@/lib/jeux/archives/images';
 
 interface NoeudJ { id: string; nom: string; type: 'lieu' | 'secondaire'; x: number; y: number; region: string; epoque: string; role: string; ferme: boolean; visite: boolean; pnj: string | null; quota: number; bloque: boolean; acces: boolean }
@@ -15,6 +15,8 @@ interface PnjJ { code: string; nom: string; role: string; confiance: number; spe
 export interface DonneesJoueur extends DonneesCarnet {
   positionId: string; pouvoirUtilise: boolean; manche: number; toursMax: number; etape: string; monTour: boolean;
   actif: { id: string; pseudo: string } | null; nbCartes: number; dests: Record<string, number>; destsMode: 'pas' | 'raccourci';
+  /** Durée (jours) du trajet le plus court depuis ta position vers chaque site atteignable ; portée max d'un trajet ; sites bloqués pour toi. */
+  trajets: Record<string, number>; portee: number; bloques: string[];
   noeuds: NoeudJ[]; pions: PionJ[]; pnj: PnjJ[];
   dialogue: { code: string; nom: string; role: string; parole: string; confiance: number; pVrai: number; ecartees: number; premier: boolean; specialite: string | null; lieu: string } | null;
   pnjDernier: { code: string; nom: string; issue: 'ecoute' | 'succes' | 'echec' | 'depart'; lignes: string[]; confiance: number; incertain: boolean } | null;
@@ -56,7 +58,7 @@ export function ArchivesJoueur({ code, vue, version, pseudos, secondes, pseudo }
   const restants = d.joursRestants ?? Math.max(0, d.toursMax - d.manche + 1);
   const ratio = restants / d.toursMax;
   const pct = Math.max(0, Math.min(100, Math.round(ratio * 100)));
-  // Paliers du Sablier des Archives (GDD V3) : 30 / 20 / 10 / 5 jours pour 40 jours.
+  // Paliers du Sablier des Archives, proportionnels : 60 / 40 / 20 / 10 jours pour 80 jours.
   const phase = d.dernierJour ? ['Accusation obligatoire', 'danger']
     : ratio > 0.75 ? ['Flux stable', 'ok']
     : ratio > 0.5 ? ['Anomalie mineure', 'ok']
@@ -354,9 +356,13 @@ function ResultatPnj({ r, onFermer }: { r: NonNullable<DonneesJoueur['pnjDernier
   );
 }
 
-/** Carte du monde pannable : repères principaux / secondaires, pions des enquêteurs, destinations possibles en surbrillance. */
+const JOURS_LIB: Record<number, string> = { 1: '1 jour', 2: '2 jours', 3: '3 jours', 4: '4 jours · Explorateur' };
+
+/** Carte du monde pannable : repères, pions des enquêteurs, trajets colorés par nombre de jours (filtrables), grille de tous les trajets. */
 function CarteMonde({ d, noeud, inspecte, onInspecter }: { d: DonneesJoueur; noeud: Record<string, NoeudJ>; inspecte: string; onInspecter: (id: string) => void }) {
   const defil = useRef<HTMLDivElement>(null);
+  const [jours, setJours] = useState<number[]>([1, 2, 3]);
+  const [grille, setGrille] = useState(false);
   useEffect(() => {
     const el = defil.current; const n = noeud[d.positionId];
     if (el && n) el.scrollTo({ left: Math.max(0, (n.x / 100) * el.scrollWidth - el.clientWidth / 2), behavior: 'smooth' });
@@ -364,29 +370,56 @@ function CarteMonde({ d, noeud, inspecte, onInspecter }: { d: DonneesJoueur; noe
   const parNoeud = new Map<string, PionJ[]>();
   for (const p of d.pions) parNoeud.set(p.noeud, [...(parNoeud.get(p.noeud) ?? []), p]);
 
+  const raccourci = d.destsMode === 'raccourci';
+  const dureesPossibles = [1, 2, 3, 4].filter((j) => j <= Math.max(3, d.portee));
+  const bascule = (j: number) => setJours((c) => (c.includes(j) ? c.filter((x) => x !== j) : [...c, j]));
+  /** Jours du trajet vers ce site, s'il est affiché (à portée, atteignable et filtre actif). */
+  const joursAffiches = (id: string): number | null => {
+    if (id === d.positionId) return null;
+    const j = d.trajets[id];
+    return j !== undefined && j <= d.portee && jours.includes(j) ? j : null;
+  };
+  const liste = d.noeuds
+    .map((n) => ({ n, j: joursAffiches(n.id) }))
+    .filter((x): x is { n: NoeudJ; j: number } => x.j !== null && !x.n.ferme)
+    .sort((a, b) => a.j - b.j || a.n.nom.localeCompare(b.n.nom, 'fr'));
+
   return (
     <>
       <div className="ap-legende">
         <span><i className="pt actuel" />Ta position</span><span><i className="pt principal" />Principal (12)</span>
-        <span><i className="pt secondaire" />Secondaire (5)</span><span><i className="pt dest" />Accessible</span>
+        <span><i className="pt secondaire" />Secondaire (5)</span>
       </div>
+
+      {raccourci ? (
+        <p className="ap-doux">🧭 Raccourci temporel : tu peux te rendre sur n’importe quel site (1 jour), sauf les sites fermés et Atlantide tant qu’elle est bloquée.</p>
+      ) : (
+        <div className="ap-filtres" role="group" aria-label="Filtrer les trajets par durée">
+          <span className="ap-doux">Trajets depuis {noeud[d.positionId]?.nom} :</span>
+          {dureesPossibles.map((j) => (
+            <button key={j} type="button" aria-pressed={jours.includes(j)} className={`ap-filtre j${j}${jours.includes(j) ? ' actif' : ''}`} onClick={() => bascule(j)}>{JOURS_LIB[j]}</button>
+          ))}
+        </div>
+      )}
+
       <div className="ap-carte-defil" ref={defil}>
         <div className="ap-carte">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src="/archives/fond.webp" alt="Carte des Archives du Temps" draggable={false} />
           <div className="ap-carte-voile" />
           {d.noeuds.map((n) => {
-            const accessible = n.id in d.dests && n.id !== d.positionId;
-            const cls = `ap-rep ${n.type}${n.id === d.positionId ? ' actuel' : ''}${n.id === inspecte ? ' inspecte' : ''}${accessible ? ' dest' : ''}${n.ferme ? ' ferme' : ''}${n.visite ? ' visite' : ''}`;
+            const j = raccourci ? (n.id in d.dests && n.id !== d.positionId ? 0 : null) : joursAffiches(n.id);
+            const cls = `ap-rep ${n.type}${n.id === d.positionId ? ' actuel' : ''}${n.id === inspecte ? ' inspecte' : ''}${j !== null ? ` dest j${j}` : ''}${n.ferme ? ' ferme' : ''}${n.visite ? ' visite' : ''}`;
             return (
               <button key={n.id} type="button" className={cls} style={{ left: `${n.x}%`, top: `${n.y}%` }} onClick={() => onInspecter(n.id)} aria-label={n.nom}>
+                {j !== null && j > 0 && <span className="ap-rep-jours">{j}</span>}
                 {(n.id === inspecte || n.id === d.positionId) && <span className="ap-rep-nom">{n.ferme ? '⛔ ' : ''}{n.nom}</span>}
               </button>
             );
           })}
-          {[...parNoeud.entries()].map(([id, liste]) => (
+          {[...parNoeud.entries()].map(([id, pions]) => (
             <div key={id} className="ap-pions" style={{ left: `${noeud[id].x}%`, top: `${noeud[id].y}%` }}>
-              {liste.map((p) => (
+              {pions.map((p) => (
                 // eslint-disable-next-line @next/next/no-img-element
                 <img key={p.id} className={`ap-pion${p.moi ? ' moi' : ''}${p.elimine ? ' elimine' : ''}`} src={imgPerso(p.perso)} alt={p.pseudo} title={p.pseudo} />
               ))}
@@ -394,7 +427,56 @@ function CarteMonde({ d, noeud, inspecte, onInspecter }: { d: DonneesJoueur; noe
           ))}
         </div>
       </div>
+
+      {!raccourci && (
+        <ul className="ap-trajets">
+          {liste.length === 0 && <li className="ap-doux">Aucun site à ces durées : coche une autre durée ci-dessus.</li>}
+          {liste.map(({ n, j }) => (
+            <li key={n.id}>
+              <button type="button" className={`ap-trajet j${j}${n.id === inspecte ? ' inspecte' : ''}`} onClick={() => onInspecter(n.id)}>
+                <span>{n.nom}<small>{n.type === 'lieu' ? 'enquête' : 'témoin'}</small></span>
+                <b className={`ap-badge j${j}`}>{j} j</b>
+              </button>
+            </li>
+          ))}
+        </ul>
+      )}
+
+      <button type="button" className={`ap-lien ap-btn-grille${grille ? ' actif' : ''}`} aria-expanded={grille} onClick={() => setGrille((v) => !v)}>
+        {grille ? '▾ Masquer la grille' : '▸ Tous les trajets les plus courts'}
+      </button>
+      {grille && <GrilleTrajets d={d} onInspecter={onInspecter} />}
     </>
+  );
+}
+
+/** Grille de tous les trajets les plus courts (en jours) entre les monuments, sites fermés et Atlantide bloquée exclus. */
+function GrilleTrajets({ d, onInspecter }: { d: DonneesJoueur; onInspecter: (id: string) => void }) {
+  const lignes = useMemo(() => d.noeuds.map((o) => ({ o, dist: distances(o.id, d.bloques) })), [d.noeuds, d.bloques]);
+  return (
+    <div className="ap-grille-bloc">
+      <p className="ap-doux">Clique une ligne pour inspecter le site. 1 à 3 jours : tout le monde · 4 jours : Explorateur · 5 jours et plus : trop loin.</p>
+      <div className="ap-grille-defil">
+        <table className="ap-grille">
+          <thead>
+            <tr><th>Départ ↓ · Arrivée →</th>{d.noeuds.map((c) => <th key={c.id}>{c.nom}</th>)}</tr>
+          </thead>
+          <tbody>
+            {lignes.map(({ o, dist }) => (
+              <tr key={o.id} className={o.id === d.positionId ? 'ici' : ''} onClick={() => onInspecter(o.id)}>
+                <th>{o.id === d.positionId ? '▶ ' : ''}{o.nom}</th>
+                {d.noeuds.map((c) => {
+                  if (c.id === o.id) return <td key={c.id} className="soi">—</td>;
+                  const j = dist.get(c.id);
+                  if (j === undefined || d.bloques.includes(c.id)) return <td key={c.id} className="bloque" title="Bloqué">🔒</td>;
+                  return <td key={c.id} className={j <= 4 ? `j${j}` : 'loin'} title={`${o.nom} → ${c.nom} : ${j} jour${j > 1 ? 's' : ''}`}>{j} j</td>;
+                })}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </div>
   );
 }
 
@@ -404,7 +486,9 @@ function Inspecteur({ d, n, pnj, envoi, erreur, onAller }: { d: DonneesJoueur; n
   const dist = d.dests[n.id];
   const surPlace = n.id === d.positionId;
   const peut = d.monTour && dist !== undefined && !surPlace && !n.ferme;
-  const cout = dist === undefined ? '—' : d.destsMode === 'raccourci' ? '1 jour' : `${Math.max(1, dist)} jour${dist > 1 ? 's' : ''}`;
+  const trajet = d.trajets[n.id];
+  const horsPortee = !surPlace && trajet !== undefined && trajet > d.portee && dist === undefined;
+  const cout = dist !== undefined && d.destsMode === 'raccourci' ? '1 jour' : trajet === undefined ? '—' : surPlace ? 'Sur place' : `${trajet} jour${trajet > 1 ? 's' : ''}${horsPortee ? ' · trop loin' : ''}`;
   return (
     <div className="ap-insp">
       <div className="ap-insp-img">
