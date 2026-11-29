@@ -90,7 +90,7 @@ export const joueur = (d: EtatAR, id: JoueurId | null | undefined) => d.joueurs.
 export const joueurActif = (d: EtatAR) => joueur(d, d.ordre[d.actif])!;
 export const nomCarte = (id: string) => CARTE_PAR_ID[id]?.nom ?? id;
 const nomNoeud = (id: string) => NOEUD_PAR_ID[id].nom;
-/** Portée d'un trajet, en jours : 3 pour tous, 4 pour l'Explorateur. */
+/** Portée d'un trajet, en jours : 4 pour tous, 5 pour l'Explorateur. */
 const pasDe = (d: EtatAR, p: JoueurAR) => d.config.pas + (p.perso === 'explorateur' ? 1 : 0);
 export const porteeDe = pasDe;
 const aPouvoirActif = (p: JoueurAR) => (p.perso === 'cartographe' || p.perso === 'agent_temporel') && !p.pouvoirUtilise;
@@ -279,7 +279,7 @@ function finTour(c: Ctx) {
 function arriver(c: Ctx, p: JoueurAR, noeudId: string, coutImpose?: number) {
   const { d } = c;
   const n = NOEUD_PAR_ID[noeudId];
-  // Un voyage coûte la durée en jours du trajet le plus court (1 à 3, 4 pour l'Explorateur) ; rester sur place pour enquêter coûte 1 jour.
+  // Un voyage coûte la durée en jours du trajet le plus court (1 à 4, 5 pour l'Explorateur) ; rester sur place pour enquêter coûte 1 jour.
   const cout = coutImpose ?? Math.max(1, trajetsDe(d, p).get(noeudId) ?? 1);
   const avant = p.noeud;
   p.jours = Math.min(d.toursMax, p.jours + cout);
@@ -481,8 +481,8 @@ export const sitesBloques = (d: EtatAR, p: JoueurAR) => (accesAtlantide(p) ? d.f
 export const trajetsDe = (d: EtatAR, p: JoueurAR) => distances(p.noeud, sitesBloques(d, p));
 
 /**
- * Où ce joueur peut-il aller ce tour-ci ? Seulement ce qui est à 1 à 3 jours de trajet (4 pour l'Explorateur), plus rester sur place.
- * Voie de secours : si rien d'autre n'est à portée (ex. à Atlantide, dont toutes les routes durent 4 jours ou plus), on propose les sites
+ * Où ce joueur peut-il aller ce tour-ci ? Seulement ce qui est à 1 à 4 jours de trajet (5 pour l'Explorateur), plus rester sur place.
+ * Voie de secours : si rien d'autre n'est à portée (ex. site fermé par une faille), on propose les sites
  * les plus proches pour ne jamais rester prisonnier d'un lieu.
  */
 export function destinations(d: EtatAR, p: JoueurAR) {

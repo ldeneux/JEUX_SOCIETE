@@ -14,7 +14,7 @@ Les 38 autres cartes sont distribuées. Le premier qui accuse juste gagne.
 
 ## Un tour
 1. **Pouvoir spécial** (si disponible).
-2. **Déplacement** : uniquement vers un site à **1, 2 ou 3 jours de trajet** (**4 jours pour l'Explorateur**), sites fermés exclus. On n'accède donc pas à toute la carte depuis n'importe où. Sur la carte, les sites sont colorés par durée (1 j vert, 2 j bleu, 3 j or, 4 j orange) ; des **filtres** (1, 2 et 3 jours cochés par défaut, 4 jours pour l'Explorateur) choisissent ce qui s'affiche, et le bouton **« Tous les trajets les plus courts »** ouvre la grille complète des durées. Voie de secours : si aucun site n'est à portée (ex. depuis Atlantide), les sites les plus proches sont proposés pour ne jamais rester bloqué.
+2. **Déplacement** : uniquement vers un site à **1 à 4 jours de trajet** (**5 jours pour l'Explorateur**), sites fermés exclus. On n'accède donc pas à toute la carte depuis n'importe où. Sur la carte, les sites sont colorés par durée (1 j vert, 2 j bleu, 3 j or, 4 j orange, 5 j rouille) ; des **filtres** (1, 2 et 3 jours cochés par défaut ; 4 jours, et 5 pour l'Explorateur, à cocher) choisissent ce qui s'affiche, et le bouton **« Tous les trajets les plus courts »** ouvre la grille complète des durées. Voie de secours : si aucun site n'est à portée (ex. depuis Atlantide), les sites les plus proches sont proposés pour ne jamais rester bloqué.
 3. **PNJ** (entretien interactif : le PNJ se présente avec une réplique et un **niveau de confiance de 1 à 5 étoiles**, puis tu choisis : **l'écouter** = 1 indice sûr ; **le presser** = n/5 de chances d'obtenir le double d'indices, sinon il se ferme pour de bon ; **poursuivre** = tu ne le « consommes » pas) : arriver sur un site secondaire donne un **témoignage** ; sur un lieu principal, tu peux au choix **interroger le PNJ local à la place d'une hypothèse**. Chaque témoignage est donné une fois par enquêteur et par PNJ : « cette carte n'a rien à voir » ou « le coupable est A ou B ». Les témoignages sont toujours vrais.
 4. **Hypothèse** (sur un lieu d'enquête) : tu proposes suspect + artefact + mobile ; le lieu est celui où tu te trouves. Dans l'ordre de la table, le premier joueur qui détient au moins une de ces 4 cartes doit en **montrer une, en secret, à toi seul**. Si personne ne peut réfuter, tout le monde le sait.
 5. **Fin de tour** : terminer, ou **accuser** (une seule chance : une accusation fausse écarte le joueur, qui continue de réfuter avec ses cartes).
@@ -22,7 +22,7 @@ Les 38 autres cartes sont distribuées. Le premier qui accuse juste gagne.
 ## Les personnages
 | Personnage | Pouvoir |
 |---|---|
-| L'Explorateur | trajets de 4 jours au lieu de 3 |
+| L'Explorateur | trajets de 5 jours au lieu de 4 |
 | L'Historienne | chaque témoignage de PNJ donne 2 indices |
 | Le Cartographe | une fois : raccourci temporel (1 jour) vers n'importe quel site, sauf les sites fermés et Atlantide tant qu'elle est bloquée |
 | L'Agent Temporel | une fois : détecte une carte innocente dans la catégorie de son choix |
@@ -57,7 +57,7 @@ Les tours des IA sont espacés d'environ 8 secondes et diffusés un par un ; l'�
 - **Non repris (jeu à plusieurs au tour par tour) :** artefacts mineurs et économie d'échange, fouilles, étude de reliques, action « Archives ». Les 10 enquêteurs, 10 mobiles, 12 lieux principaux et 5 secondaires restent ceux choisis pour cette version.
 
 ## Temps, réfutations et PNJ (révision)
-- **Sablier personnel :** chaque enquêteur a ses propres 80 jours. Un **voyage coûte 1 à 3 jours** (4 pour l'Explorateur), la durée du trajet le plus court, rester sur place enquêter coûte 1 jour, interroger un PNJ et formuler une hypothèse sont gratuits. Joue toujours le joueur qui a consommé le moins de jours ; à 0 jour, accusation obligatoire (sans retour possible).
+- **Sablier personnel :** chaque enquêteur a ses propres 80 jours. Un **voyage coûte 1 à 4 jours** (5 pour l'Explorateur), la durée du trajet le plus court, rester sur place enquêter coûte 1 jour, interroger un PNJ et formuler une hypothèse sont gratuits. Joue toujours le joueur qui a consommé le moins de jours ; à 0 jour, accusation obligatoire (sans retour possible).
 - **Hypothèses :** les cartes de ta main et celles que tu sais déjà hors solution ne sont plus proposées (celles que tu barres dans ton carnet sont aussi masquées sur ton téléphone).
 - **Réfutation :** l'auteur voit en grand la carte montrée et qui la montre (ou « personne ne peut réfuter »), bouton « Compris » et fermeture automatique après 5 secondes.
 - **PNJ :** un témoignage **écarte 2 cartes** (3 pour la Linguiste) avec le niveau de confiance en étoiles ; il peut être faux selon sa fiabilité. « Le presser » double le nombre de cartes mais risque de le fermer.

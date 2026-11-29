@@ -356,7 +356,7 @@ function ResultatPnj({ r, onFermer }: { r: NonNullable<DonneesJoueur['pnjDernier
   );
 }
 
-const JOURS_LIB: Record<number, string> = { 1: '1 jour', 2: '2 jours', 3: '3 jours', 4: '4 jours · Explorateur' };
+const JOURS_LIB: Record<number, string> = { 1: '1 jour', 2: '2 jours', 3: '3 jours', 4: '4 jours', 5: '5 jours · Explorateur' };
 
 /** Carte du monde pannable : repères, pions des enquêteurs, trajets colorés par nombre de jours (filtrables), grille de tous les trajets. */
 function CarteMonde({ d, noeud, inspecte, onInspecter }: { d: DonneesJoueur; noeud: Record<string, NoeudJ>; inspecte: string; onInspecter: (id: string) => void }) {
@@ -371,7 +371,7 @@ function CarteMonde({ d, noeud, inspecte, onInspecter }: { d: DonneesJoueur; noe
   for (const p of d.pions) parNoeud.set(p.noeud, [...(parNoeud.get(p.noeud) ?? []), p]);
 
   const raccourci = d.destsMode === 'raccourci';
-  const dureesPossibles = [1, 2, 3, 4].filter((j) => j <= Math.max(3, d.portee));
+  const dureesPossibles = [1, 2, 3, 4, 5].filter((j) => j <= d.portee);
   const bascule = (j: number) => setJours((c) => (c.includes(j) ? c.filter((x) => x !== j) : [...c, j]));
   /** Jours du trajet vers ce site, s'il est affiché (à portée, atteignable et filtre actif). */
   const joursAffiches = (id: string): number | null => {
@@ -455,7 +455,7 @@ function GrilleTrajets({ d, onInspecter }: { d: DonneesJoueur; onInspecter: (id:
   const lignes = useMemo(() => d.noeuds.map((o) => ({ o, dist: distances(o.id, d.bloques) })), [d.noeuds, d.bloques]);
   return (
     <div className="ap-grille-bloc">
-      <p className="ap-doux">Clique une ligne pour inspecter le site. 1 à 3 jours : tout le monde · 4 jours : Explorateur · 5 jours et plus : trop loin.</p>
+      <p className="ap-doux">Clique une ligne pour inspecter le site. 1 à 4 jours : tout le monde · 5 jours : Explorateur · 6 jours et plus : trop loin.</p>
       <div className="ap-grille-defil">
         <table className="ap-grille">
           <thead>
@@ -469,7 +469,7 @@ function GrilleTrajets({ d, onInspecter }: { d: DonneesJoueur; onInspecter: (id:
                   if (c.id === o.id) return <td key={c.id} className="soi">—</td>;
                   const j = dist.get(c.id);
                   if (j === undefined || d.bloques.includes(c.id)) return <td key={c.id} className="bloque" title="Bloqué">🔒</td>;
-                  return <td key={c.id} className={j <= 4 ? `j${j}` : 'loin'} title={`${o.nom} → ${c.nom} : ${j} jour${j > 1 ? 's' : ''}`}>{j} j</td>;
+                  return <td key={c.id} className={j <= 5 ? `j${j}` : 'loin'} title={`${o.nom} → ${c.nom} : ${j} jour${j > 1 ? 's' : ''}`}>{j} j</td>;
                 })}
               </tr>
             ))}

@@ -6,7 +6,7 @@ export const configSchema = z.object({
   /** Nombre de jours (manches) avant que les Archives ne se referment : 80 par défaut. */
   toursMax: z.number().int().min(4).max(120).default(80),
   /** Durée maximale d'un trajet, en jours (+1 pour l'Explorateur). */
-  pas: z.number().int().min(2).max(6).default(3),
+  pas: z.number().int().min(2).max(6).default(4),
   narrationVocale: z.boolean().default(true),
 });
 export type Config = z.infer<typeof configSchema>;

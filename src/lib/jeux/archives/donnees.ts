@@ -128,7 +128,7 @@ export const pnjDe = (noeudId: string): Pnj | undefined => { const c = NOEUD_PAR
 /**
  * Liaisons directes entre monuments, avec leur durée en JOURS (d'après la maquette « grille des distances »).
  * Un trajet entre deux lieux non reliés est le plus court chemin (somme des jours) : on n'accède donc pas à tout depuis partout.
- * Seuls les trajets de 1 à 3 jours sont permis (4 pour l'Explorateur) ; voir `destinations()` dans regles.ts.
+ * Seuls les trajets de 1 à 4 jours sont permis (5 pour l'Explorateur) ; voir `destinations()` dans regles.ts.
  */
 export const LIAISONS: [string, string, number][] = [
   ['liberte', 'bigben', 4], ['liberte', 'chichen', 2], ['liberte', 'stonehenge', 4],

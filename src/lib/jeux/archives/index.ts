@@ -25,7 +25,7 @@ const manifeste: Manifeste = {
   options: [
     { code: 'dureeTourSecondes', type: 'nombre', libelle: 'Durée d’un tour (s)', defaut: 90, min: 20, max: 300 },
     { code: 'toursMax', type: 'nombre', libelle: 'Jours pour mener l’enquête', defaut: 80, min: 4, max: 120 },
-    { code: 'pas', type: 'nombre', libelle: 'Trajet maximum (jours, +1 pour l’Explorateur)', defaut: 3, min: 2, max: 6 },
+    { code: 'pas', type: 'nombre', libelle: 'Trajet maximum (jours, +1 pour l’Explorateur)', defaut: 4, min: 2, max: 6 },
     { code: 'narrationVocale', type: 'booleen', libelle: 'Narration vocale', defaut: true },
   ],
 };

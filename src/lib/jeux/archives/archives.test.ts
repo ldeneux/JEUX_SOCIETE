@@ -429,16 +429,16 @@ describe('trajets en jours, portée, raccourci et sablier de 80 jours', () => {
     expect([0.75, 0.5, 0.25, 0.125].map((r) => Math.round(d.toursMax * r))).toEqual([60, 40, 20, 10]);
   });
 
-  it('un enquêteur standard ne va qu’à 1 à 3 jours ; l’Explorateur jusqu’à 4 jours', () => {
+  it('un enquêteur standard ne va qu’à 1 à 4 jours ; l’Explorateur jusqu’à 5 jours', () => {
     const std = prepare('std', 'archeologue', 'eiffel');
     expect(std.dests().sort()).toEqual(['alexandrie', 'bigben', 'colisee', 'eiffel', 'petra', 'pyramides', 'stonehenge']);
+    expect(std.dests()).not.toContain('liberte'); // 5 jours
     const exp = prepare('exp', 'explorateur', 'eiffel');
-    // à 4 jours d'Eiffel : rien de plus (Liberté 5, Chichén 5) ; depuis Stonehenge, Liberté (4) et Chichén (4) deviennent accessibles
-    const loin = prepare('exp2', 'explorateur', 'stonehenge');
-    expect(loin.dests()).toContain('chichen');
-    const court = prepare('std2', 'archeologue', 'stonehenge');
-    expect(court.dests()).not.toContain('chichen');
-    expect(exp.dests()).not.toContain('liberte');
+    expect(exp.dests()).toContain('liberte');
+    expect(exp.dests()).toContain('chichen');
+    expect(exp.dests()).not.toContain('muraille'); // 6 jours
+    // trajet direct de 4 jours : ouvert à tous
+    expect(prepare('std2', 'archeologue', 'stonehenge').dests()).toContain('chichen');
   });
 
   it('le Cartographe (raccourci) va partout pour 1 jour, sauf sites fermés et Atlantide tant qu’elle est bloquée', () => {
@@ -457,7 +457,7 @@ describe('trajets en jours, portée, raccourci et sablier de 80 jours', () => {
     expect(dests()).not.toContain('atlantide');
   });
 
-  it('voie de secours : à Atlantide (routes de 4 jours ou plus), un enquêteur standard peut quand même repartir', () => {
+  it('depuis Atlantide (routes de 4 jours ou plus), un enquêteur standard peut repartir vers Machu Picchu, Moaï ou Gizeh', () => {
     const { dests } = prepare('atl', 'archeologue', 'atlantide');
     const o = dests().filter((x) => x !== 'atlantide');
     expect(o.length).toBeGreaterThan(0);
