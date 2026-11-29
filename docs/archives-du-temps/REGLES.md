@@ -47,3 +47,11 @@ Modes Coopération et Traître caché, 50+ artefacts, ailes par civilisation (la
 
 ## Rythme des IA
 Les tours des IA sont espacés d'environ 8 secondes et diffusés un par un ; l'écran « Camp de base » affiche les dernières nouvelles et l'historique des hypothèses (qui a proposé quoi, qui a réfuté).
+
+## Alignement GDD V3 (voir GDD_V3_FINAL.md)
+- **Sablier des Archives :** 40 jours par défaut (1 manche = 1 jour), paliers à 30 / 20 / 10 / 5 jours (Anomalie mineure, Instabilité temporelle, Alerte, Effondrement imminent). À 0 jour : **dernier jour, accusation obligatoire** pour tous, puis fin.
+- **Camp de base aléatoire :** chaque enquêteur démarre sur un site secondaire au hasard ; au premier tour il interroge le PNJ présent ou quitte le lieu.
+- **PNJ :** niveau de confiance de 1 à 5 étoiles ; pour les humains les témoignages sont vrais à ~70 % en moyenne (90 / 75 / 60 / 45 / 30 % selon les étoiles, Archiviste infaillible) et ne sont jamais cochés automatiquement dans le carnet. Les IA reçoivent toujours des indices vrais.
+- **Hypothèses locales :** quota de 2 par lieu ; lieu bloqué ensuite, rouvert après la visite de 2 autres lieux.
+- **Atlantide :** fermée au départ ; ouverte par le Marin ou le Cartographe (PNJ), le Fragment atlantéen en main, ou l'enquêteur Cartographe. **Consultation suprême** : 1 fois par partie, élimine une carte de la catégorie choisie, avec certitude.
+- **Non repris (jeu à plusieurs au tour par tour) :** artefacts mineurs et économie d'échange, fouilles, étude de reliques, action « Archives », coûts de trajet en jours. Les 10 enquêteurs, 10 mobiles, 12 lieux principaux et 5 secondaires restent ceux choisis pour cette version.

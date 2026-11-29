@@ -8,15 +8,16 @@ import { CartePerso } from '@/components/CartePerso';
 import { imgCarte, imgLieu, imgPerso, imgPnj } from '@/lib/jeux/archives/images';
 import { PERSO_PAR_CODE } from '@/lib/jeux/archives/donnees';
 
-interface NoeudJ { id: string; nom: string; type: 'lieu' | 'secondaire'; x: number; y: number; region: string; epoque: string; role: string; ferme: boolean; visite: boolean; pnj: string | null }
+interface NoeudJ { id: string; nom: string; type: 'lieu' | 'secondaire'; x: number; y: number; region: string; epoque: string; role: string; ferme: boolean; visite: boolean; pnj: string | null; quota: number; bloque: boolean; acces: boolean }
 interface PionJ { id: string; pseudo: string; perso: string; noeud: string; elimine: boolean; moi: boolean }
 interface PnjJ { code: string; nom: string; role: string; confiance: number; specialite: string | null; noeud: string | null; lieu: string | null; vu: boolean; ici: boolean }
 export interface DonneesJoueur extends DonneesCarnet {
   positionId: string; pouvoirUtilise: boolean; manche: number; toursMax: number; etape: string; monTour: boolean;
   actif: { id: string; pseudo: string } | null; nbCartes: number; dests: Record<string, number>; destsMode: 'pas' | 'raccourci';
   noeuds: NoeudJ[]; pions: PionJ[]; pnj: PnjJ[];
-  dialogue: { code: string; nom: string; role: string; parole: string; confiance: number; specialite: string | null; lieu: string } | null;
-  pnjDernier: { code: string; nom: string; issue: 'ecoute' | 'succes' | 'echec' | 'depart'; lignes: string[] } | null;
+  dialogue: { code: string; nom: string; role: string; parole: string; confiance: number; pVrai: number; premier: boolean; specialite: string | null; lieu: string } | null;
+  pnjDernier: { code: string; nom: string; issue: 'ecoute' | 'succes' | 'echec' | 'depart'; lignes: string[]; confiance: number; incertain: boolean } | null;
+  joursRestants: number; dernierJour: boolean; quotaMax: number; supremeDispo: boolean;
   narration: string; chronique: string[];
   hypotheses: { manche: number; auteur: string; cartes: { cat: string; id: string; nom: string }[]; refute: string | null }[];
 }
@@ -48,8 +49,15 @@ export function ArchivesJoueur({ code, vue, version, pseudos, secondes, pseudo }
 
   const noeud = useMemo(() => Object.fromEntries(d.noeuds.map((n) => [n.id, n])), [d.noeuds]);
   const ici = noeud[d.positionId];
-  const pct = Math.max(0, Math.min(100, Math.round(((d.toursMax - d.manche + 1) / d.toursMax) * 100)));
-  const phase = pct > 60 ? ['Flux stable', 'ok'] : pct > 30 ? ['Instabilité', 'warn'] : ['Alerte', 'danger'];
+  const restants = d.joursRestants;
+  const ratio = restants / d.toursMax;
+  const pct = Math.max(0, Math.min(100, Math.round(ratio * 100)));
+  // Paliers du Sablier des Archives (GDD V3) : 30 / 20 / 10 / 5 jours pour 40 jours.
+  const phase = d.dernierJour ? ['Accusation obligatoire', 'danger']
+    : ratio > 0.75 ? ['Flux stable', 'ok']
+    : ratio > 0.5 ? ['Anomalie mineure', 'ok']
+    : ratio > 0.25 ? ['Instabilité temporelle', 'warn']
+    : ratio > 0.125 ? ['Alerte', 'danger'] : ['Effondrement imminent', 'danger'];
   const urgent = secondes !== null && secondes <= 5;
 
   async function allerA(id: string) {
@@ -84,7 +92,7 @@ export function ArchivesJoueur({ code, vue, version, pseudos, secondes, pseudo }
         <div className="ap-sablier">
           <div className="ap-sablier-tete">
             <span className={`ap-phase ${phase[1]}`}>{phase[0]}</span>
-            <span className="ap-manche"><b>{Math.min(d.manche, d.toursMax)}</b> / {d.toursMax} manches</span>
+            <span className="ap-manche">⏳ <b>{restants}</b> jour{restants > 1 ? 's' : ''} restant{restants > 1 ? 's' : ''}</span>
           </div>
           <div className="ap-barre"><div style={{ width: `${pct}%` }} /></div>
         </div>
@@ -237,8 +245,8 @@ export function ArchivesJoueur({ code, vue, version, pseudos, secondes, pseudo }
             finally { setEnvoi(false); }
           }} />
       )}
-      {!d.dialogue && d.pnjDernier && resultatVu !== `${d.manche}:${d.pnjDernier.code}:${d.pnjDernier.issue}` && (
-        <ResultatPnj r={d.pnjDernier} onFermer={() => setResultatVu(`${d.manche}:${d.pnjDernier!.code}:${d.pnjDernier!.issue}`)} />
+      {!d.dialogue && d.pnjDernier && resultatVu !== `${d.joursRestants}:${d.pnjDernier.code}:${d.pnjDernier.issue}` && (
+        <ResultatPnj r={d.pnjDernier} onFermer={() => setResultatVu(`${d.joursRestants}:${d.pnjDernier!.code}:${d.pnjDernier!.issue}`)} />
       )}
     </div>
   );
@@ -250,9 +258,9 @@ const Etoiles = ({ n }: { n: number }) => (
   </span>
 );
 
-const APPROCHES: Record<string, { icone: string; titre: string; detail: (c: number) => string }> = {
-  ecouter: { icone: '🤝', titre: 'L’écouter', detail: () => 'Un indice sûr, sans risque.' },
-  presser: { icone: '⚡', titre: 'Le presser de questions', detail: (c) => `${c * 20} % de chances d’obtenir le double d’indices. Sinon, il se ferme pour de bon.` },
+const APPROCHES: Record<string, { icone: string; titre: string; detail: (c: number, p: number) => string }> = {
+  ecouter: { icone: '🤝', titre: 'L’écouter', detail: (c, p) => `Un témoignage : ${p} % de chances qu’il dise vrai. À recouper !` },
+  presser: { icone: '⚡', titre: 'Le presser de questions', detail: (c) => `Deux témoignages, mais ${100 - c * 20} % de risque qu’il se ferme pour de bon.` },
   partir: { icone: '↩️', titre: 'Le remercier et poursuivre', detail: () => 'Il ne sera pas « consommé » : tu pourras revenir.' },
 };
 
@@ -274,7 +282,7 @@ function DialoguePnj({ dlg, options, envoi, erreur, onChoix }: { dlg: NonNullabl
             return (
               <button key={o.valeur} type="button" disabled={envoi} onClick={() => onChoix(o.valeur)} className={o.valeur === 'presser' ? 'risque' : ''}>
                 <span className="ico">{a?.icone ?? '•'}</span>
-                <span><b>{a?.titre ?? o.libelle}</b><small>{a?.detail(dlg.confiance) ?? ''}</small></span>
+                <span><b>{o.valeur === 'partir' && dlg.premier ? 'Quitter le lieu sans l’interroger' : a?.titre ?? o.libelle}</b><small>{a?.detail(dlg.confiance, dlg.pVrai) ?? ''}</small></span>
               </button>
             );
           })}
@@ -301,6 +309,7 @@ function ResultatPnj({ r, onFermer }: { r: NonNullable<DonneesJoueur['pnjDernier
           <img src={imgPnj(r.code)} alt="" /><div><b>{r.nom}</b><small>{REACTION[r.issue]}</small></div>
         </div>
         {r.lignes.length > 0 && <div className="secrets">{r.lignes.map((l, i) => <div key={i}>{l}</div>)}</div>}
+        {r.incertain && r.lignes.length > 0 && <p className="ap-doux">⚠️ Témoignage non vérifié : confiance <Etoiles n={r.confiance} />. Il peut être faux ou trompeur : recoupe-le avec tes autres indices avant de rayer une carte.</p>}
         {r.issue === 'echec' && <p className="ap-doux">Tu repars les mains vides. Ce PNJ ne te dira plus rien.</p>}
         <button type="button" className="btn btn-or btn-bloc" onClick={onFermer}>Compris</button>
       </div>
@@ -376,6 +385,14 @@ function Inspecteur({ d, n, pnj, envoi, erreur, onAller }: { d: DonneesJoueur; n
         </div>
         <div className="ap-role"><small>Rôle stratégique · {n.epoque}</small><p>{n.role}{n.type === 'secondaire' ? ' Aucune hypothèse possible ici : on y consulte seulement le témoin.' : ' Tu peux y formuler une hypothèse.'}</p></div>
         {n.ferme && <div className="erreur">⛔ Faille temporelle : site inaccessible pendant cette manche.</div>}
+        {n.type === 'lieu' && (
+          <div className="ap-quota">
+            <span>Hypothèses ici</span><b className={n.bloque ? 'plein' : ''}>{n.quota} / {d.quotaMax}</b>
+            {n.bloque && <small>Lieu bloqué : visite 2 autres lieux pour le rouvrir.</small>}
+          </div>
+        )}
+        {!n.acces && <div className="erreur">🔒 Atlantide est fermée : interroge le Marin ou le Cartographe (PNJ), ou détiens le Fragment atlantéen.</div>}
+        {n.id === 'atlantide' && n.acces && d.supremeDispo && <p className="ap-doux">🔱 Ici, une fois par partie : la Consultation suprême élimine une carte de ton choix, avec certitude.</p>}
         <div className="ap-contact">
           {local ? (
             <>

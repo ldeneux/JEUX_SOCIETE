@@ -27,7 +27,7 @@ export function PlateauArchives({ vue, secondes }: { vue: VueConsole; secondes: 
     <>
       <div className="entete-partie">
         <span className="puce">🗺️ {vue.titre}</span>
-        <span style={{ color: 'var(--doux)', fontSize: '.9rem' }}>Manche {vue.donnees.manche as number} / {vue.donnees.toursMax as number}</span>
+        <span style={{ color: 'var(--doux)', fontSize: '.9rem' }}>{vue.donnees.dernierJour ? '⏳ Dernier jour : accusation obligatoire' : `⏳ Sablier : ${vue.donnees.joursRestants as number} jours restants`}</span>
         {secondes !== null && !fin && <span className="chrono">{secondes}</span>}
       </div>
 
