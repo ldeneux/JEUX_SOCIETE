@@ -43,7 +43,7 @@ const manifeste: Manifeste = {
 
 function setup({ joueurs, mode, config, rng }: SetupCtx<Config>): Transition<EtatLG> {
   const compo = composerRoles({
-    nbJoueurs: joueurs.length, mode, imposes: config.rolesImposes, fraicheur: config.fraicheur, rng,
+    nbJoueurs: joueurs.length, mode, imposes: config.rolesImposes, fraicheur: config.fraicheur, nbLoups: config.nbLoups, rng,
   });
   const distribution = rng.melanger(compo.roles);
   // Priorité aux humains : ils sont servis en premier dans la distribution, les IA reçoivent le reste.

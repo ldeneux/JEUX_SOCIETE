@@ -488,3 +488,48 @@ div.ap-pill { cursor: default; }
 .lg-matrice tbody th, .lg-matrice tfoot th { position: sticky; left: 0; background: #020617; color: #e2e8f0; text-align: left; white-space: nowrap; z-index: 1; }
 .lg-matrice thead th:first-child { left: 0; z-index: 3; }
 .lg-matrice td.diag { background: #1e293b; color: #475569; } .lg-matrice td.vote { background: rgba(120,53,15,.35); color: #fbbf24; font-weight: 700; }
+
+/* ---------------------------------------------------------------- Console Loup-Garou : « Chronique de Ravensburg » */
+.plateau:has(.cs) { display: block; max-width: 1360px; padding-top: calc(.8rem + var(--haut)); }
+.cs { display: grid; gap: 1rem; }
+.cs-haut, .cs-bloc { background: rgba(19,28,49,.92); border: 1px solid rgba(251,191,36,.35); border-radius: 18px; box-shadow: 0 18px 48px -18px rgba(0,0,0,.85); backdrop-filter: blur(6px); }
+.cs-haut { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; padding: 1.1rem 1.4rem; }
+.cs-etiquette { color: #fbbf24; letter-spacing: .18em; text-transform: uppercase; font-size: .68rem; font-weight: 700; }
+.cs-haut h1 { margin: .15rem 0; font-size: clamp(1.4rem, 2.6vw, 2rem); color: #fff; display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; }
+.cs-haut p { margin: 0; color: #94a3b8; font-size: .8rem; }
+.cs-pastille { font: 500 .72rem system-ui; padding: .2rem .7rem; border-radius: 999px; background: rgba(120,53,15,.5); color: #fcd34d; border: 1px solid rgba(180,83,9,.7); }
+.cs-phase { min-width: 240px; text-align: center; background: #0b1220; border: 1px solid #1e293b; border-radius: 14px; padding: .7rem 1.2rem; display: grid; gap: .15rem; }
+.cs-phase small { color: #fbbf24; text-transform: uppercase; letter-spacing: .12em; font-size: .62rem; font-weight: 700; }
+.cs-phase b { font-family: var(--titre); font-size: 1.25rem; color: #fff; }
+.cs-chrono { font-family: var(--titre); font-size: 1.8rem; color: var(--or-clair, #f5d682); }
+.cs-colonnes { display: grid; gap: 1rem; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 1000px) { .cs-colonnes { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); } .cs-bloc { height: min(760px, calc(100svh - 190px)); min-height: 460px; } }
+.cs-bloc { padding: 1.1rem; display: flex; flex-direction: column; gap: .8rem; min-height: 320px; }
+.cs-bloc-tete { display: flex; justify-content: space-between; align-items: flex-start; gap: .8rem; border-bottom: 1px solid #1e293b; padding-bottom: .7rem; }
+.cs-bloc-tete h2 { margin: 0; font-size: 1.05rem; color: #fbbf24; } .cs-bloc-tete p { margin: .15rem 0 0; font-size: .75rem; color: #94a3b8; }
+.cs-badge { font: 700 .66rem system-ui; padding: .2rem .6rem; border-radius: 8px; border: 1px solid; white-space: nowrap; }
+.cs-badge.nuit { background: rgba(69,10,10,.8); color: #fca5a5; border-color: #991b1b; animation: pulse 1.8s ease-in-out infinite; }
+.cs-badge.jour { background: rgba(2,44,34,.8); color: #6ee7b7; border-color: #047857; }
+.cs-badge.vote { background: rgba(69,26,3,.8); color: #fcd34d; border-color: #b45309; }
+.cs-fil { display: grid; align-content: start; gap: .7rem; overflow-y: auto; flex: 1; padding-right: .3rem; scrollbar-width: thin; }
+.cs-evt { background: rgba(15,23,42,.9); border: 1px solid #1e293b; border-radius: 12px; padding: .75rem .9rem; animation: apEntre .4s ease-out; }
+.cs-evt.direct { border-color: rgba(251,191,36,.6); background: rgba(120,53,15,.22); }
+.cs-evt-titre { font-weight: 700; color: #fcd34d; font-size: .88rem; display: flex; align-items: center; gap: .5rem; }
+.cs-point { width: 9px; height: 9px; border-radius: 50%; background: #ef4444; animation: pulse 1.2s infinite; }
+.cs-evt p { margin: .3rem 0 0; color: #cbd5e1; font-size: .85rem; line-height: 1.5; } .cs-evt.direct p { color: #fff; font-size: 1rem; }
+.cs-vide { color: #64748b; font-style: italic; text-align: center; padding: 1.5rem 0; }
+.cs-compteurs { display: flex; gap: .4rem; flex-wrap: wrap; justify-content: flex-end; }
+.cs-compteurs span { font: 600 .72rem system-ui; padding: .25rem .75rem; border-radius: 999px; border: 1px solid; }
+.cs-compteurs .vivants { background: rgba(2,44,34,.8); color: #6ee7b7; border-color: #047857; } .cs-compteurs .morts { background: rgba(69,10,10,.8); color: #fca5a5; border-color: #991b1b; }
+.cs-grille { list-style: none; margin: 0; padding: 0 .3rem 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: .6rem; overflow-y: auto; flex: 1; align-content: start; scrollbar-width: thin; }
+.cs-joueur { display: grid; gap: .2rem; justify-items: center; text-align: center; background: rgba(15,23,42,.9); border: 1px solid #1e293b; border-radius: 12px; padding: .55rem .4rem; transition: border-color .3s; }
+.cs-joueur.mort { border-color: rgba(127,29,29,.7); background: rgba(8,4,6,.9); }
+.cs-joueur.mort .lg-mini { filter: grayscale(.85) brightness(.65); }
+.cs-joueur.gagnant { border-color: var(--or-clair, #f5d682); box-shadow: 0 0 18px -4px rgba(245,214,130,.7); }
+.cs-carte { position: relative; width: 76px; }
+.cs-nom { font-size: .85rem; color: #fff; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.cs-joueur.mort .cs-nom { text-decoration: line-through; color: #94a3b8; }
+.cs-joueur small { font-size: .68rem; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } .cs-joueur.mort small { white-space: normal; line-height: 1.2; } .cs-joueur small.vie { color: #6ee7b7; } .cs-joueur small.mortel { color: #f87171; font-weight: 700; }
+.cs-maire { position: absolute; top: -8px; left: -6px; font-size: 1.1rem; filter: drop-shadow(0 2px 3px #000); }
+.cs-coche { position: absolute; top: -6px; right: -6px; width: 20px; height: 20px; display: grid; place-items: center; border-radius: 50%; background: #10b981; color: #fff; font: 700 .72rem system-ui; box-shadow: 0 2px 6px rgba(0,0,0,.6); }
+.cs-croix { position: absolute; inset: 38% 0 auto; text-align: center; background: rgba(69,10,10,.88); color: #fecaca; font: 800 .62rem system-ui; letter-spacing: .12em; padding: .1rem 0; transform: rotate(-12deg); }
