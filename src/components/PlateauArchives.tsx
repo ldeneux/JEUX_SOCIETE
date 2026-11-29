@@ -1,7 +1,8 @@
 'use client';
 import type { VueConsole } from '@/lib/jeux/contract';
+import { imgPerso, imgCarte } from '@/lib/jeux/archives/images';
 
-interface Noeud { id: string; nom: string; type: 'lieu' | 'pnj'; x: number; y: number; ferme: boolean }
+interface Noeud { id: string; nom: string; type: 'lieu' | 'secondaire'; x: number; y: number; ferme: boolean }
 interface Pion { id: string; pseudo: string; perso: string; noeud: string; elimine: boolean }
 interface Hyp { auteur: string; suspect: string; artefact: string; lieu: string; mobile: string; refutePar: string | null; resolue: boolean }
 type CarteSol = { id: string; nom: string };
@@ -18,6 +19,7 @@ export function PlateauArchives({ vue, secondes }: { vue: VueConsole; secondes: 
   const solution = vue.donnees.solution as Record<string, CarteSol> | null;
   const gagnants = new Set(vue.donnees.vainqueurs as string[]);
   const fin = vue.ecran === 'fin';
+  const restants = new Map(((vue.donnees.horloges as { id: string; restants: number }[]) ?? []).map((h) => [h.id, h.restants]));
   const couleur = (id: string) => COULEURS[vue.joueurs.findIndex((j) => j.id === id) % COULEURS.length];
   const parNoeud = new Map<string, Pion[]>();
   for (const p of pions) parNoeud.set(p.noeud, [...(parNoeud.get(p.noeud) ?? []), p]);
@@ -26,7 +28,7 @@ export function PlateauArchives({ vue, secondes }: { vue: VueConsole; secondes: 
     <>
       <div className="entete-partie">
         <span className="puce">🗺️ {vue.titre}</span>
-        <span style={{ color: 'var(--doux)', fontSize: '.9rem' }}>Manche {vue.donnees.manche as number} / {vue.donnees.toursMax as number}</span>
+        <span style={{ color: 'var(--doux)', fontSize: '.9rem' }}>⏳ Jour {vue.donnees.manche as number} / {vue.donnees.toursMax as number} (le plus en retard)</span>
         {secondes !== null && !fin && <span className="chrono">{secondes}</span>}
       </div>
 
@@ -36,7 +38,7 @@ export function PlateauArchives({ vue, secondes }: { vue: VueConsole; secondes: 
           <img src="/archives/fond.webp" alt="Carte des Archives du Temps" />
           {noeuds.map((n) => (
             <div key={n.id} className={`noeud ${n.type}${n.ferme ? ' ferme' : ''}`} style={{ left: `${n.x}%`, top: `${n.y}%` }} title={n.nom}>
-              <span className="noeud-nom">{n.ferme ? '⛔ ' : n.type === 'pnj' ? '🗣 ' : ''}{n.nom}</span>
+              <span className="noeud-nom">{n.ferme ? '⛔ ' : n.type === 'secondaire' ? '🗣 ' : ''}{n.nom}</span>
             </div>
           ))}
           {[...parNoeud.entries()].map(([id, liste]) => {
@@ -46,7 +48,7 @@ export function PlateauArchives({ vue, secondes }: { vue: VueConsole; secondes: 
                 {liste.map((p) => (
                   <div key={p.id} className={`pion${actif === p.id ? ' actif' : ''}${p.elimine ? ' elimine' : ''}`} style={{ borderColor: couleur(p.id) }} title={p.pseudo}>
                     {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img src={`/archives/persos/${p.perso}.webp`} alt={p.pseudo} />
+                    <img src={imgPerso(p.perso)} alt={p.pseudo} />
                   </div>
                 ))}
               </div>
@@ -70,7 +72,7 @@ export function PlateauArchives({ vue, secondes }: { vue: VueConsole; secondes: 
                 <li key={j.id} className={`${actif === j.id ? 'actif' : ''}${!j.vivant ? ' elimine' : ''}`}>
                   <span className="pastille" style={{ background: couleur(j.id) }} />
                   <span className="nom">{j.pseudo}{gagnants.has(j.id) ? ' 🏆' : ''}</span>
-                  <span className="badges">{j.badges.join(' · ')}</span>
+                  <span className="badges">{j.vivant ? `⏳ ${restants.get(j.id) ?? '?'} j` : ''}{j.badges.length ? ` · ${j.badges.join(' · ')}` : ''}</span>
                 </li>
               ))}
             </ul>
@@ -90,10 +92,8 @@ export function PlateauArchives({ vue, secondes }: { vue: VueConsole; secondes: 
           <div className="arch-solution">
             {(['suspect', 'artefact', 'lieu', 'mobile'] as const).map((k) => (
               <figure key={k}>
-                {(k === 'suspect' || k === 'artefact') && (
-                  /* eslint-disable-next-line @next/next/no-img-element */
-                  <img src={`/archives/${k === 'suspect' ? 'persos' : 'artefacts'}/${solution[k].id}.webp`} alt={solution[k].nom} />
-                )}
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={imgCarte(k, solution[k].id)} alt={solution[k].nom} />
                 <figcaption>{solution[k].nom}</figcaption>
               </figure>
             ))}

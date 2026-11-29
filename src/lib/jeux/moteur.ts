@@ -53,6 +53,8 @@ export interface Deps {
   depot: Depot;
   diffuseur: Diffuseur;
   maintenant?: () => number; // injectable pour les tests
+  /** Attente réelle entre deux tours d'IA (absente en test : les IA jouent alors sans délai). */
+  pause?: (ms: number) => Promise<void>;
 }
 
 export class ErreurJeu extends Error {
@@ -193,6 +195,7 @@ export async function vuePourConsole(deps: Deps, salonId: string) {
  */
 export async function jouerIA(deps: Deps, salonId: string): Promise<number> {
   let total = 0;
+  const debut = deps.maintenant?.() ?? Date.now();
   for (let tour = 0; tour < 80; tour++) {
     const s = await deps.depot.charger(salonId);
     if (!s || s.etat === null || s.etat === undefined) break;
@@ -200,10 +203,27 @@ export async function jouerIA(deps: Deps, salonId: string): Promise<number> {
     if (!mod.ia || mod.resultat(s.etat)) break;
     const bots = new Set((await deps.depot.joueurs(salonId)).filter((j) => j.ia).map((j) => j.id));
     if (bots.size === 0) break;
+    // Rythme : actif seulement si le module le demande ET que l'appelant sait attendre (absent en test).
+    const rythme = mod.pauseIASecondes && deps.pause && mod.prochaineIA && mod.planifierIA ? mod.pauseIASecondes * 1000 : 0;
+    const maintenant = deps.maintenant?.() ?? Date.now();
+
+    if (rythme) {
+      const pretA = mod.prochaineIA!(s.etat) ?? 0;
+      if (pretA > maintenant) {
+        // Un tour d'IA vient d'être joué : on laisse le temps de le lire. Sinon on rendra la main (la console relance périodiquement).
+        if (!mod.attente(s.etat).attendus.some((id) => bots.has(id))) break;
+        if (pretA - debut < 45_000) {
+          await deps.pause!(pretA - maintenant);
+          continue;
+        }
+        break;
+      }
+    }
 
     let etat = s.etat;
     const evenements: Evenement[] = [];
     let agi = 0;
+    let fin = false;
     for (let i = 0; i < 500 && !mod.resultat(etat); i++) {
       const attendus = mod.attente(etat).attendus.filter((id) => bots.has(id));
       let joue = false;
@@ -216,11 +236,16 @@ export async function jouerIA(deps: Deps, salonId: string): Promise<number> {
         evenements.push(...t.evenements);
         agi++;
         joue = true;
+        // Rythme : on sauvegarde (donc on diffuse) à chaque changement de joueur pour que les humains voient chaque tour d'IA.
+        if (rythme && !mod.attente(etat).attendus.includes(id)) fin = true;
         break;
       }
-      if (!joue) break;
+      if (!joue || fin) break;
     }
     if (agi === 0) break;
+    if (rythme && !mod.resultat(etat) && mod.attente(etat).attendus.some((id) => bots.has(id))) {
+      etat = mod.planifierIA!(etat, maintenant + rythme) as typeof etat;
+    }
     try {
       await persister(deps, salonId, mod, s, { etat, evenements });
     } catch (e) {

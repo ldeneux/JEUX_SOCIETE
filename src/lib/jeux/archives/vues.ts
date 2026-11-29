@@ -1,6 +1,6 @@
 import type { VueConsole, VueJoueur } from '../contract';
-import { CATEGORIES, CARTES_PAR_CAT, NOEUD_PAR_ID, NOEUDS, PERSO_PAR_CODE } from './donnees';
-import { descripteursAR, joueur, joueurActif, nomCarte, type EtatAR, type JoueurAR } from './regles';
+import { CATEGORIES, CARTES_PAR_CAT, NOEUD_PAR_ID, NOEUDS, PERSO_PAR_CODE, PNJS, pnjDe } from './donnees';
+import { QUOTA_HYPOTHESES, accesAtlantide, descripteursAR, destinations, joueur, joueurActif, joursRestants, enFinDeSablier, nbEcartees, nomCarte, pVrai, type EtatAR, type JoueurAR } from './regles';
 
 export interface LigneCarnet { id: string; nom: string; statut: 'main' | 'montree' | 'innocente' | 'inconnue'; detail?: string }
 
@@ -25,6 +25,62 @@ const TITRES_ETAPE: Record<string, string> = {
   fin: 'Fin de ton tour', a_suspect: 'Ton accusation', a_artefact: 'Ton accusation', a_lieu: 'Ton accusation', a_mobile: 'Ton accusation',
 };
 
+/** Données privées du téléphone : carnet, plateau, PNJ et ce que ce joueur peut faire sur la carte. Aucune solution ici. */
+function donneesJoueur(d: EtatAR, j: JoueurAR, perso: (typeof PERSO_PAR_CODE)[string]) {
+  const actif = d.phase === 'fin' ? null : joueurActif(d);
+  const monTour = !!actif && actif.id === j.id && !j.elimine && d.phase === 'tour';
+  const peutBouger = monTour && (d.etape === 'deplacement' || d.etape === 'raccourci');
+  const dests: Record<string, number> = {};
+  if (peutBouger) {
+    if (d.etape === 'raccourci') for (const n of NOEUDS) { if (n.id !== j.noeud && !d.fermes.includes(n.id)) dests[n.id] = 0; }
+    else for (const { n, dist } of destinations(d, j)) dests[n.id] = dist;
+  }
+  return {
+    carnet: carnetDe(d, j),
+    alternatives: j.alternatives.map((a) => `${nomCarte(a.a)} ou ${nomCarte(a.b)}`),
+    position: NOEUD_PAR_ID[j.noeud].nom,
+    positionId: j.noeud,
+    pouvoir: `${perso.pouvoir} : ${perso.resume}`,
+    pouvoirUtilise: j.pouvoirUtilise,
+    manche: d.manche,
+    toursMax: d.toursMax,
+    joursRestants: joursRestants(d, j),
+    dernierJour: enFinDeSablier(d, j),
+    refut: j.refut ?? null,
+    horloges: [...d.joueurs].sort((a, b) => a.jours - b.jours).map((x) => ({ id: x.id, pseudo: x.pseudo, perso: x.perso, restants: joursRestants(d, x), elimine: x.elimine, actif: !!actif && actif.id === x.id, moi: x.id === j.id })),
+    quotaMax: QUOTA_HYPOTHESES,
+    supremeDispo: !j.supremeUtilise,
+    etape: d.etape,
+    monTour,
+    actif: actif ? { id: actif.id, pseudo: actif.pseudo } : null,
+    nbCartes: j.main.length,
+    dialogue: monTour && d.etape === 'pnj_dialogue' && pnjDe(j.noeud)
+      ? { code: pnjDe(j.noeud)!.code, nom: pnjDe(j.noeud)!.nom, role: pnjDe(j.noeud)!.role, parole: pnjDe(j.noeud)!.parole, confiance: pnjDe(j.noeud)!.confiance, ecartees: nbEcartees(j), pVrai: Math.round(pVrai(pnjDe(j.noeud)!) * 100), premier: !!j.debut, specialite: pnjDe(j.noeud)!.specialite ?? null, lieu: NOEUD_PAR_ID[j.noeud].nom }
+      : null,
+    pnjDernier: j.pnjDernier ?? null,
+    narration: d.narration,
+    chronique: d.journal.slice(-8),
+    hypotheses: d.hypotheses.slice(-6).reverse().map((h) => ({
+      manche: h.manche,
+      auteur: d.joueurs.find((x) => x.id === h.auteur)?.pseudo ?? '?',
+      cartes: [['suspect', h.suspect], ['artefact', h.artefact], ['lieu', h.lieu], ['mobile', h.mobile]].map(([cat, id]) => ({ cat, id, nom: nomCarte(id) })),
+      refute: h.refutePar ? d.joueurs.find((x) => x.id === h.refutePar)?.pseudo ?? '?' : null,
+    })),
+    dests,
+    destsMode: d.etape === 'raccourci' ? 'raccourci' : 'pas',
+    noeuds: NOEUDS.map((n) => ({
+      id: n.id, nom: n.nom, type: n.type, x: n.x, y: n.y, region: n.region, epoque: n.epoque, role: n.role, ferme: d.fermes.includes(n.id),
+      visite: j.lieuxVisites.includes(n.id), pnj: n.pnj ?? null,
+      quota: j.quotas?.[n.id] ?? 0, bloque: !!j.bloques?.[n.id], acces: n.id !== 'atlantide' || accesAtlantide(j),
+    })),
+    pions: d.joueurs.map((p) => ({ id: p.id, pseudo: p.pseudo, perso: p.perso, noeud: p.noeud, elimine: p.elimine, moi: p.id === j.id })),
+    pnj: PNJS.map((p) => {
+      const site = NOEUDS.find((n) => n.pnj === p.code);
+      return { code: p.code, nom: p.nom, role: p.role, confiance: p.confiance, specialite: p.specialite ?? null, noeud: site?.id ?? null, lieu: site?.nom ?? null, vu: j.vusPNJ.includes(p.code), ici: pnjDe(j.noeud)?.code === p.code };
+    }),
+  };
+}
+
 export function vueJoueurAR(d: EtatAR, id: string): VueJoueur {
   const j = joueur(d, id);
   if (!j) throw new Error('Joueur inconnu');
@@ -33,12 +89,7 @@ export function vueJoueurAR(d: EtatAR, id: string): VueJoueur {
   const base = {
     carte: { code: j.perso, nom: perso.nom },
     secrets: [{ libelle: 'Mes cartes', valeur: j.main.map(nomCarte).join('\n') }, ...j.infos],
-    donnees: {
-      carnet: carnetDe(d, j),
-      alternatives: j.alternatives.map((a) => `${nomCarte(a.a)} ou ${nomCarte(a.b)}`),
-      position: NOEUD_PAR_ID[j.noeud].nom,
-      pouvoir: `${perso.pouvoir} : ${perso.resume}`,
-    },
+    donnees: donneesJoueur(d, j, perso),
   };
 
   if (d.phase === 'fin') {
@@ -81,11 +132,13 @@ export function vueConsoleAR(d: EtatAR): VueConsole {
       badges: [PERSO_PAR_CODE[j.perso].nom, j.elimine ? 'écarté' : '', fin && j.ia ? '🤖' : ''].filter(Boolean),
     })),
     donnees: {
-      noeuds: NOEUDS.map((n) => ({ id: n.id, nom: n.nom, type: n.type, x: n.x, y: n.y, epoque: n.epoque, ferme: d.fermes.includes(n.id) })),
+      noeuds: NOEUDS.map((n) => ({ id: n.id, nom: n.nom, type: n.type, x: n.x, y: n.y, epoque: n.epoque, ferme: d.fermes.includes(n.id), pnj: n.pnj ?? null })),
       pions: d.joueurs.map((j) => ({ id: j.id, pseudo: j.pseudo, perso: j.perso, noeud: j.noeud, elimine: j.elimine })),
       actif: actif?.id ?? null,
       manche: d.manche,
       toursMax: d.toursMax,
+      joursRestants: Math.max(0, d.toursMax - d.manche + 1),
+      horloges: d.joueurs.map((x) => ({ id: x.id, restants: joursRestants(d, x) })),
       etape: d.etape,
       journal: d.journal.slice(-14),
       hypothese: h && {

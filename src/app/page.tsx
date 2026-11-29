@@ -1,10 +1,7 @@
 import Link from 'next/link';
 import { Nav } from '@/components/Nav';
-import { CarteRole } from '@/components/CarteRole';
 import { catalogue } from '@/lib/jeux/registre';
 import { ACCROCHE, NOM_PLATEFORME } from '@/lib/marque';
-
-const VITRINE = ['dracula', 'loup_garou', 'sorciere', 'voyante', 'corbeau', 'cupidon', 'chasseur', 'loup_blanc', 'renard', 'ange'];
 
 export default function Accueil() {
   const loups = catalogue().find((j) => j.code === 'loupgarou')!;
@@ -85,19 +82,6 @@ export default function Accueil() {
             <div className="etape panneau"><h3>Reçois ton rôle</h3><p>Ta carte reste secrète sur ton écran. La nuit, ton téléphone te dit quand agir.</p></div>
             <div className="etape panneau"><h3>Débattez, votez</h3><p>La console raconte la nuit et anime le village. Les IA jouent leur rôle, sans jamais tricher.</p></div>
           </div>
-        </section>
-
-        <section className="conteneur section">
-          <div className="etiquette">Le grimoire</div>
-          <h2>Vingt-neuf destins, jamais deux fois la même table</h2>
-          <p style={{ color: 'var(--doux)', maxWidth: 700 }}>
-            Les loups ne sont plus les seuls à rôder : Dracula corrompt en silence, le Joueur de flûte enchante, le Corbeau accuse.
-            Les rôles sont tirés selon le nombre de joueurs, avec un budget d’équilibre et un effet « nouveautés ».
-          </p>
-          <div className="defilement">
-            {VITRINE.map((c) => <CarteRole key={c} code={c} />)}
-          </div>
-          <Link href="/roles" className="btn">Voir tous les rôles</Link>
         </section>
       </main>
       <footer className="conteneur pied">{NOM_PLATEFORME} · une console, des téléphones</footer>

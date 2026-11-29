@@ -19,7 +19,7 @@ const manifeste: Manifeste = {
   code: 'loupgarou',
   nom: 'LOUPS-GAROUS : ÉDITION RAVENSBURG',
   description: 'Le village dort, les loups rôdent, et une fenêtre s’illumine au sommet du château.',
-  visuel: '/ravensburg/fond.webp',
+  visuel: '/ravensburg/place-village.webp',
   joueurs: { min: 6, max: 30 },
   dureeMinutes: 45,
   modes: [
@@ -43,7 +43,7 @@ const manifeste: Manifeste = {
 
 function setup({ joueurs, mode, config, rng }: SetupCtx<Config>): Transition<EtatLG> {
   const compo = composerRoles({
-    nbJoueurs: joueurs.length, mode, imposes: config.rolesImposes, fraicheur: config.fraicheur, rng,
+    nbJoueurs: joueurs.length, mode, imposes: config.rolesImposes, fraicheur: config.fraicheur, nbLoups: config.nbLoups, rng,
   });
   const distribution = rng.melanger(compo.roles);
   // Priorité aux humains : ils sont servis en premier dans la distribution, les IA reçoivent le reste.
@@ -77,6 +77,7 @@ function setup({ joueurs, mode, config, rng }: SetupCtx<Config>): Transition<Eta
     secondVote: false,
     chatLoups: [],
     dernierVote: null,
+    historiqueVotes: [],
     vainqueur: null,
     mode,
     config,

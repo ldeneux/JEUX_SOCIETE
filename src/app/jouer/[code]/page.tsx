@@ -6,8 +6,8 @@ import { session } from '@/lib/client/api';
 import { useCompteARebours, useSalon, useVue } from '@/lib/client/hooks';
 import { Actions } from '@/components/Actions';
 import { CarteRole } from '@/components/CarteRole';
-import { CartePerso } from '@/components/CartePerso';
-import { CarnetArchives, type DonneesCarnet } from '@/components/CarnetArchives';
+import { ArchivesJoueur } from '@/components/ArchivesJoueur';
+import { LoupGarouJoueur } from '@/components/LoupGarouJoueur';
 import { TableEldoria } from '@/components/TableEldoria';
 import { CAMPS, ROLES_INFO } from '@/lib/jeux/loupgarou/roles-info';
 import { parCode } from '@/lib/jeux/loupgarou/roles';
@@ -57,21 +57,45 @@ export default function Telephone() {
   const eld = salon?.jeu_code === 'eldoria';
   const urgent = secondes !== null && secondes <= 5;
 
+  // « Les Archives du Temps » a sa propre interface (carte, carnet visuel, PNJ), calquée sur la maquette.
+  if (archives && vue) {
+    return (
+      <>
+        <div className="fond archives" />
+        <main className="tel tel-archives">
+          <ArchivesJoueur code={code} vue={vue} version={diff.version} pseudos={pseudos} secondes={secondes} pseudo={moi ?? ''} />
+        </main>
+      </>
+    );
+  }
+
+  // Loup-Garou : interface « table » (rôle secret, matrice des votes, cartographie, mode furtif).
+  if (vue && !archives && vue.donnees && (vue.donnees as { table?: unknown }).table) {
+    return (
+      <>
+        <div className="fond leger" />
+        <main className="tel tel-lg">
+          <LoupGarouJoueur code={code} vue={vue} version={diff.version} pseudos={pseudos} secondes={secondes} pseudo={moi ?? ''} />
+        </main>
+      </>
+    );
+  }
+
   return (
     <>
-      <div className="fond leger" />
+      <div className={`fond ${archives ? 'archives' : 'leger'}`} />
       <main className={`tel${eld ? ' large' : ''}`}>
         <div className="tel-haut">
-          <span className="tel-pseudo">{moi || 'Ravensburg'}</span>
+          <span className="tel-pseudo">{moi || (archives ? 'Archives du Temps' : 'Ravensburg')}</span>
           <span className={`mini-chrono${urgent ? ' urgent' : ''}`}>{secondes !== null && vue && vue.ecran !== 'fin' ? `${secondes}s` : ''}</span>
         </div>
 
         <div className="tel-centre">
           {!vue && (
             <>
-              <div className="lune-grande">🌕</div>
-              <h1>Tu es dans le village</h1>
-              <p style={{ color: 'var(--doux)' }}>Salon <strong style={{ color: 'var(--or-clair)', letterSpacing: '.2em' }}>{code}</strong> · {joueurs.length} habitant(s).<br />
+              <div className="lune-grande">{archives ? '⏳' : '🌕'}</div>
+              <h1>{archives ? 'Ton dossier est prêt' : 'Tu es dans le village'}</h1>
+              <p style={{ color: 'var(--doux)' }}>Salon <strong style={{ color: 'var(--or-clair)', letterSpacing: '.2em' }}>{code}</strong> · {joueurs.length} {archives ? 'enquêteur(s)' : 'habitant(s)'}.<br />
                 {salon?.statut === 'en_cours' ? 'La partie démarre…' : 'En attente du lancement par la console.'}</p>
             </>
           )}
@@ -98,28 +122,16 @@ export default function Telephone() {
           </details>
         )}
 
-        {vue && archives && vue.donnees && (
-          <details className="tiroir panneau">
-            <summary style={{ cursor: 'pointer', color: 'var(--or-clair)', fontWeight: 600 }}>📓 Carnet d’enquête · {(vue.donnees as unknown as DonneesCarnet).position}</summary>
-            <div style={{ marginTop: '.6rem' }}><CarnetArchives donnees={vue.donnees as unknown as DonneesCarnet} /></div>
-          </details>
-        )}
-
         {vue && role && !eld && (
           <div className="tel-bas">
-            <button className="btn btn-bloc" onClick={() => setCarteOuverte(true)}>{archives ? '🕵️ Mon enquêteur' : '🎴 Voir ma carte'}</button>
+            <button className="btn btn-bloc" onClick={() => setCarteOuverte(true)}>🎴 Voir ma carte</button>
           </div>
         )}
       </main>
 
       {carteOuverte && vue && role && (
         <div className="carte-modale" onClick={() => setCarteOuverte(false)} role="dialog" aria-label="Ma carte">
-          {archives ? (
-            <>
-              <CartePerso code={role} grande />
-              <p>{(vue.donnees as { pouvoir?: string } | undefined)?.pouvoir}</p>
-            </>
-          ) : (
+          {(
             <>
               <CarteRole code={role} grande />
               <h2 style={{ margin: 0, color: 'var(--or-clair)' }}>{parCode(role).nom}</h2>

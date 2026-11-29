@@ -21,6 +21,8 @@ export interface EntreeComposition {
   catalogue?: readonly RoleDef[];
   /** Parties écoulées depuis la dernière apparition de chaque rôle (loupgarou_fraicheur). */
   fraicheur?: Record<string, number>;
+  /** Imposer le nombre de loups (sinon : automatique selon la taille de la table). */
+  nbLoups?: number;
 }
 
 export interface Composition {
@@ -32,7 +34,11 @@ export interface Composition {
 
 // ------------------------------------------------------------------ Paramètres
 
-export const nombreDeLoups = (n: number) => Math.max(1, Math.ceil(n / 4));
+/**
+ * Nombre de loups selon la table : environ 1 pour 5 joueurs dès 8 joueurs (20 joueurs → 4), 1 pour 4 en dessous.
+ * Trop de loups écrase le village (à 25 %, il doit démasquer 5 loups en 4 à 5 jours) ; la composition compense ensuite par le score.
+ */
+export const nombreDeLoups = (n: number) => (n >= 8 ? Math.max(2, Math.ceil(n / 5)) : Math.max(1, Math.ceil(n / 4)));
 
 /** Nombre de compléments (variantes de loup incluses) selon la taille de la table. */
 export function plageComplements(n: number): [number, number] {
@@ -269,7 +275,7 @@ export function composerRoles(e: EntreeComposition): Composition {
   if (e.mode === 'personnalise') return composerPersonnalise(n, e.imposes ?? [], cat, e.rng);
 
   const p = profil(e.mode, n);
-  const nbLoups = nombreDeLoups(n);
+  const nbLoups = Math.min(Math.max(1, e.nbLoups ?? nombreDeLoups(n)), Math.max(1, n - 2));
   let meilleur: Composition | null = null;
 
   for (let i = 0; i < NB_ESSAIS; i++) {

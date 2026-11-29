@@ -1,7 +1,7 @@
 import type { JeuModule } from './contract';
 import { archives } from './archives';
-import { eldoria } from './eldoria';
 import { loupgarou } from './loupgarou';
+import { eldoria } from './eldoria';
 
 const modules: Record<string, JeuModule<any, any>> = {
   loupgarou,

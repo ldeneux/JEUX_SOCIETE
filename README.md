@@ -6,7 +6,7 @@ Plateforme de jeux de société à information cachée : **une console au centre
 |---|---|
 | **LOUPS-GAROUS : ÉDITION RAVENSBURG** — 29 rôles dont le Comte Dracula, 5 modes, joueurs IA | ✅ jouable |
 | **CLUEDO : LES ARCHIVES DU TEMPS** — enquête et déduction sur la carte du monde, 2–6 joueurs, 3 modes, joueurs IA | ✅ jouable (règles : `docs/archives-du-temps/REGLES.md`) |
-| **ELDORIA : LES ROYAUMES BRISÉS** — jeu de cartes de conquête et d'objectifs secrets, 2–5 joueurs, IA acceptées | ✅ jouable (détail et écarts : `docs/eldoria/IMPLEMENTATION.md`) |
+| **ELDORIA : LES ROYAUMES BRISÉS** — jeu de cartes de conquête et d'objectifs secrets, 2–5 joueurs | 🚧 en construction (fiche projet dans `docs/eldoria/`) |
 
 Stack : **Next.js 16** (App Router) · **Supabase** (Postgres, Auth, Realtime) · **Vercel**.
 Le nom de la plateforme se change en un seul endroit : `src/lib/marque.ts`.
@@ -15,7 +15,7 @@ Le nom de la plateforme se change en un seul endroit : `src/lib/marque.ts`.
 
 1. **Pousse ce dossier sur Git** et importe le dépôt dans Vercel (Next.js détecté).
 2. **Base de données** — Supabase > SQL Editor, exécute **dans l'ordre** :
-   `20260101…jeux_ravensburg.sql`, `20260102…ia_et_renommage.sql`, `20260103…catalogue_eldoria.sql`, `20260104…archives_jouable.sql`, `20260105…eldoria_jouable.sql`
+   `20260101…jeux_ravensburg.sql`, `20260102…ia_et_renommage.sql`, `20260103…catalogue_eldoria.sql`, `20260104…archives_jouable.sql`
    (dossier `supabase/migrations/` ; saute celles que tu as déjà exécutées).
    Tout vit dans le **schéma `jeux`** ; tables communes préfixées `plateforme_`, tables d'un jeu préfixées par son code (`loupgarou_`, plus tard `archives_`). Rien n'est touché dans `public`.
 3. **Expose le schéma** — Settings > API > *Exposed schemas* : ajoute **`jeux`**.
@@ -46,7 +46,6 @@ src/lib/jeux/moteur.ts          moteur générique : état -> module -> sauvegar
 src/lib/jeux/registre.ts        ajouter un jeu = un dossier + une ligne ici
 src/lib/jeux/loupgarou/         Loups-garous : rôles, générateur de composition, déroulé, vues, IA, simulateur
 src/lib/jeux/archives/          CLUEDO : plateau, cartes, règles, IA d'enquêteur, vues (console + carnet d'enquête)
-src/lib/jeux/eldoria/           Eldoria : 100 cartes, Lieux, cristaux, pile de Réactions, Fléaux, Assaut, IA, vues
 src/lib/serveur/                dépôt Supabase, diffusion (table plateforme_vues), helpers d'API
 src/app/api/                    salons, rejoindre, démarrer, action, tick, vue, cron
 src/app/console/  src/app/jouer/  src/app/roles/   console, téléphone, grimoire des 29 rôles

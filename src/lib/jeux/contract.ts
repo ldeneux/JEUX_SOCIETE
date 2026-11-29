@@ -173,6 +173,13 @@ export interface SetupCtx<Config> {
 export interface JeuModule<Etat = unknown, Config = unknown> {
   manifeste: Manifeste;
 
+  /** Si défini, les tours d'IA sont espacés de ce nombre de secondes (une diffusion par joueur d'IA) pour rester lisibles. */
+  pauseIASecondes?: number;
+  /** Rythme IA : instant (ms) avant lequel aucune IA ne doit rejouer, mémorisé dans l'état. */
+  prochaineIA?(etat: Etat): number | undefined;
+  /** Rythme IA : renvoie l'état avec l'instant (ms) à partir duquel l'IA peut rejouer. */
+  planifierIA?(etat: Etat, quand: number): Etat;
+
   /** Valide et complète les options saisies sur la console (valeurs par défaut incluses). */
   configSchema: ZodType<Config>;
 
