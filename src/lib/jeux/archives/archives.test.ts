@@ -133,7 +133,8 @@ describe('règles', () => {
       let x = structuredClone(d);
       const id = x.ordre[x.actif];
       x.etape = 'fin';
-      const faux = (cat: 'suspect' | 'artefact' | 'lieu' | 'mobile') => CARTES_PAR_CAT[cat].find((k) => k.id !== x.solution[cat])!.id;
+      const moi = x.joueurs.find((p) => p.id === id)!;
+      const faux = (cat: 'suspect' | 'artefact' | 'lieu' | 'mobile') => CARTES_PAR_CAT[cat].find((k) => k.id !== x.solution[cat] && !moi.innocentes.includes(k.id))!.id;
       const choix = { a_suspect: juste ? x.solution.suspect : faux('suspect'), a_artefact: x.solution.artefact, a_lieu: x.solution.lieu, a_mobile: x.solution.mobile };
       const rng = creerRng('acc2');
       x = archives.appliquer(x, id, { id: 'fin', valeur: 'accuser' }, rng).etat as EtatAR;
@@ -156,6 +157,7 @@ describe('règles', () => {
     const { etat } = archives.setup({ joueurs, mode: 'classique', config: archives.configSchema.parse({}), rng: creerRng('pouv') });
     const base = etat as EtatAR;
     const id = base.ordre[base.actif];
+    base.joueurs.forEach((x) => { x.debut = false; });
     // Horloger : remontage une seule fois, en fin de tour.
     let d = structuredClone(base);
     d.joueurs.find((p) => p.id === id)!.perso = 'horloger';
@@ -216,12 +218,173 @@ describe('règles', () => {
     }
   });
 
+  it('GDD V3 : camp de base aléatoire sur un site secondaire, premier tour = interroger le PNJ ou quitter', () => {
+    const joueurs = [0, 1, 2, 3].map((i) => ({ id: `j${i}`, pseudo: `P${i}`, place: i }));
+    const { etat } = archives.setup({ joueurs, mode: 'classique', config: archives.configSchema.parse({}), rng: creerRng('v3-debut') });
+    const d = etat as EtatAR;
+    for (const p of d.joueurs) expect(NOEUD_PAR_ID[p.noeud].type).toBe('secondaire');
+    const id = d.ordre[d.actif];
+    expect(d.etape).toBe('pnj_dialogue');
+    const v = archives.vueJoueur(d, id);
+    expect((v.donnees as any).dialogue.premier).toBe(true);
+    // « Quitter le lieu » mène directement au déplacement.
+    const e = archives.appliquer(d, id, { id: 'pnj', valeur: 'partir' }, creerRng('x')).etat as EtatAR;
+    expect(e.etape).toBe('deplacement');
+    expect(e.joueurs.find((x) => x.id === id)!.debut).toBe(false);
+  });
+
+  it('GDD V3 : quota de 2 hypothèses par lieu, rouvert après 2 autres lieux', () => {
+    const joueurs = [0, 1, 2].map((i) => ({ id: `j${i}`, pseudo: `P${i}`, place: i }));
+    const { etat } = archives.setup({ joueurs, mode: 'classique', config: archives.configSchema.parse({}), rng: creerRng('v3-quota') });
+    let d = structuredClone(etat as EtatAR);
+    const id = d.ordre[d.actif];
+    const p = () => d.joueurs.find((x) => x.id === id)!;
+    p().debut = false; p().noeud = 'colisee'; p().quotas = { colisee: 2 }; p().bloques = { colisee: [] }; d.etape = 'hypothese';
+    const opt = () => { const a = archives.vueJoueur(d, id).actions[0]; return a.type === 'choix' ? a.options.map((o) => o.valeur) : []; };
+    expect(opt()).not.toContain('oui');
+    // Deux autres lieux visités : le lieu se rouvre.
+    d.etape = 'deplacement';
+    d = archives.appliquer(d, id, { id: 'dest', valeur: 'eiffel' }, creerRng('a')).etat as EtatAR;
+    expect(p().bloques!.colisee).toEqual(['eiffel']);
+    d.etape = 'deplacement'; p().noeud = 'eiffel';
+    d = archives.appliquer(d, id, { id: 'dest', valeur: 'alexandrie' }, creerRng('b')).etat as EtatAR;
+    expect(p().bloques!.colisee).toBe(undefined);
+    expect(p().quotas!.colisee).toBe(0);
+  });
+
+  it('GDD V3 : Atlantide fermée sans Marin, Cartographe ni Fragment ; consultation suprême unique et exacte', () => {
+    const joueurs = [0, 1, 2].map((i) => ({ id: `j${i}`, pseudo: `P${i}`, place: i }));
+    const { etat } = archives.setup({ joueurs, mode: 'classique', config: archives.configSchema.parse({}), rng: creerRng('v3-atl') });
+    let d = structuredClone(etat as EtatAR);
+    const id = d.ordre[d.actif];
+    const p = () => d.joueurs.find((x) => x.id === id)!;
+    p().debut = false; p().perso = 'explorateur'; p().main = p().main.filter((k) => k !== 'fragment'); p().vusPNJ = []; p().noeud = 'pyramides'; d.etape = 'deplacement';
+    const dests = () => { const a = archives.vueJoueur(d, id).actions[0]; return a.type === 'choix' ? a.options.map((o) => o.valeur) : []; };
+    expect(dests()).not.toContain('atlantide');
+    p().vusPNJ = ['marin'];
+    expect(dests()).toContain('atlantide');
+    // Consultation suprême : une catégorie, résultat toujours exact, une seule fois.
+    p().noeud = 'atlantide'; d.etape = 'hypothese';
+    const hy = archives.vueJoueur(d, id).actions[0];
+    expect(hy.type === 'choix' && hy.options.map((o) => o.valeur)).toContain('supreme');
+    d = archives.appliquer(d, id, { id: 'hypothese', valeur: 'supreme' }, creerRng('s')).etat as EtatAR;
+    expect(d.etape).toBe('supreme');
+    d = archives.appliquer(d, id, { id: 'supreme', valeur: 'lieu' }, creerRng('s2')).etat as EtatAR;
+    const sol = d.solution;
+    const apprises = p().innocentes.filter((k) => CARTES_PAR_CAT.lieu.some((l) => l.id === k));
+    expect(apprises).not.toContain(sol.lieu);
+    expect(p().supremeUtilise).toBe(true);
+    d.etape = 'hypothese';
+    const hy2 = archives.vueJoueur(d, id).actions[0];
+    expect(hy2.type === 'choix' && hy2.options.map((o) => o.valeur)).not.toContain('supreme');
+  });
+
+  it('GDD V3 : un humain reçoit des témoignages de 2 cartes écartées, parfois faux (≈ 70 % vrais), sans auto-coche', () => {
+    const joueurs = [0, 1, 2].map((i) => ({ id: `j${i}`, pseudo: `P${i}`, place: i }));
+    const tous = CARTES_PAR_CAT.artefact.concat(CARTES_PAR_CAT.suspect, CARTES_PAR_CAT.lieu, CARTES_PAR_CAT.mobile);
+    let vrais = 0; let total = 0;
+    for (let k = 0; k < 300; k++) {
+      const { etat } = archives.setup({ joueurs, mode: 'classique', config: archives.configSchema.parse({}), rng: creerRng(`v3-pnj-${k}`) });
+      let d = structuredClone(etat as EtatAR);
+      const id = d.ordre[d.actif];
+      const p = d.joueurs.find((x) => x.id === id)!;
+      p.debut = false; p.perso = 'archeologue'; p.noeud = 'taj'; p.vusPNJ = []; d.etape = 'pnj_dialogue'; // Antiquaire : 4 étoiles
+      const avant = p.innocentes.length;
+      d = archives.appliquer(d, id, { id: 'pnj', valeur: 'ecouter' }, creerRng(`pp${k}`)).etat as EtatAR;
+      const q = d.joueurs.find((x) => x.id === id)!;
+      expect(q.innocentes.length).toBe(avant); // rien n'est coché tout seul
+      const info = q.infos[q.infos.length - 1];
+      expect(info.libelle).toContain('★★★★☆'); // niveau de confiance affiché
+      const m = /« (.+) n(?:’ont|’a) rien à voir/.exec(info.valeur)!;
+      const noms = m[1].split(/, | et /);
+      expect(noms).toHaveLength(2); // deux cartes écartées d'un coup (pas « A ou B »)
+      const sol = Object.values(d.solution).map((c) => tous.find((x) => x.id === c)!.nom);
+      total++; if (!noms.some((n) => sol.includes(n))) vrais++;
+    }
+    expect(vrais / total).toBeGreaterThan(0.62);
+    expect(vrais / total).toBeLessThan(0.88);
+  });
+
+  it('un voyage coûte 1 à 3 jours sur le sablier personnel, rester sur place 1 jour ; le moins avancé joue', () => {
+    const joueurs = [0, 1, 2].map((i) => ({ id: `j${i}`, pseudo: `P${i}`, place: i }));
+    const { etat } = archives.setup({ joueurs, mode: 'classique', config: archives.configSchema.parse({}), rng: creerRng('temps') });
+    let d = structuredClone(etat as EtatAR);
+    d.joueurs.forEach((x) => { x.debut = false; });
+    const id = d.ordre[d.actif];
+    const p = () => d.joueurs.find((x) => x.id === id)!;
+    p().noeud = 'eiffel'; d.etape = 'deplacement';
+    const v = archives.vueJoueur(d, id);
+    const opt = v.actions[0].type === 'choix' ? v.actions[0].options : [];
+    expect(v.actions[0].libelle).toContain('jours');
+    expect(opt.some((o) => / · 3 jours$/.test(o.libelle))).toBe(true);
+    expect(opt.every((o) => !/ pas$/.test(o.libelle))).toBe(true);
+    d = archives.appliquer(d, id, { id: 'dest', valeur: 'pyramides' }, creerRng('m')).etat as EtatAR; // eiffel → pyramides : 1 trajet
+    expect(p().jours).toBe(1);
+    d.etape = 'deplacement'; p().noeud = 'eiffel';
+    expect(archives.valider(d, id, { id: 'dest', valeur: 'atlantide' }).ok).toBe(false); // Atlantide fermée
+  });
+
+  it('les cartes déjà écartées ou en main ne sont plus proposées pour une hypothèse', () => {
+    const joueurs = [0, 1, 2].map((i) => ({ id: `j${i}`, pseudo: `P${i}`, place: i }));
+    const { etat } = archives.setup({ joueurs, mode: 'classique', config: archives.configSchema.parse({}), rng: creerRng('filtre') });
+    const d = structuredClone(etat as EtatAR);
+    const id = d.ordre[d.actif];
+    const p = d.joueurs.find((x) => x.id === id)!;
+    p.debut = false; d.etape = 'h_suspect';
+    const a = archives.vueJoueur(d, id).actions[0];
+    const valeurs = a.type === 'choix' ? a.options.map((o) => o.valeur) : [];
+    for (const k of p.innocentes) expect(valeurs).not.toContain(k);
+    expect(valeurs).toContain(d.solution.suspect);
+  });
+
+  it('une réfutation est mémorisée pour l’auteur (qui montre quelle carte), et l’absence de réfutation aussi', () => {
+    const joueurs = [0, 1, 2].map((i) => ({ id: `j${i}`, pseudo: `P${i}`, place: i }));
+    const { etat } = archives.setup({ joueurs, mode: 'classique', config: archives.configSchema.parse({}), rng: creerRng('refut') });
+    let d = structuredClone(etat as EtatAR);
+    const id = d.ordre[d.actif];
+    const autre = d.joueurs.find((x) => x.id !== id && x.main.length)!;
+    const carte = autre.main[0];
+    const cat = CARTES.find((k) => k.id === carte)!.cat;
+    d.joueurs.forEach((x) => { x.debut = false; });
+    d.joueurs.find((x) => x.id === id)!.noeud = 'colisee';
+    // L'hypothèse contient exactement une carte de `autre` : il la montre, l'auteur voit qui et quoi.
+    const h = { suspect: d.solution.suspect, artefact: d.solution.artefact, lieu: 'colisee', mobile: d.solution.mobile } as Record<string, string>;
+    if (cat !== 'lieu') h[cat] = carte;
+    d.brouillon = h as never; d.etape = 'h_mobile';
+    d = archives.appliquer(d, id, { id: 'mobile', valeur: h.mobile }, creerRng('r')).etat as EtatAR;
+    if (d.phase === 'refutation') d = archives.avancer(d, creerRng('r2')).etat as EtatAR; // le réfutant choisit (ici au hasard)
+    const moi = d.joueurs.find((x) => x.id === id)!;
+    expect(moi.refut).toBeDefined();
+    expect(moi.refut!.n).toBe(d.hypotheses.length);
+    if (moi.refut!.carte) { expect(moi.refut!.par).toBe(autre.pseudo); expect(moi.montrees[moi.refut!.carte]).toBe(autre.id); }
+  });
+
+  it('sablier personnel vide : accusation obligatoire, sans retour possible, puis fin', () => {
+    const joueurs = [0, 1].map((i) => ({ id: `j${i}`, pseudo: `P${i}`, place: i }));
+    const { etat } = archives.setup({ joueurs, mode: 'classique', config: archives.configSchema.parse({ toursMax: 10 }), rng: creerRng('v3-fin') });
+    let d = structuredClone(etat as EtatAR);
+    d.joueurs.forEach((x) => { x.debut = false; });
+    const [a, b] = [d.joueurs.find((x) => x.id === d.ordre[0])!, d.joueurs.find((x) => x.id === d.ordre[1])!];
+    a.jours = d.toursMax; b.jours = d.toursMax - 1;
+    d.actif = d.ordre.indexOf(b.id); d.etape = 'deplacement'; d.aBouge = false;
+    d = archives.avancer(d, creerRng('t1')).etat as EtatAR; // B laisse filer le temps : son sablier se vide aussi
+    expect(d.ordre[d.actif]).toBe(a.id);
+    expect(d.etape).toBe('a_suspect');
+    const v = archives.vueJoueur(d, a.id).actions[0];
+    expect(v.type === 'choix' && v.options.map((o) => o.valeur)).not.toContain('__annuler');
+    d = archives.avancer(d, creerRng('t2')).etat as EtatAR; // A n'ose pas : classé
+    expect(d.etape).toBe('a_suspect');
+    d = archives.avancer(d, creerRng('t3')).etat as EtatAR;
+    expect(archives.resultat(d)).not.toBeNull();
+  });
+
   it('le joueur ne peut pas se déplacer au-delà de son allonge, ni sur un site fermé', () => {
     const joueurs = [0, 1, 2].map((i) => ({ id: `j${i}`, pseudo: `P${i}`, place: i }));
     const { etat } = archives.setup({ joueurs, mode: 'classique', config: archives.configSchema.parse({}), rng: creerRng('dep') });
     const d = etat as EtatAR;
     const id = d.ordre[d.actif];
     const p = d.joueurs.find((x) => x.id === id)!;
+    p.debut = false; d.etape = 'deplacement';
     const desc = archives.vueJoueur(d, id).actions.find((a) => a.id === 'dest' || a.id === 'pouvoir')!;
     expect(desc).toBeDefined();
     const loin = NOEUDS.find((n) => (distances(p.noeud).get(n.id) ?? 0) > 4);

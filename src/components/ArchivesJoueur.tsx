@@ -5,8 +5,9 @@ import { appeler } from '@/lib/client/api';
 import { Actions } from '@/components/Actions';
 import { CarnetArchives, type DonneesCarnet } from '@/components/CarnetArchives';
 import { CartePerso } from '@/components/CartePerso';
-import { imgCarte, imgLieu, imgPerso, imgPnj } from '@/lib/jeux/archives/images';
-import { PERSO_PAR_CODE } from '@/lib/jeux/archives/donnees';
+import { imgLieu, imgPerso, imgPnj } from '@/lib/jeux/archives/images';
+import { CARTE_PAR_ID, PERSO_PAR_CODE } from '@/lib/jeux/archives/donnees';
+import { imgCarte } from '@/lib/jeux/archives/images';
 
 interface NoeudJ { id: string; nom: string; type: 'lieu' | 'secondaire'; x: number; y: number; region: string; epoque: string; role: string; ferme: boolean; visite: boolean; pnj: string | null; quota: number; bloque: boolean; acces: boolean }
 interface PionJ { id: string; pseudo: string; perso: string; noeud: string; elimine: boolean; moi: boolean }
@@ -15,9 +16,11 @@ export interface DonneesJoueur extends DonneesCarnet {
   positionId: string; pouvoirUtilise: boolean; manche: number; toursMax: number; etape: string; monTour: boolean;
   actif: { id: string; pseudo: string } | null; nbCartes: number; dests: Record<string, number>; destsMode: 'pas' | 'raccourci';
   noeuds: NoeudJ[]; pions: PionJ[]; pnj: PnjJ[];
-  dialogue: { code: string; nom: string; role: string; parole: string; confiance: number; pVrai: number; premier: boolean; specialite: string | null; lieu: string } | null;
+  dialogue: { code: string; nom: string; role: string; parole: string; confiance: number; pVrai: number; ecartees: number; premier: boolean; specialite: string | null; lieu: string } | null;
   pnjDernier: { code: string; nom: string; issue: 'ecoute' | 'succes' | 'echec' | 'depart'; lignes: string[]; confiance: number; incertain: boolean } | null;
   joursRestants: number; dernierJour: boolean; quotaMax: number; supremeDispo: boolean;
+  refut: { n: number; par: string | null; parPerso: string | null; carte: string | null } | null;
+  horloges: { id: string; pseudo: string; perso: string; restants: number; elimine: boolean; actif: boolean; moi: boolean }[];
   narration: string; chronique: string[];
   hypotheses: { manche: number; auteur: string; cartes: { cat: string; id: string; nom: string }[]; refute: string | null }[];
 }
@@ -37,6 +40,7 @@ export function ArchivesJoueur({ code, vue, version, pseudos, secondes, pseudo }
   const [inspecte, setInspecte] = useState<string>(d.positionId);
   const [envoi, setEnvoi] = useState(false);
   const [resultatVu, setResultatVu] = useState('');
+  const [refutVu, setRefutVu] = useState<number>(() => { try { return Number(localStorage.getItem(`arch-refut-${code}`) ?? 0); } catch { return 0; } });
   const [erreur, setErreur] = useState('');
 
   // Bascule automatique sur « Mon tour » quand l'enquête t'attend.
@@ -49,7 +53,7 @@ export function ArchivesJoueur({ code, vue, version, pseudos, secondes, pseudo }
 
   const noeud = useMemo(() => Object.fromEntries(d.noeuds.map((n) => [n.id, n])), [d.noeuds]);
   const ici = noeud[d.positionId];
-  const restants = d.joursRestants;
+  const restants = d.joursRestants ?? Math.max(0, d.toursMax - d.manche + 1);
   const ratio = restants / d.toursMax;
   const pct = Math.max(0, Math.min(100, Math.round(ratio * 100)));
   // Paliers du Sablier des Archives (GDD V3) : 30 / 20 / 10 / 5 jours pour 40 jours.
@@ -67,6 +71,25 @@ export function ArchivesJoueur({ code, vue, version, pseudos, secondes, pseudo }
     finally { setEnvoi(false); }
   }
 
+  // Les cartes que le serveur sait hors solution sont déjà retirées ; on masque aussi celles que TU as barrées dans ton carnet.
+  const actionsFiltrees = useMemo(() => {
+    const ids = ['suspect', 'artefact', 'mobile', 'a_suspect', 'a_artefact', 'a_lieu', 'a_mobile'];
+    let barrees = new Set<string>();
+    try {
+      const m = JSON.parse(localStorage.getItem(`arch-carnet-${code}`) ?? '{}') as Record<string, number>;
+      barrees = new Set(Object.entries(m).filter(([, v]) => v === 1).map(([k]) => k.split(':')[1]));
+    } catch { /* stockage indisponible */ }
+    let masquees = 0;
+    const actions = vue.actions.map((a) => {
+      if (a.type !== 'choix' || !ids.includes(a.id)) return a;
+      const gardees = a.options.filter((o) => o.valeur === '__annuler' || !barrees.has(o.valeur));
+      if (gardees.filter((o) => o.valeur !== '__annuler').length === 0) return a; // jamais de liste vide
+      masquees += a.options.length - gardees.length;
+      return { ...a, options: gardees };
+    });
+    return { actions, masquees };
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [vue.actions, code, onglet]);
   const voirSurCarte = (id: string | null) => { if (id) { setInspecte(id); setOnglet('carte'); } };
   const perso = PERSO_PAR_CODE[vue.carte?.code ?? ''];
   const main = d.carnet.flatMap((sec) => sec.cartes.filter((k) => k.statut === 'main').map((k) => ({ ...k, cat: sec.cat })));
@@ -92,7 +115,7 @@ export function ArchivesJoueur({ code, vue, version, pseudos, secondes, pseudo }
         <div className="ap-sablier">
           <div className="ap-sablier-tete">
             <span className={`ap-phase ${phase[1]}`}>{phase[0]}</span>
-            <span className="ap-manche">⏳ <b>{restants}</b> jour{restants > 1 ? 's' : ''} restant{restants > 1 ? 's' : ''}</span>
+            <span className="ap-manche">⏳ <b>{restants}</b> / {d.toursMax} jours restants</span>
           </div>
           <div className="ap-barre"><div style={{ width: `${pct}%` }} /></div>
         </div>
@@ -122,6 +145,16 @@ export function ArchivesJoueur({ code, vue, version, pseudos, secondes, pseudo }
               </span>
               <i>Carte →</i>
             </button>
+          )}
+          {!fin && d.horloges && (
+            <div className="ap-horloges">
+              {d.horloges.map((h) => (
+                <span key={h.id} className={`${h.actif ? 'actif ' : ''}${h.elimine ? 'out ' : ''}${h.moi ? 'moi' : ''}`} title={h.pseudo}>
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={imgPerso(h.perso)} alt="" /><i>{h.moi ? 'Moi' : h.pseudo}</i><b>{h.elimine ? '✖' : `${h.restants} j`}</b>
+                </span>
+              ))}
+            </div>
           )}
           {!fin && (
             <div className="ap-chronique">
@@ -154,7 +187,8 @@ export function ArchivesJoueur({ code, vue, version, pseudos, secondes, pseudo }
             <h1>{vue.titre}</h1>
             {vue.message && <div className="message">{vue.message}</div>}
           </div>
-          {aAgir && !d.dialogue && <Actions code={code} actions={vue.actions} version={version} pseudos={pseudos} />}
+          {aAgir && !d.dialogue && <Actions code={code} actions={actionsFiltrees.actions} version={version} pseudos={pseudos} />}
+          {actionsFiltrees.masquees > 0 && <p className="ap-doux">🙈 {actionsFiltrees.masquees} carte{actionsFiltrees.masquees > 1 ? 's' : ''} masquée{actionsFiltrees.masquees > 1 ? 's' : ''} : éliminées dans ton carnet.</p>}
           {!aAgir && !fin && d.actif && <p className="ap-doux">Observe la carte et complète ton carnet pendant que {d.actif.pseudo} joue.</p>}
 
           <div className="ap-cartes">
@@ -245,6 +279,9 @@ export function ArchivesJoueur({ code, vue, version, pseudos, secondes, pseudo }
             finally { setEnvoi(false); }
           }} />
       )}
+      {d.refut && refutVu !== d.refut.n && !d.dialogue && (
+        <ReveleRefutation r={d.refut} onFermer={() => { setRefutVu(d.refut!.n); try { localStorage.setItem(`arch-refut-${code}`, String(d.refut!.n)); } catch { /* ignoré */ } }} />
+      )}
       {!d.dialogue && d.pnjDernier && resultatVu !== `${d.joursRestants}:${d.pnjDernier.code}:${d.pnjDernier.issue}` && (
         <ResultatPnj r={d.pnjDernier} onFermer={() => setResultatVu(`${d.joursRestants}:${d.pnjDernier!.code}:${d.pnjDernier!.issue}`)} />
       )}
@@ -258,9 +295,9 @@ const Etoiles = ({ n }: { n: number }) => (
   </span>
 );
 
-const APPROCHES: Record<string, { icone: string; titre: string; detail: (c: number, p: number) => string }> = {
-  ecouter: { icone: '🤝', titre: 'L’écouter', detail: (c, p) => `Un témoignage : ${p} % de chances qu’il dise vrai. À recouper !` },
-  presser: { icone: '⚡', titre: 'Le presser de questions', detail: (c) => `Deux témoignages, mais ${100 - c * 20} % de risque qu’il se ferme pour de bon.` },
+const APPROCHES: Record<string, { icone: string; titre: string; detail: (c: number, p: number, n: number) => string }> = {
+  ecouter: { icone: '🤝', titre: 'L’écouter', detail: (c, p, n) => `Il écarte ${n} cartes. ${p} % de chances qu’il dise vrai : à recouper !` },
+  presser: { icone: '⚡', titre: 'Le presser de questions', detail: (c, p, n) => `${n * 2} cartes écartées, mais ${100 - c * 20} % de risque qu’il se ferme pour de bon.` },
   partir: { icone: '↩️', titre: 'Le remercier et poursuivre', detail: () => 'Il ne sera pas « consommé » : tu pourras revenir.' },
 };
 
@@ -282,7 +319,7 @@ function DialoguePnj({ dlg, options, envoi, erreur, onChoix }: { dlg: NonNullabl
             return (
               <button key={o.valeur} type="button" disabled={envoi} onClick={() => onChoix(o.valeur)} className={o.valeur === 'presser' ? 'risque' : ''}>
                 <span className="ico">{a?.icone ?? '•'}</span>
-                <span><b>{o.valeur === 'partir' && dlg.premier ? 'Quitter le lieu sans l’interroger' : a?.titre ?? o.libelle}</b><small>{a?.detail(dlg.confiance, dlg.pVrai) ?? ''}</small></span>
+                <span><b>{o.valeur === 'partir' && dlg.premier ? 'Quitter le lieu sans l’interroger' : a?.titre ?? o.libelle}</b><small>{a?.detail(dlg.confiance, dlg.pVrai, dlg.ecartees ?? 2) ?? ''}</small></span>
               </button>
             );
           })}
@@ -306,7 +343,7 @@ function ResultatPnj({ r, onFermer }: { r: NonNullable<DonneesJoueur['pnjDernier
       <div className="ap-modale-carte petite" onClick={(e) => e.stopPropagation()}>
         <div className="ap-resultat-tete">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={imgPnj(r.code)} alt="" /><div><b>{r.nom}</b><small>{REACTION[r.issue]}</small></div>
+          <img src={imgPnj(r.code)} alt="" /><div><b>{r.nom}</b><span className="ap-confiance mini"><Etoiles n={r.confiance} /></span><small>{REACTION[r.issue]}</small></div>
         </div>
         {r.lignes.length > 0 && <div className="secrets">{r.lignes.map((l, i) => <div key={i}>{l}</div>)}</div>}
         {r.incertain && r.lignes.length > 0 && <p className="ap-doux">⚠️ Témoignage non vérifié : confiance <Etoiles n={r.confiance} />. Il peut être faux ou trompeur : recoupe-le avec tes autres indices avant de rayer une carte.</p>}
@@ -367,7 +404,7 @@ function Inspecteur({ d, n, pnj, envoi, erreur, onAller }: { d: DonneesJoueur; n
   const dist = d.dests[n.id];
   const surPlace = n.id === d.positionId;
   const peut = d.monTour && dist !== undefined && !surPlace && !n.ferme;
-  const cout = dist === undefined ? '—' : surPlace ? 'Position' : d.destsMode === 'raccourci' ? 'Instantané' : `${dist} pas`;
+  const cout = dist === undefined ? '—' : d.destsMode === 'raccourci' ? '1 jour' : `${Math.max(1, dist)} jour${dist > 1 ? 's' : ''}`;
   return (
     <div className="ap-insp">
       <div className="ap-insp-img">
@@ -381,7 +418,7 @@ function Inspecteur({ d, n, pnj, envoi, erreur, onAller }: { d: DonneesJoueur; n
             <span className="ap-doux"> {n.region}</span>
             <h3>{n.nom}</h3>
           </div>
-          <div className="ap-cout"><small>Trajet</small><b>{cout}</b></div>
+          <div className="ap-cout"><small>Voyage</small><b>{cout}</b></div>
         </div>
         <div className="ap-role"><small>Rôle stratégique · {n.epoque}</small><p>{n.role}{n.type === 'secondaire' ? ' Aucune hypothèse possible ici : on y consulte seulement le témoin.' : ' Tu peux y formuler une hypothèse.'}</p></div>
         {n.ferme && <div className="erreur">⛔ Faille temporelle : site inaccessible pendant cette manche.</div>}
@@ -407,6 +444,45 @@ function Inspecteur({ d, n, pnj, envoi, erreur, onAller }: { d: DonneesJoueur; n
           {surPlace ? 'Vous êtes déjà sur ce lieu' : peut ? `Se rendre à ${n.nom}` : d.monTour && dist === undefined ? 'Hors de portée ce tour-ci' : 'Disponible à ton tour de déplacement'}
         </button>
         {erreur && <div className="erreur">{erreur}</div>}
+      </div>
+    </div>
+  );
+}
+
+/** Réfutation reçue : la carte montrée en grand, par qui, avec fermeture automatique après 5 secondes. */
+function ReveleRefutation({ r, onFermer }: { r: NonNullable<DonneesJoueur['refut']>; onFermer: () => void }) {
+  const [reste, setReste] = useState(5);
+  useEffect(() => {
+    const t = setInterval(() => setReste((x) => x - 1), 1000);
+    return () => clearInterval(t);
+  }, []);
+  useEffect(() => { if (reste <= 0) onFermer(); }, [reste, onFermer]);
+  const carte = r.carte ? CARTE_PAR_ID[r.carte] : null;
+  const CAT: Record<string, string> = { suspect: 'Suspect', artefact: 'Artefact', lieu: 'Lieu', mobile: 'Mobile' };
+  return (
+    <div className="ap-modale" role="dialog" aria-modal="true" aria-label="Réfutation" onClick={onFermer}>
+      <div className="ap-modale-carte ap-refut" onClick={(e) => e.stopPropagation()}>
+        {carte ? (
+          <>
+            <div className="ap-refut-qui">
+              {r.parPerso && (/* eslint-disable-next-line @next/next/no-img-element */ <img src={imgPerso(r.parPerso)} alt="" />)}
+              <div><small>Ton hypothèse est réfutée</small><b>{r.par} te montre cette carte</b></div>
+            </div>
+            <figure className="ap-refut-carte">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={imgCarte(carte.cat, carte.id)} alt={carte.nom} />
+              <figcaption><span>{CAT[carte.cat]}</span><b>{carte.nom}</b></figcaption>
+            </figure>
+            <p className="ap-doux">Cette carte est donc <b>hors de la solution</b>. Pense à la barrer dans ton carnet.</p>
+          </>
+        ) : (
+          <>
+            <div className="ap-refut-qui vide"><span>🎯</span><div><small>Aucune carte montrée</small><b>Personne ne peut réfuter ton hypothèse !</b></div></div>
+            <p className="ap-doux">Aucun autre joueur ne détient ces cartes : elles sont peut-être toutes les quatre dans la solution… ou dans ta propre main. Vérifie ton carnet.</p>
+          </>
+        )}
+        <div className="ap-refut-barre"><div style={{ animationDuration: '5s' }} /></div>
+        <button type="button" className="btn btn-or btn-bloc" onClick={onFermer}>Compris ({Math.max(0, reste)} s)</button>
       </div>
     </div>
   );

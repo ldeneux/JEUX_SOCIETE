@@ -55,3 +55,9 @@ Les tours des IA sont espacés d'environ 8 secondes et diffusés un par un ; l'�
 - **Hypothèses locales :** quota de 2 par lieu ; lieu bloqué ensuite, rouvert après la visite de 2 autres lieux.
 - **Atlantide :** fermée au départ ; ouverte par le Marin ou le Cartographe (PNJ), le Fragment atlantéen en main, ou l'enquêteur Cartographe. **Consultation suprême** : 1 fois par partie, élimine une carte de la catégorie choisie, avec certitude.
 - **Non repris (jeu à plusieurs au tour par tour) :** artefacts mineurs et économie d'échange, fouilles, étude de reliques, action « Archives », coûts de trajet en jours. Les 10 enquêteurs, 10 mobiles, 12 lieux principaux et 5 secondaires restent ceux choisis pour cette version.
+
+## Temps, réfutations et PNJ (révision)
+- **Sablier personnel :** chaque enquêteur a ses propres 40 jours. Un **voyage coûte 1 à 3 jours** (selon la distance), rester sur place enquêter coûte 1 jour, interroger un PNJ et formuler une hypothèse sont gratuits. Joue toujours le joueur qui a consommé le moins de jours ; à 0 jour, accusation obligatoire (sans retour possible).
+- **Hypothèses :** les cartes de ta main et celles que tu sais déjà hors solution ne sont plus proposées (celles que tu barres dans ton carnet sont aussi masquées sur ton téléphone).
+- **Réfutation :** l'auteur voit en grand la carte montrée et qui la montre (ou « personne ne peut réfuter »), bouton « Compris » et fermeture automatique après 5 secondes.
+- **PNJ :** un témoignage **écarte 2 cartes** (3 pour la Linguiste) avec le niveau de confiance en étoiles ; il peut être faux selon sa fiabilité. « Le presser » double le nombre de cartes mais risque de le fermer.

@@ -19,6 +19,7 @@ export function PlateauArchives({ vue, secondes }: { vue: VueConsole; secondes: 
   const solution = vue.donnees.solution as Record<string, CarteSol> | null;
   const gagnants = new Set(vue.donnees.vainqueurs as string[]);
   const fin = vue.ecran === 'fin';
+  const restants = new Map(((vue.donnees.horloges as { id: string; restants: number }[]) ?? []).map((h) => [h.id, h.restants]));
   const couleur = (id: string) => COULEURS[vue.joueurs.findIndex((j) => j.id === id) % COULEURS.length];
   const parNoeud = new Map<string, Pion[]>();
   for (const p of pions) parNoeud.set(p.noeud, [...(parNoeud.get(p.noeud) ?? []), p]);
@@ -27,7 +28,7 @@ export function PlateauArchives({ vue, secondes }: { vue: VueConsole; secondes: 
     <>
       <div className="entete-partie">
         <span className="puce">🗺️ {vue.titre}</span>
-        <span style={{ color: 'var(--doux)', fontSize: '.9rem' }}>{vue.donnees.dernierJour ? '⏳ Dernier jour : accusation obligatoire' : `⏳ Sablier : ${vue.donnees.joursRestants as number} jours restants`}</span>
+        <span style={{ color: 'var(--doux)', fontSize: '.9rem' }}>⏳ Jour {vue.donnees.manche as number} / {vue.donnees.toursMax as number} (le plus en retard)</span>
         {secondes !== null && !fin && <span className="chrono">{secondes}</span>}
       </div>
 
@@ -71,7 +72,7 @@ export function PlateauArchives({ vue, secondes }: { vue: VueConsole; secondes: 
                 <li key={j.id} className={`${actif === j.id ? 'actif' : ''}${!j.vivant ? ' elimine' : ''}`}>
                   <span className="pastille" style={{ background: couleur(j.id) }} />
                   <span className="nom">{j.pseudo}{gagnants.has(j.id) ? ' 🏆' : ''}</span>
-                  <span className="badges">{j.badges.join(' · ')}</span>
+                  <span className="badges">{j.vivant ? `⏳ ${restants.get(j.id) ?? '?'} j` : ''}{j.badges.length ? ` · ${j.badges.join(' · ')}` : ''}</span>
                 </li>
               ))}
             </ul>

@@ -36,6 +36,7 @@ export function iaAR(d: EtatAR, id: string, rng: Rng): ActionJoueur | null {
       const pnjLibre = Object.values(NOEUD_PAR_ID).some((n) => n.pnj && !p.vusPNJ.includes(n.pnj));
       return rep(pnjLibre && d.manche >= 2 && rng.suivant() < 0.5 ? 'oui' : 'non');
     }
+    case 'supreme':
     case 'categorie': {
       let meilleure: Categorie = 'artefact';
       let max = -1;
@@ -67,7 +68,9 @@ export function iaAR(d: EtatAR, id: string, rng: Rng): ActionJoueur | null {
       const conf = pnjDe(p.noeud)?.confiance ?? 3;
       return rep(conf >= 4 && rng.suivant() < 0.6 ? 'presser' : 'ecouter');
     }
-    case 'hypothese': return rep(valeurs.includes('pnj') && rng.suivant() < 0.4 ? 'pnj' : 'oui');
+    case 'hypothese':
+      if (valeurs.includes('supreme')) return rep('supreme');
+      return rep(valeurs.includes('pnj') && rng.suivant() < 0.4 ? 'pnj' : valeurs.includes('oui') ? 'oui' : 'non');
     case 'suspect': return rep(pick('suspect'));
     case 'artefact': return rep(pick('artefact'));
     case 'mobile': return rep(pick('mobile'));

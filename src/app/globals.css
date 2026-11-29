@@ -536,3 +536,21 @@ div.ap-pill { cursor: default; }
 
 .ap-quota { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; font-size: .78rem; color: var(--doux); background: rgba(9,13,22,.8); border: 1px solid #1e293b; border-radius: 10px; padding: .4rem .7rem; }
 .ap-quota b { color: var(--laiton-clair, #f5d682); } .ap-quota b.plein { color: #fca5a5; } .ap-quota small { flex: 1 1 100%; color: #fca5a5; }
+
+/* Horloges des enquêteurs, réfutation, étoiles du résultat */
+.ap-horloges { display: flex; flex-wrap: wrap; gap: .4rem; margin-bottom: .9rem; }
+.ap-horloges span { display: flex; align-items: center; gap: .35rem; background: rgba(9,13,22,.8); border: 1px solid #1e293b; border-radius: 999px; padding: .15rem .6rem .15rem .2rem; font-size: .7rem; color: var(--doux); }
+.ap-horloges img { width: 26px; height: 26px; border-radius: 50%; object-fit: contain; background: #1a1208; border: 1px solid rgba(226,180,79,.5); }
+.ap-horloges i { font-style: normal; max-width: 6rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } .ap-horloges b { color: var(--laiton-clair, #f5d682); }
+.ap-horloges .actif { border-color: var(--laiton, #c8962e); box-shadow: 0 0 12px -2px rgba(226,180,79,.7); color: #fff; }
+.ap-horloges .out { opacity: .45; text-decoration: line-through; } .ap-horloges .moi i { color: #fff; font-weight: 700; }
+.ap-confiance.mini { justify-content: flex-start; } .ap-confiance.mini .ap-etoiles { font-size: 1rem; }
+.ap-refut { text-align: center; }
+.ap-refut-qui { display: flex; align-items: center; gap: .7rem; text-align: left; } .ap-refut-qui img { width: 58px; height: 58px; border-radius: 50%; object-fit: contain; background: #1a1208; border: 2px solid var(--laiton, #c8962e); }
+.ap-refut-qui small { display: block; color: #fca5a5; text-transform: uppercase; letter-spacing: .1em; font-size: .62rem; font-weight: 700; } .ap-refut-qui b { display: block; font-size: 1.05rem; color: #fff; }
+.ap-refut-qui.vide span { font-size: 2.2rem; }
+.ap-refut-carte { margin: 0; display: grid; gap: .5rem; justify-items: center; }
+.ap-refut-carte img { width: min(70%, 260px); aspect-ratio: 1; object-fit: contain; border-radius: 16px; background: radial-gradient(circle at 50% 40%, #1c2742, #0b1020 78%); border: 2px solid var(--laiton, #c8962e); box-shadow: 0 0 40px -6px rgba(226,180,79,.6); animation: apEntre .5s ease-out; }
+.ap-refut-carte figcaption span { display: block; color: var(--laiton-clair, #f5d682); text-transform: uppercase; letter-spacing: .12em; font-size: .64rem; font-weight: 700; } .ap-refut-carte figcaption b { font-family: var(--titre); font-size: 1.3rem; color: #fff; }
+.ap-refut-barre { height: 5px; border-radius: 999px; background: #1e293b; overflow: hidden; } .ap-refut-barre > div { height: 100%; background: linear-gradient(90deg, #c8962e, #f5d682); animation: apBarre linear forwards; transform-origin: left; }
+@keyframes apBarre { from { width: 100%; } to { width: 0; } }
