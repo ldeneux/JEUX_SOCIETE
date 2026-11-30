@@ -4,7 +4,8 @@ import { archives, type EtatAR } from './index';
 import { CARTES, CARTES_PAR_CAT, DEPART, NOEUDS, NOEUD_PAR_ID, PERSOS, PNJS, PNJ_PAR_CODE, VOISINS, LIAISONS, OBJETS, RELIQUES, distances } from './donnees';
 import { candidats } from './ia';
 import { accesAtlantide } from './regles';
-
+// Ajoutez l'import ici :
+import { demarrerPartie, jouerIA, soumettreAction, tick, type Depot, type Deps, type EtatStocke } from '../moteur';
 type Mode = 'classique' | 'course' | 'vivantes';
 
 function verifier(d: EtatAR) {
@@ -603,7 +604,7 @@ describe('camp de base, fouilles, objets et troc', () => {
     expect(t.opts()).toContain('troc:piece_ancre');
   });
 
-  it('collection et vue : « Mes cartes » n’est plus dans les indices', () => {
+it('collection et vue : « Mes cartes » n’est plus dans les indices', () => {
     const t = prepare('vue-1', 'eiffel');
     t.set('deplacement');
     const v = archives.vueJoueur(t.d, t.id) as unknown as { 
@@ -620,8 +621,7 @@ describe('camp de base, fouilles, objets et troc', () => {
     expect(v.donnees.atlantideOuverte).toBe(false);
     expect(NOEUD_PAR_ID[v.donnees.camp].type).toBe('secondaire');
   });
-// ---------------------------------------------------------------- Intégration par le moteur générique
-import { demarrerPartie, jouerIA, soumettreAction, tick, type Depot, type Deps, type EtatStocke } from '../moteur';
+}); // <-- Fermeture correcte du describe "camp de base, fouilles, objets et troc"
 
 describe('moteur générique + Archives (dépôt en mémoire, horloge simulée)', () => {
   it('1 humain + 3 IA : la partie va au bout via soumettreAction / jouerIA / tick', async () => {
@@ -653,16 +653,15 @@ describe('moteur générique + Archives (dépôt en mémoire, horloge simulée)'
         const a = descRandom(archives.vueJoueur(etatCourant(), 'j0').actions, rng)!;
         await soumettreAction(deps, 'a1', 'u-j0', a);
       } else {
-        horloge = Math.max(horloge, Date.parse((stocke as unknown as EtatStocke).echeance!)) + 1; // le minuteur expire
+        horloge = Math.max(horloge, Date.parse((stocke as unknown as EtatStocke).echeance!)) + 1;
         await tick(deps, 'a1');
       }
     }
     expect(archives.resultat(etatCourant())).not.toBeNull();
-    // Chaque téléphone ne reçoit que SA main, jamais celle d'un autre.
     const d = etatCourant();
     for (const p of d.joueurs) {
       const v = vues.get(p.id) as { secrets: { libelle: string; valeur: string }[]; donnees: { nbCartes: number } };
-      expect(v.secrets.find((s) => s.libelle === 'Mes cartes')).toBeUndefined(); // la main s'affiche au camp de base, plus dans les indices
+      expect(v.secrets.find((s) => s.libelle === 'Mes cartes')).toBeUndefined();
       expect(v.donnees.nbCartes).toBe(p.main.length);
     }
   }, 120_000);
@@ -683,12 +682,11 @@ describe('moteur générique + Archives (dépôt en mémoire, horloge simulée)'
     let pauses = 0; let diffusions = 0; let horloge = 1_000_000;
     const deps: Deps = { depot, maintenant: () => horloge, pause: async (ms) => { pauses++; horloge += ms; }, diffuseur: { console: async () => { diffusions++; }, joueur: async () => {} } };
     await demarrerPartie(deps, 'r1', 'archives', 'classique', { toursMax: 30 });
-    // Un appel est borné en durée : la console relance périodiquement (ici toutes les 6 s simulées).
     let appels = 0;
     while (archives.resultat((stocke as unknown as EtatStocke).etat as EtatAR) === null && appels++ < 400) { await jouerIA(deps, 'r1'); horloge += 6000; }
     expect(pauses).toBeGreaterThan(2);
-    expect(horloge - 1_000_000).toBeGreaterThanOrEqual(pauses * 8000); // 8 s entre deux tours d'IA
-    expect(diffusions).toBeGreaterThan(pauses); // une diffusion par tour d'IA, pas une seule pour toute la table
+    expect(horloge - 1_000_000).toBeGreaterThanOrEqual(pauses * 8000);
+    expect(diffusions).toBeGreaterThan(pauses);
     expect(archives.resultat((stocke as unknown as EtatStocke).etat as EtatAR)).not.toBeNull();
   }, 60_000);
 });
