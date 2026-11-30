@@ -1,7 +1,7 @@
 /**
  * DONNÉES DE « CLUEDO : LES ARCHIVES DU TEMPS » : cartes d'enquête, personnages, PNJ et plateau.
  * Le plateau est la carte du monde : les coordonnées sont en % de l'image 1672×941 (public/archives/fond.webp).
- * 14 suspects (10 enquêteurs jouables + 4 suspects non jouables) · 14 artefacts · 12 lieux principaux (+ 5 sites secondaires) · 14 mobiles · 15 PNJ = 54 cartes.
+ * 10 suspects · 10 artefacts · 12 lieux principaux (+ 5 sites secondaires) · 10 mobiles · 17 PNJ.
  */
 export type Categorie = 'suspect' | 'artefact' | 'lieu' | 'mobile';
 
@@ -35,22 +35,7 @@ export const PERSO_PAR_CODE = Object.fromEntries(PERSOS.map((p) => [p.code, p]))
 
 // ---------------------------------------------------------------- Cartes
 
-/**
- * Suspects qui ne sont PAS des enquêteurs jouables : ils n'existent que comme cartes (suspect possible du vol).
- * Ils n'ont ni pouvoir ni mécanique de jeu. Portrait : /archives/persos/<code>.webp.
- */
-export interface SuspectSeul { code: string; nom: string; role: string; resume: string }
-export const SUSPECTS_SEULS: SuspectSeul[] = [
-  { code: 'envoye_diplomatique', nom: 'L’Envoyé Diplomatique', role: 'Diplomatie des reliques', resume: 'Utilise les reliques comme leviers d’influence ou passe-droits entre les puissances.' },
-  { code: 'cryptographe', nom: 'La Cryptographe', role: 'Codes & fausses pistes', resume: 'Experte en codes, en messages dissimulés et en fausses pistes.' },
-  { code: 'medecin_naturaliste', nom: 'Le Médecin Naturaliste', role: 'Préservation du vivant', resume: 'Attiré par la préservation, le vivant et les phénomènes singuliers liés aux sites et aux reliques.' },
-  { code: 'financier', nom: 'Le Directeur de Banque', role: 'Financier d’expéditions', resume: 'Finance des expéditions et considère les artefacts comme des actifs stratégiques ou des moyens de pression.' },
-];
-
-export const SUSPECTS: Carte[] = [
-  ...PERSOS.map((p) => ({ id: p.code, nom: p.nom, cat: 'suspect' as const })),
-  ...SUSPECTS_SEULS.map((p) => ({ id: p.code, nom: p.nom, cat: 'suspect' as const })),
-];
+export const SUSPECTS: Carte[] = PERSOS.map((p) => ({ id: p.code, nom: p.nom, cat: 'suspect' as const }));
 
 export const ARTEFACTS: Carte[] = [
   { id: 'sceptre', nom: 'Sceptre des Pharaons', cat: 'artefact' },
@@ -63,10 +48,6 @@ export const ARTEFACTS: Carte[] = [
   { id: 'perle', nom: 'Perle des Abysses', cat: 'artefact' },
   { id: 'sceau', nom: 'Sceau du Dragon', cat: 'artefact' },
   { id: 'disque', nom: 'Disque Solaire', cat: 'artefact' },
-  { id: 'sablier_eclipse', nom: 'Sablier d’Éclipse', cat: 'artefact' },
-  { id: 'miroir_obsidienne', nom: 'Miroir d’Obsidienne', cat: 'artefact' },
-  { id: 'codex_scelle', nom: 'Codex Scellé', cat: 'artefact' },
-  { id: 'anneau_marees', nom: 'Anneau des Marées', cat: 'artefact' },
 ];
 
 export const MOBILES: Carte[] = [
@@ -80,10 +61,6 @@ export const MOBILES: Carte[] = [
   { id: 'proche', nom: 'Sauver un proche', cat: 'mobile' },
   { id: 'modifier', nom: 'Modifier le passé', cat: 'mobile' },
   { id: 'sabotage', nom: 'Sabotage des archives', cat: 'mobile' },
-  { id: 'diversion', nom: 'Faire diversion', cat: 'mobile' },
-  { id: 'chantage', nom: 'Chantage ou négociation secrète', cat: 'mobile' },
-  { id: 'collection_privee', nom: 'Collection privée d’art', cat: 'mobile' },
-  { id: 'initie_ordre_sacre', nom: 'Initié d’un ordre sacré', cat: 'mobile' },
 ];
 
 // ---------------------------------------------------------------- PNJ
@@ -109,6 +86,8 @@ export const PNJS: Pnj[] = [
   { code: 'antiquaire', nom: 'L’Antiquaire', role: 'Distingue les fausses pistes d’artefacts des vraies reliques.', specialite: 'artefact', confiance: 4, parole: "Ah, un œil averti ! Les vraies reliques se reconnaissent à leur poids d’histoire." },
   { code: 'pilleur_de_tombes', nom: 'Le Pilleur de tombes', role: 'Peu bavard, mais ses souvenirs sont exacts.', confiance: 2, parole: "D’habitude je ne dis rien… mais j’ai vu des choses, dans le noir." },
   { code: 'archiviste', nom: 'Le Grand Archiviste', role: 'Offre une déduction de haut niveau.', confiance: 5, parole: "Les Archives gardent tout. Même ce que certains aimeraient voir disparaître." },
+  { code: 'ingenieur', nom: 'L’Ingénieur', role: 'Examine les structures et les traces matérielles : écarte artefacts et pistes de fouille.', specialite: 'artefact', confiance: 4, parole: "Je suis ingénieur, façonneur de fer et de calculs précis. Si tu as un artefact à troquer, j’affinerai mon diagnostic au plus juste." },
+  { code: 'roi_atlante', nom: 'Le Gardien du secret', role: 'Roi de la cité engloutie : offre l’accès aux vérités cachées d’Atlantide.', confiance: 5, parole: "Tu as réussi à découvrir notre cité. Je suis le Gardien du secret de l’Atlantide : dis-moi ce que tu poursuis, et je te guiderai." },
   { code: 'pelerin', nom: 'Le Pèlerin', role: 'Les pierres dressées résonnent quand le passé est menacé.', specialite: 'suspect', confiance: 4, parole: "Les pierres murmurent. Elles disent que quelqu’un a touché au passé." },
   { code: 'conteur', nom: 'Le Conteur', role: 'Chaque légende cache un motif humain.', specialite: 'mobile', confiance: 3, parole: "Il était une fois… un coupable que personne n’a vu venir." },
 ];
@@ -125,7 +104,7 @@ const px = (x: number, y: number) => ({ x: +((x / 1672) * 100).toFixed(2), y: +(
 
 export const NOEUDS: Noeud[] = [
   // 12 lieux principaux
-  { id: 'eiffel', nom: 'Tour Eiffel', type: 'lieu', epoque: 'Révolution industrielle', region: 'Paris · France', role: 'Nœud central européen : point de départ de l’enquête.', ...px(869, 290) },
+  { id: 'eiffel', nom: 'Tour Eiffel', type: 'lieu', epoque: 'Révolution industrielle', region: 'Paris · France', role: 'Nœud central européen : point de départ de l’enquête.', pnj: 'ingenieur', ...px(869, 290) },
   { id: 'colisee', nom: 'Colisée de Rome', type: 'lieu', epoque: 'Empire romain', region: 'Rome · Italie', role: 'Carrefour méditerranéen entre Europe, Orient et Asie.', pnj: 'conservateur_loupe', ...px(1050, 200) },
   { id: 'pyramides', nom: 'Pyramides de Gizeh', type: 'lieu', epoque: 'Égypte antique', region: 'Gizeh · Égypte', role: 'Cœur de l’Afrique du Nord : relie Atlantide, Orient et Amérique.', pnj: 'historien', ...px(781, 455) },
   { id: 'chichen', nom: 'Chichén Itzá', type: 'lieu', epoque: 'Civilisation maya', region: 'Yucatán · Mexique', role: 'Porte des Amériques.', pnj: 'guide', ...px(184, 345) },
@@ -133,10 +112,10 @@ export const NOEUDS: Noeud[] = [
   { id: 'taj', nom: 'Taj Mahal', type: 'lieu', epoque: 'Empire moghol', region: 'Agra · Inde', role: 'Pont vers l’Asie du Sud-Est.', pnj: 'antiquaire', ...px(1343, 395) },
   { id: 'petra', nom: 'Petra', type: 'lieu', epoque: 'Royaume nabatéen', region: 'Ma’an · Jordanie', role: 'Cité taillée dans la roche, relais vers l’Asie.', pnj: 'marchand', ...px(1091, 420) },
   { id: 'machu', nom: 'Machu Picchu', type: 'lieu', epoque: 'Empire inca', region: 'Andes · Pérou', role: 'Citadelle d’altitude, accès à l’Atlantide et au Pacifique.', pnj: 'conteur', ...px(367, 555) },
-  { id: 'atlantide', nom: 'Atlantide', type: 'lieu', epoque: 'Temps oubliés', region: 'Abîmes · Atlantique', role: 'Cité engloutie, au centre de l’océan.', pnj: 'archiviste', ...px(706, 755) },
+  { id: 'atlantide', nom: 'Atlantide', type: 'lieu', epoque: 'Temps oubliés', region: 'Abîmes · Atlantique', role: 'Cité engloutie, au centre de l’océan.', pnj: 'roi_atlante', ...px(706, 755) },
   { id: 'angkor', nom: 'Angkor Wat', type: 'lieu', epoque: 'Empire khmer', region: 'Siem Reap · Cambodge', role: 'Temple khmer englouti par la jungle.', pnj: 'pilleur_de_tombes', ...px(1251, 545) },
   { id: 'stonehenge', nom: 'Stonehenge', type: 'lieu', epoque: 'Préhistoire', region: 'Wessex · Royaume-Uni', role: 'Cercle mégalithique, accès au Nord.', pnj: 'pelerin', ...px(689, 275) },
-  { id: 'alexandrie', nom: 'Bibliothèque d’Alexandrie', type: 'lieu', epoque: 'Antiquité hellénistique', region: 'Delta · Égypte', role: 'Sanctuaire du savoir, riche en recoupements.', ...px(947, 415) },
+  { id: 'alexandrie', nom: 'Bibliothèque d’Alexandrie', type: 'lieu', epoque: 'Antiquité hellénistique', region: 'Delta · Égypte', role: 'Sanctuaire du savoir, riche en recoupements.', pnj: 'archiviste', ...px(947, 415) },
   // 5 sites secondaires
   { id: 'bigben', nom: 'Big Ben', type: 'secondaire', epoque: 'Ère victorienne', region: 'Londres · Royaume-Uni', role: 'Carrefour horloger du Nord.', pnj: 'bibliothecaire', ...px(698, 150) },
   { id: 'liberte', nom: 'Statue de la Liberté', type: 'secondaire', epoque: 'Nouveau Monde', region: 'Côte Est · Amérique', role: 'Relais transatlantique.', pnj: 'marin', ...px(293, 225) },

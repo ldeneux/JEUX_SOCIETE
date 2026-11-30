@@ -53,8 +53,6 @@ export interface JoueurAR {
   fouilles?: Record<string, 'rapide' | 'approfondie'>;
   /** Pistes brutes (fouilles rapides) à recouper au camp de base : le lieu d'origine de chacune. */
   pistes?: string[];
-  /** Témoignages non vérifiés : carte → fiabilité (%) de la meilleure source qui la dit hors solution. Ne grise jamais la carte. */
-  doutes?: Record<string, number>;
   /** Bonus de ravitaillement en attente : +1 jour de portée au prochain trajet, ou -1 jour sur la prochaine fouille approfondie. */
   bonus?: 'portee' | 'fouille' | null;
   /** Vient d'arriver au camp : le ravitaillement est à choisir. */
@@ -216,8 +214,8 @@ export function creerEtat(joueurs: Joueur[], mode: string, config: Config, rng: 
   };
   reste.forEach((k, i) => d.joueurs[(i + depart) % d.joueurs.length].main.push(k.id));
   for (const p of d.joueurs) p.innocentes = [...p.main];
-  // Les 8 objets (3 reliques, 5 objets d'échange) sont cachés dans 8 des 16 sites hors Atlantide (lieux d'enquête et sites secondaires), un par site.
-  const lieuxEnquete = rng.melanger(NOEUDS.filter((n) => n.id !== 'atlantide').map((n) => n.id));
+  // Les 8 objets (3 reliques, 5 objets d'échange) sont cachés dans 8 des 12 lieux d'enquête, un par lieu.
+  const lieuxEnquete = rng.melanger(NOEUDS.filter((n) => n.type === 'lieu').map((n) => n.id));
   rng.melanger(OBJETS.map((o) => o.id)).forEach((objet, i) => { d.cachettes![lieuxEnquete[i]] = objet; });
 
   const c: Ctx = { d, ev: [], rng };
@@ -354,9 +352,10 @@ function ouvrirDialogue(c: Ctx, p: JoueurAR, noeudId: string) {
   c.d.etape = 'pnj_dialogue';
 }
 
-/** Chances qu'un PNJ dise vrai selon son niveau de confiance (≈ 70 % en moyenne sur les 15 PNJ ; l'Archiviste est infaillible). */
+/** Chances qu'un PNJ dise vrai selon son niveau de confiance (≈ 70 % en moyenne sur les 17 PNJ ; le Grand Archiviste et le Gardien du secret d'Atlantide sont infaillibles). */
 const VRAI_PAR_ETOILES: Record<number, number> = { 1: 0.3, 2: 0.45, 3: 0.6, 4: 0.75, 5: 0.9 };
-export const pVrai = (pnj: Pnj) => (pnj.code === 'archiviste' ? 1 : VRAI_PAR_ETOILES[pnj.confiance] ?? 0.6);
+const INFAILLIBLES = ['archiviste', 'roi_atlante'];
+export const pVrai = (pnj: Pnj) => (INFAILLIBLES.includes(pnj.code) ? 1 : VRAI_PAR_ETOILES[pnj.confiance] ?? 0.6);
 export const etoiles = (n: number) => '★'.repeat(n) + '☆'.repeat(5 - n);
 export const QUOTA_HYPOTHESES = 2;
 /** Jours qu'il reste à ce joueur sur son sablier personnel. */
@@ -373,18 +372,15 @@ export const coutApprofondie = (p: JoueurAR) => (p.bonus === 'fouille' ? 1 : 2);
 export const aAnalyser = (p: JoueurAR) => (p.pistes?.length ?? 0) > 0 || (nbReliques(p) >= RELIQUES.length && !p.atlantideDebloquee);
 
 /** Paliers du Sablier des Archives, proportionnels à sa durée : 60 / 40 / 20 / 10 jours pour 80 jours (75 % / 50 % / 25 % / 12,5 %). */
-/** Jours restants auxquels le sablier change de palier, proportionnels à sa durée : 75 / 50 / 25 / 12,5 % (60 j → 45, 30, 15, 8 · 80 j → 60, 40, 20, 10 · 100 j → 75, 50, 25, 13). */
-export const PALIERS_SABLIER: [number, string][] = [
-  [0.75, 'Anomalie mineure : les premières failles apparaissent dans la chronologie.'],
-  [0.5, 'Instabilité temporelle : le passé vacille.'],
-  [0.25, 'Alerte : les Archives se désagrègent.'],
-  [0.125, 'Effondrement imminent : le dernier sable s’écoule !'],
-];
-export const joursDesPaliers = (toursMax: number) => PALIERS_SABLIER.map(([r]) => Math.round(toursMax * r));
-
 function palierSablier(c: Ctx, restants: number) {
   const { d } = c;
-  for (const [r, texte] of PALIERS_SABLIER) if (restants === Math.round(d.toursMax * r)) log(c, `⏳ ${restants} jours restants. ${texte}`);
+  const paliers: [number, string][] = [
+    [0.75, 'Anomalie mineure : les premières failles apparaissent dans la chronologie.'],
+    [0.5, 'Instabilité temporelle : le passé vacille.'],
+    [0.25, 'Alerte : les Archives se désagrègent.'],
+    [0.125, 'Effondrement imminent : le dernier sable s’écoule !'],
+  ];
+  for (const [r, texte] of paliers) if (restants === Math.round(d.toursMax * r)) log(c, `⏳ ${restants} jours restants. ${texte}`);
 }
 
 /** Nombre de cartes qu'un témoignage de PNJ écarte (3 pour la Linguiste, qui déchiffre les glyphes). */
@@ -406,7 +402,6 @@ function temoignagePnj(c: Ctx, p: JoueurAR, pnj: Pnj, categorie?: Categorie) {
   const inconnues = horsSolution.filter((k) => !p.innocentes.includes(k.id));
   const pool = (inconnues.length >= n ? inconnues : horsSolution).slice();
   const cites = vrai ? rng.melanger(pool).slice(0, n) : rng.melanger([CARTE_PAR_ID[sol[cat]], ...rng.melanger(horsSolution).slice(0, n - 1)]);
-  for (const k of cites) (p.doutes ??= {})[k.id] = Math.max(p.doutes[k.id] ?? 0, Math.round(pVrai(pnj) * 100));
   const noms = cites.map((k) => k.nom);
   const liste = noms.length > 1 ? `${noms.slice(0, -1).join(', ')} et ${noms[noms.length - 1]}` : noms[0];
   info(c, p, source, `« ${liste} ${noms.length > 1 ? 'n’ont' : 'n’a'} rien à voir avec cette affaire. »`);
@@ -429,14 +424,7 @@ function fouiller(c: Ctx, p: JoueurAR, approfondie: boolean) {
   if (p.bonus === 'fouille') p.bonus = null;
   log(c, `${p.pseudo} fouille minutieusement ${n.nom}.`, false);
   const objet = d.cachettes?.[p.noeud];
-  if (objet && OBJET_PAR_ID[objet].cat === 'relique') {
-    // Une relique reste sur place : chaque enquêteur peut la découvrir à son tour (sinon l'Atlantide ne s'ouvrirait jamais pour les suivants).
-    if (!objetsDe(p).includes(objet)) {
-      (p.objets ??= []).push(objet);
-      info(c, p, 'Fouille approfondie', `Tu découvres une relique : ${OBJET_PAR_ID[objet].nom} ! Elle reste sur place : tu en gardes la trace, pas l’objet.`);
-      log(c, `${p.pseudo} découvre quelque chose à ${n.nom}.`);
-    } else genererIndice(c, p, `Fouille approfondie · ${n.nom}`);
-  } else if (objet) {
+  if (objet) {
     delete d.cachettes![p.noeud];
     (p.objets ??= []).push(objet);
     info(c, p, 'Fouille approfondie', `Tu découvres un objet : ${OBJET_PAR_ID[objet].nom} !`);
@@ -607,25 +595,13 @@ export function destinations(d: EtatAR, p: JoueurAR) {
 /** Raccourci temporel du Cartographe : n'importe quel site, sauf les sites fermés et Atlantide tant qu'elle est bloquée. */
 export const destinationsRaccourci = (d: EtatAR, p: JoueurAR) => NOEUDS.filter((n) => n.id !== p.noeud && !sitesBloques(d, p).includes(n.id));
 
-/** Fouilles possibles ici : rapide (+1 jour) et approfondie (+2 jours, 1 avec le bonus), une fois chacune par site. Tous les sites se fouillent, secondaires compris. */
-function optionsFouille(d: EtatAR, j: JoueurAR) {
-  return [
-    ...(!j.fouilles?.[j.noeud] && joursRestants(d, j) >= 1 ? [{ valeur: 'fouille_rapide', libelle: '🔎 Fouille rapide (+1 jour) : une piste brute à recouper au camp' }] : []),
-    ...(j.fouilles?.[j.noeud] !== 'approfondie' && joursRestants(d, j) >= coutApprofondie(j) ? [{ valeur: 'fouille_approfondie', libelle: `🔦 Fouille approfondie (+${coutApprofondie(j)} jour${coutApprofondie(j) > 1 ? 's' : ''}) : un indice confirmé ou un objet` }] : []),
-  ];
-}
-
 export function descripteursAR(d: EtatAR, j: JoueurAR): Descripteur[] {
   if (d.phase === 'fin') return [];
   if (d.phase === 'refutation') {
     if (d.refutation?.refuter !== j.id) return [];
-    const auteur = joueur(d, d.hypCourante!.auteur)!;
-    const dejaVue = (id: string) => auteur.montrees[id] === j.id;
     return [{
-      id: 'montrer', type: 'choix',
-      libelle: `Plusieurs de tes cartes réfutent cette hypothèse : laquelle montres-tu à ${auteur.pseudo} en secret ? Astuce : une carte déjà montrée à ${auteur.pseudo} ne lui apprend rien de plus.`,
-      options: [...d.refutation.options].sort((a, b) => Number(dejaVue(b)) - Number(dejaVue(a)))
-        .map((id) => ({ valeur: id, libelle: `${nomCarte(id)}${dejaVue(id) ? ` · déjà montrée à ${auteur.pseudo} ✔` : ''}` })),
+      id: 'montrer', type: 'choix', libelle: 'Plusieurs de tes cartes réfutent cette hypothèse : laquelle montres-tu en secret ?',
+      options: d.refutation.options.map((id) => ({ valeur: id, libelle: nomCarte(id) })),
     }];
   }
   if (joueurActif(d).id !== j.id || j.elimine) return [];
@@ -656,7 +632,8 @@ export function descripteursAR(d: EtatAR, j: JoueurAR): Descripteur[] {
         id: 'hypothese', type: 'choix',
         libelle: `Tu es à ${nomNoeud(j.noeud)} (${j.fouilles?.[j.noeud] === 'approfondie' ? 'fouillé à fond' : j.fouilles?.[j.noeud] === 'rapide' ? 'fouille rapide faite' : 'non fouillé'}). ${j.bloques?.[j.noeud] ? 'Quota d’hypothèses épuisé ici : visite 2 autres lieux pour le rouvrir.' : `Une hypothèse ? (${j.quotas?.[j.noeud] ?? 0}/${QUOTA_HYPOTHESES} ici)`}`,
         options: [
-          ...optionsFouille(d, j),
+          ...(!j.fouilles?.[j.noeud] && joursRestants(d, j) >= 1 ? [{ valeur: 'fouille_rapide', libelle: '🔎 Fouille rapide (+1 jour) : une piste brute à recouper au camp' }] : []),
+          ...(j.fouilles?.[j.noeud] !== 'approfondie' && joursRestants(d, j) >= coutApprofondie(j) ? [{ valeur: 'fouille_approfondie', libelle: `🔦 Fouille approfondie (+${coutApprofondie(j)} jour${coutApprofondie(j) > 1 ? 's' : ''}) : un indice confirmé ou un objet` }] : []),
           ...(j.bloques?.[j.noeud] ? [] : [{ valeur: 'oui', libelle: 'Formuler une hypothèse ici' }]),
           ...(j.noeud === 'atlantide' && !j.supremeUtilise ? [{ valeur: 'supreme', libelle: '🔱 Consultation suprême : éliminer une carte avec certitude (1 fois par partie)' }] : []),
           ...(pnjDisponible(j, j.noeud) ? [{ valeur: 'pnj', libelle: `Interroger ${pnjDe(j.noeud)!.nom} (à la place d’une hypothèse)` }] : []),
@@ -695,7 +672,6 @@ export function descripteursAR(d: EtatAR, j: JoueurAR): Descripteur[] {
           ] : []),
           ...(aAnalyser(j) && joursRestants(d, j) >= 1 ? [{ valeur: 'analyser', libelle: `🧪 Analyser et recouper (1 jour)${nbPistes ? ` : ${nbPistes} piste${nbPistes > 1 ? 's' : ''} → indices confirmés` : ''}${relEnAttente ? ' · déchiffrer les 3 reliques et ouvrir l’Atlantide' : ''}` }] : []),
           ...(pnj && pnjDisponible(j, j.noeud) ? [{ valeur: 'pnj', libelle: `Interroger ${pnj.nom}` }] : []),
-          ...optionsFouille(d, j),
           { valeur: 'quitter', libelle: 'Quitter le camp' },
         ],
       }];
@@ -704,11 +680,9 @@ export function descripteursAR(d: EtatAR, j: JoueurAR): Descripteur[] {
       return [{
         id: 'fin', type: 'choix', libelle: 'Que fais-tu pour finir ton tour ?',
         options: [
-          ...(NOEUD_PAR_ID[j.noeud].type === 'secondaire' ? optionsFouille(d, j) : []),
           { valeur: 'terminer', libelle: 'Terminer mon tour' },
           ...(j.perso === 'horloger' && !j.pouvoirUtilise ? [{ valeur: 'rejouer', libelle: 'Remontage : me déplacer à nouveau (1 fois)' }] : []),
-          // L'accusation finale ne se fait qu'au camp de base.
-          ...(estAuCamp(j) ? [{ valeur: 'accuser', libelle: 'Faire mon accusation finale depuis le camp de base (une seule chance)' }] : []),
+          { valeur: 'accuser', libelle: 'Faire mon accusation finale (une seule chance)' },
         ],
       }];
     case 'a_suspect':
@@ -775,7 +749,6 @@ export function appliquerAR(c: Ctx, p: JoueurAR, a: ActionJoueur) {
       if (p.debut) { p.debut = false; d.etape = 'deplacement'; } else d.etape = estAuCamp(p) ? 'camp' : 'fin';
       return;
     case 'camp':
-      if (v === 'fouille_rapide' || v === 'fouille_approfondie') return fouiller(c, p, v === 'fouille_approfondie');
       if (v === 'bonus_portee' || v === 'bonus_fouille') {
         p.bonus = v === 'bonus_portee' ? 'portee' : 'fouille';
         p.ravitaillement = false;
@@ -791,7 +764,6 @@ export function appliquerAR(c: Ctx, p: JoueurAR, a: ActionJoueur) {
     case 'h_artefact': d.brouillon.artefact = v; d.etape = 'h_mobile'; return;
     case 'h_mobile': d.brouillon.mobile = v; return lancerHypothese(c, p);
     case 'fin':
-      if (v === 'fouille_rapide' || v === 'fouille_approfondie') return fouiller(c, p, v === 'fouille_approfondie');
       if (v === 'terminer') return finTour(c);
       if (v === 'rejouer') {
         p.pouvoirUtilise = true;
@@ -817,9 +789,7 @@ export function avancerAR(c: Ctx) {
   if (d.phase === 'fin') return;
   if (d.phase === 'refutation') {
     const r = d.refutation!;
-    const auteur = joueur(d, d.hypCourante!.auteur)!;
-    const dejaVues = r.options.filter((id) => auteur.montrees[id] === r.refuter); // montrer une carte déjà vue ne révèle rien de plus
-    return montrer(c, joueur(d, r.refuter)!, c.rng.tirer(dejaVues.length ? dejaVues : r.options));
+    return montrer(c, joueur(d, r.refuter)!, c.rng.tirer(r.options));
   }
   const p = joueurActif(d);
   if (enFinDeSablier(d, p)) {

@@ -78,7 +78,7 @@ describe('données du plateau', () => {
     expect(PERSOS).toHaveLength(10);
     expect(NOEUDS.filter((n) => n.type === 'lieu')).toHaveLength(12);
     expect(NOEUDS.filter((n) => n.type === 'secondaire')).toHaveLength(5);
-    expect(PNJS).toHaveLength(15);
+    expect(PNJS).toHaveLength(17);
     // Chaque site secondaire a un PNJ ; chaque PNJ est posté sur exactement un site.
     for (const n of NOEUDS) if (n.type === 'secondaire') expect(n.pnj).toBeDefined();
     for (const k of PNJS) expect(NOEUDS.filter((n) => n.pnj === k.code)).toHaveLength(1);
