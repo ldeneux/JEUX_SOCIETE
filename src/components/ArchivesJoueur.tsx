@@ -235,7 +235,7 @@ export function ArchivesJoueur({ code, vue, version, pseudos, secondes, pseudo }
             {perso?.actif && <span className={`ap-tag ${d.pouvoirUtilise ? 'gris' : 'or'}`}>{d.pouvoirUtilise ? 'Pouvoir déjà utilisé' : 'Pouvoir disponible'}</span>}
             <ul className="ap-stats">
               <li><b>{d.noeuds.filter((n) => n.type === 'lieu' && n.visite).length}</b> / 12 lieux visités</li>
-              <li><b>{d.pnj.filter((p) => p.vu).length}</b> / {d.pnj.length} PNJ consultés</li>
+              <li><b>{d.pnj.filter((p) => p.vu).length}</b> / 15 PNJ consultés</li>
               <li><b>{d.nbCartes}</b> cartes en main</li>
             </ul>
           </div>
@@ -263,7 +263,7 @@ export function ArchivesJoueur({ code, vue, version, pseudos, secondes, pseudo }
             <div className="secrets">{[...vue.secrets].reverse().map((s, i) => <div key={i}><b>{s.libelle}</b>{s.valeur}</div>)}</div>
           ) : <p className="ap-doux">Aucun indice pour l’instant : interroge un PNJ ou formule une hypothèse.</p>}
 
-          <h2 className="ap-h2" style={{ marginTop: '1.2rem' }}>Les {d.pnj.length} PNJ</h2>
+          <h2 className="ap-h2" style={{ marginTop: '1.2rem' }}>Les 15 PNJ</h2>
           <p className="ap-doux">Chaque témoin ne parle qu’une fois par enquêteur. Sur un lieu principal, interroger le PNJ remplace ton hypothèse ; sur un site secondaire, c’est tout l’intérêt de la visite.</p>
           <ul className="ap-pnj">
             {d.pnj.map((p) => (
