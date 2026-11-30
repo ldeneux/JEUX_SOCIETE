@@ -50,11 +50,25 @@ Les tours des IA sont espacés d'environ 8 secondes et diffusés un par un ; l'�
 
 ## Alignement GDD V3 (voir GDD_V3_FINAL.md)
 - **Sablier des Archives :** 80 jours par défaut (1 manche = 1 jour), paliers à 60 / 40 / 20 / 10 jours (Anomalie mineure, Instabilité temporelle, Alerte, Effondrement imminent). À 0 jour : **dernier jour, accusation obligatoire** pour tous, puis fin.
-- **Camp de base aléatoire :** chaque enquêteur démarre sur un site secondaire au hasard ; au premier tour il interroge le PNJ présent ou quitte le lieu.
+- **Camp de base :** chaque enquêteur démarre sur un site secondaire au hasard, qui devient son camp (⛺ sur la carte) ; au premier tour il interroge le PNJ présent ou quitte le lieu. Le camp est un levier stratégique pendant les 80 jours (voir « Camp de base, fouilles, objets et troc »).
 - **PNJ :** niveau de confiance de 1 à 5 étoiles ; pour les humains les témoignages sont vrais à ~70 % en moyenne (90 / 75 / 60 / 45 / 30 % selon les étoiles, Archiviste infaillible) et ne sont jamais cochés automatiquement dans le carnet. Les IA reçoivent toujours des indices vrais.
 - **Hypothèses locales :** quota de 2 par lieu ; lieu bloqué ensuite, rouvert après la visite de 2 autres lieux.
-- **Atlantide :** fermée au départ ; ouverte par le Marin ou le Cartographe (PNJ), le Fragment atlantéen en main, ou l'enquêteur Cartographe. **Consultation suprême** : 1 fois par partie, élimine une carte de la catégorie choisie, avec certitude.
-- **Non repris (jeu à plusieurs au tour par tour) :** artefacts mineurs et économie d'échange, fouilles, étude de reliques, action « Archives ». Les 10 enquêteurs, 10 mobiles, 12 lieux principaux et 5 secondaires restent ceux choisis pour cette version.
+- **Atlantide :** verrouillée au départ ; elle ne s'ouvre qu'une fois les **3 reliques** réunies et analysées au camp de base (plus d'accès par le Marin, le Cartographe ni le Fragment). **Consultation suprême** : 1 fois par partie, élimine une carte de la catégorie choisie, avec certitude.
+- **Non repris (jeu à plusieurs au tour par tour) :** action « Archives ». Les 10 enquêteurs, 10 mobiles, 12 lieux principaux et 5 secondaires restent ceux choisis pour cette version.
+
+## Camp de base, fouilles, objets et troc
+- **Camp de base** (le site de départ de chaque enquêteur) :
+  - **Analyse et recoupement (1 jour)** : chaque piste brute (fouille rapide) devient un indice confirmé. Avec les 3 reliques en poche, l'analyse les déchiffre et **ouvre l'Atlantide**.
+  - **Ravitaillement (gratuit, en revenant au camp)** : un bonus unique au choix, **+1 jour de portée** sur le prochain trajet ou **−1 jour** sur la prochaine fouille approfondie (qui passe de 2 à 1 jour).
+  - Rester au camp est gratuit : on peut y analyser sans payer le jour de présence.
+- **Fouilles** (lieux d'enquête, une fois chacune par lieu et par enquêteur) : état persistant *non fouillé / fouille rapide / fouillé à fond*, visible sur la carte.
+  - **Fouille rapide (+1 jour)** : une piste brute à recouper au camp.
+  - **Fouille approfondie (+2 jours)** : un indice confirmé, ou l'objet caché dans ce lieu.
+- **Objets** (8, un par lieu d'enquête tiré au hasard, premier arrivé premier servi) :
+  - **3 reliques d'accès à l'Atlantide** (permanentes, jamais cédées) : Sablier d'Orichalque, Cloche des Abysses, Astrolabe Marin.
+  - **5 objets d'échange** (usage unique) : Carte Marine Ancienne, Pièce à l'Ancre, Longue-Vue de Laiton, Lettre Scellée au Ruban, Cavalier d'Ivoire & Or.
+- **Troc chez un témoin** : l'interrogatoire gratuit livre des témoignages à recouper ; remettre un objet d'échange (perdu définitivement) livre des informations **sûres à 100 %**. Un témoin ne reprend jamais un objet qu'il a déjà reçu. Un seul entretien par témoin et par enquêteur.
+- **Interface** : l'onglet **Collection** montre les 3 reliques et les 5 objets d'échange (en poche, troqués, pas encore trouvés). L'écran « Où vas-tu ? » ne liste plus les sites : on reste sur place ou on choisit sur la carte. La main (« Mes cartes ») se consulte au Camp de base, plus dans les Indices.
 
 ## Temps, réfutations et PNJ (révision)
 - **Sablier personnel :** chaque enquêteur a ses propres 80 jours. Un **voyage coûte 1 à 4 jours** (5 pour l'Explorateur), la durée du trajet le plus court, rester sur place enquêter coûte 1 jour, interroger un PNJ et formuler une hypothèse sont gratuits. Joue toujours le joueur qui a consommé le moins de jours ; à 0 jour, accusation obligatoire (sans retour possible).

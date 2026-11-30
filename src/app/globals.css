@@ -628,3 +628,39 @@ div.ap-pill { cursor: default; }
 .ap-trajet.j5 { border-color: rgba(217,119,43,.85); background: rgba(217,119,43,.1); }
 .ap-badge.j5 { background: rgba(217,119,43,.25); color: #ffd2ad; border-color: var(--j5); }
 .ap-grille td.j5 { background: rgba(217,119,43,.26); color: #ffd2ad; font-weight: 800; }
+
+/* ---------- Archives : camp de base, déplacement sur carte, collection d'objets ---------- */
+.ap-onglets { grid-template-columns: repeat(6, 1fr); }
+.ap-onglets button { font-size: .62rem; }
+.ap-camp-etat { display: flex; flex-wrap: wrap; gap: .4rem; margin: .2rem 0 .6rem; }
+.ap-camp-etat span { padding: .25rem .6rem; border-radius: 999px; background: rgba(9,13,22,.7); border: 1px solid rgba(255,255,255,.14); font-size: .74rem; color: var(--doux); }
+.ap-camp-etat b { color: var(--laiton-clair); }
+.ap-camp-etat .a-faire { border-color: rgba(224,177,74,.7); color: var(--laiton-clair); }
+.ap-camp-etat .bonus { border-color: rgba(76,169,115,.7); color: #c7f7da; }
+.ap-deplacer { display: grid; gap: .55rem; margin: .4rem 0 .8rem; }
+.ap-choix { display: grid; gap: .15rem; text-align: left; width: 100%; padding: .8rem 1rem; border-radius: 14px; border: 1px solid rgba(255,255,255,.18); background: rgba(9,13,22,.75); color: var(--texte); font: inherit; cursor: pointer; min-height: 56px; }
+.ap-choix small { color: var(--doux); font-size: .74rem; }
+.ap-choix.primaire { border-color: rgba(226,180,79,.7); background: linear-gradient(180deg, rgba(245,214,130,.16), rgba(200,150,46,.12)); }
+.ap-choix:disabled { opacity: .55; cursor: default; }
+.ap-rep-badge { position: absolute; bottom: -9px; right: -10px; font-size: .78rem; line-height: 1; pointer-events: none; filter: drop-shadow(0 1px 2px #000); }
+.ap-rep.camp { outline: 2px dotted rgba(245,214,130,.9); outline-offset: 3px; }
+.ap-collection .ap-progres { height: 8px; border-radius: 6px; background: rgba(255,255,255,.1); overflow: hidden; margin: .3rem 0 .6rem; }
+.ap-collection .ap-progres div { height: 100%; background: linear-gradient(90deg, #5ba4e5, #34d399); transition: width .4s; }
+.ap-galerie { list-style: none; padding: 0; margin: .7rem 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(135px, 1fr)); gap: .6rem; }
+.ap-objet { display: grid; gap: .2rem; justify-items: center; text-align: center; padding: .6rem .4rem; border-radius: 14px; border: 1px solid rgba(255,255,255,.12); background: rgba(9,13,22,.65); }
+.ap-objet.possede { border-color: rgba(224,177,74,.75); box-shadow: 0 0 16px rgba(224,177,74,.18); }
+.ap-objet-img { position: relative; width: 100%; height: 110px; display: grid; place-items: center; }
+.ap-objet-img img { max-width: 100%; max-height: 110px; object-fit: contain; }
+.ap-objet.inconnu .ap-objet-img img { filter: brightness(0) opacity(.28); }
+.ap-objet.cede .ap-objet-img img { filter: grayscale(1) opacity(.5); }
+.ap-objet-img i { position: absolute; top: 0; right: 6px; font-style: normal; width: 22px; height: 22px; border-radius: 50%; background: #34d399; color: #06210f; font-weight: 900; display: grid; place-items: center; }
+.ap-objet b { font-size: .78rem; } .ap-objet small { font-size: .66rem; color: var(--doux); }
+.ap-objet.inconnu b { color: var(--doux); }
+.ap-filtre.j6 { border-color: var(--j5); color: #ffd2ad; } .ap-filtre.j6.actif { background: var(--j5); color: #1f0d03; }
+.ap-rep.dest.j6 { border-color: var(--j5); background: rgba(217,119,43,.3); box-shadow: 0 0 0 2px rgba(0,0,0,.5), 0 0 14px rgba(217,119,43,.9); }
+.ap-trajet.j6 { border-color: rgba(217,119,43,.85); background: rgba(217,119,43,.1); }
+.ap-badge.j6 { background: rgba(217,119,43,.25); color: #ffd2ad; border-color: var(--j5); }
+.ap-onglets button { overflow: hidden; text-overflow: ellipsis; }
+.ap-approches button.troc { border-color: rgba(224,177,74,.8); background: rgba(224,177,74,.1); }
+.ap-approches button.troc .ico img { width: 38px; height: 38px; object-fit: contain; }
+.ap-approches button.troc { grid-template-columns: 46px 1fr; }

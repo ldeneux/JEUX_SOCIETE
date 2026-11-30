@@ -5,11 +5,12 @@ import { appeler } from '@/lib/client/api';
 import { Actions } from '@/components/Actions';
 import { CarnetArchives, type DonneesCarnet } from '@/components/CarnetArchives';
 import { CartePerso } from '@/components/CartePerso';
-import { imgLieu, imgPerso, imgPnj } from '@/lib/jeux/archives/images';
+import { imgLieu, imgObjet, imgPerso, imgPnj } from '@/lib/jeux/archives/images';
 import { CARTE_PAR_ID, PERSO_PAR_CODE, distances } from '@/lib/jeux/archives/donnees';
 import { imgCarte } from '@/lib/jeux/archives/images';
 
-interface NoeudJ { id: string; nom: string; type: 'lieu' | 'secondaire'; x: number; y: number; region: string; epoque: string; role: string; ferme: boolean; visite: boolean; pnj: string | null; quota: number; bloque: boolean; acces: boolean }
+interface NoeudJ { id: string; nom: string; type: 'lieu' | 'secondaire'; x: number; y: number; region: string; epoque: string; role: string; ferme: boolean; visite: boolean; pnj: string | null; quota: number; bloque: boolean; acces: boolean; fouille: 'rapide' | 'approfondie' | null; camp: boolean }
+interface ObjetJ { id: string; nom: string; cat: 'relique' | 'echange'; resume: string; possede: boolean; cede: string | null }
 interface PionJ { id: string; pseudo: string; perso: string; noeud: string; elimine: boolean; moi: boolean }
 interface PnjJ { code: string; nom: string; role: string; confiance: number; specialite: string | null; noeud: string | null; lieu: string | null; vu: boolean; ici: boolean }
 export interface DonneesJoueur extends DonneesCarnet {
@@ -17,6 +18,8 @@ export interface DonneesJoueur extends DonneesCarnet {
   actif: { id: string; pseudo: string } | null; nbCartes: number; dests: Record<string, number>; destsMode: 'pas' | 'raccourci';
   /** Durée (jours) du trajet le plus court depuis ta position vers chaque site atteignable ; portée max d'un trajet ; sites bloqués pour toi. */
   trajets: Record<string, number>; portee: number; bloques: string[];
+  /** Camp de base (site de départ), bonus de ravitaillement en attente, pistes brutes à recouper, Atlantide ouverte, et la collection d'objets. */
+  camp: string | null; bonus: 'portee' | 'fouille' | null; pistes: number; atlantideOuverte: boolean; objets: ObjetJ[];
   noeuds: NoeudJ[]; pions: PionJ[]; pnj: PnjJ[];
   dialogue: { code: string; nom: string; role: string; parole: string; confiance: number; pVrai: number; ecartees: number; premier: boolean; specialite: string | null; lieu: string } | null;
   pnjDernier: { code: string; nom: string; issue: 'ecoute' | 'succes' | 'echec' | 'depart'; lignes: string[]; confiance: number; incertain: boolean } | null;
@@ -27,7 +30,7 @@ export interface DonneesJoueur extends DonneesCarnet {
   hypotheses: { manche: number; auteur: string; cartes: { cat: string; id: string; nom: string }[]; refute: string | null }[];
 }
 
-type Onglet = 'camp' | 'enqueteur' | 'carte' | 'carnet' | 'indices';
+type Onglet = 'camp' | 'enqueteur' | 'carte' | 'carnet' | 'indices' | 'collection';
 const ETIQUETTE_CAT: Record<string, string> = { suspect: 'Suspect', artefact: 'Artefact', lieu: 'Lieu', mobile: 'Mobile' };
 const SPECIALITE: Record<string, string> = { suspect: 'suspects', artefact: 'artefacts', lieu: 'lieux', mobile: 'mobiles' };
 
@@ -101,6 +104,7 @@ export function ArchivesJoueur({ code, vue, version, pseudos, secondes, pseudo }
     { id: 'carte', icone: '🗺️', nom: 'Carte' },
     { id: 'carnet', icone: '📓', nom: 'Carnet' },
     { id: 'indices', icone: '🔎', nom: 'Indices' },
+    { id: 'collection', icone: '🏺', nom: 'Collection' },
   ];
 
   return (
@@ -141,12 +145,20 @@ export function ArchivesJoueur({ code, vue, version, pseudos, secondes, pseudo }
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src={imgLieu(ici.id)} alt="" />
               <span>
-                <small>📍 Camp de base · {ici.type === 'lieu' ? 'Lieu principal' : 'Site secondaire'}</small>
+                <small>📍 Tu es ici · {ici.type === 'lieu' ? 'Lieu principal' : 'Site secondaire'}</small>
                 <b>{ici.nom}</b>
                 <em>{ici.region}</em>
               </span>
               <i>Carte →</i>
             </button>
+          )}
+          {!fin && d.camp && (
+            <div className="ap-camp-etat">
+              <span>⛺ Camp : <b>{noeud[d.camp]?.nom}</b></span>
+              <span>🏺 <b>{d.objets.filter((o) => o.cat === 'relique' && o.possede).length}</b>/3 reliques{d.atlantideOuverte ? ' · Atlantide ouverte' : ''}</span>
+              {d.pistes > 0 && <span className="a-faire">🔎 <b>{d.pistes}</b> piste{d.pistes > 1 ? 's' : ''} à recouper au camp</span>}
+              {d.bonus && <span className="bonus">🎒 {d.bonus === 'portee' ? '+1 jour de portée au prochain trajet' : '−1 jour sur la prochaine fouille approfondie'}</span>}
+            </div>
           )}
           {!fin && d.horloges && (
             <div className="ap-horloges">
@@ -189,7 +201,9 @@ export function ArchivesJoueur({ code, vue, version, pseudos, secondes, pseudo }
             <h1>{vue.titre}</h1>
             {vue.message && <div className="message">{vue.message}</div>}
           </div>
-          {aAgir && !d.dialogue && <Actions code={code} actions={actionsFiltrees.actions} version={version} pseudos={pseudos} />}
+          {aAgir && !d.dialogue && (actionsFiltrees.actions[0]?.id === 'dest'
+            ? <ChoixDeplacement d={d} envoi={envoi} erreur={erreur} onRester={() => allerA(d.positionId)} onCarte={() => setOnglet('carte')} />
+            : <Actions code={code} actions={actionsFiltrees.actions} version={version} pseudos={pseudos} />)}
           {actionsFiltrees.masquees > 0 && <p className="ap-doux">🙈 {actionsFiltrees.masquees} carte{actionsFiltrees.masquees > 1 ? 's' : ''} masquée{actionsFiltrees.masquees > 1 ? 's' : ''} : éliminées dans ton carnet.</p>}
           {!aAgir && !fin && d.actif && <p className="ap-doux">Observe la carte et complète ton carnet pendant que {d.actif.pseudo} joue.</p>}
 
@@ -271,9 +285,14 @@ export function ArchivesJoueur({ code, vue, version, pseudos, secondes, pseudo }
         </section>
       )}
 
+      {/* ---------- Collection : reliques de l'Atlantide et objets d'échange ---------- */}
+      {onglet === 'collection' && (
+        <section className="ap-panneau"><CollectionObjets d={d} /></section>
+      )}
+
       {/* ---------- Dialogue avec un PNJ ---------- */}
       {d.dialogue && vue.actions[0]?.type === 'choix' && (
-        <DialoguePnj dlg={d.dialogue} options={vue.actions[0].options} envoi={envoi} erreur={erreur}
+        <DialoguePnj dlg={d.dialogue} options={vue.actions[0].options} objets={d.objets} envoi={envoi} erreur={erreur}
           onChoix={async (valeur) => {
             setEnvoi(true); setErreur('');
             try { await appeler(`/api/salons/${code}/action`, { corps: { id: 'pnj', valeur } }); setOnglet('camp'); }
@@ -304,7 +323,7 @@ const APPROCHES: Record<string, { icone: string; titre: string; detail: (c: numb
 };
 
 /** Fenêtre d'entretien : le PNJ se présente, dit sa réplique, affiche son niveau de confiance, et l'enquêteur choisit son approche. */
-function DialoguePnj({ dlg, options, envoi, erreur, onChoix }: { dlg: NonNullable<DonneesJoueur['dialogue']>; options: { valeur: string; libelle: string }[]; envoi: boolean; erreur: string; onChoix: (v: string) => void }) {
+function DialoguePnj({ dlg, options, objets, envoi, erreur, onChoix }: { dlg: NonNullable<DonneesJoueur['dialogue']>; options: { valeur: string; libelle: string }[]; objets: ObjetJ[]; envoi: boolean; erreur: string; onChoix: (v: string) => void }) {
   return (
     <div className="ap-modale" role="dialog" aria-modal="true" aria-label={`Entretien avec ${dlg.nom}`}>
       <div className="ap-modale-carte">
@@ -318,6 +337,16 @@ function DialoguePnj({ dlg, options, envoi, erreur, onChoix }: { dlg: NonNullabl
         <div className="ap-approches">
           {options.map((o) => {
             const a = APPROCHES[o.valeur];
+            const troc = o.valeur.startsWith('troc:') ? objets.find((x) => x.id === o.valeur.slice(5)) : undefined;
+            if (troc) {
+              return (
+                <button key={o.valeur} type="button" disabled={envoi} onClick={() => onChoix(o.valeur)} className="troc">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <span className="ico"><img src={imgObjet(troc.id)} alt="" /></span>
+                  <span><b>Troquer : {troc.nom}</b><small>L’objet est perdu · {dlg.ecartees} informations sûres à 100 %</small></span>
+                </button>
+              );
+            }
             return (
               <button key={o.valeur} type="button" disabled={envoi} onClick={() => onChoix(o.valeur)} className={o.valeur === 'presser' ? 'risque' : ''}>
                 <span className="ico">{a?.icone ?? '•'}</span>
@@ -345,9 +374,10 @@ function ResultatPnj({ r, onFermer }: { r: NonNullable<DonneesJoueur['pnjDernier
       <div className="ap-modale-carte petite" onClick={(e) => e.stopPropagation()}>
         <div className="ap-resultat-tete">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={imgPnj(r.code)} alt="" /><div><b>{r.nom}</b><span className="ap-confiance mini"><Etoiles n={r.confiance} /></span><small>{REACTION[r.issue]}</small></div>
+          <img src={imgPnj(r.code)} alt="" /><div><b>{r.nom}</b><span className="ap-confiance mini"><Etoiles n={r.confiance} /></span><small>{r.issue === 'succes' && !r.incertain ? 'Le témoin accepte l’échange et livre des informations sûres.' : REACTION[r.issue]}</small></div>
         </div>
         {r.lignes.length > 0 && <div className="secrets">{r.lignes.map((l, i) => <div key={i}>{l}</div>)}</div>}
+        {!r.incertain && r.issue === 'succes' && r.lignes.length > 0 && <p className="ap-doux">✅ Informations fiables à 100 % : tu peux rayer ces cartes sans hésiter.</p>}
         {r.incertain && r.lignes.length > 0 && <p className="ap-doux">⚠️ Témoignage non vérifié : confiance <Etoiles n={r.confiance} />. Il peut être faux ou trompeur : recoupe-le avec tes autres indices avant de rayer une carte.</p>}
         {r.issue === 'echec' && <p className="ap-doux">Tu repars les mains vides. Ce PNJ ne te dira plus rien.</p>}
         <button type="button" className="btn btn-or btn-bloc" onClick={onFermer}>Compris</button>
@@ -356,7 +386,7 @@ function ResultatPnj({ r, onFermer }: { r: NonNullable<DonneesJoueur['pnjDernier
   );
 }
 
-const JOURS_LIB: Record<number, string> = { 1: '1 jour', 2: '2 jours', 3: '3 jours', 4: '4 jours', 5: '5 jours · Explorateur' };
+const JOURS_LIB: Record<number, string> = { 1: '1 jour', 2: '2 jours', 3: '3 jours', 4: '4 jours', 5: '5 jours', 6: '6 jours' };
 
 /** Carte du monde pannable : repères, pions des enquêteurs, trajets colorés par nombre de jours (filtrables), grille de tous les trajets. */
 function CarteMonde({ d, noeud, inspecte, onInspecter }: { d: DonneesJoueur; noeud: Record<string, NoeudJ>; inspecte: string; onInspecter: (id: string) => void }) {
@@ -371,7 +401,7 @@ function CarteMonde({ d, noeud, inspecte, onInspecter }: { d: DonneesJoueur; noe
   for (const p of d.pions) parNoeud.set(p.noeud, [...(parNoeud.get(p.noeud) ?? []), p]);
 
   const raccourci = d.destsMode === 'raccourci';
-  const dureesPossibles = [1, 2, 3, 4, 5].filter((j) => j <= d.portee);
+  const dureesPossibles = [1, 2, 3, 4, 5, 6].filter((j) => j <= d.portee);
   const bascule = (j: number) => setJours((c) => (c.includes(j) ? c.filter((x) => x !== j) : [...c, j]));
   /** Jours du trajet vers ce site, s'il est affiché (à portée, atteignable et filtre actif). */
   const joursAffiches = (id: string): number | null => {
@@ -389,6 +419,7 @@ function CarteMonde({ d, noeud, inspecte, onInspecter }: { d: DonneesJoueur; noe
       <div className="ap-legende">
         <span><i className="pt actuel" />Ta position</span><span><i className="pt principal" />Principal (12)</span>
         <span><i className="pt secondaire" />Secondaire (5)</span>
+        <span>⛺ Ton camp</span><span>🔎 Fouille rapide</span><span>🔦 Fouillé à fond</span>
       </div>
 
       {raccourci ? (
@@ -409,10 +440,11 @@ function CarteMonde({ d, noeud, inspecte, onInspecter }: { d: DonneesJoueur; noe
           <div className="ap-carte-voile" />
           {d.noeuds.map((n) => {
             const j = raccourci ? (n.id in d.dests && n.id !== d.positionId ? 0 : null) : joursAffiches(n.id);
-            const cls = `ap-rep ${n.type}${n.id === d.positionId ? ' actuel' : ''}${n.id === inspecte ? ' inspecte' : ''}${j !== null ? ` dest j${j}` : ''}${n.ferme ? ' ferme' : ''}${n.visite ? ' visite' : ''}`;
+            const cls = `ap-rep ${n.type}${n.id === d.positionId ? ' actuel' : ''}${n.id === inspecte ? ' inspecte' : ''}${j !== null ? ` dest j${j}` : ''}${n.ferme ? ' ferme' : ''}${n.visite ? ' visite' : ''}${n.camp ? ' camp' : ''}`;
             return (
               <button key={n.id} type="button" className={cls} style={{ left: `${n.x}%`, top: `${n.y}%` }} onClick={() => onInspecter(n.id)} aria-label={n.nom}>
                 {j !== null && j > 0 && <span className="ap-rep-jours">{j}</span>}
+                {(n.camp || n.fouille) && <span className="ap-rep-badge">{n.camp ? '⛺' : n.fouille === 'approfondie' ? '🔦' : '🔎'}</span>}
                 {(n.id === inspecte || n.id === d.positionId) && <span className="ap-rep-nom">{n.ferme ? '⛔ ' : ''}{n.nom}</span>}
               </button>
             );
@@ -455,7 +487,7 @@ function GrilleTrajets({ d, onInspecter }: { d: DonneesJoueur; onInspecter: (id:
   const lignes = useMemo(() => d.noeuds.map((o) => ({ o, dist: distances(o.id, d.bloques) })), [d.noeuds, d.bloques]);
   return (
     <div className="ap-grille-bloc">
-      <p className="ap-doux">Clique une ligne pour inspecter le site. 1 à 4 jours : tout le monde · 5 jours : Explorateur · 6 jours et plus : trop loin.</p>
+      <p className="ap-doux">Clique une ligne pour inspecter le site. 1 à 4 jours : tout le monde · 5 jours : Explorateur (ou bonus de ravitaillement) · 6 jours et plus : trop loin.</p>
       <div className="ap-grille-defil">
         <table className="ap-grille">
           <thead>
@@ -512,7 +544,9 @@ function Inspecteur({ d, n, pnj, envoi, erreur, onAller }: { d: DonneesJoueur; n
             {n.bloque && <small>Lieu bloqué : visite 2 autres lieux pour le rouvrir.</small>}
           </div>
         )}
-        {!n.acces && <div className="erreur">🔒 Atlantide est fermée : interroge le Marin ou le Cartographe (PNJ), ou détiens le Fragment atlantéen.</div>}
+        {n.type === 'lieu' && <div className="ap-quota"><span>Fouille</span><b>{n.fouille === 'approfondie' ? '🔦 Fouillé à fond' : n.fouille === 'rapide' ? '🔎 Fouille rapide faite' : 'Non fouillé'}</b></div>}
+        {n.camp && <p className="ap-doux">⛺ Ton camp de base : on y analyse les pistes (1 jour), on y déchiffre les reliques et on s’y ravitaille gratuitement au retour.</p>}
+        {!n.acces && <div className="erreur">🔒 Atlantide est verrouillée : réunis les 3 reliques (fouilles approfondies) puis analyse-les à ton camp de base.</div>}
         {n.id === 'atlantide' && n.acces && d.supremeDispo && <p className="ap-doux">🔱 Ici, une fois par partie : la Consultation suprême élimine une carte de ton choix, avec certitude.</p>}
         <div className="ap-contact">
           {local ? (
@@ -569,5 +603,71 @@ function ReveleRefutation({ r, onFermer }: { r: NonNullable<DonneesJoueur['refut
         <button type="button" className="btn btn-or btn-bloc" onClick={onFermer}>Compris ({Math.max(0, reste)} s)</button>
       </div>
     </div>
+  );
+}
+
+/** Écran « Où vas-tu ? » : pas de liste de sites. On reste sur place, ou on se déplace en choisissant sur la carte. */
+export function ChoixDeplacement({ d, envoi, erreur, onRester, onCarte }: { d: DonneesJoueur; envoi: boolean; erreur: string; onRester: () => void; onCarte: () => void }) {
+  const raccourci = d.destsMode === 'raccourci';
+  const peutRester = d.dests[d.positionId] !== undefined;
+  const auCamp = d.camp === d.positionId;
+  const ici = d.noeuds.find((n) => n.id === d.positionId);
+  return (
+    <div className="ap-deplacer">
+      <h2 className="ap-h2">{raccourci ? 'Raccourci temporel' : 'Où vas-tu ?'}</h2>
+      {peutRester && (
+        <button type="button" className="ap-choix" disabled={envoi} onClick={onRester}>
+          <b>📍 Rester à {ici?.nom}</b>
+          <small>{auCamp ? 'Gratuit au camp de base : analyse, ravitaillement' : '1 jour : fouiller, interroger, formuler une hypothèse'}</small>
+        </button>
+      )}
+      <button type="button" className="ap-choix primaire" disabled={envoi} onClick={onCarte}>
+        <b>🗺️ Me déplacer : choisir sur la carte</b>
+        <small>{raccourci ? 'Tous les sites, pour 1 jour' : `Trajets de 1 à ${d.portee} jours · sites colorés selon la durée`}</small>
+      </button>
+      {erreur && <div className="erreur">{erreur}</div>}
+    </div>
+  );
+}
+
+/** Collection : les 3 reliques qui ouvrent l'Atlantide et les 5 objets d'échange (monnaie de troc, usage unique). */
+export function CollectionObjets({ d }: { d: DonneesJoueur }) {
+  const reliques = d.objets.filter((o) => o.cat === 'relique');
+  const echanges = d.objets.filter((o) => o.cat === 'echange');
+  const nb = reliques.filter((o) => o.possede).length;
+  return (
+    <div className="ap-collection">
+      <h2 className="ap-h2">Accès à l’Atlantide <small>({nb}/3 reliques)</small></h2>
+      <div className="ap-progres"><div style={{ width: `${(nb / 3) * 100}%` }} /></div>
+      <p className="ap-doux">
+        {d.atlantideOuverte ? '🔱 Les reliques sont déchiffrées : la route de l’Atlantide est ouverte.'
+          : nb === 3 ? 'Les 3 reliques sont réunies : analyse-les à ton camp de base (1 jour) pour ouvrir l’Atlantide.'
+          : `Il te manque ${3 - nb} relique${3 - nb > 1 ? 's' : ''}. Elles sont cachées dans les lieux d’enquête : une fouille approfondie les révèle. On ne les cède jamais.`}
+      </p>
+      <ul className="ap-galerie">
+        {reliques.map((o) => <CarteObjet key={o.id} o={o} />)}
+      </ul>
+
+      <h2 className="ap-h2" style={{ marginTop: '1.2rem' }}>Monnaie d’échange <small>({echanges.filter((o) => o.possede).length} en poche)</small></h2>
+      <p className="ap-doux">Remets-en un à un témoin : il est perdu, mais le témoin livre des informations sûres à 100 %. Un témoin ne reprend pas un objet qu’il a déjà reçu.</p>
+      <ul className="ap-galerie">
+        {echanges.map((o) => <CarteObjet key={o.id} o={o} />)}
+      </ul>
+    </div>
+  );
+}
+
+function CarteObjet({ o }: { o: ObjetJ }) {
+  const etat = o.possede ? 'possede' : o.cede ? 'cede' : 'inconnu';
+  return (
+    <li className={`ap-objet ${etat}`}>
+      <div className="ap-objet-img">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src={imgObjet(o.id)} alt="" loading="lazy" />
+        {etat === 'cede' && <i>✓</i>}
+      </div>
+      <b>{o.nom}</b>
+      <small>{etat === 'possede' ? (o.cat === 'relique' ? 'En poche · permanente' : 'En poche · usage unique') : etat === 'cede' ? `Troqué à ${o.cede}` : 'Pas encore trouvé'}</small>
+    </li>
   );
 }

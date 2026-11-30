@@ -4,7 +4,7 @@
  */
 import type { ActionJoueur, Rng } from '../contract';
 import { CARTES_PAR_CAT, CATEGORIES, NOEUD_PAR_ID, pnjDe, type Categorie } from './donnees';
-import { descripteursAR, joueur, trajetsDe, type EtatAR, type JoueurAR } from './regles';
+import { aAnalyser, descripteursAR, joueur, trajetsDe, type EtatAR, type JoueurAR } from './regles';
 
 /** Cartes encore possibles dans la solution pour une catégorie, selon ce que ce joueur sait. */
 export function candidats(d: EtatAR, p: JoueurAR, cat: Categorie): string[] {
@@ -54,6 +54,8 @@ export function iaAR(d: EtatAR, id: string, rng: Rng): ActionJoueur | null {
       for (const v of valeurs) {
         const n = NOEUD_PAR_ID[v];
         let s = rng.suivant() * 2 - (dist.get(v) ?? 0) * 0.2;
+        if (v === p.campId && v !== p.noeud && aAnalyser(p)) s += 6; // pistes à recouper ou reliques à déchiffrer
+        if (v === 'atlantide' && p.atlantideDebloquee) s += 7;
         if (n.type === 'secondaire') s += p.vusPNJ.includes(n.pnj!) ? -3 : 8;
         else {
           if (n.pnj && !p.vusPNJ.includes(n.pnj)) s += 1.5;
@@ -64,12 +66,22 @@ export function iaAR(d: EtatAR, id: string, rng: Rng): ActionJoueur | null {
       }
       return rep(meilleur);
     }
+    case 'camp': {
+      if (valeurs.includes('analyser')) return rep('analyser');
+      if (valeurs.includes('bonus_fouille') && rng.suivant() < 0.4) return rep('bonus_fouille');
+      if (valeurs.includes('bonus_portee')) return rep('bonus_portee');
+      return rep(valeurs.includes('pnj') ? 'pnj' : 'quitter');
+    }
     case 'pnj_dialogue': {
+      const troc = valeurs.find((v) => v.startsWith('troc:'));
+      if (troc && rng.suivant() < 0.8) return rep(troc);
       const conf = pnjDe(p.noeud)?.confiance ?? 3;
       return rep(conf >= 4 && rng.suivant() < 0.6 ? 'presser' : 'ecouter');
     }
     case 'hypothese':
       if (valeurs.includes('supreme')) return rep('supreme');
+      if (valeurs.includes('fouille_approfondie') && rng.suivant() < 0.45) return rep('fouille_approfondie');
+      if (valeurs.includes('fouille_rapide') && rng.suivant() < 0.2) return rep('fouille_rapide');
       return rep(valeurs.includes('pnj') && rng.suivant() < 0.4 ? 'pnj' : valeurs.includes('oui') ? 'oui' : 'non');
     case 'suspect': return rep(pick('suspect'));
     case 'artefact': return rep(pick('artefact'));

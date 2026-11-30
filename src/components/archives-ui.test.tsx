@@ -5,7 +5,7 @@ import { archives, type EtatAR } from '@/lib/jeux/archives';
 import { PlateauArchives } from './PlateauArchives';
 import { CarnetArchives, type DonneesCarnet } from './CarnetArchives';
 import { CartePerso } from './CartePerso';
-import { ArchivesJoueur } from './ArchivesJoueur';
+import { ArchivesJoueur, ChoixDeplacement, CollectionObjets, type DonneesJoueur } from './ArchivesJoueur';
 
 describe('rendu des écrans Archives avec de vraies données', () => {
   it('console, carnet et carte de personnage', () => {
@@ -29,7 +29,16 @@ describe('rendu des écrans Archives avec de vraies données', () => {
     expect(carnet).toContain('/archives/motifs/');
     // Interface joueur complète : bandeau, onglets, carte du monde, inspecteur.
     const tel = renderToString(<ArchivesJoueur code="ABCD" vue={vue} version={1} pseudos={{ j0: 'Joueur0' }} secondes={30} pseudo="Joueur0" />);
-    for (const t of ['Les Archives du Temps', 'Camp de base', 'Enquêteur', 'Carte', 'Carnet', 'Indices', 'Mes cartes', 'restant']) expect(tel).toContain(t);
+    for (const t of ['Les Archives du Temps', 'Camp de base', 'Enquêteur', 'Carte', 'Carnet', 'Indices', 'Collection', 'Mes cartes', 'restant']) expect(tel).toContain(t);
+    // Collection : 3 reliques + 5 objets d'échange, avec leurs illustrations.
+    const coll = renderToString(<CollectionObjets d={vue.donnees as unknown as DonneesJoueur} />);
+    for (const t of ['Accès à l’Atlantide', 'Monnaie d’échange', 'Sablier d’Orichalque', 'Cloche des Abysses', 'Astrolabe Marin', 'Carte Marine Ancienne', 'Cavalier d’Ivoire &amp; Or']) expect(coll).toContain(t);
+    expect(coll).toContain('/archives/objets/relique_sablier.webp');
+    expect((coll.match(/class="ap-objet /g) ?? []).length).toBe(8);
+    // Déplacement : pas de liste de sites, seulement rester ou choisir sur la carte.
+    const dep = renderToString(<ChoixDeplacement d={vue.donnees as unknown as DonneesJoueur} envoi={false} erreur="" onRester={() => {}} onCarte={() => {}} />);
+    expect(dep).toContain('choisir sur la carte');
+    expect(dep).not.toContain('Tour Eiffel');
     // Le carnet d'un joueur ne contient JAMAIS la solution comme « main » d'un autre : la solution reste invisible.
     expect(JSON.stringify(vue)).not.toContain('"solution"');
     expect(JSON.stringify(archives.vueConsole(d))).not.toContain(`"id":"${d.solution.suspect}","nom"`);

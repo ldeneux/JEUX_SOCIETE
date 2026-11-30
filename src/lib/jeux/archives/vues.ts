@@ -1,5 +1,5 @@
 import type { VueConsole, VueJoueur } from '../contract';
-import { CATEGORIES, CARTES_PAR_CAT, NOEUD_PAR_ID, NOEUDS, PERSO_PAR_CODE, PNJS, pnjDe } from './donnees';
+import { CATEGORIES, CARTES_PAR_CAT, NOEUD_PAR_ID, NOEUDS, OBJETS, PERSO_PAR_CODE, PNJS, pnjDe } from './donnees';
 import { QUOTA_HYPOTHESES, accesAtlantide, descripteursAR, destinations, destinationsRaccourci, joueur, joueurActif, joursRestants, enFinDeSablier, nbEcartees, nomCarte, pVrai, porteeDe, sitesBloques, trajetsDe, type EtatAR, type JoueurAR } from './regles';
 
 export interface LigneCarnet { id: string; nom: string; statut: 'main' | 'montree' | 'innocente' | 'inconnue'; detail?: string }
@@ -21,7 +21,7 @@ export function carnetDe(d: EtatAR, p: JoueurAR) {
 
 const TITRES_ETAPE: Record<string, string> = {
   pouvoir: 'Pouvoir spécial', raccourci: 'Raccourci temporel', detection: 'Détection d’anomalie', deplacement: 'À toi d’enquêter',
-  hypothese: 'Une hypothèse ?', h_suspect: 'Ton hypothèse', h_artefact: 'Ton hypothèse', h_mobile: 'Ton hypothèse',
+  camp: 'Camp de base', hypothese: 'Une hypothèse ?', h_suspect: 'Ton hypothèse', h_artefact: 'Ton hypothèse', h_mobile: 'Ton hypothèse',
   fin: 'Fin de ton tour', a_suspect: 'Ton accusation', a_artefact: 'Ton accusation', a_lieu: 'Ton accusation', a_mobile: 'Ton accusation',
 };
 
@@ -74,7 +74,14 @@ function donneesJoueur(d: EtatAR, j: JoueurAR, perso: (typeof PERSO_PAR_CODE)[st
     trajets,
     portee: porteeDe(d, j),
     bloques: sitesBloques(d, j),
+    camp: j.campId ?? null,
+    bonus: j.bonus ?? null,
+    pistes: j.pistes?.length ?? 0,
+    atlantideOuverte: accesAtlantide(j),
+    /** Collection : les 3 reliques d'accès à l'Atlantide et les 5 objets d'échange (possédés, ou déjà troqués contre une information). */
+    objets: OBJETS.map((o) => ({ id: o.id, nom: o.nom, cat: o.cat, resume: o.resume, possede: (j.objets ?? []).includes(o.id), cede: j.troques?.[o.id] ?? null })),
     noeuds: NOEUDS.map((n) => ({
+      fouille: j.fouilles?.[n.id] ?? null, camp: n.id === j.campId,
       id: n.id, nom: n.nom, type: n.type, x: n.x, y: n.y, region: n.region, epoque: n.epoque, role: n.role, ferme: d.fermes.includes(n.id),
       visite: j.lieuxVisites.includes(n.id), pnj: n.pnj ?? null,
       quota: j.quotas?.[n.id] ?? 0, bloque: !!j.bloques?.[n.id], acces: n.id !== 'atlantide' || accesAtlantide(j),
@@ -94,7 +101,7 @@ export function vueJoueurAR(d: EtatAR, id: string): VueJoueur {
   const actions = descripteursAR(d, j);
   const base = {
     carte: { code: j.perso, nom: perso.nom },
-    secrets: [{ libelle: 'Mes cartes', valeur: j.main.map(nomCarte).join('\n') }, ...j.infos],
+    secrets: [...j.infos],
     donnees: donneesJoueur(d, j, perso),
   };
 

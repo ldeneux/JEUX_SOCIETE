@@ -1,8 +1,9 @@
 import { describe, expect, it } from 'vitest';
 import { creerRng, type Descripteur } from '../contract';
 import { archives, type EtatAR } from './index';
-import { CARTES, CARTES_PAR_CAT, DEPART, NOEUDS, NOEUD_PAR_ID, PERSOS, PNJS, PNJ_PAR_CODE, VOISINS, LIAISONS, distances } from './donnees';
+import { CARTES, CARTES_PAR_CAT, DEPART, NOEUDS, NOEUD_PAR_ID, PERSOS, PNJS, PNJ_PAR_CODE, VOISINS, LIAISONS, OBJETS, RELIQUES, distances } from './donnees';
 import { candidats } from './ia';
+import { accesAtlantide } from './regles';
 
 type Mode = 'classique' | 'course' | 'vivantes';
 
@@ -47,7 +48,7 @@ function descRandom(desc: Descripteur[], rng: ReturnType<typeof creerRng>) {
 function jouer(seed: string, mode: Mode, n: number, humainsAleatoires: number) {
   const rng = creerRng(seed);
   const joueurs = Array.from({ length: n }, (_, i) => ({ id: `j${i}`, pseudo: `P${i}`, place: i, ia: i >= humainsAleatoires }));
-  const config = archives.configSchema.parse({ toursMax: 30 });
+  const config = archives.configSchema.parse({ toursMax: 80 });
   let { etat } = archives.setup({ joueurs, mode, config, rng: creerRng(seed + ':setup') });
   let d = etat as EtatAR;
   for (let pas = 0; pas < 6000; pas++) {
@@ -270,7 +271,7 @@ describe('règles', () => {
     expect(p().quotas!.colisee).toBe(0);
   });
 
-  it('GDD V3 : Atlantide fermée sans Marin, Cartographe ni Fragment ; consultation suprême unique et exacte', () => {
+  it('GDD V3 : Atlantide fermée tant que les 3 reliques ne sont pas analysées ; consultation suprême unique et exacte', () => {
     const joueurs = [0, 1, 2].map((i) => ({ id: `j${i}`, pseudo: `P${i}`, place: i }));
     const { etat } = archives.setup({ joueurs, mode: 'classique', config: archives.configSchema.parse({}), rng: creerRng('v3-atl') });
     let d = structuredClone(etat as EtatAR);
@@ -279,7 +280,11 @@ describe('règles', () => {
     p().debut = false; p().perso = 'explorateur'; p().main = p().main.filter((k) => k !== 'fragment'); p().vusPNJ = []; p().noeud = 'pyramides'; d.etape = 'deplacement';
     const dests = () => { const a = archives.vueJoueur(d, id).actions[0]; return a.type === 'choix' ? a.options.map((o) => o.valeur) : []; };
     expect(dests()).not.toContain('atlantide');
-    p().vusPNJ = ['marin'];
+    p().vusPNJ = ['marin']; // l'ancien accès par le Marin n'existe plus
+    expect(dests()).not.toContain('atlantide');
+    p().objets = [...RELIQUES]; // les 3 reliques en poche, pas encore analysées au camp
+    expect(dests()).not.toContain('atlantide');
+    p().atlantideDebloquee = true;
     expect(dests()).toContain('atlantide');
     // Consultation suprême : une catégorie, résultat toujours exact, une seule fois.
     p().noeud = 'atlantide'; d.etape = 'hypothese';
@@ -451,10 +456,10 @@ describe('trajets en jours, portée, raccourci et sablier de 80 jours', () => {
     expect(dests()).toContain('opera');
     expect(dests()).not.toContain('muraille');
     expect(dests()).not.toContain('eiffel');
-    // Atlantide ouverte pour le Cartographe enquêteur (règle existante) ; bloquée pour qui n'y a pas droit
-    expect(dests()).toContain('atlantide');
-    p().perso = 'agent_temporel';
+    // Atlantide : bloquée tant que les 3 reliques ne sont pas analysées, même pour le Cartographe
     expect(dests()).not.toContain('atlantide');
+    p().atlantideDebloquee = true;
+    expect(dests()).toContain('atlantide');
   });
 
   it('depuis Atlantide (routes de 4 jours ou plus), un enquêteur standard peut repartir vers Machu Picchu, Moaï ou Gizeh', () => {
@@ -462,6 +467,151 @@ describe('trajets en jours, portée, raccourci et sablier de 80 jours', () => {
     const o = dests().filter((x) => x !== 'atlantide');
     expect(o.length).toBeGreaterThan(0);
     expect(o.every((x) => ['machu', 'moai', 'pyramides'].includes(x))).toBe(true);
+  });
+});
+
+describe('camp de base, fouilles, objets et troc', () => {
+  const prepare = (seed: string, noeud: string) => {
+    const joueurs = [0, 1, 2].map((i) => ({ id: `j${i}`, pseudo: `P${i}`, place: i }));
+    const { etat } = archives.setup({ joueurs, mode: 'classique', config: archives.configSchema.parse({}), rng: creerRng(seed) });
+    let d = structuredClone(etat as EtatAR);
+    const id = d.ordre[d.actif];
+    const p = () => d.joueurs.find((x) => x.id === id)!;
+    p().debut = false; p().perso = 'archeologue'; p().noeud = noeud; p().vusPNJ = [];
+    const opts = () => { const a = archives.vueJoueur(d, id).actions[0]; return a && a.type === 'choix' ? a.options.map((o) => o.valeur) : []; };
+    const agir = (aid: string, valeur: string) => { d = archives.appliquer(d, id, { id: aid, valeur }, creerRng(`${seed}:${aid}:${valeur}`)).etat as EtatAR; };
+    return { get d() { return d; }, set(e: EtatAR['etape']) { d.etape = e; }, id, p, opts, agir };
+  };
+
+  it('8 objets (3 reliques + 5 objets d’échange) sont cachés dans 8 lieux d’enquête différents', () => {
+    const { d } = prepare('obj-1', 'eiffel');
+    const lieux = Object.keys(d.cachettes!);
+    expect(lieux).toHaveLength(8);
+    expect(lieux.every((l) => NOEUD_PAR_ID[l].type === 'lieu')).toBe(true);
+    expect(Object.values(d.cachettes!).sort()).toEqual(OBJETS.map((o) => o.id).sort());
+    expect(OBJETS.filter((o) => o.cat === 'relique')).toHaveLength(3);
+    expect(OBJETS.filter((o) => o.cat === 'echange')).toHaveLength(5);
+  });
+
+  it('fouille rapide (+1 jour) puis approfondie (+2 jours) : une fois chacune par lieu, état persistant', () => {
+    const t = prepare('fou-1', 'colisee');
+    t.set('hypothese'); t.d.cachettes = {};
+    expect(t.opts()).toContain('fouille_rapide');
+    expect(t.opts()).toContain('fouille_approfondie');
+    const infos0 = t.p().infos.length;
+    t.agir('hypothese', 'fouille_rapide');
+    expect(t.p().jours).toBe(1);
+    expect(t.p().fouilles!.colisee).toBe('rapide');
+    expect(t.p().pistes).toEqual(['colisee']);
+    expect(t.d.etape).toBe('hypothese');
+    expect(t.opts()).not.toContain('fouille_rapide');
+    expect(t.opts()).toContain('fouille_approfondie');
+    t.agir('hypothese', 'fouille_approfondie');
+    expect(t.p().jours).toBe(3);
+    expect(t.p().fouilles!.colisee).toBe('approfondie');
+    expect(t.p().infos.length).toBeGreaterThan(infos0 + 1); // piste brute + indice confirmé
+    expect(t.opts()).not.toContain('fouille_rapide');
+    expect(t.opts()).not.toContain('fouille_approfondie');
+    expect(archives.vueJoueur(t.d, t.id).donnees).toBeDefined();
+  });
+
+  it('une fouille approfondie révèle l’objet caché ici (une seule fois) ; le bonus de ravitaillement ramène son coût à 1 jour', () => {
+    const t = prepare('fou-2', 'colisee');
+    t.set('hypothese'); t.d.cachettes = { colisee: 'relique_cloche' };
+    t.p().bonus = 'fouille';
+    expect(t.opts().includes('fouille_approfondie')).toBe(true);
+    const a = archives.vueJoueur(t.d, t.id).actions[0];
+    expect(a.type === 'choix' && a.options.find((o) => o.valeur === 'fouille_approfondie')!.libelle).toContain('+1 jour');
+    t.agir('hypothese', 'fouille_approfondie');
+    expect(t.p().jours).toBe(1);
+    expect(t.p().bonus).toBeNull();
+    expect(t.p().objets).toContain('relique_cloche');
+    expect(t.d.cachettes!.colisee).toBeUndefined();
+    const objets = (archives.vueJoueur(t.d, t.id).donnees as { objets: { id: string; possede: boolean }[] }).objets;
+    expect(objets.find((o) => o.id === 'relique_cloche')!.possede).toBe(true);
+    expect(objets).toHaveLength(8);
+  });
+
+  it('camp de base : revenir ravitaille (+1 jour de portée au prochain trajet), rester est gratuit, l’analyse coûte 1 jour', () => {
+    const t = prepare('camp-1', 'eiffel');
+    t.p().campId = 'bigben'; t.p().pistes = ['colisee', 'eiffel'];
+    t.set('deplacement');
+    t.agir('dest', 'bigben'); // eiffel → bigben : 2 jours
+    expect(t.p().jours).toBe(2);
+    expect(t.d.etape).toBe('camp');
+    expect(t.opts()).toContain('bonus_portee');
+    expect(t.opts()).toContain('bonus_fouille');
+    expect(t.opts()).toContain('analyser');
+    const infos0 = t.p().infos.length;
+    t.agir('camp', 'analyser');
+    expect(t.p().jours).toBe(3);
+    expect(t.p().pistes).toEqual([]);
+    expect(t.p().infos.length).toBe(infos0 + 2); // deux pistes brutes → deux indices confirmés
+    expect(t.opts()).not.toContain('analyser');
+    t.agir('camp', 'bonus_portee');
+    expect(t.p().bonus).toBe('portee');
+    expect(t.opts()).not.toContain('bonus_portee');
+    t.agir('camp', 'quitter');
+    expect(t.d.etape).toBe('fin');
+    // Prochain trajet : 5 jours possibles au lieu de 4 ; le bonus est consommé par le trajet.
+    t.set('deplacement');
+    expect((archives.vueJoueur(t.d, t.id).donnees as { portee: number }).portee).toBe(5);
+    expect(t.opts()).toContain('chichen'); // bigben → chichen : 5 jours
+    t.agir('dest', 'chichen');
+    expect(t.p().bonus).toBeNull();
+    // Rester au camp ne coûte rien.
+    const u = prepare('camp-2', 'bigben');
+    u.p().campId = 'bigben'; u.p().pistes = ['colisee']; u.set('deplacement');
+    u.agir('dest', 'bigben');
+    expect(u.p().jours).toBe(0);
+    expect(u.d.etape).toBe('camp');
+  });
+
+  it('3 reliques réunies puis analysées au camp de base : l’Atlantide s’ouvre', () => {
+    const t = prepare('rel-1', 'bigben');
+    t.p().campId = 'bigben'; t.p().objets = [...RELIQUES]; t.set('camp');
+    expect(accesAtlantide(t.p())).toBe(false);
+    expect(t.opts()).toContain('analyser');
+    t.agir('camp', 'analyser');
+    expect(t.p().atlantideDebloquee).toBe(true);
+    expect(accesAtlantide(t.p())).toBe(true);
+    const deux = prepare('rel-2', 'bigben');
+    deux.p().campId = 'bigben'; deux.p().objets = [RELIQUES[0], RELIQUES[1]]; deux.set('camp');
+    expect(deux.opts()).not.toContain('analyser'); // il en manque une
+  });
+
+  it('troc chez un témoin : l’objet est perdu, des informations sûres sont livrées ; un témoin ne reprend jamais le même objet ; les reliques ne se troquent pas', () => {
+    const site = NOEUDS.find((n) => n.type === 'secondaire' && n.pnj)!;
+    const t = prepare('troc-1', site.id);
+    t.p().campId = 'eiffel'; // pas de camp ici
+    t.p().objets = ['carte_marine', 'piece_ancre', 'relique_sablier'];
+    t.set('pnj_dialogue');
+    expect(t.opts()).toContain('troc:carte_marine');
+    expect(t.opts()).toContain('troc:piece_ancre');
+    expect(t.opts().some((v) => v.includes('relique'))).toBe(false);
+    t.agir('pnj', 'troc:carte_marine');
+    expect(t.p().objets).not.toContain('carte_marine');
+    expect(t.p().objets).toContain('relique_sablier');
+    expect(t.p().troques!.carte_marine).toBeDefined();
+    expect(t.d.pnjObjets![site.pnj!]).toEqual(['carte_marine']);
+    expect(t.p().pnjDernier!.issue).toBe('succes');
+    expect(t.p().pnjDernier!.incertain).toBe(false);
+    expect(t.p().pnjDernier!.lignes.length).toBeGreaterThanOrEqual(2);
+    // Le même témoin ne reprend pas un objet qu'il a déjà reçu (même d'un autre joueur) ; il accepte un autre objet.
+    t.p().objets = ['carte_marine', 'piece_ancre']; t.p().vusPNJ = []; t.set('pnj_dialogue');
+    expect(t.opts()).not.toContain('troc:carte_marine');
+    expect(t.opts()).toContain('troc:piece_ancre');
+  });
+
+  it('collection et vue : « Mes cartes » n’est plus dans les indices', () => {
+    const t = prepare('vue-1', 'eiffel');
+    t.set('deplacement');
+    const v = archives.vueJoueur(t.d, t.id) as { secrets: { libelle: string }[]; donnees: { objets: { cat: string; cede: string | null }[]; atlantideOuverte: boolean; camp: string } };
+    expect(v.secrets.find((s) => s.libelle === 'Mes cartes')).toBeUndefined();
+    expect(v.donnees.objets.filter((o) => o.cat === 'relique')).toHaveLength(3);
+    expect(v.donnees.objets.filter((o) => o.cat === 'echange')).toHaveLength(5);
+    expect(v.donnees.atlantideOuverte).toBe(false);
+    expect(NOEUD_PAR_ID[v.donnees.camp].type).toBe('secondaire');
   });
 });
 
@@ -506,9 +656,9 @@ describe('moteur générique + Archives (dépôt en mémoire, horloge simulée)'
     // Chaque téléphone ne reçoit que SA main, jamais celle d'un autre.
     const d = etatCourant();
     for (const p of d.joueurs) {
-      const v = vues.get(p.id) as { secrets: { libelle: string; valeur: string }[] };
-      const mesCartes = v.secrets.find((s) => s.libelle === 'Mes cartes')!.valeur.split('\n');
-      expect(mesCartes.length).toBe(p.main.length);
+      const v = vues.get(p.id) as { secrets: { libelle: string; valeur: string }[]; donnees: { nbCartes: number } };
+      expect(v.secrets.find((s) => s.libelle === 'Mes cartes')).toBeUndefined(); // la main s'affiche au camp de base, plus dans les indices
+      expect(v.donnees.nbCartes).toBe(p.main.length);
     }
   }, 120_000);
 

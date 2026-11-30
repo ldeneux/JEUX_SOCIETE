@@ -21,3 +21,4 @@ export const imgMobile = (id: string) => `/archives/motifs/${MOBILES[id] ?? id}.
 export const imgPnj = (code: string) => `/archives/pnj/${code}.webp`;
 export const imgCarte = (cat: string, id: string) =>
   cat === 'suspect' ? imgPerso(id) : cat === 'artefact' ? imgArtefact(id) : cat === 'lieu' ? imgLieu(id) : imgMobile(id);
+export const imgObjet = (id: string) => `/archives/objets/${id}.webp`;

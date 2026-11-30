@@ -188,3 +188,24 @@ export const CARTE_PAR_ID = Object.fromEntries(CARTES.map((c) => [c.id, c])) as 
 export const CARTES_PAR_CAT: Record<Categorie, Carte[]> = {
   suspect: SUSPECTS, artefact: ARTEFACTS, lieu: LIEUX, mobile: MOBILES,
 };
+
+// ---------------------------------------------------------------- Objets trouvés en fouille approfondie
+
+export interface Objet { id: string; nom: string; cat: 'relique' | 'echange'; resume: string }
+
+/**
+ * 3 reliques d'accès à l'Atlantide (permanentes, jamais cédées) et 5 objets d'échange (monnaie de troc, usage unique).
+ * Chacun est caché dans un lieu principal et se trouve par une fouille approfondie.
+ */
+export const OBJETS: Objet[] = [
+  { id: 'relique_sablier', nom: 'Sablier d’Orichalque', cat: 'relique', resume: 'Relique d’accès à l’Atlantide (1/3). Permanente : on ne la cède jamais.' },
+  { id: 'relique_cloche', nom: 'Cloche des Abysses', cat: 'relique', resume: 'Relique d’accès à l’Atlantide (2/3). Permanente : on ne la cède jamais.' },
+  { id: 'relique_astrolabe', nom: 'Astrolabe Marin', cat: 'relique', resume: 'Relique d’accès à l’Atlantide (3/3). Permanente : on ne la cède jamais.' },
+  { id: 'carte_marine', nom: 'Carte Marine Ancienne', cat: 'echange', resume: 'Monnaie de troc, usage unique : un témoin la prend en échange d’une information sûre.' },
+  { id: 'piece_ancre', nom: 'Pièce à l’Ancre', cat: 'echange', resume: 'Monnaie de troc, usage unique : un témoin la prend en échange d’une information sûre.' },
+  { id: 'longue_vue', nom: 'Longue-Vue de Laiton', cat: 'echange', resume: 'Monnaie de troc, usage unique : un témoin la prend en échange d’une information sûre.' },
+  { id: 'lettre_scellee', nom: 'Lettre Scellée au Ruban', cat: 'echange', resume: 'Monnaie de troc, usage unique : un témoin la prend en échange d’une information sûre.' },
+  { id: 'cavalier_ivoire', nom: 'Cavalier d’Ivoire & Or', cat: 'echange', resume: 'Monnaie de troc, usage unique : un témoin la prend en échange d’une information sûre.' },
+];
+export const OBJET_PAR_ID: Record<string, Objet> = Object.fromEntries(OBJETS.map((o) => [o.id, o]));
+export const RELIQUES = OBJETS.filter((o) => o.cat === 'relique').map((o) => o.id);
