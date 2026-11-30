@@ -354,9 +354,10 @@ function ouvrirDialogue(c: Ctx, p: JoueurAR, noeudId: string) {
   c.d.etape = 'pnj_dialogue';
 }
 
-/** Chances qu'un PNJ dise vrai selon son niveau de confiance (≈ 70 % en moyenne sur les 15 PNJ ; l'Archiviste est infaillible). */
+/** Chances qu'un PNJ dise vrai selon son niveau de confiance (≈ 70 % en moyenne sur les 17 PNJ ; l'Archiviste est infaillible). */
 const VRAI_PAR_ETOILES: Record<number, number> = { 1: 0.3, 2: 0.45, 3: 0.6, 4: 0.75, 5: 0.9 };
-export const pVrai = (pnj: Pnj) => (pnj.code === 'archiviste' ? 1 : VRAI_PAR_ETOILES[pnj.confiance] ?? 0.6);
+const INFAILLIBLES = ['archiviste', 'roi_atlante'];
+export const pVrai = (pnj: Pnj) => (INFAILLIBLES.includes(pnj.code) ? 1 : VRAI_PAR_ETOILES[pnj.confiance] ?? 0.6);
 export const etoiles = (n: number) => '★'.repeat(n) + '☆'.repeat(5 - n);
 export const QUOTA_HYPOTHESES = 2;
 /** Jours qu'il reste à ce joueur sur son sablier personnel. */
