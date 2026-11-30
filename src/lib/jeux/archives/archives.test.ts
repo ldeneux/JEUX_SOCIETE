@@ -606,32 +606,20 @@ describe('camp de base, fouilles, objets et troc', () => {
   it('collection et vue : « Mes cartes » n’est plus dans les indices', () => {
     const t = prepare('vue-1', 'eiffel');
     t.set('deplacement');
-    //const v = archives.vueJoueur(t.d, t.id) as { secrets: { libelle: string }[]; donnees: { objets: { cat: string; cede: string | null }[]; atlantideOuverte:
-	it('collection et vue : « Mes cartes » n’est plus dans les indices', () => {
-    const t = prepare('vue-1', 'eiffel');
-    t.set('deplacement');
     const v = archives.vueJoueur(t.d, t.id) as unknown as { 
       secrets: { libelle: string }[]; 
       donnees: { 
         objets: { cat: string; cede: string | null }[]; 
         atlantideOuverte: boolean; 
-        camp: string 
-      } 
+        camp: string; 
+      }; 
     };
-    expect(v.secrets.find((s) => s.libelle === 'Mes cartes')).toBeUndefined();
-    expect(v.donnees.objets.filter((o) => o.cat === 'relique')).toHaveLength(3);
-    expect(v.donnees.objets.filter((o) => o.cat === 'echange')).toHaveLength(5);
+    expect(v.secrets.find((s: { libelle: string }) => s.libelle === 'Mes cartes')).toBeUndefined();
+    expect(v.donnees.objets.filter((o: { cat: string }) => o.cat === 'relique')).toHaveLength(3);
+    expect(v.donnees.objets.filter((o: { cat: string }) => o.cat === 'echange')).toHaveLength(5);
     expect(v.donnees.atlantideOuverte).toBe(false);
     expect(NOEUD_PAR_ID[v.donnees.camp].type).toBe('secondaire');
   });
-	expect(v.secrets.find((s) => s.libelle === 'Mes cartes')).toBeUndefined();
-    expect(v.donnees.objets.filter((o) => o.cat === 'relique')).toHaveLength(3);
-    expect(v.donnees.objets.filter((o) => o.cat === 'echange')).toHaveLength(5);
-    expect(v.donnees.atlantideOuverte).toBe(false);
-    expect(NOEUD_PAR_ID[v.donnees.camp].type).toBe('secondaire');
-  });
-});
-
 // ---------------------------------------------------------------- Intégration par le moteur générique
 import { demarrerPartie, jouerIA, soumettreAction, tick, type Depot, type Deps, type EtatStocke } from '../moteur';
 
