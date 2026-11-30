@@ -2,6 +2,7 @@
 const ARTEFACTS: Record<string, string> = {
   sceptre: 'sceptre_pharaons', cristal: 'cristal_maya', couronne: 'couronne_imperiale', boussole: 'boussole_temporelle', cle: 'cle_babylone',
   fragment: 'fragment_atlantide', calice: 'calice_camelot', perle: 'perle_abysses', sceau: 'sceau_dragon', disque: 'disque_solaire',
+  sablier_eclipse: 'sablier_eclipse', miroir_obsidienne: 'miroir_obsidienne', codex_scelle: 'codex_scelle', anneau_marees: 'anneau_marees',
 };
 const LIEUX: Record<string, string> = {
   eiffel: '01_Tour_Eiffel', colisee: '02_Colisee_de_Rome', pyramides: '03_Pyramides_de_Gizeh', chichen: '01_Chichen_Itza', muraille: '04_Grande_Muraille',
@@ -12,6 +13,7 @@ const MOBILES: Record<string, string> = {
   avarice: '09_Appat_du_Gain', pouvoir: '10_Recherche_du_Pouvoir', vengeance: '11_Vengeance', protection: '12_Protection_de_l_Histoire',
   catastrophe: '13_Empecher_une_Catastrophe_Temporelle', falsification: '14_Falsification_du_Passe', immortalite: 'quete_immortalite',
   proche: 'sauver_proche', modifier: 'modifier_passe', sabotage: 'sabotage_archives',
+  diversion: 'diversion', chantage: 'chantage', collection_privee: 'collection_privee', initie_ordre_sacre: 'initie_ordre_sacre',
 };
 
 export const imgPerso = (code: string) => `/archives/persos/${code}.webp`;

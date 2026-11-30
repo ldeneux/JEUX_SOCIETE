@@ -10,7 +10,7 @@ interface Manifeste {
   code: string; nom: string; description: string; statut: string;
   joueurs: { min: number; max: number };
   modes: { code: string; nom: string; description: string }[];
-  options: { code: string; type: 'booleen' | 'nombre' | 'choix'; libelle: string; defaut: any; min?: number; max?: number }[];
+  options: { code: string; type: 'booleen' | 'nombre' | 'choix'; libelle: string; defaut: any; min?: number; max?: number; preselections?: { valeur: number; libelle: string }[] }[];
 }
 
 export default function Console() {
@@ -109,9 +109,24 @@ export default function Console() {
               <div><strong>Joueurs IA</strong><small>{jeu.code === 'eldoria' ? 'Complètent les factions.' : 'Complètent la table.'} Les humains sont toujours prioritaires ; 0 pour jouer entre humains.</small></div>
               <CompteurIA valeur={ia} max={jeu.joueurs.max} onChange={setIa} />
             </div>
+            {jeu.options.filter((o) => o.preselections).map((o) => (
+              <div key={o.code} className="ligne-duree">
+                <strong>{o.libelle}</strong>
+                <div className="duree-choix" role="group" aria-label={o.libelle}>
+                  {o.preselections!.map((p) => (
+                    <button key={p.valeur} type="button" aria-pressed={(opts[o.code] ?? o.defaut) === p.valeur} className={(opts[o.code] ?? o.defaut) === p.valeur ? 'actif' : ''} onClick={() => setOpts({ ...opts, [o.code]: p.valeur })}>{p.libelle}</button>
+                  ))}
+                  <label className="duree-libre">
+                    <span>Libre</span>
+                    <input type="number" min={o.min} max={o.max} value={opts[o.code] ?? o.defaut} onChange={(e) => setOpts({ ...opts, [o.code]: Math.max(o.min ?? 0, Math.min(o.max ?? 999, Number(e.target.value) || (o.defaut as number))) })} />
+                    <span>j</span>
+                  </label>
+                </div>
+              </div>
+            ))}
             <details>
               <summary style={{ cursor: 'pointer', color: 'var(--or-clair)', marginBottom: '.6rem' }}>Options de la partie</summary>
-              {jeu.options.map((o) => (
+              {jeu.options.filter((o) => !o.preselections).map((o) => (
                 <div key={o.code} className="interrupteur">
                   <span>{o.libelle}</span>
                   {o.type === 'booleen' ? (

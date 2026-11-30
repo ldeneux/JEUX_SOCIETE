@@ -30,7 +30,7 @@ export interface ModeDef {
 
 export type OptionDef =
   | { code: string; type: 'booleen'; libelle: string; defaut: boolean }
-  | { code: string; type: 'nombre'; libelle: string; defaut: number; min: number; max: number }
+  | { code: string; type: 'nombre'; libelle: string; defaut: number; min: number; max: number; preselections?: { valeur: number; libelle: string }[] }
   | { code: string; type: 'choix'; libelle: string; defaut: string; choix: { valeur: string; libelle: string }[] };
 
 export interface Manifeste {

@@ -2,7 +2,8 @@ import type { VueConsole, VueJoueur } from '../contract';
 import { CATEGORIES, CARTES_PAR_CAT, NOEUD_PAR_ID, NOEUDS, OBJETS, PERSO_PAR_CODE, PNJS, pnjDe } from './donnees';
 import { QUOTA_HYPOTHESES, accesAtlantide, descripteursAR, destinations, destinationsRaccourci, joueur, joueurActif, joursRestants, enFinDeSablier, nbEcartees, nomCarte, pVrai, porteeDe, sitesBloques, trajetsDe, type EtatAR, type JoueurAR } from './regles';
 
-export interface LigneCarnet { id: string; nom: string; statut: 'main' | 'montree' | 'innocente' | 'inconnue'; detail?: string }
+/** `pct` : certitude d'innocence. 100 % (main, carte montrée, indice certain) : grisée d'office. Moins (témoignage non vérifié, ex. 60 %) : jamais grisée, le joueur décide. */
+export interface LigneCarnet { id: string; nom: string; statut: 'main' | 'montree' | 'innocente' | 'incertaine' | 'inconnue'; detail?: string; pct?: number }
 
 /** Carnet d'enquête automatique : uniquement des faits que ce joueur connaît réellement. */
 export function carnetDe(d: EtatAR, p: JoueurAR) {
@@ -10,10 +11,11 @@ export function carnetDe(d: EtatAR, p: JoueurAR) {
     cat,
     titre,
     cartes: CARTES_PAR_CAT[cat].map((k): LigneCarnet => {
-      if (p.main.includes(k.id)) return { id: k.id, nom: k.nom, statut: 'main' };
+      if (p.main.includes(k.id)) return { id: k.id, nom: k.nom, statut: 'main', pct: 100 };
       const detenteur = p.montrees[k.id];
-      if (detenteur) return { id: k.id, nom: k.nom, statut: 'montree', detail: joueur(d, detenteur)?.pseudo };
-      if (p.innocentes.includes(k.id)) return { id: k.id, nom: k.nom, statut: 'innocente' };
+      if (detenteur) return { id: k.id, nom: k.nom, statut: 'montree', detail: joueur(d, detenteur)?.pseudo, pct: 100 };
+      if (p.innocentes.includes(k.id)) return { id: k.id, nom: k.nom, statut: 'innocente', pct: 100 };
+      if (p.doutes?.[k.id]) return { id: k.id, nom: k.nom, statut: 'incertaine', pct: p.doutes[k.id] };
       return { id: k.id, nom: k.nom, statut: 'inconnue' };
     }),
   }));

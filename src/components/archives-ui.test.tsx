@@ -23,8 +23,8 @@ describe('rendu des écrans Archives avec de vraies données', () => {
     expect(carnet).toContain('Suspects');
     expect(carnet).toContain('Artefacts');
     expect(renderToString(<CartePerso code={vue.carte!.code} grande />)).toContain('/archives/persos/');
-    // Le carnet est visuel : une vignette (image) par carte, 42 cartes en tout.
-    expect((carnet.match(/class="vignette/g) ?? []).length).toBe(42);
+    // Le carnet est visuel : une vignette (image) par carte, 54 cartes en tout.
+    expect((carnet.match(/class="vignette/g) ?? []).length).toBe(54);
     expect(carnet).toContain('/archives/lieux/');
     expect(carnet).toContain('/archives/motifs/');
     // Interface joueur complète : bandeau, onglets, carte du monde, inspecteur.

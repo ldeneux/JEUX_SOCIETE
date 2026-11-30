@@ -3,9 +3,13 @@
 Un artefact a disparu des Archives du Temps. Une solution cachée est tirée au hasard : **un suspect, un artefact, un lieu, un mobile**.
 Les 38 autres cartes sont distribuées. Le premier qui accuse juste gagne.
 
-## Les cartes (42)
-- **10 suspects** (= les 10 personnages jouables) · **10 artefacts** · **12 lieux** · **10 mobiles**.
-- La partie dure en moyenne ~15 manches ; avec des IA seules, 100 % des enquêtes simulées sont résolues.
+## Les cartes (54)
+- **14 suspects** · **14 artefacts** · **12 lieux** · **14 mobiles**.
+- **Suspects** : les 10 personnages jouables, plus 4 suspects non jouables (cartes seulement, sans pouvoir) : l'Envoyé Diplomatique, la Cryptographe, le Médecin Naturaliste, le Directeur de Banque.
+- **Artefacts** ajoutés : Sablier d'Éclipse, Miroir d'Obsidienne, Codex Scellé, Anneau des Marées.
+- **Mobiles** ajoutés : Faire diversion, Chantage ou négociation secrète, Collection privée d'art, Initié d'un ordre sacré.
+- **Durée de la partie** : choisie à la création du salon, 60 j (courte), 80 j (standard), 100 j (longue) ou libre de 4 à 120 jours. Les paliers du sablier suivent la durée (75 / 50 / 25 / 12,5 % : 60 j → 45, 30, 15, 8 ; 80 j → 60, 40, 20, 10 ; 100 j → 75, 50, 25, 13).
+- Illustrations : suspects `public/archives/persos/<code>.webp`, artefacts `public/archives/artefacts/<id>.webp`, mobiles `public/archives/motifs/<id>.webp`.
 
 ## Le plateau : ta carte du monde
 - 17 monuments reliés par des routes dont la **durée est exprimée en jours (1 à 5)**, d'après la maquette « grille des distances ». Un trajet entre deux monuments non reliés suit le **chemin le plus court** (somme des jours). **12 lieux principaux** (Tour Eiffel, Colisée, Pyramides, Chichén Itzá, Grande Muraille, Taj Mahal, Petra, Machu Picchu, Atlantide, Angkor Wat, Stonehenge, Bibliothèque d'Alexandrie) où l'on peut formuler des hypothèses, et **5 sites secondaires** (Big Ben, Statue de la Liberté, Moaï, Torii de Miyajima, Opéra de Sydney) où l'on ne consulte que le témoin.
@@ -61,13 +65,16 @@ Les tours des IA sont espacés d'environ 8 secondes et diffusés un par un ; l'�
   - **Analyse et recoupement (1 jour)** : chaque piste brute (fouille rapide) devient un indice confirmé. Avec les 3 reliques en poche, l'analyse les déchiffre et **ouvre l'Atlantide**.
   - **Ravitaillement (gratuit, en revenant au camp)** : un bonus unique au choix, **+1 jour de portée** sur le prochain trajet ou **−1 jour** sur la prochaine fouille approfondie (qui passe de 2 à 1 jour).
   - Rester au camp est gratuit : on peut y analyser sans payer le jour de présence.
-- **Fouilles** (lieux d'enquête, une fois chacune par lieu et par enquêteur) : état persistant *non fouillé / fouille rapide / fouillé à fond*, visible sur la carte.
+- **Fouilles** (tous les sites, lieux d'enquête et sites secondaires, une fois chacune par site et par enquêteur) : état persistant *non fouillé / fouille rapide / fouillé à fond*, visible sur la carte.
   - **Fouille rapide (+1 jour)** : une piste brute à recouper au camp.
   - **Fouille approfondie (+2 jours)** : un indice confirmé, ou l'objet caché dans ce lieu.
-- **Objets** (8, un par lieu d'enquête tiré au hasard, premier arrivé premier servi) :
-  - **3 reliques d'accès à l'Atlantide** (permanentes, jamais cédées) : Sablier d'Orichalque, Cloche des Abysses, Astrolabe Marin.
-  - **5 objets d'échange** (usage unique) : Carte Marine Ancienne, Pièce à l'Ancre, Longue-Vue de Laiton, Lettre Scellée au Ruban, Cavalier d'Ivoire & Or.
+- **Objets** (8, cachés au hasard sur 8 des 16 sites hors Atlantide, un par site) :
+  - **3 reliques d'accès à l'Atlantide** : Sablier d'Orichalque, Cloche des Abysses, Astrolabe Marin. On les **découvre mais elles restent sur place** : chaque enquêteur peut les trouver à son tour, sans jamais les céder ni les prendre aux autres.
+  - **5 objets d'échange** (usage unique, pris par le premier qui les trouve) : Carte Marine Ancienne, Pièce à l'Ancre, Longue-Vue de Laiton, Lettre Scellée au Ruban, Cavalier d'Ivoire & Or.
 - **Troc chez un témoin** : l'interrogatoire gratuit livre des témoignages à recouper ; remettre un objet d'échange (perdu définitivement) livre des informations **sûres à 100 %**. Un témoin ne reprend jamais un objet qu'il a déjà reçu. Un seul entretien par témoin et par enquêteur.
+- **Accusation** : elle ne se fait que depuis le **camp de base** (sauf accusation obligatoire quand le sablier est vide). Une **hypothèse** se fait toujours dans le lieu où l'on se trouve.
+- **Réfutation** : le premier joueur (dans l'ordre de la table) qui détient une carte de l'hypothèse doit en montrer une, sans pouvoir refuser. De préférence une carte déjà montrée à l'auteur (elle ne lui apprend rien de plus) : elle est proposée en premier, et choisie d'office si le temps expire. La carte révélée reste affichée 12 secondes.
+- **Carnet** : chaque vignette affiche la **certitude d'innocence**. 100 % (ta main, cartes montrées, indices certains, troc) : grisée automatiquement. Moins (témoignage, ex. 60 %) : jamais grisée, le joueur décide.
 - **Interface** : l'onglet **Collection** montre les 3 reliques et les 5 objets d'échange (en poche, troqués, pas encore trouvés). L'écran « Où vas-tu ? » ne liste plus les sites : on reste sur place ou on choisit sur la carte. La main (« Mes cartes ») se consulte au Camp de base, plus dans les Indices.
 
 ## Temps, réfutations et PNJ (révision)

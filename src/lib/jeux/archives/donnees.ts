@@ -1,7 +1,7 @@
 /**
  * DONNÉES DE « CLUEDO : LES ARCHIVES DU TEMPS » : cartes d'enquête, personnages, PNJ et plateau.
  * Le plateau est la carte du monde : les coordonnées sont en % de l'image 1672×941 (public/archives/fond.webp).
- * 10 suspects · 10 artefacts · 12 lieux principaux (+ 5 sites secondaires) · 10 mobiles · 15 PNJ.
+ * 14 suspects (10 enquêteurs jouables + 4 suspects non jouables) · 14 artefacts · 12 lieux principaux (+ 5 sites secondaires) · 14 mobiles · 15 PNJ = 54 cartes.
  */
 export type Categorie = 'suspect' | 'artefact' | 'lieu' | 'mobile';
 
@@ -35,7 +35,22 @@ export const PERSO_PAR_CODE = Object.fromEntries(PERSOS.map((p) => [p.code, p]))
 
 // ---------------------------------------------------------------- Cartes
 
-export const SUSPECTS: Carte[] = PERSOS.map((p) => ({ id: p.code, nom: p.nom, cat: 'suspect' as const }));
+/**
+ * Suspects qui ne sont PAS des enquêteurs jouables : ils n'existent que comme cartes (suspect possible du vol).
+ * Ils n'ont ni pouvoir ni mécanique de jeu. Portrait : /archives/persos/<code>.webp.
+ */
+export interface SuspectSeul { code: string; nom: string; role: string; resume: string }
+export const SUSPECTS_SEULS: SuspectSeul[] = [
+  { code: 'envoye_diplomatique', nom: 'L’Envoyé Diplomatique', role: 'Diplomatie des reliques', resume: 'Utilise les reliques comme leviers d’influence ou passe-droits entre les puissances.' },
+  { code: 'cryptographe', nom: 'La Cryptographe', role: 'Codes & fausses pistes', resume: 'Experte en codes, en messages dissimulés et en fausses pistes.' },
+  { code: 'medecin_naturaliste', nom: 'Le Médecin Naturaliste', role: 'Préservation du vivant', resume: 'Attiré par la préservation, le vivant et les phénomènes singuliers liés aux sites et aux reliques.' },
+  { code: 'financier', nom: 'Le Directeur de Banque', role: 'Financier d’expéditions', resume: 'Finance des expéditions et considère les artefacts comme des actifs stratégiques ou des moyens de pression.' },
+];
+
+export const SUSPECTS: Carte[] = [
+  ...PERSOS.map((p) => ({ id: p.code, nom: p.nom, cat: 'suspect' as const })),
+  ...SUSPECTS_SEULS.map((p) => ({ id: p.code, nom: p.nom, cat: 'suspect' as const })),
+];
 
 export const ARTEFACTS: Carte[] = [
   { id: 'sceptre', nom: 'Sceptre des Pharaons', cat: 'artefact' },
@@ -48,6 +63,10 @@ export const ARTEFACTS: Carte[] = [
   { id: 'perle', nom: 'Perle des Abysses', cat: 'artefact' },
   { id: 'sceau', nom: 'Sceau du Dragon', cat: 'artefact' },
   { id: 'disque', nom: 'Disque Solaire', cat: 'artefact' },
+  { id: 'sablier_eclipse', nom: 'Sablier d’Éclipse', cat: 'artefact' },
+  { id: 'miroir_obsidienne', nom: 'Miroir d’Obsidienne', cat: 'artefact' },
+  { id: 'codex_scelle', nom: 'Codex Scellé', cat: 'artefact' },
+  { id: 'anneau_marees', nom: 'Anneau des Marées', cat: 'artefact' },
 ];
 
 export const MOBILES: Carte[] = [
@@ -61,6 +80,10 @@ export const MOBILES: Carte[] = [
   { id: 'proche', nom: 'Sauver un proche', cat: 'mobile' },
   { id: 'modifier', nom: 'Modifier le passé', cat: 'mobile' },
   { id: 'sabotage', nom: 'Sabotage des archives', cat: 'mobile' },
+  { id: 'diversion', nom: 'Faire diversion', cat: 'mobile' },
+  { id: 'chantage', nom: 'Chantage ou négociation secrète', cat: 'mobile' },
+  { id: 'collection_privee', nom: 'Collection privée d’art', cat: 'mobile' },
+  { id: 'initie_ordre_sacre', nom: 'Initié d’un ordre sacré', cat: 'mobile' },
 ];
 
 // ---------------------------------------------------------------- PNJ

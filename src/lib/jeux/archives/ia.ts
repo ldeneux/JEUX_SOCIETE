@@ -54,6 +54,7 @@ export function iaAR(d: EtatAR, id: string, rng: Rng): ActionJoueur | null {
       for (const v of valeurs) {
         const n = NOEUD_PAR_ID[v];
         let s = rng.suivant() * 2 - (dist.get(v) ?? 0) * 0.2;
+        if (v === p.campId && v !== p.noeud && certain()) s += 20; // l'accusation finale se fait depuis le camp de base
         if (v === p.campId && v !== p.noeud && aAnalyser(p)) s += 6; // pistes à recouper ou reliques à déchiffrer
         if (v === 'atlantide' && p.atlantideDebloquee) s += 7;
         if (n.type === 'secondaire') s += p.vusPNJ.includes(n.pnj!) ? -3 : 8;
@@ -69,6 +70,7 @@ export function iaAR(d: EtatAR, id: string, rng: Rng): ActionJoueur | null {
     case 'camp': {
       if (valeurs.includes('analyser')) return rep('analyser');
       if (valeurs.includes('bonus_fouille') && rng.suivant() < 0.4) return rep('bonus_fouille');
+      if (valeurs.includes('fouille_approfondie') && rng.suivant() < 0.5) return rep('fouille_approfondie');
       if (valeurs.includes('bonus_portee')) return rep('bonus_portee');
       return rep(valeurs.includes('pnj') ? 'pnj' : 'quitter');
     }
@@ -87,7 +89,9 @@ export function iaAR(d: EtatAR, id: string, rng: Rng): ActionJoueur | null {
     case 'artefact': return rep(pick('artefact'));
     case 'mobile': return rep(pick('mobile'));
     case 'fin':
-      return rep(certain() || d.manche >= d.toursMax ? 'accuser' : 'terminer');
+      if (valeurs.includes('fouille_approfondie') && rng.suivant() < 0.4) return rep('fouille_approfondie');
+      if (valeurs.includes('fouille_rapide') && rng.suivant() < 0.15) return rep('fouille_rapide');
+      return rep(valeurs.includes('accuser') && (certain() || d.manche >= d.toursMax) ? 'accuser' : 'terminer');
     case 'a_suspect': return rep(pick('suspect'));
     case 'a_artefact': return rep(pick('artefact'));
     case 'a_lieu': return rep(pick('lieu'));

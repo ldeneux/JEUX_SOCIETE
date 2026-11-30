@@ -10,7 +10,7 @@ export interface DonneesCarnet { carnet: Section[]; alternatives: string[]; posi
 type Marque = 0 | 1 | 2;
 const BADGE: Record<LigneCarnet['statut'], { icone: string; titre: string } | null> = {
   main: { icone: '🂠', titre: 'Dans ta main' }, montree: { icone: '👁', titre: 'Vue chez un autre joueur' },
-  innocente: { icone: '✖', titre: 'Hors de la solution' }, inconnue: null,
+  innocente: { icone: '✖', titre: 'Hors de la solution' }, incertaine: { icone: '❓', titre: 'Témoignage non vérifié' }, inconnue: null,
 };
 
 /**
@@ -39,7 +39,7 @@ export function CarnetArchives({ donnees, code }: { donnees: DonneesCarnet; code
     <div className="carnet">
       <p className="carnet-aide">
         Appuie sur une vignette : <b>actif</b> → <span className="barre">éliminé</span> → <b className="or">piste prioritaire</b>.
-        &nbsp;🂠 main · 👁 vue · ✖ hors solution (automatique)
+        &nbsp;🂠 main · 👁 vue · ✖ hors solution : <b>100 %</b> sûr, grisé automatiquement. ❓ <b>moins de 100 %</b> (témoignage) : jamais grisé, c’est toi qui décides.
       </p>
       <div className="carnet-resume">{elimines} éliminée{elimines > 1 ? 's' : ''} · {pistes} piste{pistes > 1 ? 's' : ''}</div>
       {donnees.alternatives.length > 0 && (
@@ -66,6 +66,7 @@ export function CarnetArchives({ donnees, code }: { donnees: DonneesCarnet; code
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img src={imgCarte(s.cat, k.id)} alt="" loading="lazy" />
                     {b && <span className="v-badge" title={b.titre}>{b.icone}{k.detail ? <i>{k.detail}</i> : null}</span>}
+                    {k.pct !== undefined && <span className={`v-pct${k.pct >= 100 ? ' sur' : ''}`} title={`Certitude d’innocence : ${k.pct} %`}>{k.pct}%</span>}
                     {m === 2 && <span className="v-piste">★</span>}
                     <span className="v-nom">{k.nom}</span>
                   </button>
