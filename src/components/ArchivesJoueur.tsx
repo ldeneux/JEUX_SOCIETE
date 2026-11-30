@@ -155,7 +155,7 @@ export function ArchivesJoueur({ code, vue, version, pseudos, secondes, pseudo }
           {!fin && d.camp && (
             <div className="ap-camp-etat">
               <span>⛺ Camp : <b>{noeud[d.camp]?.nom}</b></span>
-              <span>🏺 <b>{d.objets.filter((o) => o.cat === 'relique' && o.possede).length}</b>/3 reliques{d.atlantideOuverte ? ' · Atlantide ouverte' : ''}</span>
+              <span>🏺 <b>{d.objets.filter((o) => o.cat === 'relique' && o.possede).length}</b>/3 reliques découvertes{d.atlantideOuverte ? ' · Atlantide ouverte' : ''}</span>
               {d.pistes > 0 && <span className="a-faire">🔎 <b>{d.pistes}</b> piste{d.pistes > 1 ? 's' : ''} à recouper au camp</span>}
               {d.bonus && <span className="bonus">🎒 {d.bonus === 'portee' ? '+1 jour de portée au prochain trajet' : '−1 jour sur la prochaine fouille approfondie'}</span>}
             </div>
@@ -235,7 +235,7 @@ export function ArchivesJoueur({ code, vue, version, pseudos, secondes, pseudo }
             {perso?.actif && <span className={`ap-tag ${d.pouvoirUtilise ? 'gris' : 'or'}`}>{d.pouvoirUtilise ? 'Pouvoir déjà utilisé' : 'Pouvoir disponible'}</span>}
             <ul className="ap-stats">
               <li><b>{d.noeuds.filter((n) => n.type === 'lieu' && n.visite).length}</b> / 12 lieux visités</li>
-              <li><b>{d.pnj.filter((p) => p.vu).length}</b> / {d.pnj.length} PNJ consultés</li>
+              <li><b>{d.pnj.filter((p) => p.vu).length}</b> / 15 PNJ consultés</li>
               <li><b>{d.nbCartes}</b> cartes en main</li>
             </ul>
           </div>
@@ -263,7 +263,7 @@ export function ArchivesJoueur({ code, vue, version, pseudos, secondes, pseudo }
             <div className="secrets">{[...vue.secrets].reverse().map((s, i) => <div key={i}><b>{s.libelle}</b>{s.valeur}</div>)}</div>
           ) : <p className="ap-doux">Aucun indice pour l’instant : interroge un PNJ ou formule une hypothèse.</p>}
 
-          <h2 className="ap-h2" style={{ marginTop: '1.2rem' }}>Les {d.pnj.length} PNJ</h2>
+          <h2 className="ap-h2" style={{ marginTop: '1.2rem' }}>Les 15 PNJ</h2>
           <p className="ap-doux">Chaque témoin ne parle qu’une fois par enquêteur. Sur un lieu principal, interroger le PNJ remplace ton hypothèse ; sur un site secondaire, c’est tout l’intérêt de la visite.</p>
           <ul className="ap-pnj">
             {d.pnj.map((p) => (
@@ -444,7 +444,7 @@ function CarteMonde({ d, noeud, inspecte, onInspecter }: { d: DonneesJoueur; noe
             return (
               <button key={n.id} type="button" className={cls} style={{ left: `${n.x}%`, top: `${n.y}%` }} onClick={() => onInspecter(n.id)} aria-label={n.nom}>
                 {j !== null && j > 0 && <span className="ap-rep-jours">{j}</span>}
-                {(n.camp || n.fouille) && <span className="ap-rep-badge">{n.camp ? '⛺' : n.fouille === 'approfondie' ? '🔦' : '🔎'}</span>}
+                {(n.camp || n.fouille) && <span className="ap-rep-badge">{n.camp ? '⛺' : ''}{n.fouille === 'approfondie' ? '🔦' : n.fouille === 'rapide' ? '🔎' : ''}</span>}
                 {(n.id === inspecte || n.id === d.positionId) && <span className="ap-rep-nom">{n.ferme ? '⛔ ' : ''}{n.nom}</span>}
               </button>
             );
@@ -544,7 +544,7 @@ function Inspecteur({ d, n, pnj, envoi, erreur, onAller }: { d: DonneesJoueur; n
             {n.bloque && <small>Lieu bloqué : visite 2 autres lieux pour le rouvrir.</small>}
           </div>
         )}
-        {n.type === 'lieu' && <div className="ap-quota"><span>Fouille</span><b>{n.fouille === 'approfondie' ? '🔦 Fouillé à fond' : n.fouille === 'rapide' ? '🔎 Fouille rapide faite' : 'Non fouillé'}</b></div>}
+        <div className="ap-quota"><span>Fouille</span><b>{n.fouille === 'approfondie' ? '🔦 Fouillé à fond' : n.fouille === 'rapide' ? '🔎 Fouille rapide faite' : 'Non fouillé'}</b></div>
         {n.camp && <p className="ap-doux">⛺ Ton camp de base : on y analyse les pistes (1 jour), on y déchiffre les reliques et on s’y ravitaille gratuitement au retour.</p>}
         {!n.acces && <div className="erreur">🔒 Atlantide est verrouillée : réunis les 3 reliques (fouilles approfondies) puis analyse-les à ton camp de base.</div>}
         {n.id === 'atlantide' && n.acces && d.supremeDispo && <p className="ap-doux">🔱 Ici, une fois par partie : la Consultation suprême élimine une carte de ton choix, avec certitude.</p>}
@@ -567,9 +567,9 @@ function Inspecteur({ d, n, pnj, envoi, erreur, onAller }: { d: DonneesJoueur; n
   );
 }
 
-/** Réfutation reçue : la carte montrée en grand, par qui, avec fermeture automatique après 5 secondes. */
+/** Réfutation reçue : la carte montrée en grand, par qui, avec fermeture automatique après 12 secondes. */
 function ReveleRefutation({ r, onFermer }: { r: NonNullable<DonneesJoueur['refut']>; onFermer: () => void }) {
-  const [reste, setReste] = useState(5);
+  const [reste, setReste] = useState(12);
   useEffect(() => {
     const t = setInterval(() => setReste((x) => x - 1), 1000);
     return () => clearInterval(t);
@@ -637,12 +637,12 @@ export function CollectionObjets({ d }: { d: DonneesJoueur }) {
   const nb = reliques.filter((o) => o.possede).length;
   return (
     <div className="ap-collection">
-      <h2 className="ap-h2">Accès à l’Atlantide <small>({nb}/3 reliques)</small></h2>
+      <h2 className="ap-h2">Accès à l’Atlantide <small>({nb}/3 découvertes)</small></h2>
       <div className="ap-progres"><div style={{ width: `${(nb / 3) * 100}%` }} /></div>
       <p className="ap-doux">
         {d.atlantideOuverte ? '🔱 Les reliques sont déchiffrées : la route de l’Atlantide est ouverte.'
           : nb === 3 ? 'Les 3 reliques sont réunies : analyse-les à ton camp de base (1 jour) pour ouvrir l’Atlantide.'
-          : `Il te manque ${3 - nb} relique${3 - nb > 1 ? 's' : ''}. Elles sont cachées dans les lieux d’enquête : une fouille approfondie les révèle. On ne les cède jamais.`}
+          : `Il te manque ${3 - nb} relique${3 - nb > 1 ? 's' : ''}. Elles sont cachées sur la carte : une fouille approfondie les révèle. Tu les découvres mais elles restent sur place : chaque enquêteur peut les trouver à son tour.`}
       </p>
       <ul className="ap-galerie">
         {reliques.map((o) => <CarteObjet key={o.id} o={o} />)}
@@ -667,7 +667,7 @@ function CarteObjet({ o }: { o: ObjetJ }) {
         {etat === 'cede' && <i>✓</i>}
       </div>
       <b>{o.nom}</b>
-      <small>{etat === 'possede' ? (o.cat === 'relique' ? 'En poche · permanente' : 'En poche · usage unique') : etat === 'cede' ? `Troqué à ${o.cede}` : 'Pas encore trouvé'}</small>
+      <small>{etat === 'possede' ? (o.cat === 'relique' ? 'Découverte · reste sur place' : 'En poche · usage unique') : etat === 'cede' ? `Troqué à ${o.cede}` : 'Pas encore trouvé'}</small>
     </li>
   );
 }
