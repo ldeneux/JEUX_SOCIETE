@@ -12,7 +12,7 @@ import { imgCarte } from '@/lib/jeux/archives/images';
 interface NoeudJ { id: string; nom: string; type: 'lieu' | 'secondaire'; x: number; y: number; region: string; epoque: string; role: string; ferme: boolean; visite: boolean; pnj: string | null; quota: number; bloque: boolean; acces: boolean; fouille: 'rapide' | 'approfondie' | null; camp: boolean }
 interface ObjetJ { id: string; nom: string; cat: 'relique' | 'echange'; resume: string; possede: boolean; cede: string | null; pris: boolean }
 interface PionJ { id: string; pseudo: string; perso: string; noeud: string; elimine: boolean; moi: boolean }
-interface PnjJ { code: string; nom: string; role: string; confiance: number; specialite: string | null; noeud: string | null; lieu: string | null; vu: boolean; ici: boolean }
+interface PnjJ { code: string; nom: string; role: string; confiance: number; specialite: string | null; types: string[]; cout: number; troc: boolean; noeud: string | null; lieu: string | null; vu: boolean; ici: boolean }
 export interface DonneesJoueur extends DonneesCarnet {
   positionId: string; pouvoirUtilise: boolean; manche: number; toursMax: number; etape: string; monTour: boolean;
   actif: { id: string; pseudo: string } | null; nbCartes: number; dests: Record<string, number>; destsMode: 'pas' | 'raccourci';
@@ -21,8 +21,8 @@ export interface DonneesJoueur extends DonneesCarnet {
   /** Camp de base (site de départ), pistes brutes à recouper, Atlantide ouverte, et la collection d'objets. */
   camp: string | null; ressourcement: { seuil: number; gain: number; dispo: boolean }; pistes: number; atlantideOuverte: boolean; objets: ObjetJ[];
   noeuds: NoeudJ[]; pions: PionJ[]; pnj: PnjJ[];
-  dialogue: { code: string; nom: string; role: string; parole: string; confiance: number; pVrai: number; ecartees: number; premier: boolean; specialite: string | null; lieu: string } | null;
-  pnjDernier: { code: string; nom: string; issue: 'ecoute' | 'succes' | 'echec' | 'depart'; lignes: string[]; confiance: number; incertain: boolean } | null;
+  dialogue: { code: string; nom: string; role: string; parole: string; confiance: number; pVrai: number; ecartees: number; premier: boolean; specialite: string | null; lieu: string; cout: number; troc: boolean; trocNote: string; trocObjets: string[]; choix: { i: number; label: string; type: string; detail: string; icone: string }[]; manqueDeJours: boolean } | null;
+  pnjDernier: { code: string; nom: string; issue: 'ecoute' | 'succes' | 'echec' | 'depart'; lignes: string[]; confiance: number; incertain: boolean; choix?: string; cout?: number } | null;
   joursRestants: number; dernierJour: boolean; quotaMax: number; supremeDispo: boolean;
   refut: { n: number; reponses: { par: string; parPerso: string; carte: string }[] } | null;
   refutEnCours: boolean;
@@ -33,7 +33,6 @@ export interface DonneesJoueur extends DonneesCarnet {
 
 type Onglet = 'camp' | 'enqueteur' | 'carte' | 'carnet' | 'indices' | 'collection';
 const ETIQUETTE_CAT: Record<string, string> = { suspect: 'Suspect', artefact: 'Artefact', lieu: 'Lieu', mobile: 'Mobile' };
-const SPECIALITE: Record<string, string> = { suspect: 'suspects', artefact: 'artefacts', lieu: 'lieux', mobile: 'mobiles' };
 
 interface Props { code: string; vue: VueJoueur; version: number; pseudos: Record<string, string>; secondes: number | null; pseudo: string }
 
@@ -273,7 +272,7 @@ export function ArchivesJoueur({ code, vue, version, pseudos, secondes, pseudo }
                 <img src={imgPnj(p.code)} alt="" loading="lazy" />
                 <div>
                   <b>{p.nom}</b>
-                  <small>{p.lieu ?? '—'}{p.specialite ? ` · ${SPECIALITE[p.specialite]}` : ''}</small>
+                  <small>{p.lieu ?? '—'} · {p.types.join(' · ')} · {p.cout} j{p.troc ? ' · troc' : ''}</small>
                   <p>{p.role}</p>
                 </div>
                 <div className="ap-pnj-cote">
@@ -317,14 +316,10 @@ const Etoiles = ({ n }: { n: number }) => (
   </span>
 );
 
-const APPROCHES: Record<string, { icone: string; titre: string; detail: (c: number, p: number, n: number) => string }> = {
-  ecouter: { icone: '🤝', titre: 'L’écouter', detail: (c, p, n) => `Il écarte ${n} cartes. ${p} % de chances qu’il dise vrai : à recouper !` },
-  presser: { icone: '⚡', titre: 'Le presser de questions', detail: (c, p, n) => `${n * 2} cartes écartées, mais ${100 - c * 20} % de risque qu’il se ferme pour de bon.` },
-  partir: { icone: '↩️', titre: 'Le remercier et poursuivre', detail: () => 'Il ne sera pas « consommé » : tu pourras revenir.' },
-};
-
-/** Fenêtre d'entretien : le PNJ se présente, dit sa réplique, affiche son niveau de confiance, et l'enquêteur choisit son approche. */
-function DialoguePnj({ dlg, options, objets, envoi, erreur, onChoix }: { dlg: NonNullable<DonneesJoueur['dialogue']>; options: { valeur: string; libelle: string }[]; objets: ObjetJ[]; envoi: boolean; erreur: string; onChoix: (v: string) => void }) {
+/** Fenêtre d'entretien : le témoin se présente (fiabilité, coût en jours), puis l'enquêteur choisit l'une de ses questions — avec, si le témoin accepte le troc, un objet d'échange contre une réponse 100 % sûre. */
+function DialoguePnj({ dlg, objets, envoi, erreur, onChoix }: { dlg: NonNullable<DonneesJoueur['dialogue']>; options: { valeur: string; libelle: string }[]; objets: ObjetJ[]; envoi: boolean; erreur: string; onChoix: (v: string) => void }) {
+  const [troc, setTroc] = useState<string | null>(null);
+  const trocables = objets.filter((o) => dlg.trocObjets.includes(o.id));
   return (
     <div className="ap-modale" role="dialog" aria-modal="true" aria-label={`Entretien avec ${dlg.nom}`}>
       <div className="ap-modale-carte">
@@ -333,39 +328,47 @@ function DialoguePnj({ dlg, options, objets, envoi, erreur, onChoix }: { dlg: No
           <img src={imgPnj(dlg.code)} alt={dlg.nom} />
           <div className="ap-pnj-nom"><small>{dlg.lieu}</small><b>{dlg.nom}</b></div>
         </div>
-        <div className="ap-confiance"><span>Niveau de confiance</span><Etoiles n={dlg.confiance} /><b>{dlg.confiance}/5</b></div>
+        <div className="ap-confiance"><span>Fiabilité</span><Etoiles n={dlg.confiance} /><b>{dlg.confiance}/5</b></div>
+        <p className="ap-doux" style={{ textAlign: 'center', margin: '.2rem 0' }}>{dlg.pVrai} % de chances que son indice soit vrai · l’entretien coûte <b>{dlg.cout} jour{dlg.cout > 1 ? 's' : ''}</b></p>
         <blockquote className="ap-parole">« {dlg.parole} »<footer>{dlg.role}</footer></blockquote>
-        <div className="ap-approches">
-          {options.map((o) => {
-            const a = APPROCHES[o.valeur];
-            const troc = o.valeur.startsWith('troc:') ? objets.find((x) => x.id === o.valeur.slice(5)) : undefined;
-            if (troc) {
-              return (
-                <button key={o.valeur} type="button" disabled={envoi} onClick={() => onChoix(o.valeur)} className="troc">
+        {dlg.choix.length === 0 && (
+          <p className="ap-doux">{dlg.manqueDeJours ? `Il ne te reste pas assez de jours (${dlg.cout} nécessaires) pour l’interroger.` : 'Il n’a plus rien d’utile à t’apprendre.'}</p>
+        )}
+        {dlg.troc && trocables.length > 0 && dlg.choix.length > 0 && (
+          <div className="ap-troc-choix">
+            <small>🎁 Ce témoin accepte le troc : cède un objet (perdu) pour une réponse sûre à 100 %.</small>
+            <div className="ap-troc-objets">
+              <button type="button" className={troc === null ? 'on' : ''} onClick={() => setTroc(null)}>Sans troc</button>
+              {trocables.map((o) => (
+                <button key={o.id} type="button" className={troc === o.id ? 'on' : ''} onClick={() => setTroc(o.id)}>
                   {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <span className="ico"><img src={imgObjet(troc.id)} alt="" /></span>
-                  <span><b>Troquer : {troc.nom}</b><small>L’objet est perdu · {dlg.ecartees} informations sûres à 100 %</small></span>
+                  <img src={imgObjet(o.id)} alt="" /> {o.nom}
                 </button>
-              );
-            }
-            return (
-              <button key={o.valeur} type="button" disabled={envoi} onClick={() => onChoix(o.valeur)} className={o.valeur === 'presser' ? 'risque' : ''}>
-                <span className="ico">{a?.icone ?? '•'}</span>
-                <span><b>{o.valeur === 'partir' && dlg.premier ? 'Quitter le lieu sans l’interroger' : a?.titre ?? o.libelle}</b><small>{a?.detail(dlg.confiance, dlg.pVrai, dlg.ecartees ?? 2) ?? ''}</small></span>
-              </button>
-            );
-          })}
+              ))}
+            </div>
+          </div>
+        )}
+        <div className="ap-approches">
+          {dlg.choix.map((ch) => (
+            <button key={ch.i} type="button" disabled={envoi} onClick={() => onChoix(troc ? `choix:${ch.i}:${troc}` : `choix:${ch.i}`)} className={troc ? 'troc' : ''}>
+              <span className="ico">{ch.icone}</span>
+              <span><b>{ch.label}</b><small>{ch.type} · {ch.detail}{troc ? ' · réponse sûre à 100 %' : ''}</small></span>
+            </button>
+          ))}
+          <button type="button" disabled={envoi} onClick={() => onChoix('partir')}>
+            <span className="ico">↩️</span>
+            <span><b>{dlg.premier ? 'Quitter le lieu sans l’interroger' : 'Le remercier et poursuivre'}</b><small>Il ne sera pas « consommé » : tu pourras revenir.</small></span>
+          </button>
         </div>
         {erreur && <div className="erreur">{erreur}</div>}
       </div>
     </div>
   );
 }
-
 const REACTION: Record<string, string> = {
-  ecoute: 'Le témoin parle sans détour.',
-  succes: 'Sous la pression, le témoin finit par lâcher le morceau.',
-  echec: 'Trop de questions : le témoin se ferme comme une huître. Plus rien à en tirer.',
+  ecoute: 'Le témoin répond à ta question : à toi de recouper.',
+  succes: 'Le témoin accepte l’échange et livre une information sûre.',
+  echec: 'Le témoin refuse d’en dire plus.',
   depart: 'Tu salues le témoin et poursuis ton chemin.',
 };
 
@@ -375,7 +378,7 @@ function ResultatPnj({ r, onFermer }: { r: NonNullable<DonneesJoueur['pnjDernier
       <div className="ap-modale-carte petite" onClick={(e) => e.stopPropagation()}>
         <div className="ap-resultat-tete">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={imgPnj(r.code)} alt="" /><div><b>{r.nom}</b><span className="ap-confiance mini"><Etoiles n={r.confiance} /></span><small>{r.issue === 'succes' && !r.incertain ? 'Le témoin accepte l’échange et livre des informations sûres.' : REACTION[r.issue]}</small></div>
+          <img src={imgPnj(r.code)} alt="" /><div><b>{r.nom}</b><span className="ap-confiance mini"><Etoiles n={r.confiance} /></span><small>{r.choix ? `« ${r.choix} » · ${r.cout ?? 1} j · ` : ''}{r.issue === 'succes' && !r.incertain ? 'Le témoin accepte l’échange et livre une information sûre.' : REACTION[r.issue]}</small></div>
         </div>
         {r.lignes.length > 0 && <div className="secrets">{r.lignes.map((l, i) => <div key={i}>{l}</div>)}</div>}
         {!r.incertain && r.issue === 'succes' && r.lignes.length > 0 && <p className="ap-doux">✅ Informations fiables à 100 % : tu peux rayer ces cartes sans hésiter.</p>}

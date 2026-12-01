@@ -76,10 +76,10 @@ export function iaAR(d: EtatAR, id: string, rng: Rng): ActionJoueur | null {
       return rep(valeurs.includes('pnj') ? 'pnj' : 'quitter');
     }
     case 'pnj_dialogue': {
-      const troc = valeurs.find((v) => v.startsWith('troc:'));
-      if (troc && rng.suivant() < 0.8) return rep(troc);
-      const conf = pnjPour(p, p.noeud)?.confiance ?? 3;
-      return rep(conf >= 4 && rng.suivant() < 0.6 ? 'presser' : 'ecouter');
+      const trocs = valeurs.filter((v) => v.split(':').length === 3);
+      if (trocs.length && rng.suivant() < 0.8) return rep(rng.tirer(trocs));
+      const simples = valeurs.filter((v) => v.startsWith('choix:') && v.split(':').length === 2);
+      return rep(simples.length ? rng.tirer(simples) : 'partir');
     }
     case 'hypothese':
       if (valeurs.includes('supreme')) return rep('supreme');

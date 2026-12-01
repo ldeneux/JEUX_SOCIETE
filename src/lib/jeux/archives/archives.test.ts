@@ -3,7 +3,7 @@ import { creerRng, type Descripteur } from '../contract';
 import { archives, type EtatAR } from './index';
 import { CARTES, CARTES_PAR_CAT, DEPART, NOEUDS, NOEUD_PAR_ID, PERSOS, PNJS, PNJ_PAR_CODE, VOISINS, LIAISONS, OBJETS, RELIQUES, distances } from './donnees';
 import { candidats } from './ia';
-import { accesAtlantide } from './regles';
+import { accesAtlantide, pVrai } from './regles';
 // Ajoutez l'import ici :
 import { demarrerPartie, jouerIA, soumettreAction, tick, type Depot, type Deps, type EtatStocke } from '../moteur';
 type Mode = 'classique' | 'course' | 'vivantes';
@@ -210,11 +210,15 @@ describe('règles', () => {
     expect(e.etape).toBe('pnj_dialogue');
     // Le PNJ se présente (parole + niveau de confiance) puis l'enquêteur choisit son approche.
     const v = archives.vueJoueur(e, id);
-    expect((v.donnees as any).dialogue.confiance).toBe(5);
+    expect((v.donnees as any).dialogue.confiance).toBe(4); // Historien : fiabilité 4/5
+    expect((v.donnees as any).dialogue.cout).toBe(1);
+    expect((v.donnees as any).dialogue.choix).toHaveLength(2);
     expect((v.donnees as any).dialogue.parole.length).toBeGreaterThan(10);
-    e = archives.appliquer(e, id, { id: 'pnj', valeur: 'ecouter' }, creerRng('p2')).etat as EtatAR;
+    const joursAvant = e.joueurs.find((x) => x.id === id)!.jours;
+    e = archives.appliquer(e, id, { id: 'pnj', valeur: 'choix:0' }, creerRng('p2')).etat as EtatAR;
     expect(e.etape).toBe('fin');
     const moi = e.joueurs.find((x) => x.id === id)!;
+    expect(moi.jours).toBe(joursAvant + 1); // l'entretien coûte le temps indiqué par le témoin
     expect(moi.vusPNJ).toContain('historien');
     expect(moi.pnjDernier!.issue).toBe('ecoute');
     expect(moi.pnjDernier!.lignes.length).toBeGreaterThanOrEqual(1);
@@ -224,15 +228,11 @@ describe('règles', () => {
     f = archives.appliquer(f, id, { id: 'pnj', valeur: 'partir' }, creerRng('p3')).etat as EtatAR;
     expect(f.joueurs.find((x) => x.id === id)!.vusPNJ).toHaveLength(0);
     expect(f.etape).toBe('fin');
-    // Presser un PNJ peu fiable (2/5) échoue souvent : on vérifie que les deux issues existent.
-    const issues = new Set<string>();
-    for (let k = 0; k < 40; k++) {
-      let g = structuredClone(base);
-      g.joueurs.find((x) => x.id === id)!.noeud = 'angkor'; g.etape = 'pnj_dialogue'; // Pilleur de tombes : 2/5
-      g = archives.appliquer(g, id, { id: 'pnj', valeur: 'presser' }, creerRng(`pr${k}`)).etat as EtatAR;
-      issues.add(g.joueurs.find((x) => x.id === id)!.pnjDernier!.issue);
-    }
-    expect([...issues].sort()).toEqual(['echec', 'succes']);
+    // Plus d'« écouter / presser » : un témoin propose SES questions (Pilleur de tombes : 3 choix, 3 jours... ici 2 jours).
+    let g = structuredClone(base);
+    g.joueurs.find((x) => x.id === id)!.noeud = 'angkor'; g.etape = 'pnj_dialogue';
+    const vals = (archives.vueJoueur(g, id).actions[0] as { options: { valeur: string }[] }).options.map((o) => o.valeur);
+    expect(vals).toEqual(['choix:0', 'choix:1', 'choix:2', 'partir']);
   });
 
   it('le collectionneur démarre avec un mobile innocenté', () => {
@@ -313,7 +313,7 @@ describe('règles', () => {
     expect(hy2.type === 'choix' && hy2.options.map((o) => o.valeur)).not.toContain('supreme');
   });
 
-  it('GDD V3 : un humain reçoit des témoignages de 2 cartes écartées, parfois faux (≈ 70 % vrais), sans auto-coche', () => {
+  it('GDD V3 : un humain reçoit des témoignages de 2 cartes écartées, parfois faux (Antiquaire 3/5 = 60 % vrais), sans auto-coche', () => {
     const joueurs = [0, 1, 2].map((i) => ({ id: `j${i}`, pseudo: `P${i}`, place: i }));
     const tous = CARTES_PAR_CAT.artefact.concat(CARTES_PAR_CAT.suspect, CARTES_PAR_CAT.lieu, CARTES_PAR_CAT.mobile);
     let vrais = 0; let total = 0;
@@ -322,21 +322,21 @@ describe('règles', () => {
       let d = structuredClone(etat as EtatAR);
       const id = d.ordre[d.actif];
       const p = d.joueurs.find((x) => x.id === id)!;
-      p.debut = false; p.perso = 'archeologue'; p.noeud = 'taj'; p.vusPNJ = []; d.etape = 'pnj_dialogue'; // Antiquaire : 4 étoiles
+      p.debut = false; p.perso = 'archeologue'; p.noeud = 'taj'; p.vusPNJ = []; d.etape = 'pnj_dialogue'; // Antiquaire : 3/5, 1er choix = Artefacts
       const avant = p.innocentes.length;
-      d = archives.appliquer(d, id, { id: 'pnj', valeur: 'ecouter' }, creerRng(`pp${k}`)).etat as EtatAR;
+      d = archives.appliquer(d, id, { id: 'pnj', valeur: 'choix:0' }, creerRng(`pp${k}`)).etat as EtatAR;
       const q = d.joueurs.find((x) => x.id === id)!;
       expect(q.innocentes.length).toBe(avant); // rien n'est coché tout seul
       const info = q.infos[q.infos.length - 1];
-      expect(info.libelle).toContain('★★★★☆'); // niveau de confiance affiché
+      expect(info.libelle).toContain('★★★☆☆'); // fiabilité affichée
       const m = /« (.+) n(?:’ont|’a) rien à voir/.exec(info.valeur)!;
       const noms = m[1].split(/, | et /);
       expect(noms).toHaveLength(2); // deux cartes écartées d'un coup (pas « A ou B »)
       const sol = Object.values(d.solution).map((c) => tous.find((x) => x.id === c)!.nom);
       total++; if (!noms.some((n) => sol.includes(n))) vrais++;
     }
-    expect(vrais / total).toBeGreaterThan(0.62);
-    expect(vrais / total).toBeLessThan(0.88);
+    expect(vrais / total).toBeGreaterThan(0.5);
+    expect(vrais / total).toBeLessThan(0.7);
   });
 
   it('un voyage coûte 1 à 3 jours sur le sablier personnel, rester sur place 1 jour ; le moins avancé joue', () => {
@@ -624,26 +624,26 @@ describe('camp de base, fouilles, objets et troc', () => {
   });
 
   it('troc chez un témoin : l’objet est perdu, des informations sûres sont livrées ; un témoin ne reprend jamais le même objet ; les reliques ne se troquent pas', () => {
-    const site = NOEUDS.find((n) => n.type === 'secondaire' && n.pnj)!;
+    const site = NOEUDS.find((n) => n.type === 'secondaire' && n.pnj && PNJ_PAR_CODE[n.pnj].troc)!;
     const t = prepare('troc-1', site.id);
     t.p().campId = 'eiffel'; // pas de camp ici
     t.p().objets = ['carte_marine', 'piece_ancre', 'relique_sablier'];
     t.set('pnj_dialogue');
-    expect(t.opts()).toContain('troc:carte_marine');
-    expect(t.opts()).toContain('troc:piece_ancre');
+    expect(t.opts()).toContain('choix:0:carte_marine');
+    expect(t.opts()).toContain('choix:0:piece_ancre');
     expect(t.opts().some((v) => v.includes('relique'))).toBe(false);
-    t.agir('pnj', 'troc:carte_marine');
+    t.agir('pnj', 'choix:0:carte_marine');
     expect(t.p().objets).not.toContain('carte_marine');
     expect(t.p().objets).toContain('relique_sablier');
     expect(t.p().troques!.carte_marine).toBeDefined();
     expect(t.d.pnjObjets![site.pnj!]).toEqual(['carte_marine']);
     expect(t.p().pnjDernier!.issue).toBe('succes');
     expect(t.p().pnjDernier!.incertain).toBe(false);
-    expect(t.p().pnjDernier!.lignes.length).toBeGreaterThanOrEqual(2);
+    expect(t.p().pnjDernier!.lignes.length).toBeGreaterThanOrEqual(1);
     // Le même témoin ne reprend pas un objet qu'il a déjà reçu (même d'un autre joueur) ; il accepte un autre objet.
     t.p().objets = ['carte_marine', 'piece_ancre']; t.p().vusPNJ = []; t.set('pnj_dialogue');
-    expect(t.opts()).not.toContain('troc:carte_marine');
-    expect(t.opts()).toContain('troc:piece_ancre');
+    expect(t.opts()).not.toContain('choix:0:carte_marine');
+    expect(t.opts()).toContain('choix:0:piece_ancre');
   });
 
 it('collection et vue : « Mes cartes » n’est plus dans les indices', () => {
@@ -845,5 +845,76 @@ describe('8 PNJ par joueur, collection, réfutation de tous', () => {
     expect(d.phase).toBe('tour');
     const moi = d.joueurs.find((j) => j.id === id)!;
     expect(moi.refut!.reponses).toEqual([{ par: q.pseudo, parPerso: q.perso, carte: a2 }]);
+  });
+});
+
+
+describe('matrice des 17 PNJ : choix, fiabilité, coût, troc', () => {
+  const nouvelle = (seed: string) => {
+    const joueurs = [0, 1, 2].map((i) => ({ id: `j${i}`, pseudo: `P${i}`, place: i }));
+    const d = structuredClone(setupTousPnj({ joueurs, mode: 'classique', config: archives.configSchema.parse({}), rng: creerRng(seed) }).etat as EtatAR);
+    d.joueurs.forEach((x) => { x.debut = false; x.vusPNJ = []; x.perso = 'archeologue'; });
+    const id = d.ordre[d.actif];
+    return { d, id, p: () => d.joueurs.find((x) => x.id === id)! };
+  };
+  const options = (d: EtatAR, id: string) => (archives.vueJoueur(d, id).actions[0] as { options: { valeur: string }[] }).options.map((o) => o.valeur);
+
+  it('chaque témoin a 1 à 3 choix (4 pour le seul Gardien), un coût de 1 à 3 jours, une fiabilité de 1 à 5', () => {
+    for (const k of PNJS) {
+      expect(k.choix.length).toBeGreaterThanOrEqual(1);
+      expect(k.choix.length).toBeLessThanOrEqual(k.code === 'roi_atlante' ? 4 : 3);
+      expect(k.cout).toBeGreaterThanOrEqual(1); expect(k.cout).toBeLessThanOrEqual(3);
+      expect(k.confiance).toBeGreaterThanOrEqual(1); expect(k.confiance).toBeLessThanOrEqual(5);
+    }
+    expect(PNJ_PAR_CODE.roi_atlante.choix).toHaveLength(4);
+    expect(PNJS.filter((k) => k.choix.length === 4)).toHaveLength(1);
+  });
+
+  it('fiabilité n/5 = n chances sur 5 que l’indice soit vrai', () => {
+    expect(pVrai(PNJ_PAR_CODE.guide)).toBeCloseTo(0.4); // 2/5
+    expect(pVrai(PNJ_PAR_CODE.antiquaire)).toBeCloseTo(0.6); // 3/5
+    expect(pVrai(PNJ_PAR_CODE.archiviste)).toBe(1); // 5/5
+    expect(pVrai(PNJ_PAR_CODE.roi_atlante)).toBe(1);
+  });
+
+  it('l’entretien coûte le temps du témoin ; sans assez de jours, plus aucun choix (seulement « partir »)', () => {
+    const t = nouvelle('mx-cout');
+    t.p().noeud = 'alexandrie'; t.d.etape = 'pnj_dialogue'; // Grand Archiviste : 3 jours
+    expect(options(t.d, t.id)).toEqual(['choix:0', 'choix:1', 'choix:2', 'partir']);
+    const avant = t.p().jours;
+    const d2 = archives.appliquer(t.d, t.id, { id: 'pnj', valeur: 'choix:1' }, creerRng('c1')).etat as EtatAR;
+    expect(d2.joueurs.find((x) => x.id === t.id)!.jours).toBe(avant + 3);
+    const u = nouvelle('mx-cout2');
+    u.p().noeud = 'alexandrie'; u.d.etape = 'pnj_dialogue'; u.p().jours = u.d.toursMax - 2; // 2 jours restants < 3
+    expect(options(u.d, u.id)).toEqual(['partir']);
+  });
+
+  it('un témoin qui refuse le troc ne propose jamais d’échange, un qui l’accepte oui (jamais de reliques)', () => {
+    const t = nouvelle('mx-troc');
+    t.p().objets = ['carte_marine', 'relique_sablier'];
+    t.p().noeud = 'alexandrie'; t.d.etape = 'pnj_dialogue'; // Grand Archiviste : refuse le troc
+    expect(options(t.d, t.id).some((v) => v.split(':').length === 3)).toBe(false);
+    t.p().noeud = 'pyramides'; // Historien : accepte
+    const o = options(t.d, t.id);
+    expect(o).toContain('choix:0:carte_marine');
+    expect(o.some((v) => v.includes('relique'))).toBe(false);
+  });
+
+  it('indice « Fouilles » : écarte des sites sans objet caché (vrai à 100 % avec le troc) ; « Chronologie » : écarte un lieu par son époque', () => {
+    const t = nouvelle('mx-types');
+    t.d.cachettes = { colisee: 'carte_marine', petra: 'piece_ancre' };
+    t.p().noeud = 'eiffel'; t.p().objets = ['longue_vue']; t.d.etape = 'pnj_dialogue'; // Ingénieur : choix 1 = Fouilles
+    const d2 = archives.appliquer(t.d, t.id, { id: 'pnj', valeur: 'choix:1:longue_vue' }, creerRng('f1')).etat as EtatAR;
+    const info = d2.joueurs.find((x) => x.id === t.id)!.infos.at(-1)!;
+    expect(info.libelle).toContain('Fouilles');
+    expect(info.valeur).toContain('rien n’y est caché');
+    expect(info.valeur).not.toContain('Colisée'); expect(info.valeur).not.toContain('Petra'); // sûr : jamais un site qui cache un objet
+    const u = nouvelle('mx-chrono');
+    u.p().noeud = 'pyramides'; u.d.etape = 'pnj_dialogue'; // Historien : choix 0 = Chronologie
+    const d3 = archives.appliquer(u.d, u.id, { id: 'pnj', valeur: 'choix:0' }, creerRng('f2')).etat as EtatAR;
+    const info2 = d3.joueurs.find((x) => x.id === u.id)!.infos.at(-1)!;
+    expect(info2.libelle).toContain('Chronologie');
+    expect(info2.valeur).toContain('chronologies sont formelles');
+    expect(info2.valeur).toMatch(/\(.+\)/); // l'époque est donnée
   });
 });

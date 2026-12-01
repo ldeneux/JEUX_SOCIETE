@@ -1,0 +1,1371 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Matrice des PNJ — 17 Témoins</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['Cinzel', 'Georgia', 'serif'],
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            obsidian: '#0f1218',
+            slatecard: '#161b24',
+            slateelev: '#1e2532',
+            parchment: '#f5efe2',
+            parchmentdark: '#e6dcc6',
+            brass: '#d4a359',
+            brasslight: '#ecc482',
+            tealatlantis: '#2b9eb3',
+            fouille: '#c87d4b',
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    :root {
+      color-scheme: dark;
+    }
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      background-color: #0d1016;
+      color: #e9e4d8;
+      overflow-x: hidden;
+    }
+    .font-display {
+      font-family: 'Cinzel', Georgia, serif;
+    }
+    /* Subtle investigation table grid & parchment accents */
+    .table-shell {
+      background: linear-gradient(180deg, rgba(22, 27, 36, 0.96) 0%, rgba(16, 20, 28, 0.98) 100%);
+      border: 1px solid rgba(212, 163, 89, 0.22);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55);
+    }
+    .sticky-col-1 {
+      position: sticky;
+      left: 0;
+      z-index: 20;
+      background-color: #141923;
+    }
+    .sticky-col-2 {
+      position: sticky;
+      left: 44px;
+      z-index: 20;
+      background-color: #141923;
+      box-shadow: 4px 0 12px rgba(0, 0, 0, 0.45);
+    }
+    thead th.sticky-col-1,
+    thead th.sticky-col-2 {
+      z-index: 30;
+      background-color: #1b2230;
+    }
+    .row-selected {
+      background: linear-gradient(90deg, rgba(212, 163, 89, 0.16) 0%, rgba(43, 158, 179, 0.08) 100%) !important;
+    }
+    .row-selected .sticky-col-1,
+    .row-selected .sticky-col-2 {
+      background-color: #22262e !important;
+    }
+    /* Custom subtle scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #10141c;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #2c3547;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #d4a359;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- Top Ruleset Context Bar -->
+  <header class="border-b border-brass/25 bg-[#12161f]/95 backdrop-blur-md sticky top-0 z-40">
+    <div class="max-w-[1680px] mx-auto px-3 sm:px-6 py-2.5 flex flex-wrap items-center justify-between gap-2">
+      <div class="flex flex-wrap items-center gap-2 sm:gap-3 text-xs sm:text-sm">
+        <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-brass/15 border border-brass/35 text-brasslight font-medium">
+          <span class="w-2 h-2 rounded-full bg-brass"></span>
+          6 joueurs
+        </span>
+        <span class="text-slate-500">·</span>
+        <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-slateelev border border-slate-700 text-slate-200 font-medium">
+          Quota max <strong class="text-brasslight">8 PNJ / joueur</strong>
+          <span class="text-slate-400 hidden md:inline">(1 déposition / PNJ)</span>
+        </span>
+        <span class="text-slate-500">·</span>
+        <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-slateelev border border-slate-700 text-slate-200 font-medium">
+          Horloge <strong class="text-amber-300">80 jours</strong>
+        </span>
+        <span class="text-slate-500 hidden sm:inline">·</span>
+        <span class="hidden sm:inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-tealatlantis/15 border border-tealatlantis/35 text-cyan-200 font-medium">
+          Pools asymétriques anti-troupeau
+        </span>
+      </div>
+
+      <div class="flex items-center gap-2">
+        <button
+          id="btnResetDefaults"
+          type="button"
+          class="px-3 py-1.5 rounded-lg text-xs font-medium bg-slateelev hover:bg-slate-700/80 text-slate-300 border border-slate-700 transition cursor-pointer"
+          title="Réinitialiser les valeurs par défaut de la matrice"
+        >
+          Réinitialiser
+        </button>
+        <button
+          id="btnCopyJson"
+          type="button"
+          class="px-3 py-1.5 rounded-lg text-xs font-medium bg-brass/20 hover:bg-brass/30 text-brasslight border border-brass/45 transition cursor-pointer"
+        >
+          Copier JSON
+        </button>
+        <button
+          id="btnExportCsv"
+          type="button"
+          class="px-3 py-1.5 rounded-lg text-xs font-medium bg-tealatlantis/20 hover:bg-tealatlantis/30 text-cyan-200 border border-tealatlantis/45 transition cursor-pointer"
+        >
+          Export CSV
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Workspace -->
+  <main class="flex-1 max-w-[1680px] w-full mx-auto px-3 sm:px-6 py-5 space-y-5">
+
+    <!-- Title & Quick Stats -->
+    <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4">
+      <div>
+        <div class="text-xs uppercase tracking-[0.2em] text-brass/90 font-semibold mb-1">
+          Atelier de conception &amp; équilibrage
+        </div>
+        <h1 class="font-display text-2xl sm:text-3xl font-bold text-parchment tracking-wide">
+          Matrice des PNJ — 17 Témoins
+        </h1>
+        <p class="text-sm text-slate-400 mt-1 max-w-3xl">
+          Cliquez sur n'importe quel témoin dans la grille pour éditer en direct sa fiabilité (/5), ses conditions d'accès, sa présentation, le nombre de choix (1 à 4 — seul l'Atlante en propose 4), les types d'indices (dont <span class="text-amber-300 font-medium">Fouilles</span>), le troc et le coût en jours.
+        </p>
+      </div>
+
+      <!-- Summary Counters -->
+      <div id="summaryCounters" class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 shrink-0">
+        <!-- Populated dynamically -->
+      </div>
+    </div>
+
+    <!-- Filter Bar -->
+    <section class="table-shell rounded-xl p-3.5 sm:p-4">
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-3">
+        <div class="flex flex-wrap items-center gap-2.5 flex-1">
+          <!-- Search -->
+          <div class="relative min-w-[210px] flex-1 sm:max-w-xs">
+            <input
+              id="filterSearch"
+              type="text"
+              placeholder="Rechercher lieu, PNJ, indice..."
+              class="w-full bg-obsidian border border-slate-700/90 focus:border-brass rounded-lg px-3 py-2 text-sm text-slate-100 placeholder-slate-500 outline-none transition"
+            />
+          </div>
+
+          <!-- Reliability filter -->
+          <select
+            id="filterReliability"
+            aria-label="Filtrer par fiabilité"
+            class="bg-obsidian border border-slate-700/90 focus:border-brass rounded-lg px-3 py-2 text-sm text-slate-200 outline-none cursor-pointer"
+          >
+            <option value="ALL">Fiabilité : Toutes (/5)</option>
+            <option value="5">Fiabilité : 5 / 5</option>
+            <option value="4">Fiabilité : 4 / 5</option>
+            <option value="3">Fiabilité : 3 / 5</option>
+            <option value="2">Fiabilité : 2 / 5</option>
+            <option value="1">Fiabilité : 1 / 5</option>
+          </select>
+
+          <!-- Choice count filter -->
+          <select
+            id="filterChoices"
+            aria-label="Filtrer par nombre de choix"
+            class="bg-obsidian border border-slate-700/90 focus:border-brass rounded-lg px-3 py-2 text-sm text-slate-200 outline-none cursor-pointer"
+          >
+            <option value="ALL">Choix actifs : Tous (1–4)</option>
+            <option value="1">1 choix</option>
+            <option value="2">2 choix (majorité)</option>
+            <option value="3">3 choix</option>
+            <option value="4">4 choix (Atlantide)</option>
+          </select>
+
+          <!-- Clue type filter -->
+          <select
+            id="filterClueType"
+            aria-label="Filtrer par type d'indice"
+            class="bg-obsidian border border-slate-700/90 focus:border-brass rounded-lg px-3 py-2 text-sm text-slate-200 outline-none cursor-pointer"
+          >
+            <option value="ALL">Type d'indice : Tous</option>
+            <option value="Fouilles">Fouilles</option>
+            <option value="Artefacts">Artefacts</option>
+            <option value="Suspects">Suspects</option>
+            <option value="Mobiles">Mobiles</option>
+            <option value="Lieux">Lieux</option>
+            <option value="Chronologie">Chronologie</option>
+          </select>
+
+          <!-- Troc filter -->
+          <select
+            id="filterTroc"
+            aria-label="Filtrer par troc"
+            class="bg-obsidian border border-slate-700/90 focus:border-brass rounded-lg px-3 py-2 text-sm text-slate-200 outline-none cursor-pointer"
+          >
+            <option value="ALL">Troc : Tous</option>
+            <option value="OUI">Accepte le troc : Oui</option>
+            <option value="NON">Accepte le troc : Non</option>
+          </select>
+        </div>
+
+        <div class="flex items-center justify-between md:justify-end gap-3 text-xs text-slate-400">
+          <span id="visibleCountLabel">17 / 17 témoins affichés</span>
+          <button
+            id="btnClearFilters"
+            type="button"
+            class="px-2.5 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 border border-slate-700 transition cursor-pointer"
+          >
+            Effacer filtres
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Matrix + Inspector Split Layout -->
+    <div class="grid grid-cols-1 xl:grid-cols-12 gap-5 items-start">
+
+      <!-- Left/Main: 17-Row PNJ Matrix Table -->
+      <section class="xl:col-span-8 table-shell rounded-xl overflow-hidden">
+        <div class="overflow-x-auto max-h-[72vh] overflow-y-auto">
+          <table class="w-full text-left border-collapse min-w-[1180px]">
+            <thead class="sticky top-0 z-30 bg-[#1b2230] border-b border-brass/30 text-[11px] uppercase tracking-wider text-brasslight">
+              <tr>
+                <th class="sticky-col-1 py-3 px-2.5 w-[44px] text-center font-semibold">#</th>
+                <th class="sticky-col-2 py-3 px-3 min-w-[195px] font-semibold">Lieu de rencontre</th>
+                <th class="py-3 px-3 min-w-[195px] font-semibold">PNJ / Témoin</th>
+                <th class="py-3 px-3 min-w-[110px] font-semibold">Fiabilité (/5)</th>
+                <th class="py-3 px-3 min-w-[190px] font-semibold">Conditions d'accès</th>
+                <th class="py-3 px-3 min-w-[230px] font-semibold">Présentation</th>
+                <th class="py-3 px-3 min-w-[170px] font-semibold">Choix 1 &amp; Indice 1</th>
+                <th class="py-3 px-3 min-w-[170px] font-semibold">Choix 2 &amp; Indice 2</th>
+                <th class="py-3 px-3 min-w-[170px] font-semibold">Choix 3 &amp; Indice 3</th>
+                <th class="py-3 px-3 min-w-[170px] font-semibold">Choix 4 &amp; Indice 4</th>
+                <th class="py-3 px-3 min-w-[110px] font-semibold">Troc</th>
+                <th class="py-3 px-3 min-w-[105px] font-semibold">Coût réponse</th>
+              </tr>
+            </thead>
+            <tbody id="matrixBody" class="divide-y divide-slate-800/80 text-xs">
+              <!-- Rows rendered by JS -->
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Right: Live PNJ Inspector & Editor -->
+      <aside id="inspectorPanel" class="xl:col-span-4 table-shell rounded-xl p-4 sm:p-5 xl:sticky xl:top-16">
+        <!-- Rendered by JS -->
+      </aside>
+    </div>
+
+    <!-- JSON / CSV Preview Drawer (collapsible when copied/exported) -->
+    <section id="outputDrawer" class="hidden table-shell rounded-xl p-4">
+      <div class="flex items-center justify-between gap-2 mb-2">
+        <div class="flex items-center gap-2">
+          <span id="outputTitle" class="text-xs font-semibold uppercase tracking-wider text-brasslight">Export</span>
+          <span id="outputStatus" class="text-xs text-emerald-400"></span>
+        </div>
+        <button
+          id="btnCloseOutput"
+          type="button"
+          class="text-xs px-2.5 py-1 rounded bg-slate-800 hover:bg-slate-700 text-slate-300 cursor-pointer"
+        >
+          Fermer
+        </button>
+      </div>
+      <textarea
+        id="outputText"
+        rows="7"
+        readonly
+        class="w-full bg-obsidian border border-slate-700 rounded-lg p-3 text-xs font-mono text-slate-200 focus:outline-none"
+      ></textarea>
+    </section>
+  </main>
+
+  <!-- Toast Notification -->
+  <div
+    id="toastBanner"
+    class="fixed bottom-5 right-5 z-50 pointer-events-none opacity-0 translate-y-2 transition-all duration-200 px-4 py-2.5 rounded-xl bg-[#1c2331] border border-brass/50 text-parchment text-xs font-medium shadow-2xl"
+  >
+    Action effectuée
+  </div>
+
+  <script>
+    /**
+     * CLUE_TYPES: Catégories d'indices possibles dans l'enquête.
+     * "Fouilles" est inclus comme type d'indice à part entière (prospections / fouilles de terrain).
+     */
+    const CLUE_TYPES = [
+      'Fouilles',
+      'Artefacts',
+      'Suspects',
+      'Mobiles',
+      'Lieux',
+      'Chronologie',
+    ];
+
+    /**
+     * ASSETS_MAP: Associe les fichiers visuels fournis aux PNJ concernés.
+     * Un fallback SVG stylisé est généré automatiquement pour les autres témoins.
+     */
+    const ASSETS_MAP = {
+      1: { src: 'Portrait d’un ingénieur victorien au compas doré.png', accent: '#d4a359', initials: 'IN' },
+      2: { src: null, accent: '#b88b4a', initials: 'GA' },
+      3: { src: 'Roi Atlantean et Astrolabe Mystique.png', accent: '#2b9eb3', initials: 'AT' },
+      4: { src: null, accent: '#c9974c', initials: 'HI' },
+      5: { src: null, accent: '#7c8ba1', initials: 'BI' },
+      6: { src: null, accent: '#b5654b', initials: 'CO' },
+      7: { src: null, accent: '#6e8c7b', initials: 'CA' },
+      8: { src: null, accent: '#4d9078', initials: 'GL' },
+      9: { src: null, accent: '#5b8fb9', initials: 'JO' },
+      10: { src: 'marchand.webp', accent: '#c45b45', initials: 'MR' },
+      11: { src: null, accent: '#4a7fa5', initials: 'MA' },
+      12: { src: null, accent: '#8c6d46', initials: 'GT' },
+      13: { src: 'moine.webp', accent: '#c98a36', initials: 'ME' },
+      14: { src: null, accent: '#b38867', initials: 'AN' },
+      15: { src: null, accent: '#5c7a56', initials: 'PT' },
+      16: { src: null, accent: '#7a7d85', initials: 'PE' },
+      17: { src: 'conteur.webp', accent: '#b8433c', initials: 'CT' },
+    };
+
+    /**
+     * INITIAL_PNJS: Les 17 lieux et 17 témoins.
+     * Règles intégrées :
+     * - Seul l'Atlante (#3 Atlantide) a 4 choix actifs et la condition "Sécurisé — Accessible dans toutes les parties".
+     * - La plupart des PNJ ont 2 choix, certains 1 ou 3 selon leur métier / importance.
+     * - La fiabilité (/5) et le coût en jours sont découplés (un témoin peu fiable peut coûter cher en jours, et inversement).
+     */
+    const INITIAL_PNJS = [
+      {
+        id: 1,
+        location: 'Tour Eiffel',
+        locationBadge: null,
+        pnj: "L'Ingénieur",
+        nod: 'Clin d’œil Gustave Eiffel (compas doré & plans)',
+        reliability: 4,
+        access: 'Pool asymétrique (8/joueur) · Site principal',
+        presentation: "Je suis l'ingénieur des structures de fer ; je peux déchiffrer les cotes d'un assemblage ou la provenance d'un métal.",
+        choiceCount: 2,
+        choices: [
+          { active: true, label: 'Analyser l’alliage et la forge', clueType: 'Artefacts', clueDetail: 'Signature métallurgique liée à un artefact clé' },
+          { active: true, label: 'Sonder les chantiers et soubassements', clueType: 'Fouilles', clueDetail: 'Zone de fouille probable autour d’un site d’ancrage' },
+          { active: false, label: '—', clueType: 'Lieux', clueDetail: '' },
+          { active: false, label: '—', clueType: 'Chronologie', clueDetail: '' },
+        ],
+        acceptsTroc: true,
+        trocNote: 'Échange contre un plan ou un relevé de terrain',
+        responseCostDays: 2,
+      },
+      {
+        id: 2,
+        location: 'Bibliothèque d’Alexandrie',
+        locationBadge: null,
+        pnj: 'Le Grand Archiviste',
+        nod: 'Gardien des rouleaux & catalogues anciens',
+        reliability: 5,
+        access: 'Pool asymétrique (8/joueur) · Site principal',
+        presentation: "Je suis le Grand Archiviste ; je peux recouper les chroniques oubliées et situer une trace dans l'histoire.",
+        choiceCount: 3,
+        choices: [
+          { active: true, label: 'Consulter les registres d’époque', clueType: 'Chronologie', clueDetail: 'Fenêtre temporelle précise d’un événement' },
+          { active: true, label: 'Croiser les noms de visiteurs illustres', clueType: 'Suspects', clueDetail: 'Indice ciblant l’identité ou le profil d’un suspect' },
+          { active: true, label: 'Rechercher les cartes de strates', clueType: 'Fouilles', clueDetail: 'Indication sur une couche enfouie à explorer' },
+          { active: false, label: '—', clueType: 'Lieux', clueDetail: '' },
+        ],
+        acceptsTroc: false,
+        trocNote: 'Refuse le troc : exige la rigueur du protocole',
+        responseCostDays: 3,
+      },
+      {
+        id: 3,
+        location: 'Atlantide',
+        locationBadge: '🔒',
+        pnj: 'Le Gardien du secret',
+        nod: 'Coiffe atlante & astrolabe mystique',
+        reliability: 5,
+        access: 'Sécurisé — Accessible dans toutes les parties',
+        presentation: "Je suis le Gardien du secret atlante ; je peux révéler ce que les marées et les âges n'ont pas effacé.",
+        choiceCount: 4,
+        choices: [
+          { active: true, label: 'Lire l’astrolabe des reliques', clueType: 'Artefacts', clueDetail: 'Résonance directe avec un artefact majeur' },
+          { active: true, label: 'Interroger les motifs de l’ombre', clueType: 'Mobiles', clueDetail: 'Mobile profond derrière la conjuration' },
+          { active: true, label: 'Sonder les profondeurs englouties', clueType: 'Fouilles', clueDetail: 'Point de fouille privilégié / strate enfouie' },
+          { active: true, label: 'Tracer le méridien des sanctuaires', clueType: 'Lieux', clueDetail: 'Orientation vers un lieu déterminant' },
+        ],
+        acceptsTroc: true,
+        trocNote: 'Accepte un troc symbolique ou d’information rare',
+        responseCostDays: 2,
+      },
+      {
+        id: 4,
+        location: 'Pyramides de Gizeh',
+        locationBadge: null,
+        pnj: 'L’Historien',
+        nod: 'Spécialiste des inscriptions et chambres funéraires',
+        reliability: 4,
+        access: 'Pool asymétrique (8/joueur) · Site principal',
+        presentation: "Je suis l'historien des sables et des chambres ; je peux traduire une gravure ou orienter vos recherches.",
+        choiceCount: 2,
+        choices: [
+          { active: true, label: 'Déchiffrer les cartouches et stèles', clueType: 'Chronologie', clueDetail: 'Ordre d’apparition ou échéance clé' },
+          { active: true, label: 'Inspecter les galeries ensablées', clueType: 'Fouilles', clueDetail: 'Piste de fouille sous le sable ou la pierre' },
+          { active: false, label: '—', clueType: 'Lieux', clueDetail: '' },
+          { active: false, label: '—', clueType: 'Lieux', clueDetail: '' },
+        ],
+        acceptsTroc: true,
+        trocNote: 'Accepte un troc d’indices ou de notes',
+        responseCostDays: 1,
+      },
+      {
+        id: 5,
+        location: 'Big Ben',
+        locationBadge: null,
+        pnj: 'La Bibliothécaire',
+        nod: 'Garde des archives horaires et dossiers londoniens',
+        reliability: 4,
+        access: 'Pool asymétrique (8/joueur) · Site principal',
+        presentation: "Je suis la bibliothécaire des chroniques ; je peux vérifier un alibi, un horaire ou une correspondance.",
+        choiceCount: 2,
+        choices: [
+          { active: true, label: 'Vérifier les registres de passage', clueType: 'Suspects', clueDetail: 'Élimine ou désigne un profil de suspect' },
+          { active: true, label: 'pointer l’horloge des faits', clueType: 'Chronologie', clueDetail: 'Précision chronologique sur l’affaire' },
+          { active: false, label: '—', clueType: 'Lieux', clueDetail: '' },
+          { active: false, label: '—', clueType: 'Lieux', clueDetail: '' },
+        ],
+        acceptsTroc: true,
+        trocNote: 'Accepte un troc de documents / pistes',
+        responseCostDays: 1,
+      },
+      {
+        id: 6,
+        location: 'Colisée de Rome',
+        locationBadge: null,
+        pnj: 'Le Conservateur de musée',
+        nod: 'Expert des collections antiques et galeries souterraines',
+        reliability: 3,
+        access: 'Pool asymétrique (8/joueur) · Site principal',
+        presentation: "Je suis le conservateur des collections ; je peux estimer l'authenticité d'une pièce ou l'intérêt d'un lieu.",
+        choiceCount: 2,
+        choices: [
+          { active: true, label: 'Examiner l’inventaire des pièces', clueType: 'Artefacts', clueDetail: 'Indice sur un objet convoité' },
+          { active: true, label: 'Explorer les hypogées', clueType: 'Fouilles', clueDetail: 'Piste de fouille dans les niveaux inférieurs' },
+          { active: false, label: '—', clueType: 'Lieux', clueDetail: '' },
+          { active: false, label: '—', clueType: 'Lieux', clueDetail: '' },
+        ],
+        acceptsTroc: false,
+        trocNote: 'N’accepte pas le troc (règlement muséal strict)',
+        responseCostDays: 2,
+      },
+      {
+        id: 7,
+        location: 'Moaï de l’île de Pâques',
+        locationBadge: null,
+        pnj: 'Le Cartographe',
+        nod: 'Traceur de routes océaniques et reliefs isolés',
+        reliability: 4,
+        access: 'Pool asymétrique (8/joueur) · Site éloigné',
+        presentation: "Je suis le cartographe des confins ; je peux relier deux points sur la carte ou repérer un terrain à sonder.",
+        choiceCount: 2,
+        choices: [
+          { active: true, label: 'Étudier les lignes de triangulation', clueType: 'Lieux', clueDetail: 'Indice géographique sur un lieu cible' },
+          { active: true, label: 'Repérer les carrières et talus', clueType: 'Fouilles', clueDetail: 'Zone propice aux fouilles de terrain' },
+          { active: false, label: '—', clueType: 'Lieux', clueDetail: '' },
+          { active: false, label: '—', clueType: 'Lieux', clueDetail: '' },
+        ],
+        acceptsTroc: true,
+        trocNote: 'Accepte le troc contre une info de route/lieu',
+        responseCostDays: 3,
+      },
+      {
+        id: 8,
+        location: 'Chichén Itzá',
+        locationBadge: null,
+        pnj: 'Le Guide local',
+        nod: 'Connaisseur des sentiers, cénote et traditions',
+        reliability: 2,
+        access: 'Pool asymétrique (8/joueur) · Site secondaire',
+        presentation: "Je suis le guide de ces terres ; je peux raconter ce que j'ai vu, même si tout n'est pas gravé dans la pierre.",
+        choiceCount: 1,
+        choices: [
+          { active: true, label: 'Écouter les rumeurs des sentiers', clueType: 'Mobiles', clueDetail: 'Piste sur les motivations (fiabilité variable)' },
+          { active: false, label: '—', clueType: 'Lieux', clueDetail: '' },
+          { active: false, label: '—', clueType: 'Lieux', clueDetail: '' },
+          { active: false, label: '—', clueType: 'Lieux', clueDetail: '' },
+        ],
+        acceptsTroc: true,
+        trocNote: 'Très ouvert au troc rapide',
+        responseCostDays: 3, // Fiabilité 2/5 mais coût 3j : découplage volontaire
+      },
+      {
+        id: 9,
+        location: 'Opéra de Sydney',
+        locationBadge: null,
+        pnj: 'La Journaliste',
+        nod: 'Chasseuse de scoops, rumeurs et dossiers publics',
+        reliability: 3,
+        access: 'Pool asymétrique (8/joueur) · Site secondaire',
+        presentation: "Je suis journaliste d'investigation ; je peux recouper des indiscrétions et pointer vers qui agit dans l'ombre.",
+        choiceCount: 2,
+        choices: [
+          { active: true, label: 'Parcourir ses carnets d’enquête', clueType: 'Suspects', clueDetail: 'Indice sur un suspect ou son entourage' },
+          { active: true, label: 'Vérifier les dépêches et dates', clueType: 'Chronologie', clueDetail: 'Repère temporel sur une rumeur' },
+          { active: false, label: '—', clueType: 'Lieux', clueDetail: '' },
+          { active: false, label: '—', clueType: 'Lieux', clueDetail: '' },
+        ],
+        acceptsTroc: true,
+        trocNote: 'Accepte le troc : "un scoop contre un autre"',
+        responseCostDays: 1,
+      },
+      {
+        id: 10,
+        location: 'Petra',
+        locationBadge: null,
+        pnj: 'Le Marchand de reliques',
+        nod: 'Courtier des trésors taillés dans la roche',
+        reliability: 2,
+        access: 'Pool asymétrique (8/joueur) · Site secondaire',
+        presentation: "Je suis marchand de reliques ; je peux faire passer un objet ou vendre un secret, à condition d'y trouver mon compte.",
+        choiceCount: 2,
+        choices: [
+          { active: true, label: 'Marchander l’origine d’une relique', clueType: 'Artefacts', clueDetail: 'Indice sur un artefact (à recouper)' },
+          { active: true, label: 'S’enquérir des motifs des acheteurs', clueType: 'Mobiles', clueDetail: 'Indice sur le mobile d’un commanditaire' },
+          { active: false, label: '—', clueType: 'Lieux', clueDetail: '' },
+          { active: false, label: '—', clueType: 'Lieux', clueDetail: '' },
+        ],
+        acceptsTroc: true,
+        trocNote: 'Spécialiste du troc (souvent exigeant)',
+        responseCostDays: 2,
+      },
+      {
+        id: 11,
+        location: 'Statue de la Liberté',
+        locationBadge: '▶',
+        pnj: 'Le Marin',
+        nod: 'Bourlingueur des ports et traversées transatlantiques',
+        reliability: 3,
+        access: 'Pool asymétrique (8/joueur) · Point d’entrée',
+        presentation: "Je suis marin au long cours ; je peux dire qui a embarqué, vers quel port et ce que les quais murmurent.",
+        choiceCount: 2,
+        choices: [
+          { active: true, label: 'Interroger sur les manifestes de bord', clueType: 'Lieux', clueDetail: 'Indice de destination / lieu portuaire' },
+          { active: true, label: 'Questionner sur les passagers discrets', clueType: 'Suspects', clueDetail: 'Indice sur un voyageur suspect' },
+          { active: false, label: '—', clueType: 'Lieux', clueDetail: '' },
+          { active: false, label: '—', clueType: 'Lieux', clueDetail: '' },
+        ],
+        acceptsTroc: true,
+        trocNote: 'Accepte un troc simple entre voyageurs',
+        responseCostDays: 1,
+      },
+      {
+        id: 12,
+        location: 'Grande Muraille',
+        locationBadge: null,
+        pnj: 'Le Gardien de temple',
+        nod: 'Veilleur des bastions et passages d’altitude',
+        reliability: 4,
+        access: 'Pool asymétrique (8/joueur) · Site principal',
+        presentation: "Je suis gardien de ce poste ancien ; je peux éclairer les intentions de ceux qui franchissent ces murs.",
+        choiceCount: 2,
+        choices: [
+          { active: true, label: 'Observer les motifs de passage', clueType: 'Mobiles', clueDetail: 'Éclairage sur le mobile d’un acteur' },
+          { active: true, label: 'Sonder les abords fortifiés', clueType: 'Fouilles', clueDetail: 'Indication de fouille aux abords du site' },
+          { active: false, label: '—', clueType: 'Lieux', clueDetail: '' },
+          { active: false, label: '—', clueType: 'Lieux', clueDetail: '' },
+        ],
+        acceptsTroc: false,
+        trocNote: 'N’accepte pas le troc',
+        responseCostDays: 2,
+      },
+      {
+        id: 13,
+        location: 'Torii de Miyajima',
+        locationBadge: null,
+        pnj: 'Le Moine érudit',
+        nod: 'Lettré contemplatif et gardien de manuscrits',
+        reliability: 5,
+        access: 'Pool asymétrique (8/joueur) · Site secondaire',
+        presentation: "Je suis moine érudit ; je peux discerner la vérité d'un récit et mettre en lumière un lien caché.",
+        choiceCount: 2,
+        choices: [
+          { active: true, label: 'Méditer sur les motivations cachées', clueType: 'Mobiles', clueDetail: 'Lecture fine d’un mobile' },
+          { active: true, label: 'Consulter les annales sacrées', clueType: 'Chronologie', clueDetail: 'Repère de date ou d’enchaînement' },
+          { active: false, label: '—', clueType: 'Lieux', clueDetail: '' },
+          { active: false, label: '—', clueType: 'Lieux', clueDetail: '' },
+        ],
+        acceptsTroc: false,
+        trocNote: 'N’accepte pas le troc matériel',
+        responseCostDays: 1, // Fiabilité 5/5 mais coût 1j : découplage volontaire
+      },
+      {
+        id: 14,
+        location: 'Taj Mahal',
+        locationBadge: null,
+        pnj: 'L’Antiquaire',
+        nod: 'Connaisseur d’objets précieux et d’ornements',
+        reliability: 3,
+        access: 'Pool asymétrique (8/joueur) · Site secondaire',
+        presentation: "Je suis antiquaire ; je peux identifier l'origine d'un objet rare ou la valeur d'une piste.",
+        choiceCount: 2,
+        choices: [
+          { active: true, label: 'Authentifier un ornement ou bijou', clueType: 'Artefacts', clueDetail: 'Indice lié à un artefact' },
+          { active: true, label: 'Retracer l’ancien propriétaire', clueType: 'Suspects', clueDetail: 'Piste vers un suspect lié à l’objet' },
+          { active: false, label: '—', clueType: 'Lieux', clueDetail: '' },
+          { active: false, label: '—', clueType: 'Lieux', clueDetail: '' },
+        ],
+        acceptsTroc: true,
+        trocNote: 'Accepte le troc contre une autre pièce/info',
+        responseCostDays: 2,
+      },
+      {
+        id: 15,
+        location: 'Angkor Wat',
+        locationBadge: null,
+        pnj: 'Le Pilleur de tombes',
+        nod: 'Explorateur clandestin des ruines et racines',
+        reliability: 2,
+        access: 'Pool asymétrique (8/joueur) · Site secondaire',
+        presentation: "Je suis pilleur de tombes ; je peux te dire ce qui est caché sous les pierres, si tu sais payer le prix.",
+        choiceCount: 3,
+        choices: [
+          { active: true, label: 'Indiquer une cache souterraine', clueType: 'Fouilles', clueDetail: 'Cible de fouille risquée mais directe' },
+          { active: true, label: 'Dévoiler un butin convoité', clueType: 'Artefacts', clueDetail: 'Indice d’artefact (à vérifier)' },
+          { active: true, label: 'Signaler un passage dérobé', clueType: 'Lieux', clueDetail: 'Piste de lieu secret ou reculé' },
+          { active: false, label: '—', clueType: 'Lieux', clueDetail: '' },
+        ],
+        acceptsTroc: true,
+        trocNote: 'Privilégie le troc / arrangement discret',
+        responseCostDays: 2,
+      },
+      {
+        id: 16,
+        location: 'Stonehenge',
+        locationBadge: null,
+        pnj: 'Le Pèlerin',
+        nod: 'Marcheur infatigable des alignements de pierre',
+        reliability: 3,
+        access: 'Pool asymétrique (8/joueur) · Site secondaire',
+        presentation: "Je suis pèlerin de longue marche ; je peux orienter vos pas vers le bon endroit ou le bon moment.",
+        choiceCount: 1,
+        choices: [
+          { active: true, label: 'Suivre l’alignement des étapes', clueType: 'Lieux', clueDetail: 'Orientation vers un lieu de l’enquête' },
+          { active: false, label: '—', clueType: 'Lieux', clueDetail: '' },
+          { active: false, label: '—', clueType: 'Lieux', clueDetail: '' },
+          { active: false, label: '—', clueType: 'Lieux', clueDetail: '' },
+        ],
+        acceptsTroc: true,
+        trocNote: 'Accepte le troc (vivres / récit / info)',
+        responseCostDays: 1,
+      },
+      {
+        id: 17,
+        location: 'Machu Picchu',
+        locationBadge: null,
+        pnj: 'Le Conteur',
+        nod: 'Narrateur des hauteurs andines et légendes orales',
+        reliability: 3,
+        access: 'Pool asymétrique (8/joueur) · Site principal',
+        presentation: "Je suis conteur des cimes ; je peux tisser le fil d'une histoire et révéler ce que les récits cachent.",
+        choiceCount: 2,
+        choices: [
+          { active: true, label: 'Écouter la légende du lieu', clueType: 'Lieux', clueDetail: 'Indice lié à un lieu clé' },
+          { active: true, label: 'Déceler la part d’ombre du récit', clueType: 'Mobiles', clueDetail: 'Indice sur un mobile d’action' },
+          { active: false, label: '—', clueType: 'Lieux', clueDetail: '' },
+          { active: false, label: '—', clueType: 'Lieux', clueDetail: '' },
+        ],
+        acceptsTroc: true,
+        trocNote: 'Accepte l’échange de récits ou d’indices',
+        responseCostDays: 2,
+      },
+    ];
+
+    // Application State
+    let pnjs = structuredClone(INITIAL_PNJS);
+    let selectedId = 3; // Atlantide sélectionné par défaut pour voir les 4 choix & accès sécurisé
+
+    // DOM References
+    const matrixBody = document.getElementById('matrixBody');
+    const inspectorPanel = document.getElementById('inspectorPanel');
+    const summaryCounters = document.getElementById('summaryCounters');
+    const visibleCountLabel = document.getElementById('visibleCountLabel');
+
+    const filterSearch = document.getElementById('filterSearch');
+    const filterReliability = document.getElementById('filterReliability');
+    const filterChoices = document.getElementById('filterChoices');
+    const filterClueType = document.getElementById('filterClueType');
+    const filterTroc = document.getElementById('filterTroc');
+
+    function showToast(message) {
+      const toast = document.getElementById('toastBanner');
+      toast.textContent = message;
+      toast.classList.remove('opacity-0', 'translate-y-2');
+      toast.classList.add('opacity-100', 'translate-y-0');
+      clearTimeout(showToast._timer);
+      showToast._timer = setTimeout(() => {
+        toast.classList.remove('opacity-100', 'translate-y-0');
+        toast.classList.add('opacity-0', 'translate-y-2');
+      }, 2200);
+    }
+
+    function escapeHtml(str) {
+      return String(str ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function clueBadgeClass(type) {
+      switch (type) {
+        case 'Fouilles':
+          return 'bg-amber-900/50 text-amber-200 border-amber-500/40';
+        case 'Artefacts':
+          return 'bg-purple-950/60 text-purple-200 border-purple-500/35';
+        case 'Suspects':
+          return 'bg-rose-950/60 text-rose-200 border-rose-500/35';
+        case 'Mobiles':
+          return 'bg-indigo-950/60 text-indigo-200 border-indigo-500/35';
+        case 'Lieux':
+          return 'bg-emerald-950/60 text-emerald-200 border-emerald-500/35';
+        case 'Chronologie':
+          return 'bg-cyan-950/60 text-cyan-200 border-cyan-500/35';
+        default:
+          return 'bg-slate-800 text-slate-300 border-slate-700';
+      }
+    }
+
+    function renderAvatar(pnjObj, sizeClass = 'w-8 h-8') {
+      const meta = ASSETS_MAP[pnjObj.id] || { src: null, accent: '#d4a359', initials: 'PNJ' };
+      const fallbackSvg = `data:image/svg+xml;utf8,${encodeURIComponent(
+        `<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80">
+          <rect width="80" height="80" rx="16" fill="#1b2230"/>
+          <circle cx="40" cy="40" r="28" fill="none" stroke="${meta.accent}" stroke-width="2.5" stroke-opacity="0.7"/>
+          <text x="40" y="46" text-anchor="middle" fill="#f5efe2" font-family="Cinzel, serif" font-size="18" font-weight="700">${meta.initials}</text>
+        </svg>`
+      )}`;
+
+      const imgSrc = meta.src ? escapeHtml(meta.src) : fallbackSvg;
+      return `
+        <img
+          src="${imgSrc}"
+          alt="${escapeHtml(pnjObj.pnj)}"
+          onerror="this.onerror=null;this.src='${fallbackSvg}';"
+          class="${sizeClass} rounded-lg object-cover border border-brass/30 bg-obsidian shrink-0"
+        />
+      `;
+    }
+
+    function renderReliabilityBars(score) {
+      const n = Math.max(1, Math.min(5, Number(score) || 1));
+      let bars = '';
+      for (let i = 1; i <= 5; i++) {
+        const active = i <= n;
+        bars += `<span class="h-2.5 w-1.5 rounded-sm ${active ? 'bg-brass' : 'bg-slate-700/80'}"></span>`;
+      }
+      return `
+        <div class="flex items-center gap-1.5">
+          <div class="flex items-end gap-0.5">${bars}</div>
+          <span class="font-semibold text-parchment">${n}/5</span>
+        </div>
+      `;
+    }
+
+    function getFilteredPnjs() {
+      const q = filterSearch.value.trim().toLowerCase();
+      const rel = filterReliability.value;
+      const chCount = filterChoices.value;
+      const clueType = filterClueType.value;
+      const troc = filterTroc.value;
+
+      return pnjs.filter((item) => {
+        if (rel !== 'ALL' && Number(item.reliability) !== Number(rel)) return false;
+        if (chCount !== 'ALL' && Number(item.choiceCount) !== Number(chCount)) return false;
+        if (troc === 'OUI' && !item.acceptsTroc) return false;
+        if (troc === 'NON' && item.acceptsTroc) return false;
+
+        if (clueType !== 'ALL') {
+          const hasClue = item.choices.some((c, idx) => idx < item.choiceCount && c.active && c.clueType === clueType);
+          if (!hasClue) return false;
+        }
+
+        if (q) {
+          const haystack = [
+            item.location,
+            item.pnj,
+            item.nod,
+            item.access,
+            item.presentation,
+            item.trocNote,
+            ...item.choices.flatMap((c) => [c.label, c.clueType, c.clueDetail]),
+          ]
+            .join(' ')
+            .toLowerCase();
+          if (!haystack.includes(q)) return false;
+        }
+        return true;
+      });
+    }
+
+    function renderSummary() {
+      const fouillesCount = pnjs.reduce((acc, p) => {
+        const activeFouilles = p.choices.filter((c, i) => i < p.choiceCount && c.active && c.clueType === 'Fouilles').length;
+        return acc + activeFouilles;
+      }, 0);
+      const trocYesCount = pnjs.filter((p) => p.acceptsTroc).length;
+      const avgCost = (pnjs.reduce((acc, p) => acc + Number(p.responseCostDays || 0), 0) / pnjs.length).toFixed(1);
+      const totalActiveChoices = pnjs.reduce((acc, p) => acc + Number(p.choiceCount || 0), 0);
+
+      summaryCounters.innerHTML = `
+        <div class="table-shell rounded-xl px-3 py-2.5">
+          <div class="text-[11px] text-slate-400">Choix actifs (17 PNJ)</div>
+          <div class="text-base font-bold text-parchment mt-0.5">${totalActiveChoices} <span class="text-xs font-normal text-slate-400">options</span></div>
+        </div>
+        <div class="table-shell rounded-xl px-3 py-2.5">
+          <div class="text-[11px] text-amber-300/90">Indices « Fouilles »</div>
+          <div class="text-base font-bold text-amber-300 mt-0.5">${fouillesCount} <span class="text-xs font-normal text-slate-400">pistes</span></div>
+        </div>
+        <div class="table-shell rounded-xl px-3 py-2.5">
+          <div class="text-[11px] text-slate-400">Acceptent le troc</div>
+          <div class="text-base font-bold text-emerald-300 mt-0.5">${trocYesCount} <span class="text-xs font-normal text-slate-400">/ 17</span></div>
+        </div>
+        <div class="table-shell rounded-xl px-3 py-2.5">
+          <div class="text-[11px] text-slate-400">Coût moyen réponse</div>
+          <div class="text-base font-bold text-brasslight mt-0.5">${avgCost} <span class="text-xs font-normal text-slate-400">jours</span></div>
+        </div>
+      `;
+    }
+
+    function renderChoiceCell(item, idx) {
+      const isSlotActive = idx < item.choiceCount;
+      const ch = item.choices[idx];
+      if (!isSlotActive || !ch || !ch.active) {
+        return `<span class="text-slate-600 italic">—</span>`;
+      }
+      return `
+        <div class="space-y-1">
+          <div class="text-slate-200 font-medium leading-snug line-clamp-2">${escapeHtml(ch.label || 'Choix sans titre')}</div>
+          <span class="inline-block text-[10px] px-1.5 py-0.5 rounded border font-medium ${clueBadgeClass(ch.clueType)}">
+            ${escapeHtml(ch.clueType)}
+          </span>
+        </div>
+      `;
+    }
+
+    function renderMatrix() {
+      const filtered = getFilteredPnjs();
+      visibleCountLabel.textContent = `${filtered.length} / ${pnjs.length} témoins affichés`;
+
+      if (filtered.length === 0) {
+        matrixBody.innerHTML = `
+          <tr>
+            <td colspan="12" class="py-10 text-center text-slate-400 text-sm">
+              Aucun témoin ne correspond à ces filtres.
+            </td>
+          </tr>
+        `;
+        return;
+      }
+
+      matrixBody.innerHTML = filtered
+        .map((item) => {
+          const isSelected = item.id === selectedId;
+          const isAtlantis = item.id === 3;
+          const badgeHtml = item.locationBadge
+            ? `<span class="ml-1.5 inline-flex items-center px-1.5 py-0.2 rounded text-[11px] bg-brass/15 text-brasslight border border-brass/30">${escapeHtml(item.locationBadge)}</span>`
+            : '';
+
+          const accessBadge = isAtlantis
+            ? `<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-tealatlantis/20 border border-tealatlantis/45 text-cyan-200 font-medium">${escapeHtml(item.access)}</span>`
+            : `<span class="text-slate-300 leading-snug block">${escapeHtml(item.access)}</span>`;
+
+          const trocHtml = item.acceptsTroc
+            ? `<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-emerald-950/70 text-emerald-300 border border-emerald-500/35 font-semibold">Oui</span>`
+            : `<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-slate-800 text-slate-400 border border-slate-700 font-medium">Non</span>`;
+
+          return `
+            <tr
+              data-id="${item.id}"
+              class="cursor-pointer hover:bg-slate-800/45 transition ${isSelected ? 'row-selected' : ''}"
+            >
+              <td class="sticky-col-1 py-2.5 px-2.5 text-center font-mono text-slate-400 font-semibold">${item.id}</td>
+              <td class="sticky-col-2 py-2.5 px-3 font-semibold text-parchment">
+                <div class="flex items-center justify-between gap-1">
+                  <span>${escapeHtml(item.location)}${badgeHtml}</span>
+                  <span class="text-[10px] px-1.5 py-0.5 rounded bg-slate-800 text-brasslight border border-slate-700">${item.choiceCount} ch.</span>
+                </div>
+              </td>
+              <td class="py-2.5 px-3">
+                <div class="flex items-center gap-2.5">
+                  ${renderAvatar(item, 'w-9 h-9')}
+                  <div class="min-w-0">
+                    <div class="font-semibold text-slate-100 truncate">${escapeHtml(item.pnj)}</div>
+                    <div class="text-[11px] text-slate-400 truncate">${escapeHtml(item.nod)}</div>
+                  </div>
+                </div>
+              </td>
+              <td class="py-2.5 px-3">${renderReliabilityBars(item.reliability)}</td>
+              <td class="py-2.5 px-3">${accessBadge}</td>
+              <td class="py-2.5 px-3 text-slate-300 italic leading-snug">
+                <span class="line-clamp-2">« ${escapeHtml(item.presentation)} »</span>
+              </td>
+              <td class="py-2.5 px-3">${renderChoiceCell(item, 0)}</td>
+              <td class="py-2.5 px-3">${renderChoiceCell(item, 1)}</td>
+              <td class="py-2.5 px-3">${renderChoiceCell(item, 2)}</td>
+              <td class="py-2.5 px-3">${renderChoiceCell(item, 3)}</td>
+              <td class="py-2.5 px-3">${trocHtml}</td>
+              <td class="py-2.5 px-3 font-semibold text-amber-300 whitespace-nowrap">
+                ${Number(item.responseCostDays)} ${Number(item.responseCostDays) > 1 ? 'jours' : 'jour'}
+              </td>
+            </tr>
+          `;
+        })
+        .join('');
+
+      matrixBody.querySelectorAll('tr[data-id]').forEach((tr) => {
+        tr.addEventListener('click', () => {
+          selectedId = Number(tr.dataset.id);
+          renderAll();
+        });
+      });
+    }
+
+    function renderInspector() {
+      const item = pnjs.find((p) => p.id === selectedId) || pnjs[0];
+      if (!item) return;
+
+      const isAtlantis = item.id === 3;
+      const clueOptionsHtml = (currentType) =>
+        CLUE_TYPES.map(
+          (t) => `<option value="${escapeHtml(t)}" ${t === currentType ? 'selected' : ''}>${escapeHtml(t)}</option>`
+        ).join('');
+
+      const choiceEditorsHtml = [0, 1, 2, 3]
+        .map((idx) => {
+          const isActive = idx < item.choiceCount;
+          const ch = item.choices[idx] || { active: false, label: '', clueType: 'Artefacts', clueDetail: '' };
+
+          return `
+            <div class="rounded-xl p-3 border ${
+              isActive
+                ? 'bg-obsidian/90 border-brass/30'
+                : 'bg-obsidian/40 border-slate-800 opacity-60'
+            }">
+              <div class="flex items-center justify-between gap-2 mb-2">
+                <span class="text-xs font-semibold ${isActive ? 'text-brasslight' : 'text-slate-500'}">
+                  Choix ${idx + 1} ${isActive ? '(Actif)' : '(Inactif — —)'}
+                </span>
+                <select
+                  data-choice-idx="${idx}"
+                  data-field="clueType"
+                  ${!isActive ? 'disabled' : ''}
+                  class="bg-slateelev border border-slate-700 rounded-md px-2 py-1 text-xs text-slate-100 outline-none focus:border-brass disabled:cursor-not-allowed"
+                >
+                  ${clueOptionsHtml(ch.clueType)}
+                </select>
+              </div>
+              <input
+                type="text"
+                data-choice-idx="${idx}"
+                data-field="label"
+                value="${escapeHtml(isActive ? ch.label : '—')}"
+                ${!isActive ? 'disabled' : ''}
+                placeholder="Intitulé du choix..."
+                class="w-full bg-slatecard border border-slate-700/80 rounded-lg px-2.5 py-1.5 text-xs text-slate-100 placeholder-slate-500 outline-none focus:border-brass mb-1.5 disabled:cursor-not-allowed"
+              />
+              <input
+                type="text"
+                data-choice-idx="${idx}"
+                data-field="clueDetail"
+                value="${escapeHtml(isActive ? ch.clueDetail : '')}"
+                ${!isActive ? 'disabled' : ''}
+                placeholder="Précision sur l'indice délivré..."
+                class="w-full bg-slatecard/70 border border-slate-800 rounded-lg px-2.5 py-1 text-[11px] text-slate-300 placeholder-slate-600 outline-none focus:border-brass disabled:cursor-not-allowed"
+              />
+            </div>
+          `;
+        })
+        .join('');
+
+      inspectorPanel.innerHTML = `
+        <div class="flex items-start justify-between gap-3 pb-4 border-b border-slate-800">
+          <div class="flex items-center gap-3">
+            ${renderAvatar(item, 'w-14 h-14')}
+            <div>
+              <div class="flex items-center gap-2">
+                <span class="text-xs font-mono px-2 py-0.5 rounded bg-brass/15 text-brasslight border border-brass/30">#${item.id}</span>
+                <span class="text-xs text-slate-400">${escapeHtml(item.location)} ${item.locationBadge ? escapeHtml(item.locationBadge) : ''}</span>
+              </div>
+              <h2 class="font-display text-lg font-bold text-parchment mt-1">${escapeHtml(item.pnj)}</h2>
+              <p class="text-xs text-slate-400">${escapeHtml(item.nod)}</p>
+            </div>
+          </div>
+          <div class="flex gap-1">
+            <button
+              id="btnPrevPnj"
+              type="button"
+              title="Témoin précédent"
+              class="px-2.5 py-1.5 rounded-lg bg-slateelev hover:bg-slate-700 text-xs text-slate-200 border border-slate-700 cursor-pointer"
+            >
+              ←
+            </button>
+            <button
+              id="btnNextPnj"
+              type="button"
+              title="Témoin suivant"
+              class="px-2.5 py-1.5 rounded-lg bg-slateelev hover:bg-slate-700 text-xs text-slate-200 border border-slate-700 cursor-pointer"
+            >
+              →
+            </button>
+          </div>
+        </div>
+
+        <form id="inspectorForm" class="space-y-3.5 mt-4 text-xs">
+          <!-- Fiabilité (/5) & Coût réponse (jours) -->
+          <div class="grid grid-cols-2 gap-3">
+            <div>
+              <label class="block text-slate-300 font-medium mb-1">Taux de fiabilité (/5)</label>
+              <select
+                id="editReliability"
+                class="w-full bg-obsidian border border-slate-700 rounded-lg px-2.5 py-2 text-slate-100 outline-none focus:border-brass"
+              >
+                <option value="1" ${item.reliability === 1 ? 'selected' : ''}>1 / 5 — Très incertain</option>
+                <option value="2" ${item.reliability === 2 ? 'selected' : ''}>2 / 5 — Prudence requise</option>
+                <option value="3" ${item.reliability === 3 ? 'selected' : ''}>3 / 5 — Nuancé</option>
+                <option value="4" ${item.reliability === 4 ? 'selected' : ''}>4 / 5 — Solide</option>
+                <option value="5" ${item.reliability === 5 ? 'selected' : ''}>5 / 5 — Très fiable</option>
+              </select>
+            </div>
+
+            <div>
+              <label class="block text-slate-300 font-medium mb-1">Coût de sa réponse (jours)</label>
+              <input
+                id="editCostDays"
+                type="number"
+                min="1"
+                max="7"
+                value="${Number(item.responseCostDays)}"
+                class="w-full bg-obsidian border border-slate-700 rounded-lg px-2.5 py-2 text-slate-100 outline-none focus:border-brass"
+              />
+            </div>
+          </div>
+
+          <!-- Conditions d'accès -->
+          <div>
+            <div class="flex items-center justify-between mb-1">
+              <label class="text-slate-300 font-medium">Conditions d'accès</label>
+              ${
+                isAtlantis
+                  ? '<span class="text-[11px] text-cyan-300 font-medium">Garanti toutes parties</span>'
+                  : ''
+              }
+            </div>
+            <input
+              id="editAccess"
+              type="text"
+              value="${escapeHtml(item.access)}"
+              class="w-full bg-obsidian border border-slate-700 rounded-lg px-3 py-2 text-slate-100 outline-none focus:border-brass"
+            />
+          </div>
+
+          <!-- Présentation -->
+          <div>
+            <label class="block text-slate-300 font-medium mb-1">Présentation (« Je suis... je peux... »)</label>
+            <textarea
+              id="editPresentation"
+              rows="2"
+              class="w-full bg-obsidian border border-slate-700 rounded-lg px-3 py-2 text-slate-100 outline-none focus:border-brass"
+            >${escapeHtml(item.presentation)}</textarea>
+          </div>
+
+          <!-- Nombre de choix actifs (1 à 4) -->
+          <div>
+            <div class="flex items-center justify-between mb-1.5">
+              <label class="text-slate-300 font-medium">Nombre de choix proposés (1 à 4)</label>
+              <span class="text-[11px] text-slate-400">
+                ${isAtlantis ? '4 choix (réservé à l’Atlante)' : 'La plupart 2, parfois 1 ou 3'}
+              </span>
+            </div>
+            <div class="grid grid-cols-4 gap-2">
+              ${[1, 2, 3, 4]
+                .map((num) => {
+                  const activeBtn = Number(item.choiceCount) === num;
+                  return `
+                    <button
+                      type="button"
+                      data-set-choices="${num}"
+                      class="py-1.5 rounded-lg font-semibold border transition cursor-pointer ${
+                        activeBtn
+                          ? 'bg-brass text-obsidian border-brasslight'
+                          : 'bg-obsidian text-slate-300 border-slate-700 hover:border-slate-500'
+                      }"
+                    >
+                      ${num} choix
+                    </button>
+                  `;
+                })
+                .join('')}
+            </div>
+          </div>
+
+          <!-- Choix 1..4 & Indices -->
+          <div class="space-y-2.5 pt-1">
+            <div class="text-slate-300 font-medium">Choix &amp; Types d'indices (dont Fouilles)</div>
+            ${choiceEditorsHtml}
+          </div>
+
+          <!-- Troc -->
+          <div class="pt-1 space-y-2">
+            <div class="flex items-center justify-between">
+              <label class="text-slate-300 font-medium">Accepte le troc</label>
+              <button
+                id="btnToggleTroc"
+                type="button"
+                class="px-3 py-1 rounded-full font-semibold border transition cursor-pointer ${
+                  item.acceptsTroc
+                    ? 'bg-emerald-950 text-emerald-300 border-emerald-500/45'
+                    : 'bg-slate-800 text-slate-400 border-slate-700'
+                }"
+              >
+                ${item.acceptsTroc ? 'Oui' : 'Non'}
+              </button>
+            </div>
+            <input
+              id="editTrocNote"
+              type="text"
+              value="${escapeHtml(item.trocNote)}"
+              placeholder="Condition ou remarque sur le troc..."
+              class="w-full bg-obsidian border border-slate-700 rounded-lg px-3 py-1.5 text-xs text-slate-200 outline-none focus:border-brass"
+            />
+          </div>
+        </form>
+      `;
+
+      // Bind navigation buttons
+      document.getElementById('btnPrevPnj')?.addEventListener('click', () => {
+        const idx = pnjs.findIndex((p) => p.id === item.id);
+        selectedId = pnjs[(idx - 1 + pnjs.length) % pnjs.length].id;
+        renderAll();
+      });
+
+      document.getElementById('btnNextPnj')?.addEventListener('click', () => {
+        const idx = pnjs.findIndex((p) => p.id === item.id);
+        selectedId = pnjs[(idx + 1) % pnjs.length].id;
+        renderAll();
+      });
+
+      // Bind direct inputs
+      document.getElementById('editReliability')?.addEventListener('change', (e) => {
+        item.reliability = Number(e.target.value);
+        renderMatrix();
+        renderSummary();
+      });
+
+      document.getElementById('editCostDays')?.addEventListener('change', (e) => {
+        const val = Math.max(1, Math.min(10, Number(e.target.value) || 1));
+        item.responseCostDays = val;
+        e.target.value = val;
+        renderMatrix();
+        renderSummary();
+      });
+
+      document.getElementById('editAccess')?.addEventListener('input', (e) => {
+        item.access = e.target.value;
+        renderMatrix();
+      });
+
+      document.getElementById('editPresentation')?.addEventListener('input', (e) => {
+        item.presentation = e.target.value;
+        renderMatrix();
+      });
+
+      document.getElementById('btnToggleTroc')?.addEventListener('click', () => {
+        item.acceptsTroc = !item.acceptsTroc;
+        renderAll();
+      });
+
+      document.getElementById('editTrocNote')?.addEventListener('input', (e) => {
+        item.trocNote = e.target.value;
+      });
+
+      // Bind choice count buttons
+      inspectorPanel.querySelectorAll('button[data-set-choices]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const count = Number(btn.dataset.setChoices);
+          item.choiceCount = count;
+          for (let i = 0; i < 4; i++) {
+            if (!item.choices[i]) {
+              item.choices[i] = { active: i < count, label: '', clueType: 'Artefacts', clueDetail: '' };
+            } else {
+              item.choices[i].active = i < count;
+              if (i < count && (!item.choices[i].label || item.choices[i].label === '—')) {
+                item.choices[i].label = `Option ${i + 1} (${item.choices[i].clueType})`;
+              }
+            }
+          }
+          renderAll();
+        });
+      });
+
+      // Bind individual choice edits
+      inspectorPanel.querySelectorAll('[data-choice-idx]').forEach((el) => {
+        const eventName = el.tagName === 'SELECT' ? 'change' : 'input';
+        el.addEventListener(eventName, () => {
+          const cIdx = Number(el.dataset.choiceIdx);
+          const field = el.dataset.field;
+          if (!item.choices[cIdx]) return;
+          item.choices[cIdx][field] = el.value;
+          if (field === 'clueType') {
+            renderMatrix();
+            renderSummary();
+          } else if (field === 'label') {
+            renderMatrix();
+          }
+        });
+      });
+    }
+
+    function renderAll() {
+      renderSummary();
+      renderMatrix();
+      renderInspector();
+    }
+
+    // Filter listeners
+    [filterSearch, filterReliability, filterChoices, filterClueType, filterTroc].forEach((el) => {
+      el.addEventListener('input', renderMatrix);
+      el.addEventListener('change', renderMatrix);
+    });
+
+    document.getElementById('btnClearFilters').addEventListener('click', () => {
+      filterSearch.value = '';
+      filterReliability.value = 'ALL';
+      filterChoices.value = 'ALL';
+      filterClueType.value = 'ALL';
+      filterTroc.value = 'ALL';
+      renderMatrix();
+      showToast('Filtres réinitialisés');
+    });
+
+    // Reset defaults
+    document.getElementById('btnResetDefaults').addEventListener('click', () => {
+      pnjs = structuredClone(INITIAL_PNJS);
+      renderAll();
+      showToast('Matrice réinitialisée aux valeurs par défaut');
+    });
+
+    // Export helpers
+    const outputDrawer = document.getElementById('outputDrawer');
+    const outputTitle = document.getElementById('outputTitle');
+    const outputStatus = document.getElementById('outputStatus');
+    const outputText = document.getElementById('outputText');
+
+    document.getElementById('btnCloseOutput').addEventListener('click', () => {
+      outputDrawer.classList.add('hidden');
+    });
+
+    function copyTextFallback(text) {
+      outputText.value = text;
+      outputDrawer.classList.remove('hidden');
+      outputText.focus();
+      outputText.select();
+      try {
+        document.execCommand('copy');
+        outputStatus.textContent = '— Copié dans le presse-papiers';
+        showToast('Copié dans le presse-papiers');
+      } catch (err) {
+        outputStatus.textContent = '— Prêt à copier manuellement';
+        showToast('Aperçu ouvert');
+      }
+    }
+
+    document.getElementById('btnCopyJson').addEventListener('click', () => {
+      outputTitle.textContent = 'Export JSON — Matrice des 17 PNJ';
+      copyTextFallback(JSON.stringify(pnjs, null, 2));
+    });
+
+    document.getElementById('btnExportCsv').addEventListener('click', () => {
+      const headers = [
+        '#',
+        'Lieu',
+        'PNJ',
+        'Fiabilité (/5)',
+        'Conditions d’accès',
+        'Présentation',
+        'Choix 1',
+        'Indice 1',
+        'Choix 2',
+        'Indice 2',
+        'Choix 3',
+        'Indice 3',
+        'Choix 4',
+        'Indice 4',
+        'Accepte le troc',
+        'Coût réponse (jours)',
+      ];
+      const csvCell = (v) => `"${String(v ?? '').replace(/"/g, '""')}"`;
+      const lines = [headers.map(csvCell).join(';')];
+
+      pnjs.forEach((p) => {
+        const c = [0, 1, 2, 3].map((i) => {
+          const active = i < p.choiceCount && p.choices[i]?.active;
+          return active ? [p.choices[i].label, p.choices[i].clueType] : ['—', '—'];
+        });
+        lines.push(
+          [
+            p.id,
+            p.location,
+            p.pnj,
+            `${p.reliability}/5`,
+            p.access,
+            p.presentation,
+            c[0][0],
+            c[0][1],
+            c[1][0],
+            c[1][1],
+            c[2][0],
+            c[2][1],
+            c[3][0],
+            c[3][1],
+            p.acceptsTroc ? 'Oui' : 'Non',
+            p.responseCostDays,
+          ]
+            .map(csvCell)
+            .join(';')
+        );
+      });
+
+      outputTitle.textContent = 'Export CSV — Matrice des 17 PNJ';
+      copyTextFallback(lines.join('\n'));
+    });
+
+    // Initial render
+    renderAll();
+  </script>
+</body>
+</html>

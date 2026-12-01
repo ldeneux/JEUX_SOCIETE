@@ -8,7 +8,7 @@ import type { ActionJoueur, Attente, Descripteur, Evenement, Joueur, JoueurId, R
 import { validerValeur } from '../descripteurs';
 import type { Config } from './config';
 import {
-  CARTE_PAR_ID, CARTES, CARTES_PAR_CAT, CATEGORIES, DEPART, LIEUX, NOEUD_PAR_ID, NOEUDS, OBJETS, OBJET_PAR_ID, PERSOS, PERSO_PAR_CODE, PNJS, NB_PNJ_PAR_PARTIE, RELIQUES, distances, pnjDe, type Pnj,
+  CARTE_PAR_ID, CARTES, CARTES_PAR_CAT, CATEGORIES, DEPART, LIEUX, NOEUD_PAR_ID, NOEUDS, OBJETS, OBJET_PAR_ID, PERSOS, PERSO_PAR_CODE, PNJS, NB_PNJ_PAR_PARTIE, RELIQUES, distances, pnjDe, type ChoixPnj, type Pnj, type TypeIndice,
   type Categorie,
 } from './donnees';
 
@@ -46,7 +46,7 @@ export interface JoueurAR {
   pouvoirUtilise: boolean;
   infos: Info[];
   /** Résultat du dernier entretien avec un PNJ (affiché au téléphone, effacé au tour suivant). */
-  pnjDernier?: { code: string; nom: string; issue: 'ecoute' | 'succes' | 'echec' | 'depart'; lignes: string[]; confiance: number; incertain: boolean } | null;
+  pnjDernier?: { choix?: string; cout?: number; code: string; nom: string; issue: 'ecoute' | 'succes' | 'echec' | 'depart'; lignes: string[]; confiance: number; incertain: boolean } | null;
   /** Premier tour : camp de base aléatoire, on interroge le PNJ présent ou on quitte le lieu. */
   debut?: boolean;
   /** Hypothèses locales : 2 par lieu ; au-delà, le lieu est bloqué jusqu'à la visite de 2 autres lieux (GDD V3). */
@@ -399,9 +399,8 @@ function ouvrirDialogue(c: Ctx, p: JoueurAR, noeudId: string) {
 }
 
 /** Chances qu'un PNJ dise vrai selon son niveau de confiance (≈ 70 % en moyenne sur les 17 PNJ ; l'Archiviste est infaillible). */
-const VRAI_PAR_ETOILES: Record<number, number> = { 1: 0.3, 2: 0.45, 3: 0.6, 4: 0.75, 5: 0.9 };
-const INFAILLIBLES = ['archiviste', 'roi_atlante'];
-export const pVrai = (pnj: Pnj) => (INFAILLIBLES.includes(pnj.code) ? 1 : VRAI_PAR_ETOILES[pnj.confiance] ?? 0.6);
+/** Fiabilité n/5 = n chances sur 5 que l'indice soit vrai (1/5 = 20 %, 5/5 = 100 %). */
+export const pVrai = (pnj: Pnj) => Math.min(1, Math.max(0, pnj.confiance / 5));
 export const etoiles = (n: number) => '★'.repeat(n) + '☆'.repeat(5 - n);
 export const QUOTA_HYPOTHESES = 2;
 /** Jours qu'il reste à ce joueur sur son sablier personnel. */
@@ -446,21 +445,60 @@ export const nbEcartees = (p: JoueurAR) => (p.perso === 'linguiste' ? 3 : 2);
  * Selon son niveau de confiance il peut se tromper : une des cartes citées est alors la bonne (trompeur).
  * Rien n'est coché automatiquement dans le carnet : le joueur doit recouper (sinon la vérité se lirait à l'auto-coche).
  */
-function temoignagePnj(c: Ctx, p: JoueurAR, pnj: Pnj, categorie?: Categorie) {
+const CAT_DU_TYPE: Partial<Record<TypeIndice, Categorie>> = { Suspects: 'suspect', Artefacts: 'artefact', Mobiles: 'mobile', Lieux: 'lieu', Chronologie: 'lieu' };
+export const ICONE_INDICE: Record<TypeIndice, string> = { Fouilles: '⛏️', Artefacts: '🏺', Suspects: '🕵️', Mobiles: '📜', Lieux: '📍', Chronologie: '⏳' };
+
+/** Choix du témoin encore utiles et payables : pas de choix qui n'apprendrait plus rien, ni qui coûte plus de jours qu'il n'en reste. */
+export function choixDisponibles(d: EtatAR, p: JoueurAR, pnj: Pnj): { i: number; ch: ChoixPnj }[] {
+  if (joursRestants(d, p) < pnj.cout) return [];
+  return pnj.choix.map((ch, i) => ({ i, ch })).filter(({ ch }) => {
+    const cat = CAT_DU_TYPE[ch.type];
+    if (!cat) return true; // Fouilles : il y a toujours un site sans objet à écarter
+    return CARTES.some((k) => k.cat === cat && k.id !== d.solution[cat] && !p.innocentes.includes(k.id));
+  });
+}
+/** Objets d'échange que ce joueur peut troquer à ce témoin (il n'accepte jamais deux fois le même objet). */
+export const objetsTroquables = (d: EtatAR, p: JoueurAR, pnj: Pnj) =>
+  pnj.troc ? objetsDe(p).filter((id) => OBJET_PAR_ID[id]?.cat === 'echange' && !(d.pnjObjets?.[pnj.code] ?? []).includes(id)) : [];
+
+/**
+ * Indice d'un témoin sur le type choisi : il ÉCARTE des possibilités (jamais la solution toute faite).
+ * Il est vrai avec n chances sur 5 (fiabilité) ; faux, il écarte à tort la vraie carte. `sur` (troc) : 100 % vrai.
+ */
+function temoignagePnj(c: Ctx, p: JoueurAR, pnj: Pnj, type: TypeIndice, sur = false) {
   const { d, rng } = c;
   const sol = d.solution;
-  const vrai = rng.suivant() < pVrai(pnj);
-  const source = `${pnj.nom} ${etoiles(pnj.confiance)}`;
-  const cat = categorie ?? rng.tirer(CATEGORIES).cat;
+  const vrai = sur || rng.suivant() < pVrai(pnj);
+  const source = `${pnj.nom} ${etoiles(pnj.confiance)} · ${type}`;
   const n = nbEcartees(p);
+  const liste = (noms: string[]) => (noms.length > 1 ? `${noms.slice(0, -1).join(', ')} et ${noms[noms.length - 1]}` : noms[0]);
+
+  if (type === 'Fouilles') {
+    // Écarte des sites où RIEN n'est caché (faux : l'un d'eux cache bel et bien un objet).
+    const cache = d.cachettes ?? {};
+    const vides = NOEUDS.filter((x) => !cache[x.id]);
+    const occupes = NOEUDS.filter((x) => cache[x.id]);
+    const neufs = vides.filter((x) => p.fouilles?.[x.id] !== 'approfondie');
+    const pool = (neufs.length >= n ? neufs : vides).slice();
+    const cites = vrai || !occupes.length ? rng.melanger(pool).slice(0, n) : rng.melanger([rng.tirer(occupes), ...rng.melanger(pool).slice(0, n - 1)]);
+    info(c, p, source, `« Inutile de creuser à ${liste(cites.map((x) => x.nom))} : rien n’y est caché. »`);
+    return;
+  }
+
+  const cat = CAT_DU_TYPE[type]!;
   const horsSolution = CARTES.filter((k) => k.cat === cat && k.id !== sol[cat]);
   const inconnues = horsSolution.filter((k) => !p.innocentes.includes(k.id));
   const pool = (inconnues.length >= n ? inconnues : horsSolution).slice();
   const cites = vrai ? rng.melanger(pool).slice(0, n) : rng.melanger([CARTE_PAR_ID[sol[cat]], ...rng.melanger(horsSolution).slice(0, n - 1)]);
   for (const k of cites) (p.doutes ??= {})[k.id] = Math.max(p.doutes[k.id] ?? 0, Math.round(pVrai(pnj) * 100));
+  if (type === 'Chronologie') {
+    // Même élimination d'un lieu, dite par l'époque : « tel lieu (telle époque) n'a rien à voir ».
+    const datés = cites.map((k) => `${k.nom} (${NOEUD_PAR_ID[k.id]?.epoque ?? 'époque inconnue'})`);
+    info(c, p, source, `« Les chronologies sont formelles : ${liste(datés)} ${cites.length > 1 ? 'n’ont' : 'n’a'} rien à voir avec cette affaire. »`);
+    return;
+  }
   const noms = cites.map((k) => k.nom);
-  const liste = noms.length > 1 ? `${noms.slice(0, -1).join(', ')} et ${noms[noms.length - 1]}` : noms[0];
-  info(c, p, source, `« ${liste} ${noms.length > 1 ? 'n’ont' : 'n’a'} rien à voir avec cette affaire. »`);
+  info(c, p, source, `« ${liste(noms)} ${noms.length > 1 ? 'n’ont' : 'n’a'} rien à voir avec cette affaire. »`);
 }
 
 /** Fouille sur place. Rapide (1 jour) : une piste brute à recouper au camp. Approfondie (2 jours) : un indice confirmé, ou l'objet caché ici. */
@@ -522,52 +560,40 @@ function analyser(c: Ctx, p: JoueurAR) {
 }
 
 /** Entretien avec le PNJ du site : écouter (1 témoignage), le presser (2 témoignages, mais n/5 de chances qu'il coopère) ou partir. */
-function entretien(c: Ctx, p: JoueurAR, noeudId: string, choix: string) {
+/** `valeur` : 'partir' | `choix:${i}` | `choix:${i}:${objet}` (troc : l'objet est perdu, l'indice est sûr à 100 %). L'entretien coûte `pnj.cout` jours. */
+function entretien(c: Ctx, p: JoueurAR, noeudId: string, valeur: string) {
+  const { d } = c;
   const pnj = pnjPour(p, noeudId)!;
   const base = { code: pnj.code, nom: pnj.nom, confiance: pnj.confiance, incertain: !p.ia };
-  if (choix.startsWith('troc:')) {
-    // Troc : l'objet d'échange est perdu, le témoin livre des informations sûres à 100 % (aucune erreur possible).
-    const objet = choix.slice(5);
-    p.objets = objetsDe(p).filter((x) => x !== objet);
-    (p.troques ??= {})[objet] = pnj.nom;
-    ((c.d.pnjObjets ??= {})[pnj.code] ??= []).push(objet);
-    p.vusPNJ.push(pnj.code);
-    c.capture = [];
-    const cat = pnj.specialite ?? c.rng.tirer(CATEGORIES).cat;
-    for (let k = 0; k < nbEcartees(p); k++) genererIndice(c, p, `${pnj.nom} · troc`, cat);
-    noter(c, p, { type: 'autre', icone: '🤝', texte: 'Troc avec objet d’échange' });
-    p.pnjDernier = { ...base, incertain: false, issue: 'succes', lignes: c.capture };
-    c.capture = undefined;
-    log(c, `${p.pseudo} troque un objet avec ${pnj.nom} contre des informations sûres.`);
-    return;
-  }
-  if (choix === 'partir') {
+  if (valeur === 'partir') {
     p.pnjDernier = { ...base, issue: 'depart', lignes: [] };
     log(c, `${p.pseudo} salue ${pnj.nom} et poursuit son chemin.`, false);
     return;
   }
+  const [, i, objet] = valeur.split(':');
+  const choix = pnj.choix[Number(i)];
+  p.jours = Math.min(d.toursMax, p.jours + pnj.cout); // l'entretien prend du temps
+  d.aBouge = true;
   p.vusPNJ.push(pnj.code);
-  const presse = choix === 'presser';
-  if (presse && c.rng.suivant() >= pnj.confiance / 5) {
-    noter(c, p, { type: 'autre', icone: '💬', texte: 'Témoin fermé : aucune information' });
-    p.pnjDernier = { ...base, issue: 'echec', lignes: [] };
-    log(c, `${p.pseudo} presse ${pnj.nom} de questions : le témoin se ferme et ne dira plus rien.`);
-    return;
+  const troc = !!objet;
+  if (troc) {
+    p.objets = objetsDe(p).filter((x) => x !== objet);
+    (p.troques ??= {})[objet] = pnj.nom;
+    ((d.pnjObjets ??= {})[pnj.code] ??= []).push(objet);
   }
-  const nb = (p.perso === 'historienne' ? 2 : 1) * (presse ? 2 : 1);
   c.capture = [];
-  for (let i = 0; i < nb; i++) {
-    const cat = pnj.specialite && c.rng.suivant() < 0.65 ? pnj.specialite : undefined;
-    // Les IA reçoivent toujours des éliminations vraies ; les humains, des témoignages à recouper.
+  const nb = p.perso === 'historienne' ? 2 : 1;
+  for (let k = 0; k < nb; k++) {
+    // Les IA reçoivent toujours des éliminations vraies ; les humains, des témoignages vrais n fois sur 5 (sauf troc : 100 %).
     if (p.ia) {
-      const categ = cat ?? c.rng.tirer(CATEGORIES).cat;
-      for (let k = 0; k < nbEcartees(p); k++) genererIndice(c, p, pnj.nom, categ);
-    } else temoignagePnj(c, p, pnj, cat);
+      const cat = CAT_DU_TYPE[choix.type] ?? c.rng.tirer(CATEGORIES).cat;
+      for (let m = 0; m < nbEcartees(p); m++) genererIndice(c, p, `${pnj.nom} · ${choix.type}`, cat);
+    } else temoignagePnj(c, p, pnj, choix.type, troc);
   }
-  noter(c, p, { type: 'autre', icone: '💬', texte: 'Témoignage PNJ recueilli' });
-  p.pnjDernier = { ...base, issue: presse ? 'succes' : 'ecoute', lignes: c.capture };
+  noter(c, p, { type: 'autre', icone: troc ? '🤝' : '💬', texte: troc ? 'Troc avec objet d’échange' : 'Témoignage PNJ recueilli' });
+  p.pnjDernier = { ...base, incertain: !p.ia && !troc, issue: troc ? 'succes' : 'ecoute', lignes: c.capture, choix: choix.label, cout: pnj.cout };
   c.capture = undefined;
-  log(c, `${p.pseudo} repart avec ${presse ? 'des confidences arrachées' : 'des informations'} de ${pnj.nom}.`, false);
+  log(c, troc ? `${p.pseudo} troque un objet avec ${pnj.nom} contre une information sûre.` : `${p.pseudo} repart avec des informations de ${pnj.nom}.`, troc);
 }
 
 // ------------------------------------------------------------------ Hypothèse et réfutation
@@ -772,13 +798,15 @@ export function descripteursAR(d: EtatAR, j: JoueurAR): Descripteur[] {
       return [{ id: 'supreme', type: 'choix', libelle: 'Consultation suprême : quelle catégorie veux-tu éliminer avec certitude ?', options: CATEGORIES.map((x) => ({ valeur: x.cat, libelle: x.titre })) }];
     case 'pnj_dialogue': {
       const pnj = pnjPour(j, j.noeud)!;
+      const troquables = objetsTroquables(d, j, pnj);
+      const pct = Math.round(pVrai(pnj) * 100);
       return [{
         id: 'pnj', type: 'choix', libelle: `${pnj.nom} : « ${pnj.parole} »`,
         options: [
-          { valeur: 'ecouter', libelle: `🤝 L’écouter : écarte ${nbEcartees(j)} cartes (${Math.round(pVrai(pnj) * 100)} % de chances qu’il dise vrai)` },
-          { valeur: 'presser', libelle: `⚡ Le presser de questions : ${nbEcartees(j) * 2} cartes écartées, mais ${100 - pnj.confiance * 20} % de risque qu’il se ferme` },
-          ...objetsDe(j).filter((id) => OBJET_PAR_ID[id]?.cat === 'echange' && !(d.pnjObjets?.[pnj.code] ?? []).includes(id))
-            .map((id) => ({ valeur: `troc:${id}`, libelle: `🎁 Troquer « ${OBJET_PAR_ID[id].nom} » (perdu) : ${nbEcartees(j)} informations sûres à 100 %` })),
+          ...choixDisponibles(d, j, pnj).flatMap(({ i, ch }) => [
+            { valeur: `choix:${i}`, libelle: `${ICONE_INDICE[ch.type]} ${ch.label} · ${ch.type} · ${pnj.cout} j · ${pct} % de chances qu’il dise vrai` },
+            ...troquables.map((id) => ({ valeur: `choix:${i}:${id}`, libelle: `🎁 ${ch.label} contre « ${OBJET_PAR_ID[id].nom} » (perdu) · réponse sûre à 100 %` })),
+          ]),
           { valeur: 'partir', libelle: j.debut ? '↩️ Quitter le lieu sans l’interroger' : '↩️ Le remercier et poursuivre' },
         ],
       }];

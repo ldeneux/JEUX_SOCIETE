@@ -1,6 +1,6 @@
 import type { VueConsole, VueJoueur } from '../contract';
 import { CATEGORIES, CARTES_PAR_CAT, NOEUD_PAR_ID, NOEUDS, OBJETS, PERSO_PAR_CODE, PNJS } from './donnees';
-import { GAIN_RESSOURCEMENT, QUOTA_HYPOTHESES, SEUIL_RESSOURCEMENT, accesAtlantide, peutSeRessourcer, descripteursAR, destinations, destinationsRaccourci, joueur, joueurActif, joursRestants, enFinDeSablier, nbEcartees, nomCarte, pVrai, pnjPour, porteeDe, sitesBloques, trajetsDe, type ActionPub, type EtatAR, type JoueurAR } from './regles';
+import { GAIN_RESSOURCEMENT, ICONE_INDICE, QUOTA_HYPOTHESES, choixDisponibles, objetsTroquables, SEUIL_RESSOURCEMENT, accesAtlantide, peutSeRessourcer, descripteursAR, destinations, destinationsRaccourci, joueur, joueurActif, joursRestants, enFinDeSablier, nbEcartees, nomCarte, pVrai, pnjPour, porteeDe, sitesBloques, trajetsDe, type ActionPub, type EtatAR, type JoueurAR } from './regles';
 
 /** `pct` : certitude d'innocence. 100 % (main, carte montrée, indice certain) : grisée d'office. Moins (témoignage non vérifié, ex. 60 %) : jamais grisée, le joueur décide. */
 export interface LigneCarnet { id: string; nom: string; statut: 'main' | 'montree' | 'innocente' | 'incertaine' | 'inconnue'; detail?: string; pct?: number }
@@ -79,7 +79,17 @@ function donneesJoueur(d: EtatAR, j: JoueurAR, perso: (typeof PERSO_PAR_CODE)[st
     actif: actif ? { id: actif.id, pseudo: actif.pseudo } : null,
     nbCartes: j.main.length,
     dialogue: monTour && d.etape === 'pnj_dialogue' && pnjPour(j, j.noeud)
-      ? { code: pnjPour(j, j.noeud)!.code, nom: pnjPour(j, j.noeud)!.nom, role: pnjPour(j, j.noeud)!.role, parole: pnjPour(j, j.noeud)!.parole, confiance: pnjPour(j, j.noeud)!.confiance, ecartees: nbEcartees(j), pVrai: Math.round(pVrai(pnjPour(j, j.noeud)!) * 100), premier: !!j.debut, specialite: pnjPour(j, j.noeud)!.specialite ?? null, lieu: NOEUD_PAR_ID[j.noeud].nom }
+      ? (() => {
+        const k = pnjPour(j, j.noeud)!;
+        return {
+          code: k.code, nom: k.nom, role: k.role, parole: k.parole, confiance: k.confiance, ecartees: nbEcartees(j), pVrai: Math.round(pVrai(k) * 100),
+          premier: !!j.debut, specialite: k.specialite ?? null, lieu: NOEUD_PAR_ID[j.noeud].nom,
+          cout: k.cout, troc: k.troc, trocNote: k.trocNote, trocObjets: objetsTroquables(d, j, k),
+          /** Seuls les choix utiles et payables sont proposés (jamais de choix vide). */
+          choix: choixDisponibles(d, j, k).map(({ i, ch }) => ({ i, label: ch.label, type: ch.type, detail: ch.detail, icone: ICONE_INDICE[ch.type] })),
+          manqueDeJours: joursRestants(d, j) < k.cout,
+        };
+      })()
       : null,
     pnjDernier: j.pnjDernier ?? null,
     narration: d.narration,
@@ -117,7 +127,7 @@ function donneesJoueur(d: EtatAR, j: JoueurAR, perso: (typeof PERSO_PAR_CODE)[st
     pions: d.joueurs.map((p) => ({ id: p.id, pseudo: p.pseudo, perso: p.perso, noeud: p.noeud, elimine: p.elimine, moi: p.id === j.id })),
     pnj: PNJS.filter((p) => !j.pnjActifs || j.pnjActifs.includes(p.code)).map((p) => {
       const site = NOEUDS.find((n) => n.pnj === p.code);
-      return { code: p.code, nom: p.nom, role: p.role, confiance: p.confiance, specialite: p.specialite ?? null, noeud: site?.id ?? null, lieu: site?.nom ?? null, vu: j.vusPNJ.includes(p.code), ici: pnjPour(j, j.noeud)?.code === p.code };
+      return { code: p.code, nom: p.nom, role: p.role, confiance: p.confiance, specialite: p.specialite ?? null, types: p.choix.map((x) => x.type), cout: p.cout, troc: p.troc, noeud: site?.id ?? null, lieu: site?.nom ?? null, vu: j.vusPNJ.includes(p.code), ici: pnjPour(j, j.noeud)?.code === p.code };
     }),
   };
 }

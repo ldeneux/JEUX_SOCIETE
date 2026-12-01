@@ -745,3 +745,11 @@ div.ap-pill { cursor: default; }
 .ac-zoom-texte { flex: 1; min-width: 0; } .ac-zoom-texte b { color: #f3d77c; font-size: 1.05em; } .ac-zoom-texte p { margin: .15em 0 0; color: #d1d5db; font-size: .85em; }
 .ac-zoom-jours { display: flex; align-items: center; gap: .6em; font-weight: 600; } .ac-zoom-jours span { padding: .15em .7em; border-radius: .5em; background: rgba(255,255,255,.05); border: 1px solid rgba(255,255,255,.15); color: #e5e7eb; }
 .ac-zoom-jours span.apres { background: rgba(20,184,166,.2); border-color: rgba(45,212,191,.4); color: #99f6e4; } .ac-zoom-jours span.critique { color: #fde68a; border-color: rgba(251,191,36,.5); } .ac-zoom-jours i { font-style: normal; color: #5eead4; }
+
+/* Dialogue PNJ : troc optionnel avant de poser sa question */
+.ap-troc-choix { display: grid; gap: .4rem; margin: .4rem 0; padding: .55rem .6rem; border-radius: .7rem; border: 1px dashed rgba(224,177,74,.55); background: rgba(224,177,74,.06); }
+.ap-troc-choix small { color: var(--doux); }
+.ap-troc-objets { display: flex; flex-wrap: wrap; gap: .4rem; }
+.ap-troc-objets button { display: inline-flex; align-items: center; gap: .35rem; padding: .25rem .6rem; border-radius: 999px; border: 1px solid rgba(255,255,255,.18); background: rgba(255,255,255,.04); color: inherit; font: inherit; font-size: .8rem; cursor: pointer; }
+.ap-troc-objets button.on { border-color: rgba(224,177,74,.9); background: rgba(224,177,74,.18); color: #f3d77c; }
+.ap-troc-objets img { width: 1.4rem; height: 1.4rem; object-fit: contain; }
