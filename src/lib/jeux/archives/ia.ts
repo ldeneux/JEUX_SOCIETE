@@ -3,8 +3,8 @@
  * ses indices, et l'historique PUBLIC des hypothèses (qui a tenté quoi, qui a réfuté).
  */
 import type { ActionJoueur, Rng } from '../contract';
-import { CARTES_PAR_CAT, CATEGORIES, NOEUD_PAR_ID, pnjDe, type Categorie } from './donnees';
-import { aAnalyser, descripteursAR, joueur, trajetsDe, type EtatAR, type JoueurAR } from './regles';
+import { CARTES_PAR_CAT, CATEGORIES, NOEUD_PAR_ID, type Categorie } from './donnees';
+import { aAnalyser, descripteursAR, joueur, joursRestants, pnjPour, trajetsDe, type EtatAR, type JoueurAR } from './regles';
 
 /** Cartes encore possibles dans la solution pour une catégorie, selon ce que ce joueur sait. */
 export function candidats(d: EtatAR, p: JoueurAR, cat: Categorie): string[] {
@@ -33,7 +33,7 @@ export function iaAR(d: EtatAR, id: string, rng: Rng): ActionJoueur | null {
   switch (desc.id) {
     case 'pouvoir': {
       if (p.perso === 'agent_temporel') return rep('oui');
-      const pnjLibre = Object.values(NOEUD_PAR_ID).some((n) => n.pnj && !p.vusPNJ.includes(n.pnj));
+      const pnjLibre = Object.values(NOEUD_PAR_ID).some((n) => { const k = pnjPour(p, n.id); return !!k && !p.vusPNJ.includes(k.code); });
       return rep(pnjLibre && d.manche >= 2 && rng.suivant() < 0.5 ? 'oui' : 'non');
     }
     case 'supreme':
@@ -57,9 +57,11 @@ export function iaAR(d: EtatAR, id: string, rng: Rng): ActionJoueur | null {
         if (v === p.campId && v !== p.noeud && certain()) s += 20; // l'accusation finale se fait depuis le camp de base
         if (v === p.campId && v !== p.noeud && aAnalyser(p)) s += 6; // pistes à recouper ou reliques à déchiffrer
         if (v === 'atlantide' && p.atlantideDebloquee) s += 7;
-        if (n.type === 'secondaire') s += p.vusPNJ.includes(n.pnj!) ? -3 : 8;
+        if (v === p.campId && v !== p.noeud && joursRestants(d, p) < 30) s += 5; // se ressourcer au camp quand le sablier est critique
+        const k = pnjPour(p, v); // seulement les témoins de MA partie
+        if (n.type === 'secondaire') s += !k || p.vusPNJ.includes(k.code) ? -3 : 8;
         else {
-          if (n.pnj && !p.vusPNJ.includes(n.pnj)) s += 1.5;
+          if (k && !p.vusPNJ.includes(k.code)) s += 1.5;
           s += lieuxPossibles.includes(v) ? 6 : 1;
           s -= 1.5 * d.hypotheses.filter((h) => h.auteur === p.id && h.lieu === v).length;
         }
@@ -69,15 +71,14 @@ export function iaAR(d: EtatAR, id: string, rng: Rng): ActionJoueur | null {
     }
     case 'camp': {
       if (valeurs.includes('analyser')) return rep('analyser');
-      if (valeurs.includes('bonus_fouille') && rng.suivant() < 0.4) return rep('bonus_fouille');
+      if (valeurs.includes('ressourcer') && rng.suivant() < 0.6) return rep('ressourcer');
       if (valeurs.includes('fouille_approfondie') && rng.suivant() < 0.5) return rep('fouille_approfondie');
-      if (valeurs.includes('bonus_portee')) return rep('bonus_portee');
       return rep(valeurs.includes('pnj') ? 'pnj' : 'quitter');
     }
     case 'pnj_dialogue': {
       const troc = valeurs.find((v) => v.startsWith('troc:'));
       if (troc && rng.suivant() < 0.8) return rep(troc);
-      const conf = pnjDe(p.noeud)?.confiance ?? 3;
+      const conf = pnjPour(p, p.noeud)?.confiance ?? 3;
       return rep(conf >= 4 && rng.suivant() < 0.6 ? 'presser' : 'ecouter');
     }
     case 'hypothese':

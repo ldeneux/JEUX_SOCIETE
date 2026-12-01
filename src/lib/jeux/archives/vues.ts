@@ -1,6 +1,6 @@
 import type { VueConsole, VueJoueur } from '../contract';
-import { CATEGORIES, CARTES_PAR_CAT, NOEUD_PAR_ID, NOEUDS, OBJETS, PERSO_PAR_CODE, PNJS, pnjDe } from './donnees';
-import { QUOTA_HYPOTHESES, accesAtlantide, descripteursAR, destinations, destinationsRaccourci, joueur, joueurActif, joursRestants, enFinDeSablier, nbEcartees, nomCarte, pVrai, porteeDe, sitesBloques, trajetsDe, type EtatAR, type JoueurAR } from './regles';
+import { CATEGORIES, CARTES_PAR_CAT, NOEUD_PAR_ID, NOEUDS, OBJETS, PERSO_PAR_CODE, PNJS } from './donnees';
+import { GAIN_RESSOURCEMENT, QUOTA_HYPOTHESES, SEUIL_RESSOURCEMENT, accesAtlantide, peutSeRessourcer, descripteursAR, destinations, destinationsRaccourci, joueur, joueurActif, joursRestants, enFinDeSablier, nbEcartees, nomCarte, pVrai, pnjPour, porteeDe, sitesBloques, trajetsDe, type ActionPub, type EtatAR, type JoueurAR } from './regles';
 
 /** `pct` : certitude d'innocence. 100 % (main, carte montrée, indice certain) : grisée d'office. Moins (témoignage non vérifié, ex. 60 %) : jamais grisée, le joueur décide. */
 export interface LigneCarnet { id: string; nom: string; statut: 'main' | 'montree' | 'innocente' | 'incertaine' | 'inconnue'; detail?: string; pct?: number }
@@ -27,6 +27,23 @@ const TITRES_ETAPE: Record<string, string> = {
   fin: 'Fin de ton tour', a_suspect: 'Ton accusation', a_artefact: 'Ton accusation', a_lieu: 'Ton accusation', a_mobile: 'Ton accusation',
 };
 
+/** Action publique mise en forme pour la console (cartes d'hypothèse avec nom + id d'image). */
+function actionConsole(a: ActionPub) {
+  return {
+    type: a.type, icone: a.icone, texte: a.texte, jours: a.jours ?? null,
+    hyp: a.hyp ? {
+      refutee: a.hyp.refutee,
+      cartes: (['suspect', 'artefact', 'lieu', 'mobile'] as const).map((cat) => ({ cat, carte: a.hyp![cat], nom: nomCarte(a.hyp![cat]) })),
+    } : null,
+  };
+}
+
+/** Noms de tous les joueurs qui ont réfuté une hypothèse (séparés par des virgules), ou null si personne. */
+function nomsRefuteurs(d: EtatAR, h: EtatAR['hypotheses'][number]): string | null {
+  const ids = h.refutePars ?? (h.refutePar ? [h.refutePar] : []);
+  return ids.length ? ids.map((id) => joueur(d, id)?.pseudo ?? '?').join(', ') : null;
+}
+
 /** Données privées du téléphone : carnet, plateau, PNJ et ce que ce joueur peut faire sur la carte. Aucune solution ici. */
 function donneesJoueur(d: EtatAR, j: JoueurAR, perso: (typeof PERSO_PAR_CODE)[string]) {
   const actif = d.phase === 'fin' ? null : joueurActif(d);
@@ -52,6 +69,8 @@ function donneesJoueur(d: EtatAR, j: JoueurAR, perso: (typeof PERSO_PAR_CODE)[st
     joursRestants: joursRestants(d, j),
     dernierJour: enFinDeSablier(d, j),
     refut: j.refut ?? null,
+    /** Tant qu'un joueur doit encore choisir sa carte, l'auteur attend : la fenêtre de réfutation s'ouvre quand tout le monde a répondu. */
+    refutEnCours: d.phase === 'refutation',
     horloges: [...d.joueurs].sort((a, b) => a.jours - b.jours).map((x) => ({ id: x.id, pseudo: x.pseudo, perso: x.perso, restants: joursRestants(d, x), elimine: x.elimine, actif: !!actif && actif.id === x.id, moi: x.id === j.id })),
     quotaMax: QUOTA_HYPOTHESES,
     supremeDispo: !j.supremeUtilise,
@@ -59,8 +78,8 @@ function donneesJoueur(d: EtatAR, j: JoueurAR, perso: (typeof PERSO_PAR_CODE)[st
     monTour,
     actif: actif ? { id: actif.id, pseudo: actif.pseudo } : null,
     nbCartes: j.main.length,
-    dialogue: monTour && d.etape === 'pnj_dialogue' && pnjDe(j.noeud)
-      ? { code: pnjDe(j.noeud)!.code, nom: pnjDe(j.noeud)!.nom, role: pnjDe(j.noeud)!.role, parole: pnjDe(j.noeud)!.parole, confiance: pnjDe(j.noeud)!.confiance, ecartees: nbEcartees(j), pVrai: Math.round(pVrai(pnjDe(j.noeud)!) * 100), premier: !!j.debut, specialite: pnjDe(j.noeud)!.specialite ?? null, lieu: NOEUD_PAR_ID[j.noeud].nom }
+    dialogue: monTour && d.etape === 'pnj_dialogue' && pnjPour(j, j.noeud)
+      ? { code: pnjPour(j, j.noeud)!.code, nom: pnjPour(j, j.noeud)!.nom, role: pnjPour(j, j.noeud)!.role, parole: pnjPour(j, j.noeud)!.parole, confiance: pnjPour(j, j.noeud)!.confiance, ecartees: nbEcartees(j), pVrai: Math.round(pVrai(pnjPour(j, j.noeud)!) * 100), premier: !!j.debut, specialite: pnjPour(j, j.noeud)!.specialite ?? null, lieu: NOEUD_PAR_ID[j.noeud].nom }
       : null,
     pnjDernier: j.pnjDernier ?? null,
     narration: d.narration,
@@ -69,7 +88,7 @@ function donneesJoueur(d: EtatAR, j: JoueurAR, perso: (typeof PERSO_PAR_CODE)[st
       manche: h.manche,
       auteur: d.joueurs.find((x) => x.id === h.auteur)?.pseudo ?? '?',
       cartes: [['suspect', h.suspect], ['artefact', h.artefact], ['lieu', h.lieu], ['mobile', h.mobile]].map(([cat, id]) => ({ cat, id, nom: nomCarte(id) })),
-      refute: h.refutePar ? d.joueurs.find((x) => x.id === h.refutePar)?.pseudo ?? '?' : null,
+      refute: nomsRefuteurs(d, h),
     })),
     dests,
     destsMode: d.etape === 'raccourci' ? 'raccourci' : 'pas',
@@ -77,21 +96,28 @@ function donneesJoueur(d: EtatAR, j: JoueurAR, perso: (typeof PERSO_PAR_CODE)[st
     portee: porteeDe(d, j),
     bloques: sitesBloques(d, j),
     camp: j.campId ?? null,
-    bonus: j.bonus ?? null,
+    /** Ressourcement au camp (sous 30 jours restants : +5 jours contre le tour). */
+    ressourcement: { seuil: SEUIL_RESSOURCEMENT, gain: GAIN_RESSOURCEMENT, dispo: peutSeRessourcer(d, j) },
     pistes: j.pistes?.length ?? 0,
     atlantideOuverte: accesAtlantide(j),
     /** Collection : les 3 reliques d'accès à l'Atlantide et les 5 objets d'échange (possédés, ou déjà troqués contre une information). */
-    objets: OBJETS.map((o) => ({ id: o.id, nom: o.nom, cat: o.cat, resume: o.resume, possede: (j.objets ?? []).includes(o.id), cede: j.troques?.[o.id] ?? null })),
+    objets: OBJETS.map((o) => {
+      const possede = (j.objets ?? []).includes(o.id);
+      const cede = j.troques?.[o.id] ?? null;
+      // Un objet d'échange n'existe qu'en un exemplaire : s'il n'est plus caché et que ce n'est pas moi, un autre enquêteur l'a pris.
+      const pris = o.cat === 'echange' && !possede && !cede && !!d.cachettes && !Object.values(d.cachettes).includes(o.id);
+      return { id: o.id, nom: o.nom, cat: o.cat, resume: o.resume, possede, cede, pris };
+    }),
     noeuds: NOEUDS.map((n) => ({
       fouille: j.fouilles?.[n.id] ?? null, camp: n.id === j.campId,
       id: n.id, nom: n.nom, type: n.type, x: n.x, y: n.y, region: n.region, epoque: n.epoque, role: n.role, ferme: d.fermes.includes(n.id),
-      visite: j.lieuxVisites.includes(n.id), pnj: n.pnj ?? null,
+      visite: j.lieuxVisites.includes(n.id), pnj: pnjPour(j, n.id)?.code ?? null,
       quota: j.quotas?.[n.id] ?? 0, bloque: !!j.bloques?.[n.id], acces: n.id !== 'atlantide' || accesAtlantide(j),
     })),
     pions: d.joueurs.map((p) => ({ id: p.id, pseudo: p.pseudo, perso: p.perso, noeud: p.noeud, elimine: p.elimine, moi: p.id === j.id })),
-    pnj: PNJS.map((p) => {
+    pnj: PNJS.filter((p) => !j.pnjActifs || j.pnjActifs.includes(p.code)).map((p) => {
       const site = NOEUDS.find((n) => n.pnj === p.code);
-      return { code: p.code, nom: p.nom, role: p.role, confiance: p.confiance, specialite: p.specialite ?? null, noeud: site?.id ?? null, lieu: site?.nom ?? null, vu: j.vusPNJ.includes(p.code), ici: pnjDe(j.noeud)?.code === p.code };
+      return { code: p.code, nom: p.nom, role: p.role, confiance: p.confiance, specialite: p.specialite ?? null, noeud: site?.id ?? null, lieu: site?.nom ?? null, vu: j.vusPNJ.includes(p.code), ici: pnjPour(j, j.noeud)?.code === p.code };
     }),
   };
 }
@@ -147,7 +173,7 @@ export function vueConsoleAR(d: EtatAR): VueConsole {
       badges: [PERSO_PAR_CODE[j.perso].nom, j.elimine ? 'écarté' : '', fin && j.ia ? '🤖' : ''].filter(Boolean),
     })),
     donnees: {
-      noeuds: NOEUDS.map((n) => ({ id: n.id, nom: n.nom, type: n.type, x: n.x, y: n.y, epoque: n.epoque, ferme: d.fermes.includes(n.id), pnj: n.pnj ?? null })),
+      noeuds: NOEUDS.map((n) => ({ id: n.id, nom: n.nom, type: n.type, x: n.x, y: n.y, epoque: n.epoque, ferme: d.fermes.includes(n.id), pnj: null })),
       pions: d.joueurs.map((j) => ({ id: j.id, pseudo: j.pseudo, perso: j.perso, noeud: j.noeud, elimine: j.elimine })),
       actif: actif?.id ?? null,
       manche: d.manche,
@@ -156,9 +182,21 @@ export function vueConsoleAR(d: EtatAR): VueConsole {
       horloges: d.joueurs.map((x) => ({ id: x.id, restants: joursRestants(d, x) })),
       etape: d.etape,
       journal: d.journal.slice(-14),
+      /** Console : la réfutation est ANONYME (ni qui, ni quelle carte). Une carte = { cat, carte (id pour l'image), nom }. */
+      enqueteurs: d.joueurs.map((j) => ({
+        id: j.id, pseudo: j.pseudo, perso: j.perso, role: PERSO_PAR_CODE[j.perso].nom,
+        restants: joursRestants(d, j), critique: joursRestants(d, j) < SEUIL_RESSOURCEMENT, elimine: j.elimine,
+        lieu: NOEUD_PAR_ID[j.noeud].nom, actif: !!actif && actif.id === j.id,
+        actions: (j.actions ?? []).map(actionConsole),
+      })),
+      zoom: d.derniere ? (() => {
+        const j = joueur(d, d.derniere.joueur)!;
+        return { joueur: j.pseudo, perso: j.perso, role: PERSO_PAR_CODE[j.perso].nom, lieu: NOEUD_PAR_ID[j.noeud].nom, restants: joursRestants(d, j), enVerification: d.phase === 'refutation', ...actionConsole(d.derniere.action) };
+      })() : null,
+      seuilRessourcement: SEUIL_RESSOURCEMENT,
       hypothese: h && {
         auteur: joueur(d, h.auteur)!.pseudo, suspect: nomCarte(h.suspect), artefact: nomCarte(h.artefact),
-        lieu: nomCarte(h.lieu), mobile: nomCarte(h.mobile), refutePar: h.refutePar ? joueur(d, h.refutePar)!.pseudo : null,
+        lieu: nomCarte(h.lieu), mobile: nomCarte(h.mobile), refutee: !!h.refutePar,
         resolue: d.phase !== 'refutation',
       },
       solution: fin

@@ -10,7 +10,7 @@ import { CARTE_PAR_ID, PERSO_PAR_CODE, distances } from '@/lib/jeux/archives/don
 import { imgCarte } from '@/lib/jeux/archives/images';
 
 interface NoeudJ { id: string; nom: string; type: 'lieu' | 'secondaire'; x: number; y: number; region: string; epoque: string; role: string; ferme: boolean; visite: boolean; pnj: string | null; quota: number; bloque: boolean; acces: boolean; fouille: 'rapide' | 'approfondie' | null; camp: boolean }
-interface ObjetJ { id: string; nom: string; cat: 'relique' | 'echange'; resume: string; possede: boolean; cede: string | null }
+interface ObjetJ { id: string; nom: string; cat: 'relique' | 'echange'; resume: string; possede: boolean; cede: string | null; pris: boolean }
 interface PionJ { id: string; pseudo: string; perso: string; noeud: string; elimine: boolean; moi: boolean }
 interface PnjJ { code: string; nom: string; role: string; confiance: number; specialite: string | null; noeud: string | null; lieu: string | null; vu: boolean; ici: boolean }
 export interface DonneesJoueur extends DonneesCarnet {
@@ -18,13 +18,14 @@ export interface DonneesJoueur extends DonneesCarnet {
   actif: { id: string; pseudo: string } | null; nbCartes: number; dests: Record<string, number>; destsMode: 'pas' | 'raccourci';
   /** Durée (jours) du trajet le plus court depuis ta position vers chaque site atteignable ; portée max d'un trajet ; sites bloqués pour toi. */
   trajets: Record<string, number>; portee: number; bloques: string[];
-  /** Camp de base (site de départ), bonus de ravitaillement en attente, pistes brutes à recouper, Atlantide ouverte, et la collection d'objets. */
-  camp: string | null; bonus: 'portee' | 'fouille' | null; pistes: number; atlantideOuverte: boolean; objets: ObjetJ[];
+  /** Camp de base (site de départ), pistes brutes à recouper, Atlantide ouverte, et la collection d'objets. */
+  camp: string | null; ressourcement: { seuil: number; gain: number; dispo: boolean }; pistes: number; atlantideOuverte: boolean; objets: ObjetJ[];
   noeuds: NoeudJ[]; pions: PionJ[]; pnj: PnjJ[];
   dialogue: { code: string; nom: string; role: string; parole: string; confiance: number; pVrai: number; ecartees: number; premier: boolean; specialite: string | null; lieu: string } | null;
   pnjDernier: { code: string; nom: string; issue: 'ecoute' | 'succes' | 'echec' | 'depart'; lignes: string[]; confiance: number; incertain: boolean } | null;
   joursRestants: number; dernierJour: boolean; quotaMax: number; supremeDispo: boolean;
-  refut: { n: number; par: string | null; parPerso: string | null; carte: string | null } | null;
+  refut: { n: number; reponses: { par: string; parPerso: string; carte: string }[] } | null;
+  refutEnCours: boolean;
   horloges: { id: string; pseudo: string; perso: string; restants: number; elimine: boolean; actif: boolean; moi: boolean }[];
   narration: string; chronique: string[];
   hypotheses: { manche: number; auteur: string; cartes: { cat: string; id: string; nom: string }[]; refute: string | null }[];
@@ -157,7 +158,7 @@ export function ArchivesJoueur({ code, vue, version, pseudos, secondes, pseudo }
               <span>⛺ Camp : <b>{noeud[d.camp]?.nom}</b></span>
               <span>🏺 <b>{d.objets.filter((o) => o.cat === 'relique' && o.possede).length}</b>/3 reliques découvertes{d.atlantideOuverte ? ' · Atlantide ouverte' : ''}</span>
               {d.pistes > 0 && <span className="a-faire">🔎 <b>{d.pistes}</b> piste{d.pistes > 1 ? 's' : ''} à recouper au camp</span>}
-              {d.bonus && <span className="bonus">🎒 {d.bonus === 'portee' ? '+1 jour de portée au prochain trajet' : '−1 jour sur la prochaine fouille approfondie'}</span>}
+              {d.ressourcement.dispo && <span className="bonus">⛺ Sablier critique : ressource-toi au camp (+{d.ressourcement.gain} j)</span>}
             </div>
           )}
           {!fin && d.horloges && (
@@ -235,7 +236,7 @@ export function ArchivesJoueur({ code, vue, version, pseudos, secondes, pseudo }
             {perso?.actif && <span className={`ap-tag ${d.pouvoirUtilise ? 'gris' : 'or'}`}>{d.pouvoirUtilise ? 'Pouvoir déjà utilisé' : 'Pouvoir disponible'}</span>}
             <ul className="ap-stats">
               <li><b>{d.noeuds.filter((n) => n.type === 'lieu' && n.visite).length}</b> / 12 lieux visités</li>
-              <li><b>{d.pnj.filter((p) => p.vu).length}</b> / 15 PNJ consultés</li>
+              <li><b>{d.pnj.filter((p) => p.vu).length}</b> / {d.pnj.length} PNJ consultés</li>
               <li><b>{d.nbCartes}</b> cartes en main</li>
             </ul>
           </div>
@@ -263,7 +264,7 @@ export function ArchivesJoueur({ code, vue, version, pseudos, secondes, pseudo }
             <div className="secrets">{[...vue.secrets].reverse().map((s, i) => <div key={i}><b>{s.libelle}</b>{s.valeur}</div>)}</div>
           ) : <p className="ap-doux">Aucun indice pour l’instant : interroge un PNJ ou formule une hypothèse.</p>}
 
-          <h2 className="ap-h2" style={{ marginTop: '1.2rem' }}>Les 15 PNJ</h2>
+          <h2 className="ap-h2" style={{ marginTop: '1.2rem' }}>Les {d.pnj.length} PNJ</h2>
           <p className="ap-doux">Chaque témoin ne parle qu’une fois par enquêteur. Sur un lieu principal, interroger le PNJ remplace ton hypothèse ; sur un site secondaire, c’est tout l’intérêt de la visite.</p>
           <ul className="ap-pnj">
             {d.pnj.map((p) => (
@@ -300,7 +301,7 @@ export function ArchivesJoueur({ code, vue, version, pseudos, secondes, pseudo }
             finally { setEnvoi(false); }
           }} />
       )}
-      {d.refut && refutVu !== d.refut.n && !d.dialogue && (
+      {d.refut && !d.refutEnCours && refutVu !== d.refut.n && !d.dialogue && (
         <ReveleRefutation r={d.refut} onFermer={() => { setRefutVu(d.refut!.n); try { localStorage.setItem(`arch-refut-${code}`, String(d.refut!.n)); } catch { /* ignoré */ } }} />
       )}
       {!d.dialogue && d.pnjDernier && resultatVu !== `${d.joursRestants}:${d.pnjDernier.code}:${d.pnjDernier.issue}` && (
@@ -487,7 +488,7 @@ function GrilleTrajets({ d, onInspecter }: { d: DonneesJoueur; onInspecter: (id:
   const lignes = useMemo(() => d.noeuds.map((o) => ({ o, dist: distances(o.id, d.bloques) })), [d.noeuds, d.bloques]);
   return (
     <div className="ap-grille-bloc">
-      <p className="ap-doux">Clique une ligne pour inspecter le site. 1 à 4 jours : tout le monde · 5 jours : Explorateur (ou bonus de ravitaillement) · 6 jours et plus : trop loin.</p>
+      <p className="ap-doux">Clique une ligne pour inspecter le site. 1 à 4 jours : tout le monde · 5 jours : Explorateur · 6 jours et plus : trop loin.</p>
       <div className="ap-grille-defil">
         <table className="ap-grille">
           <thead>
@@ -545,7 +546,7 @@ function Inspecteur({ d, n, pnj, envoi, erreur, onAller }: { d: DonneesJoueur; n
           </div>
         )}
         <div className="ap-quota"><span>Fouille</span><b>{n.fouille === 'approfondie' ? '🔦 Fouillé à fond' : n.fouille === 'rapide' ? '🔎 Fouille rapide faite' : 'Non fouillé'}</b></div>
-        {n.camp && <p className="ap-doux">⛺ Ton camp de base : on y analyse les pistes (1 jour), on y déchiffre les reliques et on s’y ravitaille gratuitement au retour.</p>}
+        {n.camp && <p className="ap-doux">⛺ Ton camp de base : on y analyse les pistes (1 jour), on y déchiffre les reliques et, sous {d.ressourcement.seuil} jours restants, on s’y ressource (+{d.ressourcement.gain} jours contre ton tour).</p>}
         {!n.acces && <div className="erreur">🔒 Atlantide est verrouillée : réunis les 3 reliques (fouilles approfondies) puis analyse-les à ton camp de base.</div>}
         {n.id === 'atlantide' && n.acces && d.supremeDispo && <p className="ap-doux">🔱 Ici, une fois par partie : la Consultation suprême élimine une carte de ton choix, avec certitude.</p>}
         <div className="ap-contact">
@@ -575,23 +576,34 @@ function ReveleRefutation({ r, onFermer }: { r: NonNullable<DonneesJoueur['refut
     return () => clearInterval(t);
   }, []);
   useEffect(() => { if (reste <= 0) onFermer(); }, [reste, onFermer]);
-  const carte = r.carte ? CARTE_PAR_ID[r.carte] : null;
+  const reponses = r.reponses;
   const CAT: Record<string, string> = { suspect: 'Suspect', artefact: 'Artefact', lieu: 'Lieu', mobile: 'Mobile' };
   return (
     <div className="ap-modale" role="dialog" aria-modal="true" aria-label="Réfutation" onClick={onFermer}>
       <div className="ap-modale-carte ap-refut" onClick={(e) => e.stopPropagation()}>
-        {carte ? (
+        {reponses.length > 0 ? (
           <>
             <div className="ap-refut-qui">
-              {r.parPerso && (/* eslint-disable-next-line @next/next/no-img-element */ <img src={imgPerso(r.parPerso)} alt="" />)}
-              <div><small>Ton hypothèse est réfutée</small><b>{r.par} te montre cette carte</b></div>
+              {reponses.length === 1 && (/* eslint-disable-next-line @next/next/no-img-element */ <img src={imgPerso(reponses[0].parPerso)} alt="" />)}
+              <div>
+                <small>Ton hypothèse est réfutée</small>
+                <b>{reponses.length === 1 ? `${reponses[0].par} te montre cette carte` : `${reponses.length} joueurs te montrent une carte`}</b>
+              </div>
             </div>
-            <figure className="ap-refut-carte">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={imgCarte(carte.cat, carte.id)} alt={carte.nom} />
-              <figcaption><span>{CAT[carte.cat]}</span><b>{carte.nom}</b></figcaption>
-            </figure>
-            <p className="ap-doux">Cette carte est donc <b>hors de la solution</b>. Pense à la barrer dans ton carnet.</p>
+            <div className="ap-refut-cartes">
+              {reponses.map((x) => {
+                const carte = CARTE_PAR_ID[x.carte];
+                if (!carte) return null;
+                return (
+                  <figure className="ap-refut-carte" key={`${x.par}-${x.carte}`}>
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img src={imgCarte(carte.cat, carte.id)} alt={carte.nom} />
+                    <figcaption><span>{reponses.length > 1 ? `${x.par} · ` : ''}{CAT[carte.cat]}</span><b>{carte.nom}</b></figcaption>
+                  </figure>
+                );
+              })}
+            </div>
+            <p className="ap-doux">{reponses.length > 1 ? 'Ces cartes sont donc' : 'Cette carte est donc'} <b>hors de la solution</b>. Pense à {reponses.length > 1 ? 'les barrer' : 'la barrer'} dans ton carnet.</p>
           </>
         ) : (
           <>
@@ -618,7 +630,7 @@ export function ChoixDeplacement({ d, envoi, erreur, onRester, onCarte }: { d: D
       {peutRester && (
         <button type="button" className="ap-choix" disabled={envoi} onClick={onRester}>
           <b>📍 Rester à {ici?.nom}</b>
-          <small>{auCamp ? 'Gratuit au camp de base : analyse, ravitaillement' : '1 jour : fouiller, interroger, formuler une hypothèse'}</small>
+          <small>{auCamp ? 'Gratuit au camp de base : analyse, ressourcement' : '1 jour : fouiller, interroger, formuler une hypothèse'}</small>
         </button>
       )}
       <button type="button" className="ap-choix primaire" disabled={envoi} onClick={onCarte}>
@@ -658,16 +670,17 @@ export function CollectionObjets({ d }: { d: DonneesJoueur }) {
 }
 
 function CarteObjet({ o }: { o: ObjetJ }) {
-  const etat = o.possede ? 'possede' : o.cede ? 'cede' : 'inconnu';
+  const etat = o.possede ? 'possede' : o.cede ? 'cede' : o.pris ? 'pris' : 'inconnu';
   return (
     <li className={`ap-objet ${etat}`}>
       <div className="ap-objet-img">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src={imgObjet(o.id)} alt="" loading="lazy" />
-        {etat === 'cede' && <i>✓</i>}
+        {(etat === 'possede' || etat === 'cede') && <i>✓</i>}
+        {etat === 'pris' && <i className="non">✗</i>}
       </div>
       <b>{o.nom}</b>
-      <small>{etat === 'possede' ? (o.cat === 'relique' ? 'Découverte · reste sur place' : 'En poche · usage unique') : etat === 'cede' ? `Troqué à ${o.cede}` : 'Pas encore trouvé'}</small>
+      <small>{etat === 'possede' ? (o.cat === 'relique' ? 'Découverte · reste sur place' : 'En poche · usage unique') : etat === 'cede' ? `Troqué à ${o.cede}` : etat === 'pris' ? 'Déjà pris par un autre enquêteur' : 'Pas encore trouvé'}</small>
     </li>
   );
 }

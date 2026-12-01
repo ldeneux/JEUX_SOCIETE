@@ -4,7 +4,7 @@
 import type { JeuModule, JoueurId, Manifeste, Resultat, SetupCtx, Transition } from '../contract';
 import { configSchema, type Config } from './config';
 import { iaAR } from './ia';
-import { appliquerAR, attenteAR, avancerAR, creerEtat, joueur, validerAR, type Ctx, type EtatAR } from './regles';
+import { appliquerAR, attenteAR, avancerAR, completerPnj, creerEtat, joueur, validerAR, type Ctx, type EtatAR } from './regles';
 import { vueConsoleAR, vueJoueurAR } from './vues';
 
 export { configSchema };
@@ -19,7 +19,7 @@ const manifeste: Manifeste = {
   dureeMinutes: 45,
   modes: [
     { code: 'classique', nom: 'Enquête classique', description: 'Le premier à trouver la solution l’emporte.' },
-    { code: 'course', nom: 'Course contre le temps', description: '12 manches maximum : sinon, les Archives se referment.' },
+    { code: 'course', nom: 'Course contre le temps', description: '40 jours maximum : sinon, les Archives se referment.' },
     { code: 'vivantes', nom: 'Archives vivantes', description: 'Des événements bousculent l’enquête : sites fermés, témoins indiscrets.' },
   ],
   options: [
@@ -35,6 +35,7 @@ const manifeste: Manifeste = {
 
 const executer = (etat: EtatAR, rng: Ctx['rng'], f: (c: Ctx) => void): Transition<EtatAR> => {
   const c: Ctx = { d: structuredClone(etat), ev: [], rng };
+  completerPnj(c.d, rng); // partie commencée avant la règle des 8 PNJ : on la met à niveau
   f(c);
   return { etat: c.d, evenements: c.ev };
 };

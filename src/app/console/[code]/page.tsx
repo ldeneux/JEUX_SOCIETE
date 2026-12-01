@@ -93,11 +93,11 @@ export default function ConsolePartie() {
       <>
         <div className={`fond ${salon?.jeu_code === 'archives' ? 'archives' : 'vote leger'}`} />
         <main className="conteneur plateau">
-          {salon?.jeu_code === 'archives' ? <PlateauArchives vue={diff.vue} secondes={secondes} /> : salon?.jeu_code === 'eldoria' ? <PlateauEldoria vue={diff.vue} secondes={secondes} /> : <PlateauConsole vue={diff.vue} secondes={secondes} />}
+          {salon?.jeu_code === 'archives' ? <PlateauArchives vue={diff.vue} secondes={secondes} onNouvelle={() => router.push('/console')} /> : salon?.jeu_code === 'eldoria' ? <PlateauEldoria vue={diff.vue} secondes={secondes} /> : <PlateauConsole vue={diff.vue} secondes={secondes} />}
           <button className="btn" style={{ position: 'fixed', bottom: 'calc(.8rem + var(--bas))', left: '1rem', minHeight: 40, padding: '.4rem .9rem' }} onClick={() => { setVoix(!voix); speechSynthesis?.cancel(); }}>
             {voix ? '🔊' : '🔇'}
           </button>
-          {diff.vue.ecran === 'fin' && (
+          {diff.vue.ecran === 'fin' && salon?.jeu_code !== 'archives' && (
             <div style={{ textAlign: 'center', marginTop: '1rem' }}>
               <button className="btn btn-or btn-grand" onClick={() => router.push('/console')}>Nouvelle partie</button>
             </div>

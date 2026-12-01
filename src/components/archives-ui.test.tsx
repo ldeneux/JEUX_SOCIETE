@@ -16,7 +16,9 @@ describe('rendu des écrans Archives avec de vraies données', () => {
     expect(html).toContain('Tour Eiffel');
     expect(html).toContain('Big Ben');
     expect(html).toContain('Bibliothèque d’Alexandrie');
-    expect(html).toContain('Journal d’enquête');
+    expect(html).toContain('Zoom action en cours');
+    expect(html).toContain('arch-console');
+    expect(html).not.toContain('Journal d’enquête'); // tout tient sur un écran : plus de journal défilant
     for (const j of joueurs) expect(html).toContain(j.pseudo);
     const vue = archives.vueJoueur(d, 'j0');
     const carnet = renderToString(<CarnetArchives donnees={vue.donnees as unknown as DonneesCarnet} />);
