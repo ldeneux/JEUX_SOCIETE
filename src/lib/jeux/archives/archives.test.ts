@@ -969,7 +969,9 @@ describe('budget de 6 jours par tour, hypothèse à 3 jours, accusation à 15 jo
     if (d.phase === 'refutation') d = archives.avancer(d, creerRng('r2')).etat as EtatAR;
     expect(d.joueurs.find((x) => x.id === t.id)!.jours).toBe(6);
     expect(d.joueurs.find((x) => x.id === t.id)!.budget).toBe(0);
-    expect(d.etape).toBe('fin');
+    // Plus rien d'autre à faire que « terminer » (et pas d'accusation le même tour qu'une hypothèse) : le tour se ferme tout seul.
+    expect(d.ordre[d.actif]).not.toBe(t.id);
+    expect(d.etape).toBe('deplacement');
   });
 
   it('fouille lourde : la table n’apprend que le TYPE de résultat, jamais l’objet ni l’élément innocenté ; la fouille légère est discrète', () => {
@@ -1118,5 +1120,66 @@ describe('retour immédiat des fouilles, enquête identifiée, rejouer avec les 
     const valeurs = Object.values(archives.persosDe!(bancal));
     expect(new Set(valeurs).size).toBe(4);
     expect(archives.persosDe!(bancal).j1).toBe(persos.j1);
+  });
+});
+
+
+describe('accusation de n’importe où, fermeture automatique du tour', () => {
+  const nouvelle = (seed: string) => {
+    const joueurs = [0, 1, 2].map((i) => ({ id: `j${i}`, pseudo: `P${i}`, place: i }));
+    const d = structuredClone(setupTousPnj({ joueurs, mode: 'classique', config: archives.configSchema.parse({}), rng: creerRng(seed) }).etat as EtatAR);
+    d.joueurs.forEach((x) => { x.debut = false; x.perso = 'archeologue'; });
+    const id = d.ordre[d.actif];
+    const p = () => d.joueurs.find((x) => x.id === id)!;
+    const opts = (e = d) => { const a = archives.vueJoueur(e, id).actions[0]; return a && a.type === 'choix' ? a.options.map((o) => o.valeur) : []; };
+    return { d, id, p, opts };
+  };
+
+  it('on peut accuser depuis n’importe quel lieu (pas seulement le camp), tant qu’aucune hypothèse n’a été faite ce tour', () => {
+    const t = nouvelle('acc-any-1');
+    t.p().noeud = 'colisee'; t.d.etape = 'hypothese';
+    expect(t.p().campId).not.toBe('colisee');
+    expect(t.opts()).toContain('accuser');
+    t.d.etape = 'fin';
+    expect(t.opts()).toContain('accuser');
+    // Accusation complète depuis le Colisée : la bonne gagne.
+    const sol = t.d.solution; const rng = creerRng('a');
+    let d = archives.appliquer(t.d, t.id, { id: 'fin', valeur: 'accuser' }, rng).etat as EtatAR;
+    for (const [k, v] of [['a_suspect', sol.suspect], ['a_artefact', sol.artefact], ['a_lieu', sol.lieu], ['a_mobile', sol.mobile]] as const) d = archives.appliquer(d, t.id, { id: k, valeur: v }, rng).etat as EtatAR;
+    expect(archives.resultat(d)!.vainqueurs).toEqual([t.id]);
+  });
+
+  it('pas d’accusation dans le même tour qu’une hypothèse ; elle revient au tour suivant', () => {
+    const t = nouvelle('acc-any-2');
+    t.p().noeud = 'colisee'; t.d.etape = 'hypothese';
+    const sol = t.d.solution;
+    t.d.brouillon = { suspect: sol.suspect, artefact: sol.artefact, mobile: sol.mobile } as never; t.d.etape = 'h_mobile';
+    let d = archives.appliquer(t.d, t.id, { id: 'mobile', valeur: sol.mobile }, creerRng('h')).etat as EtatAR;
+    if (d.phase === 'refutation') d = archives.avancer(d, creerRng('r')).etat as EtatAR;
+    expect(d.hypCeTour).toBe(true);
+    if (d.ordre[d.actif] === t.id) expect(t.opts(d)).not.toContain('accuser'); // il reste du budget : menu sans accusation
+    // Tour suivant (celui du même joueur ou d'un autre) : l'accusation est de nouveau offerte.
+    d.etape = 'fin'; d.hypCeTour = false;
+    d.actif = d.ordre.indexOf(t.id);
+    expect(t.opts(d)).toContain('accuser');
+  });
+
+  it('quand la seule action possible est « terminer mon tour », le tour se ferme tout seul', () => {
+    // Trajet de 3 jours + hypothèse (3 jours) = 6 jours : plus rien à faire, accusation interdite ce tour-ci → fermeture automatique.
+    const t = nouvelle('auto-1');
+    t.p().noeud = 'eiffel'; t.d.etape = 'deplacement';
+    let d = archives.appliquer(t.d, t.id, { id: 'dest', valeur: 'pyramides' }, creerRng('x')).etat as EtatAR; // 3 jours
+    const sol = d.solution;
+    d.brouillon = { suspect: sol.suspect, artefact: sol.artefact, mobile: sol.mobile } as never; d.etape = 'h_mobile';
+    d = archives.appliquer(d, t.id, { id: 'mobile', valeur: sol.mobile }, creerRng('y')).etat as EtatAR;
+    if (d.phase === 'refutation') d = archives.avancer(d, creerRng('z')).etat as EtatAR;
+    expect(d.joueurs.find((x) => x.id === t.id)!.budget).toBe(0);
+    expect(d.ordre[d.actif]).not.toBe(t.id);
+    // À l'inverse, sans hypothèse l'accusation reste possible : le joueur garde la main pour choisir.
+    const u = nouvelle('auto-2');
+    u.p().noeud = 'colisee'; u.d.etape = 'hypothese';
+    const e = archives.appliquer(u.d, u.id, { id: 'hypothese', valeur: 'fouille_approfondie' }, creerRng('f')).etat as EtatAR;
+    expect(e.ordre[e.actif]).toBe(u.id);
+    expect(u.opts(e)).toContain('accuser');
   });
 });

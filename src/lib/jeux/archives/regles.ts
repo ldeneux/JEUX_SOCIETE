@@ -97,6 +97,8 @@ export interface Hypothese extends Solution {
 }
 
 export interface EtatAR {
+  /** Une hypothèse a déjà été formulée pendant ce tour : l'accusation est alors impossible jusqu'au tour suivant. */
+  hypCeTour?: boolean;
   /** Identifiant de cette enquête (change à chaque nouvelle enquête dans le même salon). */
   partie?: string;
   /** Le sablier est vide : accusation obligatoire pour tout le monde, une dernière fois. */
@@ -301,6 +303,7 @@ function debutTour(c: Ctx) {
   p.pnjDernier = null;
   p.fouilleDernier = null;
   d.aBouge = false;
+  d.hypCeTour = false;
   p.budget = BUDGET_TOUR;
   const vide = enFinDeSablier(d, p);
   // Sablier vide : dernière tentative désespérée, quitte ou double (accusation obligatoire, où que l'on soit).
@@ -664,6 +667,7 @@ function lancerHypothese(c: Ctx, p: JoueurAR) {
     lieu: p.noeud, refutePar: null, manche: d.manche,
   };
   depenser(c, p, COUT_HYPOTHESE);
+  d.hypCeTour = true;
   d.hypotheses.push(h);
   d.hypCourante = h;
   const q = ((p.quotas ??= {})[p.noeud] = (p.quotas[p.noeud] ?? 0) + 1);
@@ -807,6 +811,13 @@ function optionsFouille(d: EtatAR, j: JoueurAR) {
   ];
 }
 
+const optionAccuser = (d: EtatAR, j: JoueurAR) => ({
+  valeur: 'accuser',
+  libelle: joursRestants(d, j) >= COUT_ACCUSATION
+    ? `⚖️ Accuser maintenant, d’où que tu sois (coûte ${COUT_ACCUSATION} jours, une seule chance)`
+    : `⚠️ Accusation désespérée (moins de ${COUT_ACCUSATION} jours) : quitte ou double`,
+});
+
 export function descripteursAR(d: EtatAR, j: JoueurAR): Descripteur[] {
   if (d.phase === 'fin') return [];
   if (d.phase === 'refutation') {
@@ -852,6 +863,7 @@ export function descripteursAR(d: EtatAR, j: JoueurAR): Descripteur[] {
           ...(j.bloques?.[j.noeud] || budgetDe(j) < COUT_HYPOTHESE ? [] : [{ valeur: 'oui', libelle: `Formuler une hypothèse ici (${COUT_HYPOTHESE} jours)` }]),
           ...(j.noeud === 'atlantide' && !j.supremeUtilise ? [{ valeur: 'supreme', libelle: '🔱 Consultation suprême : éliminer une carte avec certitude (1 fois par partie)' }] : []),
           ...(pnjDisponible(j, j.noeud) && peutInterroger(d, j) ? [{ valeur: 'pnj', libelle: `Interroger ${pnjPour(j, j.noeud)!.nom} (${pnjPour(j, j.noeud)!.cout} jour${pnjPour(j, j.noeud)!.cout > 1 ? 's' : ''})` }] : []),
+          ...(d.hypCeTour ? [] : [optionAccuser(d, j)]),
           { valeur: 'non', libelle: 'Terminer sans autre action' },
         ],
       }];
@@ -899,8 +911,8 @@ export function descripteursAR(d: EtatAR, j: JoueurAR): Descripteur[] {
           ...(pnjDisponible(j, j.noeud) && peutInterroger(d, j) && !estAuCamp(j) ? [{ valeur: 'pnj', libelle: `Interroger ${pnjPour(j, j.noeud)!.nom}` }] : []),
           { valeur: 'terminer', libelle: `Terminer mon tour${budgetDe(j) > 0 ? ` (il te reste ${budgetDe(j)} jour${budgetDe(j) > 1 ? 's' : ''} non dépensé${budgetDe(j) > 1 ? 's' : ''})` : ''}` },
           ...(j.perso === 'horloger' && !j.pouvoirUtilise ? [{ valeur: 'rejouer', libelle: 'Remontage : me déplacer à nouveau (1 fois)' }] : []),
-          // L'accusation finale ne se fait qu'au camp de base.
-          ...(estAuCamp(j) ? [{ valeur: 'accuser', libelle: joursRestants(d, j) >= COUT_ACCUSATION ? `Faire mon accusation finale depuis le camp de base (coûte ${COUT_ACCUSATION} jours, une seule chance)` : `⚠️ Accusation désespérée (moins de ${COUT_ACCUSATION} jours) : quitte ou double` }] : []),
+          // L'accusation se fait de n'importe quel lieu, mais pas dans le même tour qu'une hypothèse.
+          ...(d.hypCeTour ? [] : [optionAccuser(d, j)]),
         ],
       }];
     case 'a_suspect':
@@ -927,7 +939,32 @@ export function validerAR(d: EtatAR, joueurId: JoueurId, a: ActionJoueur): Valid
 
 // ------------------------------------------------------------------ Application des actions
 
+/**
+ * Quand il n'y a plus rien d'autre à faire que « terminer », on ne demande plus rien au joueur :
+ * menu d'hypothèse sans autre choix → on passe à la fin de tour ; fin de tour sans autre choix que « terminer mon tour » → le tour se ferme tout seul.
+ */
+function simplifierEtape(c: Ctx) {
+  const { d } = c;
+  for (let i = 0; i < 3; i++) {
+    if (d.phase !== 'tour') return;
+    const p = joueurActif(d);
+    if (p.elimine) return;
+    const desc = descripteursAR(d, p)[0];
+    const valeurs = desc && desc.type === 'choix' ? desc.options.map((o) => o.valeur) : [];
+    if (!valeurs.length) return;
+    if (d.etape === 'hypothese' && valeurs.every((v) => v === 'non')) { d.etape = 'fin'; continue; }
+    if (d.etape === 'camp' && valeurs.every((v) => v === 'quitter')) { d.etape = 'fin'; continue; }
+    if (d.etape === 'fin' && valeurs.every((v) => v === 'terminer')) { finTour(c); }
+    return;
+  }
+}
+
 export function appliquerAR(c: Ctx, p: JoueurAR, a: ActionJoueur) {
+  appliquerBrut(c, p, a);
+  simplifierEtape(c);
+}
+
+function appliquerBrut(c: Ctx, p: JoueurAR, a: ActionJoueur) {
   const { d } = c;
   const v = a.valeur as string;
 
@@ -954,6 +991,7 @@ export function appliquerAR(c: Ctx, p: JoueurAR, a: ActionJoueur) {
       if (v === 'fouille_approfondie') return fouiller(c, p, true);
       if (v === 'pnj') return ouvrirDialogue(c, p, p.noeud);
       if (v === 'supreme') { d.etape = 'supreme'; return; }
+      if (v === 'accuser') { d.brouillon = {}; d.etape = 'a_suspect'; return; }
       d.etape = v === 'oui' ? 'h_suspect' : 'fin';
       return;
     case 'supreme':
@@ -1007,7 +1045,9 @@ export function avancerAR(c: Ctx) {
     const r = d.refutation!;
     const auteur = joueur(d, d.hypCourante!.auteur)!;
     const dejaVues = r.options.filter((id) => auteur.montrees[id] === r.refuter); // montrer une carte déjà vue ne révèle rien de plus
-    return montrer(c, joueur(d, r.refuter)!, c.rng.tirer(dejaVues.length ? dejaVues : r.options));
+    montrer(c, joueur(d, r.refuter)!, c.rng.tirer(dejaVues.length ? dejaVues : r.options));
+    simplifierEtape(c);
+    return;
   }
   const p = joueurActif(d);
   if (enFinDeSablier(d, p)) {

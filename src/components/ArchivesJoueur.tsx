@@ -452,7 +452,8 @@ const JOURS_LIB: Record<number, string> = { 1: '1 jour', 2: '2 jours', 3: '3 jou
 /** Carte du monde pannable : repères, pions des enquêteurs, trajets colorés par nombre de jours (filtrables), grille de tous les trajets. */
 function CarteMonde({ d, noeud, inspecte, onInspecter }: { d: DonneesJoueur; noeud: Record<string, NoeudJ>; inspecte: string; onInspecter: (id: string) => void }) {
   const defil = useRef<HTMLDivElement>(null);
-  const [jours, setJours] = useState<number[]>([1, 2, 3]);
+  // Tout est affiché par défaut (1 à 5 jours selon la portée) : on mémorise seulement les durées que le joueur a masquées.
+  const [masques, setMasques] = useState<number[]>([]);
   const [grille, setGrille] = useState(false);
   useEffect(() => {
     const el = defil.current; const n = noeud[d.positionId];
@@ -463,7 +464,8 @@ function CarteMonde({ d, noeud, inspecte, onInspecter }: { d: DonneesJoueur; noe
 
   const raccourci = d.destsMode === 'raccourci';
   const dureesPossibles = [1, 2, 3, 4, 5, 6].filter((j) => j <= d.portee);
-  const bascule = (j: number) => setJours((c) => (c.includes(j) ? c.filter((x) => x !== j) : [...c, j]));
+  const jours = dureesPossibles.filter((j) => !masques.includes(j));
+  const bascule = (j: number) => setMasques((c) => (c.includes(j) ? c.filter((x) => x !== j) : [...c, j]));
   /** Jours du trajet vers ce site, s'il est affiché (à portée, atteignable et filtre actif). */
   const joursAffiches = (id: string): number | null => {
     if (id === d.positionId) return null;
