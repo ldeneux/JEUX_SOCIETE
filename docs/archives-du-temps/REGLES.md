@@ -18,10 +18,10 @@ Les 38 autres cartes sont distribuées. Le premier qui accuse juste gagne.
 
 ## Un tour
 1. **Pouvoir spécial** (si disponible).
-2. **Déplacement** : uniquement vers un site à **1 à 4 jours de trajet** (**5 jours pour l'Explorateur**), sites fermés exclus. On n'accède donc pas à toute la carte depuis n'importe où. Sur la carte, les sites sont colorés par durée (1 j vert, 2 j bleu, 3 j or, 4 j orange, 5 j rouille) ; des **filtres** (1, 2 et 3 jours cochés par défaut ; 4 jours, et 5 pour l'Explorateur, à cocher) choisissent ce qui s'affiche, et le bouton **« Tous les trajets les plus courts »** ouvre la grille complète des durées. Voie de secours : si aucun site n'est à portée (ex. depuis Atlantide), les sites les plus proches sont proposés pour ne jamais rester bloqué.
+2. **Déplacement** : uniquement vers un site à **0 à 4 jours de trajet** (**5 jours pour l'Explorateur**), sites fermés exclus ; rester sur place est gratuit. Le trajet est pris sur le **budget de 6 jours du tour** : il reste le solde (`6 − trajet`) pour agir.
 3. **PNJ** (entretien interactif : le témoin se présente avec sa **fiabilité de 1 à 5** et son **coût en jours**, puis tu choisis **l'une de ses questions** — 1 à 3 choix selon le témoin, 4 pour le seul Gardien du secret, jamais de choix inutile — ou tu **poursuis** sans le « consommer »). Arriver sur un site secondaire permet de l'interroger ; sur un lieu principal, tu peux **interroger le PNJ local à la place d'une hypothèse**. Un seul entretien par témoin et par enquêteur, 8 témoins au maximum par partie. Un indice **n'est jamais la solution** : il **écarte** des possibilités (suspects, artefacts, mobiles, lieux, **fouilles** = sites où rien n'est caché, **chronologie** = lieux écartés par leur époque).
 4. **Hypothèse** (sur un lieu d'enquête) : tu proposes suspect + artefact + mobile ; le lieu est celui où tu te trouves. **Chacun des autres joueurs** (dans l'ordre de la table) qui détient au moins une de ces 4 cartes doit en **montrer une, en secret, à toi seul**. Si personne ne peut réfuter, tout le monde le sait.
-5. **Fin de tour** : terminer, ou **accuser** (une seule chance : une accusation fausse écarte le joueur, qui continue de réfuter avec ses cartes).
+5. **Fin de tour** : terminer (les jours non dépensés sont perdus ; un tour sans aucune dépense coûte tout de même 1 jour), ou **accuser** depuis le camp de base (une seule chance : une accusation fausse écarte le joueur, qui continue de réfuter avec ses cartes).
 
 ## Les personnages
 | Personnage | Pouvoir |
@@ -53,7 +53,7 @@ Modes Coopération et Traître caché, 50+ artefacts, ailes par civilisation (la
 Les tours des IA sont espacés d'environ 8 secondes et diffusés un par un ; l'écran « Camp de base » affiche les dernières nouvelles et l'historique des hypothèses (qui a proposé quoi, qui a réfuté).
 
 ## Alignement GDD V3 (voir GDD_V3_FINAL.md)
-- **Sablier des Archives :** 80 jours par défaut (1 manche = 1 jour), paliers à 60 / 40 / 20 / 10 jours (Anomalie mineure, Instabilité temporelle, Alerte, Effondrement imminent). À 0 jour : **dernier jour, accusation obligatoire** pour tous, puis fin.
+- **Sablier des Archives :** 80 jours par défaut (1 manche = 1 jour), paliers à 60 / 40 / 20 / 10 jours (Anomalie mineure, Instabilité temporelle, Alerte, Effondrement imminent). À 0 jour : l'enquêteur est éliminé (il ne peut plus payer l'accusation de 15 jours) ; la partie finit quand tous sont éliminés ou qu'un accusé a raison.
 - **Camp de base :** chaque enquêteur démarre sur un site secondaire au hasard, qui devient son camp (⛺ sur la carte) ; au premier tour il interroge le PNJ présent ou quitte le lieu. Le camp est un levier stratégique pendant les 80 jours (voir « Camp de base, fouilles, objets et troc »).
 - **PNJ :** 8 PNJ seulement sur les 17 par joueur et par partie : le Gardien d'Atlantide (toujours là) + 7 tirés au hasard pour chaque joueur (sur la carte, seuls les sites de TES témoins en ont un). **Fiabilité n/5 = n chances sur 5 que l'indice soit vrai** (1/5 = 20 %, 5/5 = 100 %) ; pour les humains un indice n'est jamais coché automatiquement dans le carnet. Les IA reçoivent toujours des indices vrais. Tableau complet (choix, fiabilité, coût, troc) : `matrice_des_pnj_17_t_moins.html`, repris dans `donnees.ts`.
 - **Hypothèses locales :** quota de 2 par lieu ; lieu bloqué ensuite, rouvert après la visite de 2 autres lieux.
@@ -62,23 +62,23 @@ Les tours des IA sont espacés d'environ 8 secondes et diffusés un par un ; l'�
 
 ## Camp de base, fouilles, objets et troc
 - **Camp de base** (le site de départ de chaque enquêteur) :
-  - **Analyse et recoupement (1 jour)** : chaque piste brute (fouille rapide) devient un indice confirmé. Avec les 3 reliques en poche, l'analyse les déchiffre et **ouvre l'Atlantide**.
+  - **Analyse et recoupement (1 jour)** : chaque piste brute (fouille légère) devient un indice confirmé. Avec les 3 reliques en poche, l'analyse les déchiffre et **ouvre l'Atlantide**.
   - **Ressourcement** : quand il te reste **moins de 30 jours**, tu peux te ressourcer au camp : **+5 jours**, en échange de ton tour (ni fouille, ni indice, ni analyse). Répétable (20 → 25 → 30) ; l'option disparaît dès que tu atteins 30 jours restants.
-  - Rester au camp est gratuit : on peut y analyser sans payer le jour de présence.
+  - Rester au camp est gratuit ; seule l'analyse coûte 1 jour.
 - **Fouilles** (tous les sites, lieux d'enquête et sites secondaires, une fois chacune par site et par enquêteur) : état persistant *non fouillé / fouille rapide / fouillé à fond*, visible sur la carte.
-  - **Fouille rapide (+1 jour)** : une piste brute à recouper au camp.
-  - **Fouille approfondie (+2 jours)** : un indice confirmé, ou l'objet caché dans ce lieu.
+  - **Fouille légère (1 jour)** : action discrète — rien n'est publié à la table. Une piste brute à recouper au camp.
+  - **Fouille lourde (2 jours)** : action bruyante, visible de tous. Un indice confirmé, ou l'objet caché dans ce lieu. La console ne publie qu'un signal générique : « …a permis de découvrir un artefact », « …un indice qui innocente » ou « …réalisée sans succès » — jamais l'objet ni l'élément innocenté.
 - **Objets** (8, cachés au hasard sur 8 des 16 sites hors Atlantide, un par site) :
   - **3 reliques d'accès à l'Atlantide** : Sablier d'Orichalque, Cloche des Abysses, Astrolabe Marin. On les **découvre mais elles restent sur place** : chaque enquêteur peut les trouver à son tour, sans jamais les céder ni les prendre aux autres.
   - **5 objets d'échange** (usage unique, pris par le premier qui les trouve) : Carte Marine Ancienne, Pièce à l'Ancre, Longue-Vue de Laiton, Lettre Scellée au Ruban, Cavalier d'Ivoire & Or.
 - **Troc chez un témoin** : seuls certains témoins l'acceptent (ex. le Grand Archiviste, le Conservateur, le Gardien de temple et le Moine refusent). Remettre un objet d'échange (perdu définitivement) en posant sa question livre un indice **sûr à 100 %**. Un témoin ne reprend jamais un objet qu'il a déjà reçu ; les reliques ne se troquent pas.
-- **Accusation** : elle ne se fait que depuis le **camp de base** (sauf accusation obligatoire quand le sablier est vide). Une **hypothèse** se fait toujours dans le lieu où l'on se trouve.
+- **Accusation** : elle ne se fait que depuis le **camp de base** et coûte **15 jours** du sablier (la seule action hors budget de tour). **Avec moins de 15 jours restants, l'enquêteur est définitivement éliminé** (même s'il avait raison) ; un sablier vide élimine aussitôt. Une **hypothèse** (3 jours) se fait toujours dans le lieu où l'on se trouve.
 - **Réfutation** : TOUS les joueurs qui détiennent une carte de l'hypothèse en montrent une à l'auteur, l'un après l'autre dans l'ordre de la table, sans pouvoir refuser. De préférence une carte déjà montrée à l'auteur (elle ne lui apprend rien de plus) : si le réfutant en a une, elle part d'office ; s'il n'a qu'une carte possible, elle part d'office aussi ; sinon il choisit (carte tirée au hasard si le temps expire). L'auteur reçoit toutes les cartes d'un coup, affichées 12 secondes.
 - **Carnet** : chaque vignette affiche la **certitude d'innocence**. 100 % (ta main, cartes montrées, indices certains, troc) : grisée automatiquement. Moins (témoignage, ex. 60 %) : jamais grisée, le joueur décide.
 - **Interface** : l'onglet **Collection** montre les 3 reliques et les 5 objets d'échange (en poche, troqués, pas encore trouvés). L'écran « Où vas-tu ? » ne liste plus les sites : on reste sur place ou on choisit sur la carte. La main (« Mes cartes ») se consulte au Camp de base, plus dans les Indices.
 
 ## Temps, réfutations et PNJ (révision)
-- **Sablier personnel :** chaque enquêteur a ses propres 80 jours (40 en « Course contre le temps »). Un **voyage coûte 1 à 4 jours** (5 pour l'Explorateur), la durée du trajet le plus court, rester sur place enquêter coûte 1 jour ; **un entretien de PNJ coûte 1 à 3 jours** selon le témoin (impossible s'il te reste moins de jours) ; formuler une hypothèse est gratuit. Joue toujours le joueur qui a consommé le moins de jours ; à 0 jour, accusation obligatoire (sans retour possible).
+- **Sablier personnel :** chaque enquêteur a ses propres 80 jours (40 en « Course contre le temps »). **Budget de 6 jours par tour**, à répartir entre trajet (0 à 4 jours, 5 pour l'Explorateur) et actions ; on ne peut jamais dépasser 6 jours dans un même tour ni lancer une action dont le coût dépasse le solde : **fouille légère 1 j, fouille lourde 2 j, interroger un témoin 1 à 3 j, hypothèse 3 j, analyse au camp 1 j**. Joue toujours le joueur qui a consommé le moins de jours.
 - **Hypothèses :** les cartes de ta main et celles que tu sais déjà hors solution ne sont plus proposées (celles que tu barres dans ton carnet sont aussi masquées sur ton téléphone).
 - **Réfutation :** l'auteur voit en grand les cartes montrées et qui les montre (ou « personne ne peut réfuter »), bouton « Compris » et fermeture automatique après 5 secondes.
 - **PNJ :** un indice **écarte 2 cartes** (3 pour la Linguiste) du type choisi, avec la fiabilité en étoiles ; il est faux dans (5 − n)/5 des cas : il écarte alors à tort la vraie carte.

@@ -24,6 +24,7 @@ export interface DonneesJoueur extends DonneesCarnet {
   dialogue: { code: string; nom: string; role: string; parole: string; confiance: number; pVrai: number; ecartees: number; premier: boolean; specialite: string | null; lieu: string; cout: number; troc: boolean; trocNote: string; trocObjets: string[]; choix: { i: number; label: string; type: string; detail: string; icone: string }[]; manqueDeJours: boolean } | null;
   pnjDernier: { code: string; nom: string; issue: 'ecoute' | 'succes' | 'echec' | 'depart'; lignes: string[]; confiance: number; incertain: boolean; choix?: string; cout?: number } | null;
   joursRestants: number; dernierJour: boolean; quotaMax: number; supremeDispo: boolean;
+  budget: number; budgetMax: number; coutAccusation: number;
   refut: { n: number; reponses: { par: string; parPerso: string; carte: string }[] } | null;
   refutEnCours: boolean;
   horloges: { id: string; pseudo: string; perso: string; restants: number; elimine: boolean; actif: boolean; moi: boolean }[];
@@ -62,7 +63,7 @@ export function ArchivesJoueur({ code, vue, version, pseudos, secondes, pseudo }
   const ratio = restants / d.toursMax;
   const pct = Math.max(0, Math.min(100, Math.round(ratio * 100)));
   // Paliers du Sablier des Archives, proportionnels : 60 / 40 / 20 / 10 jours pour 80 jours.
-  const phase = d.dernierJour ? ['Accusation obligatoire', 'danger']
+  const phase = restants < d.coutAccusation ? [`Moins de ${d.coutAccusation} jours : accusation perdue`, 'danger']
     : ratio > 0.75 ? ['Flux stable', 'ok']
     : ratio > 0.5 ? ['Anomalie mineure', 'ok']
     : ratio > 0.25 ? ['Instabilité temporelle', 'warn']
@@ -122,6 +123,7 @@ export function ArchivesJoueur({ code, vue, version, pseudos, secondes, pseudo }
           <div className="ap-sablier-tete">
             <span className={`ap-phase ${phase[1]}`}>{phase[0]}</span>
             <span className="ap-manche">⏳ <b>{restants}</b> / {d.toursMax} jours restants</span>
+            <span className="ap-manche" title="Jours que tu peux encore dépenser pendant ce tour (trajet + actions)">🎲 Ce tour : <b>{d.budget}</b> / {d.budgetMax} j</span>
           </div>
           <div className="ap-barre"><div style={{ width: `${pct}%` }} /></div>
         </div>
@@ -423,7 +425,7 @@ function CarteMonde({ d, noeud, inspecte, onInspecter }: { d: DonneesJoueur; noe
       <div className="ap-legende">
         <span><i className="pt actuel" />Ta position</span><span><i className="pt principal" />Principal (12)</span>
         <span><i className="pt secondaire" />Secondaire (5)</span>
-        <span>⛺ Ton camp</span><span>🔎 Fouille rapide</span><span>🔦 Fouillé à fond</span>
+        <span>⛺ Ton camp</span><span>🔎 Fouille légère</span><span>🔦 Fouillé à fond</span>
       </div>
 
       {raccourci ? (
@@ -548,9 +550,9 @@ function Inspecteur({ d, n, pnj, envoi, erreur, onAller }: { d: DonneesJoueur; n
             {n.bloque && <small>Lieu bloqué : visite 2 autres lieux pour le rouvrir.</small>}
           </div>
         )}
-        <div className="ap-quota"><span>Fouille</span><b>{n.fouille === 'approfondie' ? '🔦 Fouillé à fond' : n.fouille === 'rapide' ? '🔎 Fouille rapide faite' : 'Non fouillé'}</b></div>
+        <div className="ap-quota"><span>Fouille</span><b>{n.fouille === 'approfondie' ? '🔦 Fouillé à fond' : n.fouille === 'rapide' ? '🔎 Fouille légère faite' : 'Non fouillé'}</b></div>
         {n.camp && <p className="ap-doux">⛺ Ton camp de base : on y analyse les pistes (1 jour), on y déchiffre les reliques et, sous {d.ressourcement.seuil} jours restants, on s’y ressource (+{d.ressourcement.gain} jours contre ton tour).</p>}
-        {!n.acces && <div className="erreur">🔒 Atlantide est verrouillée : réunis les 3 reliques (fouilles approfondies) puis analyse-les à ton camp de base.</div>}
+        {!n.acces && <div className="erreur">🔒 Atlantide est verrouillée : réunis les 3 reliques (fouilles lourdes) puis analyse-les à ton camp de base.</div>}
         {n.id === 'atlantide' && n.acces && d.supremeDispo && <p className="ap-doux">🔱 Ici, une fois par partie : la Consultation suprême élimine une carte de ton choix, avec certitude.</p>}
         <div className="ap-contact">
           {local ? (
@@ -633,12 +635,12 @@ export function ChoixDeplacement({ d, envoi, erreur, onRester, onCarte }: { d: D
       {peutRester && (
         <button type="button" className="ap-choix" disabled={envoi} onClick={onRester}>
           <b>📍 Rester à {ici?.nom}</b>
-          <small>{auCamp ? 'Gratuit au camp de base : analyse, ressourcement' : '1 jour : fouiller, interroger, formuler une hypothèse'}</small>
+          <small>{auCamp ? 'Gratuit : analyse (1 j), ressourcement, fouille, témoin' : `Gratuit : fouille légère (1 j), fouille lourde (2 j), témoin, hypothèse (${3} j)`}</small>
         </button>
       )}
       <button type="button" className="ap-choix primaire" disabled={envoi} onClick={onCarte}>
         <b>🗺️ Me déplacer : choisir sur la carte</b>
-        <small>{raccourci ? 'Tous les sites, pour 1 jour' : `Trajets de 1 à ${d.portee} jours · sites colorés selon la durée`}</small>
+        <small>{raccourci ? 'Tous les sites, pour 1 jour' : `Trajets de 0 à ${d.portee} jours · le reste de tes ${d.budgetMax} jours sert à agir`}</small>
       </button>
       {erreur && <div className="erreur">{erreur}</div>}
     </div>
@@ -657,7 +659,7 @@ export function CollectionObjets({ d }: { d: DonneesJoueur }) {
       <p className="ap-doux">
         {d.atlantideOuverte ? '🔱 Les reliques sont déchiffrées : la route de l’Atlantide est ouverte.'
           : nb === 3 ? 'Les 3 reliques sont réunies : analyse-les à ton camp de base (1 jour) pour ouvrir l’Atlantide.'
-          : `Il te manque ${3 - nb} relique${3 - nb > 1 ? 's' : ''}. Elles sont cachées sur la carte : une fouille approfondie les révèle. Tu les découvres mais elles restent sur place : chaque enquêteur peut les trouver à son tour.`}
+          : `Il te manque ${3 - nb} relique${3 - nb > 1 ? 's' : ''}. Elles sont cachées sur la carte : une fouille lourde les révèle. Tu les découvres mais elles restent sur place : chaque enquêteur peut les trouver à son tour.`}
       </p>
       <ul className="ap-galerie">
         {reliques.map((o) => <CarteObjet key={o.id} o={o} />)}

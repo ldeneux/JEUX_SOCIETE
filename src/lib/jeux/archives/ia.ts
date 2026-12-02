@@ -4,7 +4,7 @@
  */
 import type { ActionJoueur, Rng } from '../contract';
 import { CARTES_PAR_CAT, CATEGORIES, NOEUD_PAR_ID, type Categorie } from './donnees';
-import { aAnalyser, descripteursAR, joueur, joursRestants, pnjPour, trajetsDe, type EtatAR, type JoueurAR } from './regles';
+import { BUDGET_TOUR, COUT_ACCUSATION, COUT_HYPOTHESE, aAnalyser, descripteursAR, joueur, joursRestants, pnjPour, trajetsDe, type EtatAR, type JoueurAR } from './regles';
 
 /** Cartes encore possibles dans la solution pour une catégorie, selon ce que ce joueur sait. */
 export function candidats(d: EtatAR, p: JoueurAR, cat: Categorie): string[] {
@@ -53,11 +53,14 @@ export function iaAR(d: EtatAR, id: string, rng: Rng): ActionJoueur | null {
       let score = -Infinity;
       for (const v of valeurs) {
         const n = NOEUD_PAR_ID[v];
-        let s = rng.suivant() * 2 - (dist.get(v) ?? 0) * 0.2;
+        let s = rng.suivant() * 2 - (dist.get(v) ?? 0) * 0.6;
+        // Une hypothèse coûte 3 jours sur un budget de 6 : au-delà de 3 jours de trajet, impossible d'en formuler une ce tour-ci.
+        if (n.type === 'lieu' && (dist.get(v) ?? 0) > BUDGET_TOUR - COUT_HYPOTHESE) s -= 4;
         if (v === p.campId && v !== p.noeud && certain()) s += 20; // l'accusation finale se fait depuis le camp de base
         if (v === p.campId && v !== p.noeud && aAnalyser(p)) s += 6; // pistes à recouper ou reliques à déchiffrer
         if (v === 'atlantide' && p.atlantideDebloquee) s += 7;
         if (v === p.campId && v !== p.noeud && joursRestants(d, p) < 30) s += 5; // se ressourcer au camp quand le sablier est critique
+        if (v === p.campId && v !== p.noeud && joursRestants(d, p) <= COUT_ACCUSATION + 3 * BUDGET_TOUR) s += 30; // rentrer au camp pour pouvoir accuser (15 jours)
         const k = pnjPour(p, v); // seulement les témoins de MA partie
         if (n.type === 'secondaire') s += !k || p.vusPNJ.includes(k.code) ? -3 : 8;
         else {
@@ -83,16 +86,16 @@ export function iaAR(d: EtatAR, id: string, rng: Rng): ActionJoueur | null {
     }
     case 'hypothese':
       if (valeurs.includes('supreme')) return rep('supreme');
-      if (valeurs.includes('fouille_approfondie') && rng.suivant() < 0.45) return rep('fouille_approfondie');
-      if (valeurs.includes('fouille_rapide') && rng.suivant() < 0.2) return rep('fouille_rapide');
+      if (valeurs.includes('fouille_approfondie') && rng.suivant() < 0.2) return rep('fouille_approfondie');
+      if (valeurs.includes('fouille_rapide') && rng.suivant() < 0.05) return rep('fouille_rapide');
       return rep(valeurs.includes('pnj') && rng.suivant() < 0.4 ? 'pnj' : valeurs.includes('oui') ? 'oui' : 'non');
     case 'suspect': return rep(pick('suspect'));
     case 'artefact': return rep(pick('artefact'));
     case 'mobile': return rep(pick('mobile'));
     case 'fin':
-      if (valeurs.includes('fouille_approfondie') && rng.suivant() < 0.4) return rep('fouille_approfondie');
-      if (valeurs.includes('fouille_rapide') && rng.suivant() < 0.15) return rep('fouille_rapide');
-      return rep(valeurs.includes('accuser') && (certain() || d.manche >= d.toursMax) ? 'accuser' : 'terminer');
+      if (valeurs.includes('fouille_approfondie') && rng.suivant() < 0.15) return rep('fouille_approfondie');
+      if (valeurs.includes('fouille_rapide') && rng.suivant() < 0.05) return rep('fouille_rapide');
+      return rep(valeurs.includes('accuser') && (certain() || d.manche >= d.toursMax || joursRestants(d, p) <= COUT_ACCUSATION + 2 * BUDGET_TOUR) ? 'accuser' : 'terminer'); // à court de temps : on tente le tout pour le tout avant d'être éliminé
     case 'a_suspect': return rep(pick('suspect'));
     case 'a_artefact': return rep(pick('artefact'));
     case 'a_lieu': return rep(pick('lieu'));
