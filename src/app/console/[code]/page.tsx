@@ -74,6 +74,18 @@ export default function ConsolePartie() {
     speechSynthesis.speak(u);
   }, [diff.vue, diff.version, voix]);
 
+  // Fin de partie (Archives) : 4 choix. Les 2 premiers relancent une enquête dans le même salon ; « nouveaux joueurs » ouvre un nouveau salon.
+  const suiteFin = useCallback(async (choix: 'memes' | 'nouveaux_persos' | 'nouveaux_joueurs' | 'quitter') => {
+    if (choix === 'nouveaux_joueurs') return router.push('/console');
+    if (choix === 'quitter') return router.push('/');
+    setErreur(''); setOccupe(true);
+    try {
+      await appeler(`/api/salons/${code}/rejouer`, { method: 'POST', corps: { persos: choix === 'memes' ? 'memes' : 'nouveaux' } });
+      diff.rafraichir();
+    } catch (e) { setErreur((e as Error).message); }
+    setOccupe(false);
+  }, [code, diff, router]);
+
   const lancer = useCallback(async () => {
     setErreur(''); setOccupe(true);
     try {
@@ -93,7 +105,7 @@ export default function ConsolePartie() {
       <>
         <div className={`fond ${salon?.jeu_code === 'archives' ? 'archives' : 'vote leger'}`} />
         <main className="conteneur plateau">
-          {salon?.jeu_code === 'archives' ? <PlateauArchives vue={diff.vue} secondes={secondes} onNouvelle={() => router.push('/console')} /> : salon?.jeu_code === 'eldoria' ? <PlateauEldoria vue={diff.vue} secondes={secondes} /> : <PlateauConsole vue={diff.vue} secondes={secondes} />}
+          {salon?.jeu_code === 'archives' ? <PlateauArchives vue={diff.vue} secondes={secondes} onFin={suiteFin} occupe={occupe} erreur={erreur} /> : salon?.jeu_code === 'eldoria' ? <PlateauEldoria vue={diff.vue} secondes={secondes} /> : <PlateauConsole vue={diff.vue} secondes={secondes} />}
           <button className="btn" style={{ position: 'fixed', bottom: 'calc(.8rem + var(--bas))', left: '1rem', minHeight: 40, padding: '.4rem .9rem' }} onClick={() => { setVoix(!voix); speechSynthesis?.cancel(); }}>
             {voix ? '🔊' : '🔇'}
           </button>

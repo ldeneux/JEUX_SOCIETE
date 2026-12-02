@@ -8,5 +8,7 @@ export const configSchema = z.object({
   /** Durée maximale d'un trajet, en jours (+1 pour l'Explorateur). */
   pas: z.number().int().min(2).max(6).default(4),
   narrationVocale: z.boolean().default(true),
+  /** Rejouer avec les mêmes personnages : personnage imposé par joueur (id → code). Non saisissable sur la console. */
+  persos: z.record(z.string(), z.string()).optional(),
 });
 export type Config = z.infer<typeof configSchema>;

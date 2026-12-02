@@ -1,5 +1,5 @@
 import type { VueConsole, VueJoueur } from '../contract';
-import { CATEGORIES, CARTES_PAR_CAT, NOEUD_PAR_ID, NOEUDS, OBJETS, PERSO_PAR_CODE, PNJS } from './donnees';
+import { CARTE_PAR_ID, CATEGORIES, CARTES_PAR_CAT, NOEUD_PAR_ID, NOEUDS, OBJET_PAR_ID, OBJETS, PERSO_PAR_CODE, PNJS } from './donnees';
 import { BUDGET_TOUR, COUT_ACCUSATION, GAIN_RESSOURCEMENT, ICONE_INDICE, budgetDe, QUOTA_HYPOTHESES, choixDisponibles, objetsTroquables, SEUIL_RESSOURCEMENT, accesAtlantide, peutSeRessourcer, descripteursAR, destinations, destinationsRaccourci, joueur, joueurActif, joursRestants, enFinDeSablier, nbEcartees, nomCarte, pVrai, pnjPour, porteeDe, sitesBloques, trajetsDe, type ActionPub, type EtatAR, type JoueurAR } from './regles';
 
 /** `pct` : certitude d'innocence. 100 % (main, carte montrée, indice certain) : grisée d'office. Moins (témoignage non vérifié, ex. 60 %) : jamais grisée, le joueur décide. */
@@ -71,6 +71,13 @@ function donneesJoueur(d: EtatAR, j: JoueurAR, perso: (typeof PERSO_PAR_CODE)[st
     refut: j.refut ?? null,
     /** Tant qu'un joueur doit encore choisir sa carte, l'auteur attend : la fenêtre de réfutation s'ouvre quand tout le monde a répondu. */
     refutEnCours: d.phase === 'refutation',
+    partie: d.partie ?? '',
+    /** Résultat de la dernière fouille : privé, affiché tout de suite au joueur qui fouille. */
+    fouilleDernier: j.fouilleDernier ? {
+      n: j.fouilleDernier.n, lieu: j.fouilleDernier.lieu, lourde: j.fouilleDernier.lourde, issue: j.fouilleDernier.issue, lignes: j.fouilleDernier.lignes,
+      objet: j.fouilleDernier.objet ? { id: j.fouilleDernier.objet, nom: OBJET_PAR_ID[j.fouilleDernier.objet]?.nom ?? '', cat: OBJET_PAR_ID[j.fouilleDernier.objet]?.cat ?? 'echange' } : null,
+      carte: j.fouilleDernier.carte ? { id: j.fouilleDernier.carte, cat: CARTE_PAR_ID[j.fouilleDernier.carte]?.cat ?? 'suspect', nom: nomCarte(j.fouilleDernier.carte) } : null,
+    } : null,
     horloges: [...d.joueurs].sort((a, b) => a.jours - b.jours).map((x) => ({ id: x.id, pseudo: x.pseudo, perso: x.perso, restants: joursRestants(d, x), elimine: x.elimine, actif: !!actif && actif.id === x.id, moi: x.id === j.id })),
     quotaMax: QUOTA_HYPOTHESES,
     supremeDispo: !j.supremeUtilise,

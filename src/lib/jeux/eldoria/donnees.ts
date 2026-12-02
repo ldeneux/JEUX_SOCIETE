@@ -1,5 +1,5 @@
 /**
- * ELDORIA : LES ROYAUMES BRISÉS — contenu du jeu (fiche projet gameplay v1).
+ * ELDORIA : L’ÉVEIL DES BIOMES — contenu du jeu (fiche projet gameplay v1).
  * Les valeurs chiffrées sont des valeurs de départ à équilibrer par les tests (cf. fiche §17).
  */
 

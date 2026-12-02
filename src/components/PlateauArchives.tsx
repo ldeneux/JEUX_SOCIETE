@@ -24,7 +24,9 @@ const CAT: Record<CarteHyp['cat'], { titre: string; icone: string; classe: strin
  * À gauche et à droite, les fiches des enquêteurs (3 dernières actions) ; au centre, le planisphère et le zoom sur l'action en cours.
  * Public uniquement : la réfutation reste anonyme (ni qui, ni quelle carte).
  */
-export function PlateauArchives({ vue, secondes, onNouvelle }: { vue: VueConsole; secondes: number | null; onNouvelle?: () => void }) {
+export type SuiteFin = 'memes' | 'nouveaux_persos' | 'nouveaux_joueurs' | 'quitter';
+
+export function PlateauArchives({ vue, secondes, onFin, occupe, erreur }: { vue: VueConsole; secondes: number | null; onFin?: (c: SuiteFin) => void; occupe?: boolean; erreur?: string }) {
   const noeuds = vue.donnees.noeuds as Noeud[];
   const pions = vue.donnees.pions as Pion[];
   const actif = vue.donnees.actif as string | null;
@@ -109,7 +111,7 @@ export function PlateauArchives({ vue, secondes, onNouvelle }: { vue: VueConsole
             {fin && solution ? (
               <>
                 <div className="ac-zoom-tete"><span className="ac-etiquette">Affaire résolue ?</span><span className="ac-sous">{vue.donnees.histoire as string}</span>
-                  {onNouvelle && <button type="button" className="btn btn-or ac-nouvelle" onClick={onNouvelle}>Nouvelle partie</button>}</div>
+                </div>
                 <div className="ac-zoom-cartes">
                   {(['suspect', 'artefact', 'lieu', 'mobile'] as const).map((k) => (
                     <figure key={k} className={`ac-zoom-carte ${CAT[k].classe}`}>
@@ -119,6 +121,15 @@ export function PlateauArchives({ vue, secondes, onNouvelle }: { vue: VueConsole
                     </figure>
                   ))}
                 </div>
+                {onFin && (
+                  <div className="ac-fin-menu" role="group" aria-label="Et maintenant ?">
+                    <button type="button" className="btn btn-or" disabled={occupe} onClick={() => onFin('memes')}>🔁 Nouvelle enquête<small>mêmes joueurs, mêmes personnages</small></button>
+                    <button type="button" className="btn btn-or" disabled={occupe} onClick={() => onFin('nouveaux_persos')}>🎭 Nouvelle enquête<small>mêmes joueurs, nouveaux personnages</small></button>
+                    <button type="button" className="btn" disabled={occupe} onClick={() => onFin('nouveaux_joueurs')}>👥 Nouvelle enquête<small>nouveaux joueurs</small></button>
+                    <button type="button" className="btn" disabled={occupe} onClick={() => onFin('quitter')}>🚪 Quitter le jeu</button>
+                  </div>
+                )}
+                {erreur && <div className="erreur">{erreur}</div>}
               </>
             ) : <ZoomAction zoom={zoom} narration={vue.narration ?? ''} />}
           </div>

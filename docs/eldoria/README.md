@@ -1,7 +1,7 @@
-# Eldoria : Les Royaumes Brisés — notes d'intégration
+# Eldoria : L’Éveil des Biomes — notes d'intégration
 
 Source : `fiche-projet-gameplay-v1.pdf` (règles complètes, 100 cartes de faction, 32 Lieux, 12 cristaux, 20 objectifs, 9 Fléaux).
-Fond d'écran : `public/eldoria/fond.webp` (carte des 6 royaumes). Code technique : `eldoria` ; tables du jeu préfixées `eldoria_`.
+Fond d'écran : `public/eldoria/fond.webp` (carte du monde et de ses peuples). Code technique : `eldoria` ; tables du jeu préfixées `eldoria_`.
 
 ## Ce qui se branche tel quel sur la plateforme
 - **Moteur pur** : la fiche demande déjà `applyAction(state, action, rng) → {state, events}` sans dépendance Supabase. C'est le contrat `JeuModule` (`valider` / `appliquer` / `avancer`), et le simulateur de bots de `loupgarou/simulation.ts` est réutilisable pour l'équilibrage (§15).

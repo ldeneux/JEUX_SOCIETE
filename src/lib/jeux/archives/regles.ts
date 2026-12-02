@@ -56,6 +56,9 @@ export interface JoueurAR {
   supremeUtilise?: boolean;
   /** Sablier personnel : jours déjà consommés (voyage 1 à 3 jours, jour passé sur place = 1). Au-delà de `toursMax`, accusation obligatoire. */
   jours: number;
+  /** Résultat de la dernière fouille, montré tout de suite à CE joueur seul (jamais à la table). */
+  fouilleDernier?: { n: number; lieu: string; lourde: boolean; issue: 'objet' | 'indice' | 'piste' | 'rien'; objet?: string; carte?: string; lignes: string[] } | null;
+  fouilleN?: number;
   /** Jours encore dépensables CE TOUR (budget de 6 jours par tour, partagé entre trajet et actions). */
   budget?: number;
   /** Ses 3 dernières actions publiques (la plus récente en premier). */
@@ -94,6 +97,8 @@ export interface Hypothese extends Solution {
 }
 
 export interface EtatAR {
+  /** Identifiant de cette enquête (change à chaque nouvelle enquête dans le même salon). */
+  partie?: string;
   /** Le sablier est vide : accusation obligatoire pour tout le monde, une dernière fois. */
   /** A-t-on voyagé (ou passé le jour) pendant ce tour ? Sinon un tour manqué coûte 1 jour. */
   aBouge?: boolean;
@@ -127,7 +132,9 @@ export interface EtatAR {
   config: Config;
 }
 
-export interface Ctx { d: EtatAR; ev: Evenement[]; rng: Rng; capture?: string[] }
+const empreinte = (s: string) => { let h = 5381; for (const ch of s) h = ((h << 5) + h + ch.charCodeAt(0)) >>> 0; return h.toString(36); };
+
+export interface Ctx { d: EtatAR; ev: Evenement[]; rng: Rng; capture?: string[]; /** Dernière carte écartée par un indice (pour l'afficher). */ cible?: string }
 
 // ------------------------------------------------------------------ Helpers
 
@@ -206,6 +213,7 @@ function genererIndice(c: Ctx, p: JoueurAR, source: string, categorie?: Categori
   }
   const k = rng.tirer(pool);
   apprendreInnocente(p, k.id);
+  c.cible = k.id;
   info(c, p, source, `« ${k.nom} n’a rien à voir avec cette affaire. »`);
   return true;
 }
@@ -215,8 +223,12 @@ function genererIndice(c: Ctx, p: JoueurAR, source: string, categorie?: Categori
 export function creerEtat(joueurs: Joueur[], mode: string, config: Config, rng: Rng): Transition<EtatAR> {
   const tries = [...joueurs].sort((a, b) => a.place - b.place);
   const humainsDabord = [...tries.filter((j) => !j.ia), ...tries.filter((j) => j.ia)];
-  const persos = rng.melanger(PERSOS);
-  const persoDe = new Map(humainsDabord.map((j, i) => [j.id, persos[i].code]));
+  // Rejouer « avec les mêmes personnages » : ceux imposés par la config, les autres sont tirés au hasard parmi les restants.
+  const imposes = new Map<string, string>();
+  for (const j of humainsDabord) { const k = config.persos?.[j.id]; if (k && PERSO_PAR_CODE[k]) imposes.set(j.id, k); }
+  const pris = new Set(imposes.values());
+  const libres = rng.melanger(PERSOS.filter((k) => !pris.has(k.code)));
+  const persoDe = new Map(humainsDabord.map((j) => [j.id, imposes.get(j.id) ?? libres.shift()!.code]));
 
   const solution: Solution = {
     suspect: rng.tirer(CARTES_PAR_CAT.suspect).id,
@@ -264,6 +276,8 @@ export function creerEtat(joueurs: Joueur[], mode: string, config: Config, rng: 
   const lieuxEnquete = rng.melanger(NOEUDS.filter((n) => n.id !== 'atlantide').map((n) => n.id));
   rng.melanger(OBJETS.map((o) => o.id)).forEach((objet, i) => { d.cachettes![lieuxEnquete[i]] = objet; });
   completerPnj(d, rng);
+  // Identifiant de CETTE enquête (change à chaque nouvelle enquête dans le même salon) : sert à remettre à zéro les carnets et fenêtres déjà vues sur les téléphones.
+  d.partie = empreinte(JSON.stringify(solution) + d.joueurs.map((j) => `${j.id}${j.perso}${j.main.join(',')}`).join('|'));
 
   const c: Ctx = { d, ev: [], rng };
   log(c, 'Un artefact a disparu des Archives du Temps. L’enquête commence.');
@@ -285,20 +299,17 @@ function debutTour(c: Ctx) {
   d.refutation = null;
   d.hypCourante = null;
   p.pnjDernier = null;
+  p.fouilleDernier = null;
   d.aBouge = false;
   p.budget = BUDGET_TOUR;
   const vide = enFinDeSablier(d, p);
-  if (vide) {
-    // Plus un jour devant soi : impossible de payer l'accusation (15 jours), l'enquêteur est éliminé.
-    noter(c, p, { type: 'autre', icone: '⌛', texte: 'Sablier vide : enquête classée' });
-    p.elimine = true;
-    log(c, `Le sablier de ${p.pseudo} est vide : son enquête est classée.`);
-    return finTour(c);
-  }
-  d.etape = aPouvoirActif(p) ? 'pouvoir' : 'deplacement';
-  log(c, `${p.pseudo}, ${PERSO_PAR_CODE[p.perso].nom.toLowerCase()}, mène l’enquête (${joursRestants(d, p)} jours restants, ${BUDGET_TOUR} jours à répartir ce tour).`);
+  // Sablier vide : dernière tentative désespérée, quitte ou double (accusation obligatoire, où que l'on soit).
+  d.etape = vide ? 'a_suspect' : aPouvoirActif(p) ? 'pouvoir' : 'deplacement';
+  log(c, vide
+    ? `Le sablier de ${p.pseudo} est vide : dernière tentative, quitte ou double !`
+    : `${p.pseudo}, ${PERSO_PAR_CODE[p.perso].nom.toLowerCase()}, mène l’enquête (${joursRestants(d, p)} jours restants, ${BUDGET_TOUR} jours à répartir ce tour).`);
   // Camp de base aléatoire : au premier tour, on interroge le PNJ présent ou on quitte le lieu.
-  if (p.debut) {
+  if (p.debut && !vide) {
     if (pnjDisponible(p, p.noeud)) ouvrirDialogue(c, p, p.noeud);
     else { p.debut = false; }
   }
@@ -442,7 +453,7 @@ export const coutApprofondie = (_p: JoueurAR) => 2;
 export const BUDGET_TOUR = 6;
 export const COUT_FOUILLE_LEGERE = 1;
 export const COUT_HYPOTHESE = 3;
-/** Accusation : 15 jours du sablier, la seule action hors budget de tour. Avec moins de 15 jours restants, l'enquêteur est éliminé. */
+/** Accusation : 15 jours du sablier, la seule action hors budget de tour. Avec moins de 15 jours restants (ou le sablier vide), elle reste possible : quitte ou double. */
 export const COUT_ACCUSATION = 15;
 export const budgetDe = (p: JoueurAR) => p.budget ?? BUDGET_TOUR;
 /** Mode « Course contre le temps » : durée du sablier, en jours. */
@@ -545,28 +556,37 @@ function fouiller(c: Ctx, p: JoueurAR, approfondie: boolean) {
   const n = NOEUD_PAR_ID[p.noeud];
   depenser(c, p, approfondie ? coutApprofondie(p) : COUT_FOUILLE_LEGERE);
   (p.fouilles ??= {})[p.noeud] = approfondie ? 'approfondie' : 'rapide';
+  c.capture = []; c.cible = undefined; // on retient ce que la fouille révèle pour l'afficher tout de suite au joueur
+  const memo = (issue: 'objet' | 'indice' | 'piste' | 'rien', objet?: string) => {
+    p.fouilleN = (p.fouilleN ?? 0) + 1;
+    p.fouilleDernier = { n: p.fouilleN, lieu: n.nom, lourde: approfondie, issue, objet, carte: issue === 'indice' ? c.cible : undefined, lignes: c.capture ?? [] };
+    c.capture = undefined; c.cible = undefined;
+  };
   if (!approfondie) {
     (p.pistes ??= []).push(p.noeud);
     info(c, p, 'Fouille légère', `Piste brute relevée à ${n.nom} : à recouper au camp de base.`);
+    memo('piste');
     log(c, `${p.pseudo} fouille discrètement ${n.nom}.`, false);
     apresDepense(c, p);
     return;
   }
   let resultat: 'artefact' | 'indice' | 'rien' = 'rien';
+  let trouve: string | undefined;
   const objet = d.cachettes?.[p.noeud];
   if (objet && OBJET_PAR_ID[objet].cat === 'relique') {
     // Une relique reste sur place : chaque enquêteur peut la découvrir à son tour (sinon l'Atlantide ne s'ouvrirait jamais pour les suivants).
     if (!objetsDe(p).includes(objet)) {
       (p.objets ??= []).push(objet);
       info(c, p, 'Fouille lourde', `Tu découvres une relique : ${OBJET_PAR_ID[objet].nom} ! Elle reste sur place : tu en gardes la trace, pas l’objet.`);
-      resultat = 'artefact';
+      resultat = 'artefact'; trouve = objet;
     } else resultat = genererIndice(c, p, `Fouille lourde · ${n.nom}`) ? 'indice' : 'rien';
   } else if (objet) {
     delete d.cachettes![p.noeud];
     (p.objets ??= []).push(objet);
     info(c, p, 'Fouille lourde', `Tu découvres un objet : ${OBJET_PAR_ID[objet].nom} !`);
-    resultat = 'artefact';
+    resultat = 'artefact'; trouve = objet;
   } else resultat = genererIndice(c, p, `Fouille lourde · ${n.nom}`) ? 'indice' : 'rien';
+  memo(resultat === 'artefact' ? 'objet' : resultat, trouve);
   // Signal générique à la table (le résultat exact reste secret).
   const signal = resultat === 'artefact' ? 'a permis de découvrir… un artefact' : resultat === 'indice' ? 'a permis de découvrir… un indice qui innocente' : 'a été réalisée sans succès';
   noter(c, p, { type: 'autre', icone: '🔨', texte: `Fouille lourde · ${n.nom} : ${signal}` });
@@ -732,13 +752,7 @@ function accuser(c: Ctx, p: JoueurAR) {
   const juste = b.suspect === s.suspect && b.artefact === s.artefact && b.lieu === s.lieu && b.mobile === s.mobile;
   log(c, `${p.pseudo} porte son accusation : ${nomCarte(b.suspect)}, ${nomCarte(b.artefact)}, ${nomCarte(b.lieu)}, ${nomCarte(b.mobile).toLowerCase()}.`);
   d.brouillon = {};
-  if (joursRestants(d, p) < COUT_ACCUSATION) {
-    // L'accusation coûte 15 jours : sans eux, l'enquêteur est définitivement éliminé (même s'il avait raison).
-    noter(c, p, { type: 'autre', icone: '⚖️', texte: `Accusation sans les ${COUT_ACCUSATION} jours requis : éliminé(e)` });
-    p.elimine = true;
-    log(c, `${p.pseudo} accuse sans avoir les ${COUT_ACCUSATION} jours nécessaires : il est définitivement éliminé.`);
-    return finTour(c);
-  }
+  // L'accusation coûte 15 jours ; sans eux, c'est un quitte ou double : juste = victoire, faux = éliminé comme d'habitude.
   p.jours = Math.min(d.toursMax, p.jours + COUT_ACCUSATION);
   if (juste) return terminer(c, p);
   noter(c, p, { type: 'autre', icone: '⚖️', texte: 'Accusation erronée : écarté(e)' });
@@ -886,7 +900,7 @@ export function descripteursAR(d: EtatAR, j: JoueurAR): Descripteur[] {
           { valeur: 'terminer', libelle: `Terminer mon tour${budgetDe(j) > 0 ? ` (il te reste ${budgetDe(j)} jour${budgetDe(j) > 1 ? 's' : ''} non dépensé${budgetDe(j) > 1 ? 's' : ''})` : ''}` },
           ...(j.perso === 'horloger' && !j.pouvoirUtilise ? [{ valeur: 'rejouer', libelle: 'Remontage : me déplacer à nouveau (1 fois)' }] : []),
           // L'accusation finale ne se fait qu'au camp de base.
-          ...(estAuCamp(j) ? [{ valeur: 'accuser', libelle: joursRestants(d, j) >= COUT_ACCUSATION ? `Faire mon accusation finale depuis le camp de base (coûte ${COUT_ACCUSATION} jours, une seule chance)` : `⚠️ Accuser quand même : il te reste moins de ${COUT_ACCUSATION} jours, tu seras éliminé` }] : []),
+          ...(estAuCamp(j) ? [{ valeur: 'accuser', libelle: joursRestants(d, j) >= COUT_ACCUSATION ? `Faire mon accusation finale depuis le camp de base (coûte ${COUT_ACCUSATION} jours, une seule chance)` : `⚠️ Accusation désespérée (moins de ${COUT_ACCUSATION} jours) : quitte ou double` }] : []),
         ],
       }];
     case 'a_suspect':

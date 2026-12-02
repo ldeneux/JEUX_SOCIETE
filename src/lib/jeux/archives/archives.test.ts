@@ -396,7 +396,7 @@ describe('règles', () => {
     expect(moi.montrees[venu!.carte]).toBe(autre.id);
   });
 
-  it('sablier personnel vide : l’enquêteur est éliminé (impossible de payer l’accusation), la partie finit', () => {
+  it('sablier personnel vide : dernière tentative désespérée (accusation obligatoire, quitte ou double), puis fin', () => {
     const joueurs = [0, 1].map((i) => ({ id: `j${i}`, pseudo: `P${i}`, place: i }));
     const { etat } = setupTousPnj({ joueurs, mode: 'classique', config: archives.configSchema.parse({ toursMax: 10 }), rng: creerRng('v3-fin') });
     let d = structuredClone(etat as EtatAR);
@@ -404,9 +404,14 @@ describe('règles', () => {
     const [a, b] = [d.joueurs.find((x) => x.id === d.ordre[0])!, d.joueurs.find((x) => x.id === d.ordre[1])!];
     a.jours = d.toursMax; b.jours = d.toursMax - 1;
     d.actif = d.ordre.indexOf(b.id); d.etape = 'deplacement'; d.aBouge = false;
-    d = archives.avancer(d, creerRng('t1')).etat as EtatAR; // B laisse filer le temps : +1 jour, son sablier se vide aussi
-    expect(a.elimine || d.joueurs.find((x) => x.id === a.id)!.elimine).toBe(true);
-    expect(d.joueurs.find((x) => x.id === b.id)!.elimine).toBe(true);
+    d = archives.avancer(d, creerRng('t1')).etat as EtatAR; // B laisse filer le temps : son sablier se vide aussi
+    expect(d.ordre[d.actif]).toBe(a.id);
+    expect(d.etape).toBe('a_suspect');
+    const v = archives.vueJoueur(d, a.id).actions[0];
+    expect(v.type === 'choix' && v.options.map((o) => o.valeur)).not.toContain('__annuler');
+    d = archives.avancer(d, creerRng('t2')).etat as EtatAR; // A n'ose pas : classé
+    expect(d.etape).toBe('a_suspect');
+    d = archives.avancer(d, creerRng('t3')).etat as EtatAR;
     expect(archives.resultat(d)).not.toBeNull();
   });
 
@@ -989,7 +994,7 @@ describe('budget de 6 jours par tour, hypothèse à 3 jours, accusation à 15 jo
     expect(d.joueurs.find((x) => x.id === v.id)!.actions ?? []).toHaveLength(0);
   });
 
-  it('accusation : 15 jours du sablier, juste = victoire ; avec moins de 15 jours restants, éliminé même si c’est la bonne', () => {
+  it('accusation : 15 jours du sablier ; avec moins de 15 jours restants elle reste possible (quitte ou double) : juste = victoire', () => {
     const accuser = (restants: number, juste: boolean) => {
       const t = nouvelle(`acc-${restants}-${juste}`);
       t.p().noeud = t.p().campId; t.d.etape = 'fin';
@@ -1007,13 +1012,14 @@ describe('budget de 6 jours par tour, hypothèse à 3 jours, accusation à 15 jo
     expect(archives.resultat(ok.d)!.vainqueurs).toEqual([ok.id]);
     expect(ok.d.joueurs.find((x) => x.id === ok.id)!.jours).toBe(ok.d.toursMax - 40 + 15);
     const tard = accuser(10, true);
-    expect(tard.d.joueurs.find((x) => x.id === tard.id)!.elimine).toBe(true);
-    expect(archives.resultat(tard.d)?.vainqueurs ?? []).not.toContain(tard.id);
+    expect(archives.resultat(tard.d)!.vainqueurs).toEqual([tard.id]); // moins de 15 jours : la bonne accusation gagne quand même
+    const rate = accuser(10, false);
+    expect(rate.d.joueurs.find((x) => x.id === rate.id)!.elimine).toBe(true); // et la mauvaise élimine
     // L'option est proposée avec un avertissement.
     const t = nouvelle('acc-warn');
     t.p().noeud = t.p().campId; t.d.etape = 'fin'; t.p().jours = t.d.toursMax - 10;
     const lib = (archives.vueJoueur(t.d, t.id).actions[0] as { options: { valeur: string; libelle: string }[] }).options.find((o) => o.valeur === 'accuser')!.libelle;
-    expect(lib).toContain('éliminé');
+    expect(lib).toContain('quitte ou double');
   });
 
   it('un tour sans aucune dépense coûte 1 jour (la table ne reste jamais bloquée) ; le budget se renouvelle à chaque tour', () => {
@@ -1032,5 +1038,85 @@ describe('budget de 6 jours par tour, hypothèse à 3 jours, accusation à 15 jo
     expect(PNJ_PAR_CODE.roi_atlante.troc).toBe(false);
     expect(t.opts().some((v) => v.split(':').length === 3)).toBe(false);
     expect(t.opts()).toContain('choix:0');
+  });
+});
+
+
+describe('retour immédiat des fouilles, enquête identifiée, rejouer avec les mêmes personnages', () => {
+  const nouvelle = (seed: string) => {
+    const joueurs = [0, 1, 2].map((i) => ({ id: `j${i}`, pseudo: `P${i}`, place: i }));
+    const d = structuredClone(setupTousPnj({ joueurs, mode: 'classique', config: archives.configSchema.parse({}), rng: creerRng(seed) }).etat as EtatAR);
+    d.joueurs.forEach((x) => { x.debut = false; x.perso = 'archeologue'; });
+    const id = d.ordre[d.actif];
+    return { d, id, p: () => d.joueurs.find((x) => x.id === id)! };
+  };
+  const fouiller = (t: ReturnType<typeof nouvelle>, valeur: string, seed: string) => archives.appliquer(t.d, t.id, { id: 'hypothese', valeur }, creerRng(seed)).etat as EtatAR;
+  const vueFouille = (d: EtatAR, id: string) => (archives.vueJoueur(d, id).donnees as { fouilleDernier: { n: number; issue: string; lourde: boolean; objet: { id: string; nom: string } | null; carte: { id: string; nom: string } | null; lignes: string[] } | null }).fouilleDernier;
+
+  it('fouille lourde avec un objet : la carte de l’objet est montrée tout de suite (au joueur seul) ; la table ne voit que le signal générique', () => {
+    const t = nouvelle('fr-1');
+    t.p().noeud = 'colisee'; t.d.etape = 'hypothese'; t.d.cachettes = { colisee: 'carte_marine' };
+    const d = fouiller(t, 'fouille_approfondie', 'a');
+    const f = vueFouille(d, t.id)!;
+    expect(f.issue).toBe('objet'); expect(f.lourde).toBe(true);
+    expect(f.objet!.id).toBe('carte_marine'); expect(f.objet!.nom.length).toBeGreaterThan(2);
+    // Les autres joueurs ne reçoivent rien de ce détail, et la console reste générique.
+    const autre = d.joueurs.find((x) => x.id !== t.id)!;
+    expect(vueFouille(d, autre.id)).toBeNull();
+    expect(JSON.stringify(archives.vueConsole(d).donnees)).not.toContain('Carte Marine');
+  });
+
+  it('fouille lourde sans objet : un indice (carte écartée affichée) ou explicitement « rien » ; fouille légère : piste brute', () => {
+    const issues = new Set<string>();
+    for (let k = 0; k < 40; k++) {
+      const t = nouvelle(`fr-2-${k}`);
+      t.p().noeud = 'colisee'; t.d.etape = 'hypothese'; t.d.cachettes = {};
+      const f = vueFouille(fouiller(t, 'fouille_approfondie', `b${k}`), t.id)!;
+      issues.add(f.issue);
+      if (f.issue === 'indice') expect(f.lignes.length).toBeGreaterThanOrEqual(1);
+      expect(['indice', 'rien']).toContain(f.issue);
+    }
+    expect(issues.has('indice')).toBe(true);
+    const u = nouvelle('fr-3');
+    u.p().noeud = 'colisee'; u.d.etape = 'hypothese';
+    const f2 = vueFouille(fouiller(u, 'fouille_rapide', 'c'), u.id)!;
+    expect(f2.issue).toBe('piste'); expect(f2.lourde).toBe(false);
+    expect(f2.lignes.join(' ')).toContain('Piste brute');
+  });
+
+  it('chaque fouille a un numéro distinct (pour ne montrer la fenêtre qu’une fois) et le résultat reste mémorisé sous le même numéro', () => {
+    const t = nouvelle('fr-4');
+    t.p().noeud = 'colisee'; t.d.etape = 'hypothese';
+    let d = fouiller(t, 'fouille_rapide', 'd');
+    const n1 = vueFouille(d, t.id)!.n;
+    d = archives.appliquer(d, t.id, { id: 'hypothese', valeur: 'fouille_approfondie' }, creerRng('e')).etat as EtatAR;
+    expect(vueFouille(d, t.id)!.n).toBeGreaterThan(n1);
+    d.etape = 'fin';
+    d = archives.appliquer(d, t.id, { id: 'fin', valeur: 'terminer' }, creerRng('f')).etat as EtatAR;
+    // Le résultat reste en mémoire (même numéro : la fenêtre ne se rouvre pas) jusqu'au prochain tour de ce joueur.
+    expect(vueFouille(d, t.id)!.n).toBeGreaterThan(n1);
+  });
+
+  it('rejouer : même config.persos = mêmes personnages, mais une autre enquête (solution, cartes, identifiant) ; sans persos = nouveaux personnages', () => {
+    const joueurs = [0, 1, 2, 3].map((i) => ({ id: `j${i}`, pseudo: `P${i}`, place: i }));
+    const premier = archives.setup({ joueurs, mode: 'classique', config: archives.configSchema.parse({}), rng: creerRng('rej-1') }).etat as EtatAR;
+    const persos = archives.persosDe!(premier);
+    expect(Object.keys(persos)).toHaveLength(4);
+    const memes = archives.setup({ joueurs, mode: 'classique', config: archives.configSchema.parse({ persos }), rng: creerRng('rej-2') }).etat as EtatAR;
+    expect(archives.persosDe!(memes)).toEqual(persos);
+    expect(memes.partie).toBeDefined(); expect(memes.partie).not.toBe(premier.partie);
+    expect(JSON.stringify(memes.solution)).not.toBe(JSON.stringify(premier.solution));
+    // Sans persos imposés : tirage libre ; au moins une partie sur 10 donne une autre distribution.
+    let differe = false;
+    for (let k = 0; k < 10; k++) {
+      const e = archives.setup({ joueurs, mode: 'classique', config: archives.configSchema.parse({}), rng: creerRng(`rej-n-${k}`) }).etat as EtatAR;
+      if (JSON.stringify(archives.persosDe!(e)) !== JSON.stringify(persos)) differe = true;
+    }
+    expect(differe).toBe(true);
+    // Un personnage inconnu est ignoré (retiré au hasard), jamais de doublon.
+    const bancal = archives.setup({ joueurs, mode: 'classique', config: archives.configSchema.parse({ persos: { j0: 'inconnu', j1: persos.j1 } }), rng: creerRng('rej-3') }).etat as EtatAR;
+    const valeurs = Object.values(archives.persosDe!(bancal));
+    expect(new Set(valeurs).size).toBe(4);
+    expect(archives.persosDe!(bancal).j1).toBe(persos.j1);
   });
 });

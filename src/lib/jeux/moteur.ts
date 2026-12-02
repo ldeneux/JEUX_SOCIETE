@@ -127,6 +127,8 @@ export async function demarrerPartie(
   jeuCode: string,
   mode: string,
   optionsBrutes: unknown,
+  /** Rejouer dans le même salon : une graine différente donne une autre enquête (solution, cartes, camps). */
+  graine?: string,
 ) {
   const mod = obtenirModule(jeuCode);
   const config = mod.configSchema.parse(optionsBrutes ?? {});
@@ -137,7 +139,7 @@ export async function demarrerPartie(
   }
   if (!mod.manifeste.modes.some((m) => m.code === mode)) throw new ErreurJeu('invalide', 'Mode inconnu');
 
-  const transition = mod.setup({ joueurs, mode, config, rng: creerRng(`${salonId}:setup`) });
+  const transition = mod.setup({ joueurs, mode, config, rng: creerRng(graine ? `${salonId}:setup:${graine}` : `${salonId}:setup`) });
   const initial: Omit<EtatStocke, 'version'> = { jeuCode, mode, config, etat: null, echeance: null };
   await deps.depot.creer(salonId, initial);
   return persister(deps, salonId, mod, { ...initial, version: 0 }, transition);

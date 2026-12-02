@@ -186,6 +186,9 @@ export interface JeuModule<Etat = unknown, Config = unknown> {
   /** Génère l'état initial (composition des rôles, distribution des cartes...). */
   setup(ctx: SetupCtx<Config>): Transition<Etat>;
 
+  /** Rejouer avec les mêmes personnages : personnage de chaque joueur dans l'état d'une partie terminée (à repasser en option `persos`). */
+  persosDe?(etat: Etat): Record<JoueurId, string>;
+
   /** Qui doit agir maintenant, et combien de temps. */
   attente(etat: Etat): Attente;
 

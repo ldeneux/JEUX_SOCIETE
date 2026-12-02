@@ -1,5 +1,5 @@
 /**
- * MODULE « ELDORIA : LES ROYAUMES BRISÉS » (code technique : eldoria) — conforme au contrat JeuModule.
+ * MODULE « ELDORIA : L’ÉVEIL DES BIOMES » (code technique : eldoria) — conforme au contrat JeuModule.
  * Jeu de cartes de conquête, d'exploration et d'objectifs secrets, 2 à 5 joueurs, chacun sur son écran.
  */
 import type { JeuModule, JoueurId, Manifeste, Resultat, SetupCtx, Transition } from '../contract';
@@ -14,7 +14,7 @@ export type { Config, EtatEL };
 
 const manifeste: Manifeste = {
   code: 'eldoria',
-  nom: 'ELDORIA : LES ROYAUMES BRISÉS',
+  nom: 'ELDORIA : L’ÉVEIL DES BIOMES',
   description: 'Douze cristaux, cinq royaumes, des objectifs secrets et une ombre qui dévore le monde.',
   visuel: '/eldoria/fond.webp',
   joueurs: { min: 2, max: 5 },

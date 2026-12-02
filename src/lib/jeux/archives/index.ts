@@ -54,6 +54,7 @@ export const archives: JeuModule<EtatAR, Config> = {
   manifeste,
   configSchema: configSchema as unknown as JeuModule<EtatAR, Config>['configSchema'],
   setup: ({ joueurs, mode, config, rng }: SetupCtx<Config>) => creerEtat(joueurs, mode, config, rng),
+  persosDe: (e: EtatAR) => Object.fromEntries(e.joueurs.map((j) => [j.id, j.perso])),
   attente: attenteAR,
   valider: validerAR,
   appliquer: (etat, joueurId: JoueurId, action, rng) => executer(etat, rng, (c) => appliquerAR(c, joueur(c.d, joueurId)!, action)),

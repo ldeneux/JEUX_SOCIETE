@@ -24,7 +24,7 @@ export default function Accueil() {
           <div className="etiquette">Les jeux</div>
           <h2>Choisissez votre aventure</h2>
           <div className="liste-bannieres">
-            <article className="banniere" style={{ backgroundImage: `url(${loups.visuel})` }}>
+            <article className="banniere visuel" style={{ backgroundImage: `url(${loups.visuel})`, ['--ratio' as string]: 1.7768 }}>
               <span className="badge badge-ok coin">Jouable</span>
               <div className="contenu">
                 <h3>{loups.nom}</h3>
@@ -39,7 +39,7 @@ export default function Accueil() {
               </div>
             </article>
 
-            <article className="banniere archives" style={{ backgroundImage: 'url(/archives/fond.webp)' }}>
+            <article className="banniere archives visuel" style={{ backgroundImage: 'url(/archives/fond.webp)', ['--ratio' as string]: 1.7768 }}>
               <span className="badge badge-ok coin">Jouable</span>
               <div className="contenu">
                 <h3>CLUEDO : LES ARCHIVES DU TEMPS</h3>
@@ -54,10 +54,10 @@ export default function Accueil() {
               </div>
             </article>
 
-            <article className="banniere eldoria" style={{ backgroundImage: 'url(/eldoria/fond.webp)' }}>
+            <article className="banniere eldoria visuel" style={{ backgroundImage: 'url(/eldoria/fond.webp)', ['--ratio' as string]: 1.7917 }}>
               <span className="badge badge-ok coin">Jouable</span>
               <div className="contenu">
-                <h3>ELDORIA : LES ROYAUMES BRISÉS</h3>
+                <h3>ELDORIA : L’ÉVEIL DES BIOMES</h3>
                 <p>Douze cristaux, cinq royaumes, des objectifs secrets et une ombre qui dévore le monde. Explorez, conquérez, intriguez — et gardez un œil sur le trône.</p>
                 <div className="rang">
                   <span className="puce">2–5 joueurs</span>

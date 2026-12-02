@@ -25,6 +25,8 @@ export interface DonneesJoueur extends DonneesCarnet {
   pnjDernier: { code: string; nom: string; issue: 'ecoute' | 'succes' | 'echec' | 'depart'; lignes: string[]; confiance: number; incertain: boolean; choix?: string; cout?: number } | null;
   joursRestants: number; dernierJour: boolean; quotaMax: number; supremeDispo: boolean;
   budget: number; budgetMax: number; coutAccusation: number;
+  partie: string;
+  fouilleDernier: { n: number; lieu: string; lourde: boolean; issue: 'objet' | 'indice' | 'piste' | 'rien'; lignes: string[]; objet: { id: string; nom: string; cat: string } | null; carte: { id: string; cat: string; nom: string } | null } | null;
   refut: { n: number; reponses: { par: string; parPerso: string; carte: string }[] } | null;
   refutEnCours: boolean;
   horloges: { id: string; pseudo: string; perso: string; restants: number; elimine: boolean; actif: boolean; moi: boolean }[];
@@ -46,7 +48,9 @@ export function ArchivesJoueur({ code, vue, version, pseudos, secondes, pseudo }
   const [inspecte, setInspecte] = useState<string>(d.positionId);
   const [envoi, setEnvoi] = useState(false);
   const [resultatVu, setResultatVu] = useState('');
-  const [refutVu, setRefutVu] = useState<number>(() => { try { return Number(localStorage.getItem(`arch-refut-${code}`) ?? 0); } catch { return 0; } });
+  // Fenêtres déjà vues, mémorisées par enquête (`partie`) : une nouvelle enquête dans le même salon repart de zéro.
+  const [refutVu, setRefutVu] = useState<string>(() => { try { return localStorage.getItem(`arch-refut-${code}`) ?? ''; } catch { return ''; } });
+  const [fouilleVu, setFouilleVu] = useState<string>(() => { try { return localStorage.getItem(`arch-fouille-${code}`) ?? ''; } catch { return ''; } });
   const [erreur, setErreur] = useState('');
 
   // Bascule automatique sur « Mon tour » quand l'enquête t'attend.
@@ -63,7 +67,7 @@ export function ArchivesJoueur({ code, vue, version, pseudos, secondes, pseudo }
   const ratio = restants / d.toursMax;
   const pct = Math.max(0, Math.min(100, Math.round(ratio * 100)));
   // Paliers du Sablier des Archives, proportionnels : 60 / 40 / 20 / 10 jours pour 80 jours.
-  const phase = restants < d.coutAccusation ? [`Moins de ${d.coutAccusation} jours : accusation perdue`, 'danger']
+  const phase = restants < d.coutAccusation ? [`Moins de ${d.coutAccusation} jours : quitte ou double`, 'danger']
     : ratio > 0.75 ? ['Flux stable', 'ok']
     : ratio > 0.5 ? ['Anomalie mineure', 'ok']
     : ratio > 0.25 ? ['Instabilité temporelle', 'warn']
@@ -82,7 +86,7 @@ export function ArchivesJoueur({ code, vue, version, pseudos, secondes, pseudo }
     const ids = ['suspect', 'artefact', 'mobile', 'a_suspect', 'a_artefact', 'a_lieu', 'a_mobile'];
     let barrees = new Set<string>();
     try {
-      const m = JSON.parse(localStorage.getItem(`arch-carnet-${code}`) ?? '{}') as Record<string, number>;
+      const m = JSON.parse(localStorage.getItem(`arch-carnet-${code}-${(vue.donnees as { partie?: string } | undefined)?.partie ?? ''}`) ?? '{}') as Record<string, number>;
       barrees = new Set(Object.entries(m).filter(([, v]) => v === 1).map(([k]) => k.split(':')[1]));
     } catch { /* stockage indisponible */ }
     let masquees = 0;
@@ -254,7 +258,7 @@ export function ArchivesJoueur({ code, vue, version, pseudos, secondes, pseudo }
 
       {/* ---------- Carnet ---------- */}
       {onglet === 'carnet' && (
-        <section className="ap-panneau"><CarnetArchives donnees={d} code={code} /></section>
+        <section className="ap-panneau"><CarnetArchives donnees={d} code={`${code}-${d.partie}`} /></section>
       )}
 
       {/* ---------- Indices : ce que j'ai appris + répertoire des PNJ ---------- */}
@@ -302,8 +306,11 @@ export function ArchivesJoueur({ code, vue, version, pseudos, secondes, pseudo }
             finally { setEnvoi(false); }
           }} />
       )}
-      {d.refut && !d.refutEnCours && refutVu !== d.refut.n && !d.dialogue && (
-        <ReveleRefutation r={d.refut} onFermer={() => { setRefutVu(d.refut!.n); try { localStorage.setItem(`arch-refut-${code}`, String(d.refut!.n)); } catch { /* ignoré */ } }} />
+      {d.refut && !d.refutEnCours && refutVu !== `${d.partie}:${d.refut.n}` && !d.dialogue && (
+        <ReveleRefutation r={d.refut} onFermer={() => { const k = `${d.partie}:${d.refut!.n}`; setRefutVu(k); try { localStorage.setItem(`arch-refut-${code}`, k); } catch { /* ignoré */ } }} />
+      )}
+      {d.fouilleDernier && !d.dialogue && fouilleVu !== `${d.partie}:${d.fouilleDernier.n}` && !(d.refut && !d.refutEnCours && refutVu !== `${d.partie}:${d.refut.n}`) && (
+        <ResultatFouille r={d.fouilleDernier} onFermer={() => { const k = `${d.partie}:${d.fouilleDernier!.n}`; setFouilleVu(k); try { localStorage.setItem(`arch-fouille-${code}`, k); } catch { /* ignoré */ } }} />
       )}
       {!d.dialogue && d.pnjDernier && resultatVu !== `${d.joursRestants}:${d.pnjDernier.code}:${d.pnjDernier.issue}` && (
         <ResultatPnj r={d.pnjDernier} onFermer={() => setResultatVu(`${d.joursRestants}:${d.pnjDernier!.code}:${d.pnjDernier!.issue}`)} />
@@ -373,6 +380,54 @@ const REACTION: Record<string, string> = {
   echec: 'Le témoin refuse d’en dire plus.',
   depart: 'Tu salues le témoin et poursuis ton chemin.',
 };
+
+/** Retour immédiat d'une fouille (comme la fenêtre de réfutation) : objet trouvé, indice, piste brute, ou rien. Privé : seul le joueur qui fouille le voit. */
+function ResultatFouille({ r, onFermer }: { r: NonNullable<DonneesJoueur['fouilleDernier']>; onFermer: () => void }) {
+  const titre = r.lourde ? 'Fouille lourde' : 'Fouille légère';
+  return (
+    <div className="ap-modale" role="dialog" aria-modal="true" aria-label={`Résultat de la ${titre.toLowerCase()}`} onClick={onFermer}>
+      <div className="ap-modale-carte petite ap-fouille" onClick={(e) => e.stopPropagation()}>
+        <div className="ap-resultat-tete">
+          <div className="ap-fouille-ico">{r.lourde ? '🔦' : '🔎'}</div>
+          <div><b>{titre}</b><small>{r.lieu}</small></div>
+        </div>
+        {r.issue === 'objet' && r.objet && (
+          <>
+            <figure className="ap-fouille-objet">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={imgObjet(r.objet.id)} alt={r.objet.nom} />
+              <figcaption><span>{r.objet.cat === 'relique' ? 'Relique découverte' : 'Objet découvert'}</span><b>{r.objet.nom}</b></figcaption>
+            </figure>
+            {r.lignes.length > 0 && <p className="ap-doux">{r.lignes.join(' ')}</p>}
+          </>
+        )}
+        {r.issue === 'indice' && (
+          <>
+            {r.carte && (
+              <figure className="ap-fouille-objet">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={imgCarte(r.carte.cat, r.carte.id)} alt={r.carte.nom} />
+                <figcaption><span>Indice : carte écartée</span><b>{r.carte.nom}</b></figcaption>
+              </figure>
+            )}
+            <div className="secrets">{r.lignes.map((l, i) => <div key={i}>{l}</div>)}</div>
+            {r.carte && <p className="ap-doux">✅ Indice fiable : cette carte est hors de la solution, tu peux la barrer.</p>}
+          </>
+        )}
+        {r.issue === 'piste' && (
+          <>
+            <div className="secrets">{r.lignes.map((l, i) => <div key={i}>{l}</div>)}</div>
+            <p className="ap-doux">📜 Une piste brute n’est pas encore un indice : retourne à ton camp de base pour la recouper.</p>
+          </>
+        )}
+        {r.issue === 'rien' && (
+          <div className="ap-fouille-rien"><span>🕳️</span><b>Les fouilles n’ont rien donné.</b><small>Ni objet, ni indice dans ce lieu.</small></div>
+        )}
+        <button type="button" className="btn btn-or btn-bloc" onClick={onFermer}>Compris</button>
+      </div>
+    </div>
+  );
+}
 
 function ResultatPnj({ r, onFermer }: { r: NonNullable<DonneesJoueur['pnjDernier']>; onFermer: () => void }) {
   return (
