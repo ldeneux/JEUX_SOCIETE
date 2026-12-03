@@ -55,19 +55,20 @@ export default function Accueil() {
             </article>
 
             <article className="banniere eldoria visuel" style={{ backgroundImage: 'url(/eldoria/fond.webp)', ['--ratio' as string]: 1.7917 }}>
-              <span className="badge badge-ok coin">Jouable</span>
+              <span className="badge badge-bientot coin">Nouvelle version · bientôt jouable</span>
               <div className="contenu">
                 <h3>ELDORIA : L’ÉVEIL DES BIOMES</h3>
-                <p>Douze cristaux, cinq royaumes, des objectifs secrets et une ombre qui dévore le monde. Explorez, conquérez, intriguez — et gardez un œil sur le trône.</p>
+                <p>Dix peuples réels, des falaises du Mali aux banquises de l’Arctique, se disputent une planète fragile. Prospérez sans détruire : celui qui domine trop vite épuise le monde, celui qui le protège trop se fait dépasser. Territoires, saisons, ressources et équilibre écologique : un jeu de cartes de stratégie et d’écologie.</p>
                 <div className="rang">
                   <span className="puce">2–5 joueurs</span>
-                  <span className="puce">~60 min</span>
+                  <span className="puce">30–45 min</span>
+                  <span className="puce">Dès 10 ans</span>
                   <span className="puce">Jeu de cartes</span>
-                  <span className="puce">Objectifs secrets</span>
-                  <span className="puce">100 cartes · 5 factions</span>
-                  <span className="puce">🤖 IA acceptées</span>
+                  <span className="puce">10 peuples réels</span>
+                  <span className="puce">24 territoires · 4 saisons</span>
+                  <span className="puce">Écologie &amp; stratégie</span>
                 </div>
-                <div><Link href="/console" className="btn btn-or">Entrer en Eldoria</Link></div>
+                <div><Link href="/roles#eldoria" className="btn btn-or">Découvrir les 10 peuples</Link></div>
               </div>
             </article>
           </div>

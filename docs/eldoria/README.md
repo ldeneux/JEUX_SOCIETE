@@ -1,4 +1,10 @@
-# Eldoria : L’Éveil des Biomes — notes d'intégration
+# Eldoria : L’Éveil des Biomes
+
+> **Refonte en cours — « Peuples et Planète » (titre de travail).** Eldoria devient un jeu de cartes écolo et moins violent : 10 peuples réels, 24 territoires, 4 saisons, jauge d'Équilibre de la planète, victoire par Prospérité + Harmonie.
+> Étape 1 (faite) : fiche des 10 peuples (`/roles#eldoria`, données dans `src/lib/jeux/eldoria/peuples.ts`, portraits dans `public/eldoria/peuples/`) et présentation sur l'accueil (`/#jeux`, badge « bientôt jouable »).
+> Étape suivante : le moteur de jeu. Ce qui suit décrit l'ancienne version (conquête de royaumes), encore branchée sur la console.
+
+ — notes d'intégration
 
 Source : `fiche-projet-gameplay-v1.pdf` (règles complètes, 100 cartes de faction, 32 Lieux, 12 cristaux, 20 objectifs, 9 Fléaux).
 Fond d'écran : `public/eldoria/fond.webp` (carte du monde et de ses peuples). Code technique : `eldoria` ; tables du jeu préfixées `eldoria_`.

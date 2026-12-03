@@ -783,3 +783,20 @@ div.ap-pill { cursor: default; }
 .ac-zoom-carte img { height: 100%; max-height: 10em; width: auto; max-width: 100%; }
 .ac-zoom-carte figcaption { display: grid; justify-items: center; gap: .15em; }
 .ac-zoom-carte figcaption b { overflow-wrap: normal; hyphens: manual; }
+
+/* ELDORIA : fiche des peuples (page des rôles) */
+.reperes-eldoria { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; margin: 1.2rem 0; }
+.reperes-eldoria .panneau { padding: 1rem 1.1rem; } .reperes-eldoria .panneau p { margin: .4rem 0 0; color: var(--doux); font-size: .9rem; }
+.grille-peuples { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1.2rem; margin-top: 1.4rem; }
+.fiche-peuple { padding: 1rem 1.1rem 1.2rem; display: flex; flex-direction: column; gap: .35rem; }
+.fiche-peuple .portrait { display: grid; place-items: center; height: 250px; margin-bottom: .3rem; border-radius: .9rem; background: radial-gradient(circle at 50% 35%, rgba(42,60,92,.7), rgba(12,17,28,.9) 75%); border: 1px solid var(--bord); }
+.fiche-peuple .portrait img { max-height: 232px; max-width: 90%; width: auto; height: auto; object-fit: contain; }
+.fiche-peuple h3 { margin: .2rem 0 0; font-family: var(--titre); font-size: 1.3rem; color: var(--or-clair); }
+.fiche-peuple .sous-titre { color: var(--doux); font-style: italic; margin-bottom: .2rem; }
+.fiche-peuple .rang-peuple { display: flex; flex-wrap: wrap; } .fiche-peuple .rang-peuple .puce { margin: 0 .3rem .3rem 0; }
+.fiche-peuple p { margin: .25rem 0; font-size: .88rem; line-height: 1.45; color: var(--doux); }
+.fiche-peuple .imaginaire { font-style: italic; }
+.fiche-peuple .mot-cle { padding: .45rem .6rem; border-radius: .6rem; background: rgba(212,175,55,.08); border: 1px solid rgba(212,175,55,.28); color: inherit; }
+.fiche-peuple .mot-cle b { color: var(--or-clair); }
+.fiche-peuple .plus { color: #7bd5a0; font-weight: 700; } .fiche-peuple .moins { color: #ef8f86; font-weight: 700; }
+.fiche-peuple .style { margin-top: auto; padding-top: .4rem; border-top: 1px solid var(--bord); color: inherit; } .fiche-peuple .style b { color: var(--or-clair); }
