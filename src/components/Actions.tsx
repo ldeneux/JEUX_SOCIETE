@@ -67,8 +67,13 @@ function Action({ code, a, pseudos }: { code: string; a: Descripteur; pseudos: R
       {a.type === 'choix' && (
         <div className="liste-action">
           {a.options.map((o) => (
-            <button key={o.valeur} disabled={occupe} className="cible" onClick={() => envoyer(o.valeur)}>
-              {o.libelle}
+            <button key={o.valeur} disabled={occupe} className={`cible${o.image ? ' avec-vignette' : ''}`} onClick={() => envoyer(o.valeur)}>
+              {o.image && (
+                // eslint-disable-next-line @next/next/no-img-element
+                <img className="vignette" src={o.image} alt="" loading="lazy" />
+              )}
+              <span className="texte-option">{o.libelle}</span>
+              {o.badge && <span className="badge-option" title={o.badge}>{o.badge}</span>}
             </button>
           ))}
         </div>

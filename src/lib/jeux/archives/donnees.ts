@@ -1,7 +1,7 @@
 /**
  * DONNÉES DE « CLUEDO : LES ARCHIVES DU TEMPS » : cartes d'enquête, personnages, PNJ et plateau.
  * Le plateau est la carte du monde : les coordonnées sont en % de l'image 1672×941 (public/archives/fond.webp).
- * 14 suspects (10 enquêteurs jouables + 4 suspects non jouables) · 14 artefacts · 12 lieux principaux (+ 5 sites secondaires) · 14 mobiles · 17 PNJ (8 par joueur et par partie) · 54 cartes (les PNJ ne sont pas des cartes).
+ * 14 suspects = 14 enquêteurs jouables · 14 artefacts · 12 lieux principaux (+ 5 sites secondaires) · 14 mobiles · 17 PNJ (8 par joueur et par partie) · 54 cartes (les PNJ ne sont pas des cartes).
  */
 export type Categorie = 'suspect' | 'artefact' | 'lieu' | 'mobile';
 
@@ -29,27 +29,18 @@ export const PERSOS: Perso[] = [
   { code: 'linguiste', nom: 'La Linguiste', role: 'Langues mortes & glyphes', pouvoir: 'Glyphes', resume: 'Chacun de ses témoignages de PNJ écarte 3 cartes au lieu de 2.' },
   { code: 'collectionneur', nom: 'Le Collectionneur', role: 'Mécène de pièces rares', pouvoir: 'Cabinet de curiosités', resume: 'Commence l’enquête avec un mobile déjà innocenté.' },
   { code: 'horloger', nom: 'L’Horloger', role: 'Mécanismes de précision', pouvoir: 'Remontage', resume: 'Une fois par partie, après son hypothèse, remonte le temps et se déplace une seconde fois.', actif: 'Remontage (1 fois)' },
+  { code: 'envoye_diplomatique', nom: 'L’Envoyé Diplomatique', role: 'Diplomatie des reliques', pouvoir: 'Passe-droit', resume: 'Chaque entretien avec un témoin lui coûte 1 jour de moins (minimum 1 jour).' },
+  { code: 'cryptographe', nom: 'La Cryptographe', role: 'Codes & fausses pistes', pouvoir: 'Décryptage', resume: 'À l’analyse au camp de base, chaque piste brute lui livre 2 indices confirmés au lieu d’un.' },
+  { code: 'medecin_naturaliste', nom: 'Le Médecin Naturaliste', role: 'Préservation du vivant', pouvoir: 'Cure de repos', resume: 'Quand il se ressource au camp de base, il regagne 8 jours au lieu de 5.' },
+  { code: 'financier', nom: 'Le Directeur de Banque', role: 'Financier d’expéditions', pouvoir: 'Mécénat', resume: 'Commence l’enquête avec un objet d’échange déjà en poche, prêt à être troqué.' },
 ];
 
 export const PERSO_PAR_CODE = Object.fromEntries(PERSOS.map((p) => [p.code, p])) as Record<string, Perso>;
 
 // ---------------------------------------------------------------- Cartes
 
-/**
- * Suspects qui ne sont PAS des enquêteurs jouables : ils n'existent que comme cartes (suspect possible du vol).
- * Ils n'ont ni pouvoir ni mécanique de jeu. Portrait : /archives/persos/<code>.webp.
- */
-export interface SuspectSeul { code: string; nom: string; role: string; resume: string }
-export const SUSPECTS_SEULS: SuspectSeul[] = [
-  { code: 'envoye_diplomatique', nom: 'L’Envoyé Diplomatique', role: 'Diplomatie des reliques', resume: 'Utilise les reliques comme leviers d’influence ou passe-droits entre les puissances.' },
-  { code: 'cryptographe', nom: 'La Cryptographe', role: 'Codes & fausses pistes', resume: 'Experte en codes, en messages dissimulés et en fausses pistes.' },
-  { code: 'medecin_naturaliste', nom: 'Le Médecin Naturaliste', role: 'Préservation du vivant', resume: 'Attiré par la préservation, le vivant et les phénomènes singuliers liés aux sites et aux reliques.' },
-  { code: 'financier', nom: 'Le Directeur de Banque', role: 'Financier d’expéditions', resume: 'Finance des expéditions et considère les artefacts comme des actifs stratégiques ou des moyens de pression.' },
-];
-
 export const SUSPECTS: Carte[] = [
   ...PERSOS.map((p) => ({ id: p.code, nom: p.nom, cat: 'suspect' as const })),
-  ...SUSPECTS_SEULS.map((p) => ({ id: p.code, nom: p.nom, cat: 'suspect' as const })),
 ];
 
 export const ARTEFACTS: Carte[] = [

@@ -5,7 +5,7 @@ Les 38 autres cartes sont distribuées. Le premier qui accuse juste gagne.
 
 ## Les cartes (54)
 - **14 suspects** · **14 artefacts** · **12 lieux** · **14 mobiles**.
-- **Suspects** : les 10 personnages jouables, plus 4 suspects non jouables (cartes seulement, sans pouvoir) : l'Envoyé Diplomatique, la Cryptographe, le Médecin Naturaliste, le Directeur de Banque.
+- **Suspects** : les 14 suspects sont **tous jouables** (14 enquêteurs, chacun avec un pouvoir). Un joueur peut donc, sans le savoir, incarner le coupable : il devra alors se dénoncer pour gagner.
 - **Artefacts** ajoutés : Sablier d'Éclipse, Miroir d'Obsidienne, Codex Scellé, Anneau des Marées.
 - **Mobiles** ajoutés : Faire diversion, Chantage ou négociation secrète, Collection privée d'art, Initié d'un ordre sacré.
 - **Durée de la partie** : choisie à la création du salon, 60 j (courte), 80 j (standard), 100 j (longue) ou libre de 4 à 120 jours. Les paliers du sablier suivent la durée (75 / 50 / 25 / 12,5 % : 60 j → 45, 30, 15, 8 ; 80 j → 60, 40, 20, 10 ; 100 j → 75, 50, 25, 13).
@@ -36,6 +36,10 @@ Les 38 autres cartes sont distribuées. Le premier qui accuse juste gagne.
 | La Linguiste | ses témoignages de PNJ sont toujours de la forme « A ou B » |
 | Le Collectionneur | commence avec un mobile innocenté |
 | L'Horloger | une fois : après son hypothèse, remonte le temps et se déplace à nouveau |
+| L'Envoyé Diplomatique | Passe-droit : chaque entretien avec un témoin coûte 1 jour de moins (minimum 1) |
+| La Cryptographe | Décryptage : à l'analyse au camp, chaque piste brute livre 2 indices confirmés au lieu d'un |
+| Le Médecin Naturaliste | Cure de repos : se ressourcer rend 8 jours au lieu de 5 |
+| Le Directeur de Banque | Mécénat : commence avec un objet d'échange déjà en poche |
 
 ## Les modes
 - **Enquête classique** : premier à trouver la solution.
@@ -56,9 +60,9 @@ Les tours des IA sont espacés d'environ 8 secondes et diffusés un par un ; l'�
 - **Sablier des Archives :** 80 jours par défaut (1 manche = 1 jour), paliers à 60 / 40 / 20 / 10 jours (Anomalie mineure, Instabilité temporelle, Alerte, Effondrement imminent). À 0 jour : dernière tentative désespérée, accusation obligatoire (quitte ou double) ; la partie finit quand tous sont éliminés ou qu'un accusé a raison.
 - **Camp de base :** chaque enquêteur démarre sur un site secondaire au hasard, qui devient son camp (⛺ sur la carte) ; au premier tour il interroge le PNJ présent ou quitte le lieu. Le camp est un levier stratégique pendant les 80 jours (voir « Camp de base, fouilles, objets et troc »).
 - **PNJ :** 8 PNJ seulement sur les 17 par joueur et par partie : le Gardien d'Atlantide (toujours là) + 7 tirés au hasard pour chaque joueur (sur la carte, seuls les sites de TES témoins en ont un). **Fiabilité n/5 = n chances sur 5 que l'indice soit vrai** (1/5 = 20 %, 5/5 = 100 %) ; pour les humains un indice n'est jamais coché automatiquement dans le carnet. Les IA reçoivent toujours des indices vrais. Tableau complet (choix, fiabilité, coût, troc) : `matrice_des_pnj_17_t_moins.html`, repris dans `donnees.ts`.
-- **Hypothèses locales :** quota de 2 par lieu ; lieu bloqué ensuite, rouvert après la visite de 2 autres lieux.
+- **Hypothèses :** **une seule par tour** (même s'il reste des jours) et au plus 2 par lieu ; lieu bloqué ensuite, rouvert après la visite de 2 autres lieux.
 - **Atlantide :** verrouillée au départ ; elle ne s'ouvre qu'une fois les **3 reliques** réunies et analysées au camp de base (plus d'accès par le Marin, le Cartographe ni le Fragment). **Consultation suprême** : 1 fois par partie, élimine une carte de la catégorie choisie, avec certitude.
-- **Non repris (jeu à plusieurs au tour par tour) :** action « Archives ». Les 10 enquêteurs, 10 mobiles, 12 lieux principaux et 5 secondaires restent ceux choisis pour cette version.
+- **Non repris (jeu à plusieurs au tour par tour) :** action « Archives ». Les 14 enquêteurs, 14 mobiles, 12 lieux principaux et 5 secondaires restent ceux choisis pour cette version.
 
 ## Camp de base, fouilles, objets et troc
 - **Camp de base** (le site de départ de chaque enquêteur) :
@@ -92,3 +96,6 @@ Les tours des IA sont espacés d'environ 8 secondes et diffusés un par un ; l'�
 - **Retour immédiat d'une fouille** (légère ou lourde) : une fenêtre privée s'ouvre sur le téléphone du joueur qui fouille, comme pour une hypothèse : carte de l'objet trouvé, indice (carte écartée), piste brute à recouper au camp, ou le message « Les fouilles n'ont rien donné ». La table ne voit que le signal générique d'une fouille lourde.
 - **Fin de partie (console)** : 4 choix — nouvelle enquête avec les mêmes joueurs et les mêmes personnages, mêmes joueurs et nouveaux personnages (même salon, les téléphones restent connectés ; solution, cartes et camps changent), nouveaux joueurs (nouveau salon), ou quitter le jeu.
 - **Trajets (téléphone)** : tous les trajets possibles (1 à 5 jours selon la portée) sont affichés par défaut ; les filtres de durée permettent d'en masquer. Couleurs : 1 jour vert, 2 bleu, 3 doré, **4 orange, 5 rouge**.
+
+- **Réfutation (téléphone)** : quand plusieurs cartes réfutent, le joueur choisit ; les cartes déjà montrées à l'auteur sont signalées (👁) et proposées en premier. Les IA remontrent d'office une carte déjà vue.
+- **Vignettes** : les choix d'hypothèse, d'accusation et de réfutation affichent l'image de la carte dans le bouton.

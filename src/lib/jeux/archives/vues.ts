@@ -1,6 +1,6 @@
 import type { VueConsole, VueJoueur } from '../contract';
 import { CARTE_PAR_ID, CATEGORIES, CARTES_PAR_CAT, NOEUD_PAR_ID, NOEUDS, OBJET_PAR_ID, OBJETS, PERSO_PAR_CODE, PNJS } from './donnees';
-import { BUDGET_TOUR, COUT_ACCUSATION, GAIN_RESSOURCEMENT, ICONE_INDICE, budgetDe, QUOTA_HYPOTHESES, choixDisponibles, objetsTroquables, SEUIL_RESSOURCEMENT, accesAtlantide, peutSeRessourcer, descripteursAR, destinations, destinationsRaccourci, joueur, joueurActif, joursRestants, enFinDeSablier, nbEcartees, nomCarte, pVrai, pnjPour, porteeDe, sitesBloques, trajetsDe, type ActionPub, type EtatAR, type JoueurAR } from './regles';
+import { BUDGET_TOUR, COUT_ACCUSATION, coutPnjPour, gainRessourcement, ICONE_INDICE, budgetDe, QUOTA_HYPOTHESES, choixDisponibles, objetsTroquables, SEUIL_RESSOURCEMENT, accesAtlantide, peutSeRessourcer, descripteursAR, destinations, destinationsRaccourci, joueur, joueurActif, joursRestants, enFinDeSablier, nbEcartees, nomCarte, pVrai, pnjPour, porteeDe, sitesBloques, trajetsDe, type ActionPub, type EtatAR, type JoueurAR } from './regles';
 
 /** `pct` : certitude d'innocence. 100 % (main, carte montrée, indice certain) : grisée d'office. Moins (témoignage non vérifié, ex. 60 %) : jamais grisée, le joueur décide. */
 export interface LigneCarnet { id: string; nom: string; statut: 'main' | 'montree' | 'innocente' | 'incertaine' | 'inconnue'; detail?: string; pct?: number }
@@ -91,10 +91,10 @@ function donneesJoueur(d: EtatAR, j: JoueurAR, perso: (typeof PERSO_PAR_CODE)[st
         return {
           code: k.code, nom: k.nom, role: k.role, parole: k.parole, confiance: k.confiance, ecartees: nbEcartees(j), pVrai: Math.round(pVrai(k) * 100),
           premier: !!j.debut, specialite: k.specialite ?? null, lieu: NOEUD_PAR_ID[j.noeud].nom,
-          cout: k.cout, troc: k.troc, trocNote: k.trocNote, trocObjets: objetsTroquables(d, j, k),
+          cout: coutPnjPour(j, k), troc: k.troc, trocNote: k.trocNote, trocObjets: objetsTroquables(d, j, k),
           /** Seuls les choix utiles et payables sont proposés (jamais de choix vide). */
           choix: choixDisponibles(d, j, k).map(({ i, ch }) => ({ i, label: ch.label, type: ch.type, detail: ch.detail, icone: ICONE_INDICE[ch.type] })),
-          manqueDeJours: joursRestants(d, j) < k.cout,
+          manqueDeJours: joursRestants(d, j) < coutPnjPour(j, k),
         };
       })()
       : null,
@@ -116,7 +116,7 @@ function donneesJoueur(d: EtatAR, j: JoueurAR, perso: (typeof PERSO_PAR_CODE)[st
     /** Ressourcement au camp (sous 30 jours restants : +5 jours contre le tour). */
     /** Budget de jours de CE tour (6 à répartir entre trajet et actions) et coût de l'accusation (15 jours du sablier). */
     budget: budgetDe(j), budgetMax: BUDGET_TOUR, coutAccusation: COUT_ACCUSATION,
-    ressourcement: { seuil: SEUIL_RESSOURCEMENT, gain: GAIN_RESSOURCEMENT, dispo: peutSeRessourcer(d, j) },
+    ressourcement: { seuil: SEUIL_RESSOURCEMENT, gain: gainRessourcement(j), dispo: peutSeRessourcer(d, j) },
     pistes: j.pistes?.length ?? 0,
     atlantideOuverte: accesAtlantide(j),
     /** Collection : les 3 reliques d'accès à l'Atlantide et les 5 objets d'échange (possédés, ou déjà troqués contre une information). */

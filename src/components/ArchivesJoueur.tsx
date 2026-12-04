@@ -22,7 +22,7 @@ export interface DonneesJoueur extends DonneesCarnet {
   camp: string | null; ressourcement: { seuil: number; gain: number; dispo: boolean }; pistes: number; atlantideOuverte: boolean; objets: ObjetJ[];
   noeuds: NoeudJ[]; pions: PionJ[]; pnj: PnjJ[];
   dialogue: { code: string; nom: string; role: string; parole: string; confiance: number; pVrai: number; ecartees: number; premier: boolean; specialite: string | null; lieu: string; cout: number; troc: boolean; trocNote: string; trocObjets: string[]; choix: { i: number; label: string; type: string; detail: string; icone: string }[]; manqueDeJours: boolean } | null;
-  pnjDernier: { code: string; nom: string; issue: 'ecoute' | 'succes' | 'echec' | 'depart'; lignes: string[]; confiance: number; incertain: boolean; choix?: string; cout?: number } | null;
+  pnjDernier: { n?: number; code: string; nom: string; issue: 'ecoute' | 'succes' | 'echec' | 'depart'; lignes: string[]; confiance: number; incertain: boolean; choix?: string; cout?: number } | null;
   joursRestants: number; dernierJour: boolean; quotaMax: number; supremeDispo: boolean;
   budget: number; budgetMax: number; coutAccusation: number;
   partie: string;
@@ -47,7 +47,7 @@ export function ArchivesJoueur({ code, vue, version, pseudos, secondes, pseudo }
   const [onglet, setOnglet] = useState<Onglet>('camp');
   const [inspecte, setInspecte] = useState<string>(d.positionId);
   const [envoi, setEnvoi] = useState(false);
-  const [resultatVu, setResultatVu] = useState('');
+  const [resultatVu, setResultatVu] = useState<string>(() => { try { return localStorage.getItem(`arch-pnj-${code}`) ?? ''; } catch { return ''; } });
   // Fenêtres déjà vues, mémorisées par enquête (`partie`) : une nouvelle enquête dans le même salon repart de zéro.
   const [refutVu, setRefutVu] = useState<string>(() => { try { return localStorage.getItem(`arch-refut-${code}`) ?? ''; } catch { return ''; } });
   const [fouilleVu, setFouilleVu] = useState<string>(() => { try { return localStorage.getItem(`arch-fouille-${code}`) ?? ''; } catch { return ''; } });
@@ -312,8 +312,8 @@ export function ArchivesJoueur({ code, vue, version, pseudos, secondes, pseudo }
       {d.fouilleDernier && !d.dialogue && fouilleVu !== `${d.partie}:${d.fouilleDernier.n}` && !(d.refut && !d.refutEnCours && refutVu !== `${d.partie}:${d.refut.n}`) && (
         <ResultatFouille r={d.fouilleDernier} onFermer={() => { const k = `${d.partie}:${d.fouilleDernier!.n}`; setFouilleVu(k); try { localStorage.setItem(`arch-fouille-${code}`, k); } catch { /* ignoré */ } }} />
       )}
-      {!d.dialogue && d.pnjDernier && resultatVu !== `${d.joursRestants}:${d.pnjDernier.code}:${d.pnjDernier.issue}` && (
-        <ResultatPnj r={d.pnjDernier} onFermer={() => setResultatVu(`${d.joursRestants}:${d.pnjDernier!.code}:${d.pnjDernier!.issue}`)} />
+      {!d.dialogue && d.pnjDernier && d.pnjDernier.issue !== 'depart' && resultatVu !== `${d.partie}:${d.pnjDernier.n ?? 0}:${d.pnjDernier.code}` && (
+        <ResultatPnj r={d.pnjDernier} onFermer={() => { const k = `${d.partie}:${d.pnjDernier!.n ?? 0}:${d.pnjDernier!.code}`; setResultatVu(k); try { localStorage.setItem(`arch-pnj-${code}`, k); } catch { /* ignoré */ } }} />
       )}
     </div>
   );

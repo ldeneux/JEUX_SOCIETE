@@ -95,7 +95,7 @@ export default function PageRoles() {
           <>
             <div className="etiquette">Le dossier des Archives</div>
             <h2>Les {PERSOS.length} enquêteurs des Archives du Temps</h2>
-            <p style={{ color: 'var(--doux)', maxWidth: 640 }}>Chaque enquêteur est aussi un suspect possible. Son pouvoir ne le désigne pas comme coupable : tout le monde peut être innocent.</p>
+            <p style={{ color: 'var(--doux)', maxWidth: 720 }}>Les {PERSOS.length} suspects sont tous jouables. Chaque enquêteur est aussi un suspect possible : un joueur peut donc, sans le savoir, incarner le coupable — et devra alors se dénoncer pour gagner la partie. Son pouvoir ne le désigne pas comme coupable.</p>
             <div className="grille-roles">
               {PERSOS.map((p) => (
                 <div key={p.code} className="fiche-role">

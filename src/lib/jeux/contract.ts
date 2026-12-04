@@ -113,7 +113,7 @@ export interface ActionJoueur {
  */
 export type Descripteur =
   | { id: string; type: 'joueurs'; libelle: string; candidats: JoueurId[]; min: number; max: number; libelles?: Record<string, string> }
-  | { id: string; type: 'choix'; libelle: string; options: { valeur: string; libelle: string }[] }
+  | { id: string; type: 'choix'; libelle: string; options: { valeur: string; libelle: string; /** Vignette affichée dans le bouton. */ image?: string; /** Petite pastille (ex. « 👁 Déjà montrée »). */ badge?: string }[] }
   | { id: string; type: 'confirmer'; libelle: string; secondaire?: string }
   | { id: string; type: 'texte'; libelle: string; maxLongueur: number };
 

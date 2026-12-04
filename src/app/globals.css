@@ -800,3 +800,9 @@ div.ap-pill { cursor: default; }
 .fiche-peuple .mot-cle b { color: var(--or-clair); }
 .fiche-peuple .plus { color: #7bd5a0; font-weight: 700; } .fiche-peuple .moins { color: #ef8f86; font-weight: 700; }
 .fiche-peuple .style { margin-top: auto; padding-top: .4rem; border-top: 1px solid var(--bord); color: inherit; } .fiche-peuple .style b { color: var(--or-clair); }
+
+/* Choix avec vignette (hypothèse, accusation, réfutation) */
+.cible.avec-vignette { display: flex; align-items: center; gap: .7rem; text-align: left; }
+.cible .vignette { width: 3.1rem; height: 3.1rem; flex: 0 0 auto; object-fit: contain; border-radius: .6rem; background: radial-gradient(circle at 50% 35%, #1c2742, #0b1020 80%); border: 1px solid rgba(212,175,55,.35); }
+.cible .texte-option { flex: 1; min-width: 0; }
+.cible .badge-option { flex: 0 0 auto; max-width: 45%; padding: .15rem .5rem; border-radius: 999px; font-size: .72rem; font-weight: 600; background: rgba(95,176,122,.18); border: 1px solid rgba(95,176,122,.5); color: #9be3b4; }

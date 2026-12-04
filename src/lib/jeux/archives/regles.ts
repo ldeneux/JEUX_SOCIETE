@@ -5,6 +5,7 @@
  * Fonctions mutantes sur un Ctx (l'état est cloné par index.ts avant chaque appel).
  */
 import type { ActionJoueur, Attente, Descripteur, Evenement, Joueur, JoueurId, Rng, Transition, Validation } from '../contract';
+import { imgCarte } from './images';
 import { validerValeur } from '../descripteurs';
 import type { Config } from './config';
 import {
@@ -46,7 +47,9 @@ export interface JoueurAR {
   pouvoirUtilise: boolean;
   infos: Info[];
   /** Résultat du dernier entretien avec un PNJ (affiché au téléphone, effacé au tour suivant). */
-  pnjDernier?: { choix?: string; cout?: number; code: string; nom: string; issue: 'ecoute' | 'succes' | 'echec' | 'depart'; lignes: string[]; confiance: number; incertain: boolean } | null;
+  /** Numéro du dernier entretien (sert à n'afficher sa fenêtre de résultat qu'une fois). */
+  pnjN?: number;
+  pnjDernier?: { n?: number; choix?: string; cout?: number; code: string; nom: string; issue: 'ecoute' | 'succes' | 'echec' | 'depart'; lignes: string[]; confiance: number; incertain: boolean } | null;
   /** Premier tour : camp de base aléatoire, on interroge le PNJ présent ou on quitte le lieu. */
   debut?: boolean;
   /** Hypothèses locales : 2 par lieu ; au-delà, le lieu est bloqué jusqu'à la visite de 2 autres lieux (GDD V3). */
@@ -278,6 +281,12 @@ export function creerEtat(joueurs: Joueur[], mode: string, config: Config, rng: 
   const lieuxEnquete = rng.melanger(NOEUDS.filter((n) => n.id !== 'atlantide').map((n) => n.id));
   rng.melanger(OBJETS.map((o) => o.id)).forEach((objet, i) => { d.cachettes![lieuxEnquete[i]] = objet; });
   completerPnj(d, rng);
+  // Mécénat : le Directeur de Banque commence avec un objet d'échange (retiré des cachettes).
+  for (const p of d.joueurs) {
+    if (p.perso !== 'financier') continue;
+    const site = Object.keys(d.cachettes!).find((x) => OBJET_PAR_ID[d.cachettes![x]].cat === 'echange');
+    if (site) { (p.objets ??= []).push(d.cachettes![site]); delete d.cachettes![site]; }
+  }
   // Identifiant de CETTE enquête (change à chaque nouvelle enquête dans le même salon) : sert à remettre à zéro les carnets et fenêtres déjà vues sur les téléphones.
   d.partie = empreinte(JSON.stringify(solution) + d.joueurs.map((j) => `${j.id}${j.perso}${j.main.join(',')}`).join('|'));
 
@@ -464,6 +473,8 @@ export const DUREE_COURSE = 40;
 /** Ressourcement au camp de base : possible sous 30 jours restants, +5 jours en échange du tour (ni fouille, ni indice). */
 export const SEUIL_RESSOURCEMENT = 30;
 export const GAIN_RESSOURCEMENT = 5;
+/** Le Médecin Naturaliste regagne 8 jours au lieu de 5 (Cure de repos). */
+export const gainRessourcement = (p: JoueurAR) => (p.perso === 'medecin_naturaliste' ? 8 : GAIN_RESSOURCEMENT);
 export const peutSeRessourcer = (d: EtatAR, p: JoueurAR) => !p.elimine && estAuCamp(p) && p.jours > 0 && joursRestants(d, p) < SEUIL_RESSOURCEMENT;
 /** Reste-t-il quelque chose à analyser au camp : pistes brutes, ou 3 reliques à déchiffrer ? */
 export const aAnalyser = (p: JoueurAR) => (p.pistes?.length ?? 0) > 0 || (nbReliques(p) >= RELIQUES.length && !p.atlantideDebloquee);
@@ -495,8 +506,12 @@ const CAT_DU_TYPE: Partial<Record<TypeIndice, Categorie>> = { Suspects: 'suspect
 export const ICONE_INDICE: Record<TypeIndice, string> = { Fouilles: '⛏️', Artefacts: '🏺', Suspects: '🕵️', Mobiles: '📜', Lieux: '📍', Chronologie: '⏳' };
 
 /** Choix du témoin encore utiles et payables : pas de choix qui n'apprendrait plus rien, ni qui coûte plus de jours qu'il n'en reste. */
+/** Coût d'un entretien pour CE joueur : l'Envoyé Diplomatique paie 1 jour de moins (minimum 1). */
+export const coutPnjPour = (p: JoueurAR, pnj: Pnj) => Math.max(1, pnj.cout - (p.perso === 'envoye_diplomatique' ? 1 : 0));
+
 export function choixDisponibles(d: EtatAR, p: JoueurAR, pnj: Pnj): { i: number; ch: ChoixPnj }[] {
-  if (joursRestants(d, p) < pnj.cout || budgetDe(p) < pnj.cout) return []; // dans la limite du solde du tour
+  const cout = coutPnjPour(p, pnj);
+  if (joursRestants(d, p) < cout || budgetDe(p) < cout) return []; // dans la limite du solde du tour
   return pnj.choix.map((ch, i) => ({ i, ch })).filter(({ ch }) => {
     const cat = CAT_DU_TYPE[ch.type];
     if (!cat) return true; // Fouilles : il y a toujours un site sans objet à écarter
@@ -601,9 +616,9 @@ function fouiller(c: Ctx, p: JoueurAR, approfondie: boolean) {
 function seRessourcer(c: Ctx, p: JoueurAR) {
   const { d } = c;
   const avant = joursRestants(d, p);
-  p.jours = Math.max(0, p.jours - GAIN_RESSOURCEMENT);
+  p.jours = Math.max(0, p.jours - gainRessourcement(p));
   d.aBouge = true; // le tour est « utilisé » : pas de jour perdu en plus
-  noter(c, p, { type: 'ressourcement', icone: '⛺', texte: `Ressourcement au camp (+${GAIN_RESSOURCEMENT} j)`, jours: [avant, joursRestants(d, p)] });
+  noter(c, p, { type: 'ressourcement', icone: '⛺', texte: `Ressourcement au camp (+${gainRessourcement(p)} j)`, jours: [avant, joursRestants(d, p)] });
   log(c, `${p.pseudo} se ressource au camp de base : ${avant} → ${joursRestants(d, p)} jours, mais il passe son tour.`);
   finTour(c);
 }
@@ -613,7 +628,10 @@ function analyser(c: Ctx, p: JoueurAR) {
   const { d } = c;
   noter(c, p, { type: 'autre', icone: '📜', texte: 'Analyse des pistes · camp de base' });
   depenser(c, p, 1);
-  for (const lieu of p.pistes ?? []) genererIndice(c, p, `Analyse · ${nomNoeud(lieu)}`);
+  for (const lieu of p.pistes ?? []) {
+    genererIndice(c, p, `Analyse · ${nomNoeud(lieu)}`);
+    if (p.perso === 'cryptographe') genererIndice(c, p, `Décryptage · ${nomNoeud(lieu)}`); // Décryptage : 2 indices par piste
+  }
   p.pistes = [];
   if (nbReliques(p) >= RELIQUES.length && !p.atlantideDebloquee) {
     p.atlantideDebloquee = true;
@@ -627,7 +645,8 @@ function analyser(c: Ctx, p: JoueurAR) {
 function entretien(c: Ctx, p: JoueurAR, noeudId: string, valeur: string) {
   const { d } = c;
   const pnj = pnjPour(p, noeudId)!;
-  const base = { code: pnj.code, nom: pnj.nom, confiance: pnj.confiance, incertain: !p.ia };
+  p.pnjN = (p.pnjN ?? 0) + 1;
+  const base = { n: p.pnjN, code: pnj.code, nom: pnj.nom, confiance: pnj.confiance, incertain: !p.ia };
   if (valeur === 'partir') {
     p.pnjDernier = { ...base, issue: 'depart', lignes: [] };
     log(c, `${p.pseudo} salue ${pnj.nom} et poursuit son chemin.`, false);
@@ -635,7 +654,7 @@ function entretien(c: Ctx, p: JoueurAR, noeudId: string, valeur: string) {
   }
   const [, i, objet] = valeur.split(':');
   const choix = pnj.choix[Number(i)];
-  depenser(c, p, pnj.cout); // l'entretien prend du temps
+  depenser(c, p, coutPnjPour(p, pnj)); // l'entretien prend du temps
   p.vusPNJ.push(pnj.code);
   const troc = !!objet;
   if (troc) {
@@ -653,7 +672,7 @@ function entretien(c: Ctx, p: JoueurAR, noeudId: string, valeur: string) {
     } else temoignagePnj(c, p, pnj, choix.type, troc);
   }
   noter(c, p, { type: 'autre', icone: troc ? '🤝' : '💬', texte: troc ? 'Troc avec objet d’échange' : 'Témoignage PNJ recueilli' });
-  p.pnjDernier = { ...base, incertain: !p.ia && !troc, issue: troc ? 'succes' : 'ecoute', lignes: c.capture, choix: choix.label, cout: pnj.cout };
+  p.pnjDernier = { ...base, incertain: !p.ia && !troc, issue: troc ? 'succes' : 'ecoute', lignes: c.capture, choix: choix.label, cout: coutPnjPour(p, pnj) };
   c.capture = undefined;
   log(c, troc ? `${p.pseudo} troque un objet avec ${pnj.nom} contre une information sûre.` : `${p.pseudo} repart avec des informations de ${pnj.nom}.`, troc);
 }
@@ -716,7 +735,8 @@ function suiteRefutation(c: Ctx, file: JoueurId[]) {
     const options = q.main.filter((id) => cartes.includes(id));
     if (!options.length) continue;
     const dejaVues = options.filter((id) => auteur.montrees[id] === q.id);
-    if (dejaVues.length || options.length === 1) {
+    // Un humain choisit lui-même (les cartes déjà montrées sont signalées) ; une IA montre d'office une carte déjà vue.
+    if ((q.ia && dejaVues.length) || options.length === 1) {
       montrerCarte(c, q, dejaVues.length ? c.rng.tirer(dejaVues) : options[0]);
       continue;
     }
@@ -771,7 +791,7 @@ function accuser(c: Ctx, p: JoueurAR) {
 function optionsCartes(cat: Categorie, j?: JoueurAR) {
   const toutes = CARTES_PAR_CAT[cat];
   const utiles = j ? toutes.filter((k) => !j.innocentes.includes(k.id)) : toutes;
-  return (utiles.length ? utiles : toutes).map((k) => ({ valeur: k.id, libelle: k.nom }));
+  return (utiles.length ? utiles : toutes).map((k) => ({ valeur: k.id, libelle: k.nom, image: imgCarte(k.cat, k.id) }));
 }
 
 /** Sites que ce joueur ne peut pas traverser ni rejoindre ce tour-ci : sites fermés par une faille, et Atlantide tant qu'elle lui est fermée. */
@@ -828,7 +848,7 @@ export function descripteursAR(d: EtatAR, j: JoueurAR): Descripteur[] {
       id: 'montrer', type: 'choix',
       libelle: `Plusieurs de tes cartes réfutent cette hypothèse : laquelle montres-tu à ${auteur.pseudo} en secret ? Astuce : une carte déjà montrée à ${auteur.pseudo} ne lui apprend rien de plus.`,
       options: [...d.refutation.options].sort((a, b) => Number(dejaVue(b)) - Number(dejaVue(a)))
-        .map((id) => ({ valeur: id, libelle: `${nomCarte(id)}${dejaVue(id) ? ` · déjà montrée à ${auteur.pseudo} ✔` : ''}` })),
+        .map((id) => ({ valeur: id, libelle: nomCarte(id), image: imgCarte(CARTE_PAR_ID[id].cat, id), ...(dejaVue(id) ? { badge: `👁 Déjà montrée à ${auteur.pseudo}` } : {}) })),
     }];
   }
   if (joueurActif(d).id !== j.id || j.elimine) return [];
@@ -860,7 +880,8 @@ export function descripteursAR(d: EtatAR, j: JoueurAR): Descripteur[] {
         libelle: `Tu es à ${nomNoeud(j.noeud)} (${j.fouilles?.[j.noeud] === 'approfondie' ? 'fouillé à fond' : j.fouilles?.[j.noeud] === 'rapide' ? 'fouille légère faite' : 'non fouillé'}) · ⏳ ${budgetDe(j)}/${BUDGET_TOUR} jours à dépenser ce tour. ${j.bloques?.[j.noeud] ? 'Quota d’hypothèses épuisé ici : visite 2 autres lieux pour le rouvrir.' : `Une hypothèse ? (${j.quotas?.[j.noeud] ?? 0}/${QUOTA_HYPOTHESES} ici)`}`,
         options: [
           ...optionsFouille(d, j),
-          ...(j.bloques?.[j.noeud] || budgetDe(j) < COUT_HYPOTHESE ? [] : [{ valeur: 'oui', libelle: `Formuler une hypothèse ici (${COUT_HYPOTHESE} jours)` }]),
+          // Une seule hypothèse par tour (et 2 par lieu).
+          ...(j.bloques?.[j.noeud] || d.hypCeTour || budgetDe(j) < COUT_HYPOTHESE ? [] : [{ valeur: 'oui', libelle: `Formuler une hypothèse ici (${COUT_HYPOTHESE} jours)` }]),
           ...(j.noeud === 'atlantide' && !j.supremeUtilise ? [{ valeur: 'supreme', libelle: '🔱 Consultation suprême : éliminer une carte avec certitude (1 fois par partie)' }] : []),
           ...(pnjDisponible(j, j.noeud) && peutInterroger(d, j) ? [{ valeur: 'pnj', libelle: `Interroger ${pnjPour(j, j.noeud)!.nom} (${pnjPour(j, j.noeud)!.cout} jour${pnjPour(j, j.noeud)!.cout > 1 ? 's' : ''})` }] : []),
           ...(d.hypCeTour ? [] : [optionAccuser(d, j)]),
@@ -895,7 +916,7 @@ export function descripteursAR(d: EtatAR, j: JoueurAR): Descripteur[] {
         id: 'camp', type: 'choix',
         libelle: `Camp de base · ${nomNoeud(j.noeud)}. ${nbPistes} piste${nbPistes > 1 ? 's' : ''} brute${nbPistes > 1 ? 's' : ''} à recouper.`,
         options: [
-          ...(peutSeRessourcer(d, j) ? [{ valeur: 'ressourcer', libelle: `⛺ Me ressourcer : +${GAIN_RESSOURCEMENT} jours (${joursRestants(d, j)} → ${Math.min(d.toursMax, joursRestants(d, j) + GAIN_RESSOURCEMENT)}), mais je passe mon tour : ni fouille, ni indice` }] : []),
+          ...(peutSeRessourcer(d, j) ? [{ valeur: 'ressourcer', libelle: `⛺ Me ressourcer : +${gainRessourcement(j)} jours (${joursRestants(d, j)} → ${Math.min(d.toursMax, joursRestants(d, j) + gainRessourcement(j))}), mais je passe mon tour : ni fouille, ni indice` }] : []),
           ...(aAnalyser(j) && joursRestants(d, j) >= 1 && budgetDe(j) >= 1 ? [{ valeur: 'analyser', libelle: `🧪 Analyser et recouper (1 jour)${nbPistes ? ` : ${nbPistes} piste${nbPistes > 1 ? 's' : ''} → indices confirmés` : ''}${relEnAttente ? ' · déchiffrer les 3 reliques et ouvrir l’Atlantide' : ''}` }] : []),
           ...(pnj && pnjDisponible(j, j.noeud) ? [{ valeur: 'pnj', libelle: `Interroger ${pnj.nom}` }] : []),
           ...optionsFouille(d, j),
