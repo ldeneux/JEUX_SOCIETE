@@ -99,3 +99,6 @@ Les tours des IA sont espacés d'environ 8 secondes et diffusés un par un ; l'�
 
 - **Réfutation (téléphone)** : quand plusieurs cartes réfutent, le joueur choisit ; les cartes déjà montrées à l'auteur sont signalées (👁) et proposées en premier. Les IA remontrent d'office une carte déjà vue.
 - **Vignettes** : les choix d'hypothèse, d'accusation et de réfutation affichent l'image de la carte dans le bouton.
+- **% d'innocence sur les choix** : dans les listes d'hypothèse (suspect, artefact, mobile) et d'accusation, chaque carte sur laquelle un témoignage non vérifié donne un indice affiche « 🛡 N % innocent », comme dans le carnet.
+- **Brouiller la piste** : quand il ne reste qu'UNE possibilité dans une catégorie, la proposer seule la trahirait. L'option « 🌫️ Brouiller la piste » ouvre une fenêtre pour choisir à la place une carte déjà innocentée (100 % sûre). Elle est aussi proposée sur le téléphone quand une seule carte non barrée reste dans le carnet.
+- **Fenêtres de résultat** (réfutation, fouille, témoin) : une seule à la fois, chacune une seule fois par enquête (mémorisée dans le navigateur) ; elles ne reviennent ni quand les IA jouent, ni après l'ouverture d'un dialogue.

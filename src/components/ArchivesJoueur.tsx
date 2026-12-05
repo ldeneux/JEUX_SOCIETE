@@ -1,5 +1,5 @@
 'use client';
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import type { VueJoueur } from '@/lib/jeux/contract';
 import { appeler } from '@/lib/client/api';
 import { Actions } from '@/components/Actions';
@@ -47,10 +47,22 @@ export function ArchivesJoueur({ code, vue, version, pseudos, secondes, pseudo }
   const [onglet, setOnglet] = useState<Onglet>('camp');
   const [inspecte, setInspecte] = useState<string>(d.positionId);
   const [envoi, setEnvoi] = useState(false);
-  const [resultatVu, setResultatVu] = useState<string>(() => { try { return localStorage.getItem(`arch-pnj-${code}`) ?? ''; } catch { return ''; } });
-  // Fenêtres déjà vues, mémorisées par enquête (`partie`) : une nouvelle enquête dans le même salon repart de zéro.
-  const [refutVu, setRefutVu] = useState<string>(() => { try { return localStorage.getItem(`arch-refut-${code}`) ?? ''; } catch { return ''; } });
-  const [fouilleVu, setFouilleVu] = useState<string>(() => { try { return localStorage.getItem(`arch-fouille-${code}`) ?? ''; } catch { return ''; } });
+  // Fenêtres de résultat (réfutation, fouille, témoin) : UNE à la fois, et chacune une seule fois. Les clés déjà vues sont gardées en mémoire ET dans le navigateur,
+  // propres à chaque enquête (`partie`) : ni une nouvelle vue, ni le tour des IA, ni une ouverture de dialogue ne peuvent les faire revenir.
+  const cleVus = `arch-vus-${code}`;
+  const vus = useRef<Set<string> | null>(null);
+  if (vus.current === null) {
+    let l: string[] = [];
+    try { l = JSON.parse(localStorage.getItem(cleVus) ?? '[]') as string[]; } catch { /* stockage indisponible */ }
+    vus.current = new Set(l);
+  }
+  const [, rafraichir] = useState(0);
+  const marquerVu = (k: string) => {
+    vus.current!.add(k);
+    try { localStorage.setItem(cleVus, JSON.stringify([...vus.current!].slice(-80))); } catch { /* ignoré */ }
+    rafraichir((x) => x + 1);
+  };
+  const [brouilleLocal, setBrouilleLocal] = useState<string | null>(null);
   const [erreur, setErreur] = useState('');
 
   // Bascule automatique sur « Mon tour » quand l'enquête t'attend.
@@ -90,16 +102,29 @@ export function ArchivesJoueur({ code, vue, version, pseudos, secondes, pseudo }
       barrees = new Set(Object.entries(m).filter(([, v]) => v === 1).map(([k]) => k.split(':')[1]));
     } catch { /* stockage indisponible */ }
     let masquees = 0;
+    const cachees: Record<string, { valeur: string; libelle: string; image?: string; badge?: string }[]> = {};
     const actions = vue.actions.map((a) => {
       if (a.type !== 'choix' || !ids.includes(a.id)) return a;
       const gardees = a.options.filter((o) => o.valeur === '__annuler' || !barrees.has(o.valeur));
       if (gardees.filter((o) => o.valeur !== '__annuler').length === 0) return a; // jamais de liste vide
       masquees += a.options.length - gardees.length;
+      cachees[a.id] = a.options.filter((o) => !gardees.includes(o));
       return { ...a, options: gardees };
     });
-    return { actions, masquees };
+    return { actions, masquees, cachees };
   // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [vue.actions, code, onglet]);
+  // « Brouiller la piste » : étape du serveur (une seule possibilité restante) ou, côté carnet, une seule carte non barrée.
+  const a0 = vue.actions[0];
+  const estBrouille = !!a0 && a0.type === 'choix' && a0.id.endsWith('_b');
+  const brouilleCarnet = !!a0 && a0.type === 'choix' && ['suspect', 'artefact', 'mobile'].includes(a0.id) && (actionsFiltrees.cachees[a0.id]?.length ?? 0) > 0
+    && a0.options.filter((o) => !o.valeur.startsWith('__')).length === 1 && !a0.options.some((o) => o.valeur === '__brouiller');
+  const envoyerBrouille = async (id: string, valeur: string) => {
+    setEnvoi(true); setErreur('');
+    try { await appeler(`/api/salons/${code}/action`, { corps: { id, valeur } }); setBrouilleLocal(null); }
+    catch (e) { setErreur((e as Error).message); }
+    finally { setEnvoi(false); }
+  };
   const voirSurCarte = (id: string | null) => { if (id) { setInspecte(id); setOnglet('carte'); } };
   const perso = PERSO_PAR_CODE[vue.carte?.code ?? ''];
   const main = d.carnet.flatMap((sec) => sec.cartes.filter((k) => k.statut === 'main').map((k) => ({ ...k, cat: sec.cat })));
@@ -209,7 +234,12 @@ export function ArchivesJoueur({ code, vue, version, pseudos, secondes, pseudo }
           </div>
           {aAgir && !d.dialogue && (actionsFiltrees.actions[0]?.id === 'dest'
             ? <ChoixDeplacement d={d} envoi={envoi} erreur={erreur} onRester={() => allerA(d.positionId)} onCarte={() => setOnglet('carte')} />
-            : <Actions code={code} actions={actionsFiltrees.actions} version={version} pseudos={pseudos} />)}
+            : estBrouille ? null : <Actions code={code} actions={actionsFiltrees.actions} version={version} pseudos={pseudos} />)}
+          {aAgir && !d.dialogue && brouilleCarnet && (
+            <button type="button" className="btn btn-bloc ap-brouiller" onClick={() => setBrouilleLocal(actionsFiltrees.actions[0].id)}>
+              🌫️ Brouiller la piste<small>choisir plutôt une carte déjà éliminée dans mon carnet</small>
+            </button>
+          )}
           {actionsFiltrees.masquees > 0 && <p className="ap-doux">🙈 {actionsFiltrees.masquees} carte{actionsFiltrees.masquees > 1 ? 's' : ''} masquée{actionsFiltrees.masquees > 1 ? 's' : ''} : éliminées dans ton carnet.</p>}
           {!aAgir && !fin && d.actif && <p className="ap-doux">Observe la carte et complète ton carnet pendant que {d.actif.pseudo} joue.</p>}
 
@@ -306,15 +336,44 @@ export function ArchivesJoueur({ code, vue, version, pseudos, secondes, pseudo }
             finally { setEnvoi(false); }
           }} />
       )}
-      {d.refut && !d.refutEnCours && refutVu !== `${d.partie}:${d.refut.n}` && !d.dialogue && (
-        <ReveleRefutation r={d.refut} onFermer={() => { const k = `${d.partie}:${d.refut!.n}`; setRefutVu(k); try { localStorage.setItem(`arch-refut-${code}`, k); } catch { /* ignoré */ } }} />
+      {/* ---------- Brouiller la piste : choix d'une carte déjà innocentée ---------- */}
+      {estBrouille && a0.type === 'choix' && !d.dialogue && (
+        <div className="ap-modale" role="dialog" aria-modal="true" aria-label="Brouiller la piste">
+          <div className="ap-modale-carte petite ap-brouille">
+            <div className="ap-resultat-tete"><div className="ap-fouille-ico">🌫️</div><div><b>Brouiller la piste</b><small>Tes adversaires verront une carte que tu sais innocente.</small></div></div>
+            <Actions code={code} actions={vue.actions} version={version} pseudos={pseudos} />
+          </div>
+        </div>
       )}
-      {d.fouilleDernier && !d.dialogue && fouilleVu !== `${d.partie}:${d.fouilleDernier.n}` && !(d.refut && !d.refutEnCours && refutVu !== `${d.partie}:${d.refut.n}`) && (
-        <ResultatFouille r={d.fouilleDernier} onFermer={() => { const k = `${d.partie}:${d.fouilleDernier!.n}`; setFouilleVu(k); try { localStorage.setItem(`arch-fouille-${code}`, k); } catch { /* ignoré */ } }} />
+      {brouilleLocal && !estBrouille && actionsFiltrees.cachees[brouilleLocal] && (
+        <div className="ap-modale" role="dialog" aria-modal="true" aria-label="Brouiller la piste" onClick={() => setBrouilleLocal(null)}>
+          <div className="ap-modale-carte petite ap-brouille" onClick={(e) => e.stopPropagation()}>
+            <div className="ap-resultat-tete"><div className="ap-fouille-ico">🌫️</div><div><b>Brouiller la piste</b><small>Choisis une carte déjà éliminée dans ton carnet.</small></div></div>
+            <div className="actions">
+              {actionsFiltrees.cachees[brouilleLocal].map((o) => (
+                <button key={o.valeur} type="button" disabled={envoi} className={`cible${o.image ? ' avec-vignette' : ''}`} onClick={() => envoyerBrouille(brouilleLocal, o.valeur)}>
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  {o.image && <img className="vignette" src={o.image} alt="" />}
+                  <span className="texte-option">{o.libelle}</span>
+                  {o.badge && <span className="badge-option">{o.badge}</span>}
+                </button>
+              ))}
+              <button type="button" className="btn" onClick={() => setBrouilleLocal(null)}>↩️ Retour</button>
+            </div>
+            {erreur && <div className="erreur">{erreur}</div>}
+          </div>
+        </div>
       )}
-      {!d.dialogue && d.pnjDernier && d.pnjDernier.issue !== 'depart' && resultatVu !== `${d.partie}:${d.pnjDernier.n ?? 0}:${d.pnjDernier.code}` && (
-        <ResultatPnj r={d.pnjDernier} onFermer={() => { const k = `${d.partie}:${d.pnjDernier!.n ?? 0}:${d.pnjDernier!.code}`; setResultatVu(k); try { localStorage.setItem(`arch-pnj-${code}`, k); } catch { /* ignoré */ } }} />
-      )}
+
+      {/* ---------- Fenêtres de résultat : une seule à la fois, jamais deux fois ---------- */}
+      {(() => {
+        if (d.dialogue || estBrouille || brouilleLocal) return null;
+        const file: { cle: string; rendu: ReactNode }[] = [];
+        if (d.refut && !d.refutEnCours) { const cle = `r:${d.partie}:${d.refut.n}`; file.push({ cle, rendu: <ReveleRefutation key={cle} r={d.refut} onFermer={() => marquerVu(cle)} /> }); }
+        if (d.fouilleDernier) { const cle = `f:${d.partie}:${d.fouilleDernier.n}`; file.push({ cle, rendu: <ResultatFouille key={cle} r={d.fouilleDernier} onFermer={() => marquerVu(cle)} /> }); }
+        if (d.pnjDernier && d.pnjDernier.issue !== 'depart') { const cle = `p:${d.partie}:${d.pnjDernier.n ?? 0}:${d.pnjDernier.code}`; file.push({ cle, rendu: <ResultatPnj key={cle} r={d.pnjDernier} onFermer={() => marquerVu(cle)} /> }); }
+        return file.find((f) => !vus.current!.has(f.cle))?.rendu ?? null;
+      })()}
     </div>
   );
 }

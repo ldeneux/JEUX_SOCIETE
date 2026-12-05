@@ -806,3 +806,7 @@ div.ap-pill { cursor: default; }
 .cible .vignette { width: 3.1rem; height: 3.1rem; flex: 0 0 auto; object-fit: contain; border-radius: .6rem; background: radial-gradient(circle at 50% 35%, #1c2742, #0b1020 80%); border: 1px solid rgba(212,175,55,.35); }
 .cible .texte-option { flex: 1; min-width: 0; }
 .cible .badge-option { flex: 0 0 auto; max-width: 45%; padding: .15rem .5rem; border-radius: 999px; font-size: .72rem; font-weight: 600; background: rgba(95,176,122,.18); border: 1px solid rgba(95,176,122,.5); color: #9be3b4; }
+
+/* Brouiller la piste */
+.ap-brouiller { display: grid; justify-items: center; gap: .1rem; margin-top: .5rem; } .ap-brouiller small { font-size: .74rem; font-weight: 500; opacity: .85; }
+.ap-brouille .actions { display: grid; gap: .5rem; max-height: 55vh; overflow: auto; }

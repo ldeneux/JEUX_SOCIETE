@@ -1311,3 +1311,60 @@ describe('une hypothèse par tour, vignettes, 14 personnages jouables et leurs p
     expect(e.joueurs.find((x) => x.id === t.id)!.pnjDernier!.n).toBe(n1);
   });
 });
+
+
+describe('pourcentages d’innocence et « Brouiller la piste »', () => {
+  const nouvelle = (seed: string) => {
+    const joueurs = [0, 1, 2].map((i) => ({ id: `j${i}`, pseudo: `P${i}`, place: i }));
+    const d = structuredClone(setupTousPnj({ joueurs, mode: 'classique', config: archives.configSchema.parse({}), rng: creerRng(seed) }).etat as EtatAR);
+    d.joueurs.forEach((x) => { x.debut = false; x.perso = 'archeologue'; });
+    const id = d.ordre[d.actif];
+    const p = () => d.joueurs.find((x) => x.id === id)!;
+    const options = (e = d) => (archives.vueJoueur(e, id).actions[0] as { options: { valeur: string; libelle: string; image?: string; badge?: string }[] }).options;
+    return { d, id, p, options };
+  };
+
+  it('chaque choix d’hypothèse affiche le % d’innocence quand un témoignage en donne un (comme le carnet)', () => {
+    const t = nouvelle('inn-1');
+    t.p().noeud = 'colisee'; t.d.etape = 'h_suspect';
+    const cible = CARTES_PAR_CAT.suspect.find((k) => k.id !== t.d.solution.suspect && !t.p().innocentes.includes(k.id) && !t.p().main.includes(k.id))!;
+    t.p().doutes = { [cible.id]: 60 };
+    const o = t.options().find((x) => x.valeur === cible.id)!;
+    expect(o.badge).toBe('🛡 60 % innocent');
+    expect(t.options().filter((x) => x.badge?.includes('innocent')).length).toBe(1);
+  });
+
+  it('une seule possibilité restante : « Brouiller la piste » propose une carte déjà innocentée à la place', () => {
+    const t = nouvelle('brou-1');
+    t.p().noeud = 'colisee'; t.d.etape = 'h_suspect';
+    const sol = t.d.solution.suspect;
+    t.p().innocentes = [...new Set([...t.p().innocentes, ...CARTES_PAR_CAT.suspect.filter((k) => k.id !== sol).map((k) => k.id)])];
+    expect(t.options().map((o) => o.valeur)).toContain('__brouiller');
+    expect(t.options().filter((o) => !o.valeur.startsWith('__')).map((o) => o.valeur)).toEqual([sol]);
+    // Étape « brouiller » : seulement des cartes déjà innocentées, avec vignette, plus un retour.
+    let d = archives.appliquer(t.d, t.id, { id: 'suspect', valeur: '__brouiller' }, creerRng('b')).etat as EtatAR;
+    expect(d.etape).toBe('h_suspect_b');
+    const o2 = t.options(d);
+    expect(o2.some((o) => o.valeur === sol)).toBe(false);
+    expect(o2.filter((o) => !o.valeur.startsWith('__')).every((o) => !!o.image && o.badge === '100 % innocent')).toBe(true);
+    expect(o2.map((o) => o.valeur)).toContain('__retour');
+    // Retour : on revient au choix normal.
+    const r = archives.appliquer(d, t.id, { id: 'suspect_b', valeur: '__retour' }, creerRng('r')).etat as EtatAR;
+    expect(r.etape).toBe('h_suspect');
+    // Choix d'une carte innocentée : l'hypothèse continue avec ELLE (jamais avec le vrai coupable).
+    const leurre = o2.find((o) => !o.valeur.startsWith('__'))!.valeur;
+    d = archives.appliquer(d, t.id, { id: 'suspect_b', valeur: leurre }, creerRng('c')).etat as EtatAR;
+    expect(d.etape).toBe('h_artefact');
+    expect(d.brouillon.suspect).toBe(leurre);
+    d = archives.appliquer(d, t.id, { id: 'artefact', valeur: t.options(d).find((o) => !o.valeur.startsWith('__'))!.valeur }, creerRng('d')).etat as EtatAR;
+    d = archives.appliquer(d, t.id, { id: 'mobile', valeur: t.options(d).find((o) => !o.valeur.startsWith('__'))!.valeur }, creerRng('e')).etat as EtatAR;
+    expect(d.hypotheses.at(-1)!.suspect).toBe(leurre);
+    expect(d.hypotheses.at(-1)!.suspect).not.toBe(sol);
+  });
+
+  it('avec plusieurs possibilités restantes, l’option n’est pas proposée', () => {
+    const t = nouvelle('brou-2');
+    t.p().noeud = 'colisee'; t.d.etape = 'h_suspect';
+    expect(t.options().map((o) => o.valeur)).not.toContain('__brouiller');
+  });
+});

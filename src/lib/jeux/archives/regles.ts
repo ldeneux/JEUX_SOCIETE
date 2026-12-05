@@ -86,6 +86,7 @@ export interface JoueurAR {
 
 export type Etape =
   | 'pouvoir' | 'raccourci' | 'detection' | 'deplacement' | 'camp' | 'pnj_dialogue' | 'supreme' | 'hypothese' | 'h_suspect' | 'h_artefact' | 'h_mobile'
+  | 'h_suspect_b' | 'h_artefact_b' | 'h_mobile_b'
   | 'fin' | 'a_suspect' | 'a_artefact' | 'a_lieu' | 'a_mobile';
 
 export interface Solution { suspect: string; artefact: string; lieu: string; mobile: string }
@@ -791,8 +792,21 @@ function accuser(c: Ctx, p: JoueurAR) {
 function optionsCartes(cat: Categorie, j?: JoueurAR) {
   const toutes = CARTES_PAR_CAT[cat];
   const utiles = j ? toutes.filter((k) => !j.innocentes.includes(k.id)) : toutes;
-  return (utiles.length ? utiles : toutes).map((k) => ({ valeur: k.id, libelle: k.nom, image: imgCarte(k.cat, k.id) }));
+  // Même pourcentage d'innocence que dans le carnet : seulement quand un témoignage non vérifié en donne un.
+  return (utiles.length ? utiles : toutes).map((k) => ({
+    valeur: k.id, libelle: k.nom, image: imgCarte(k.cat, k.id),
+    ...(j?.doutes?.[k.id] && j.doutes[k.id] < 100 ? { badge: `🛡 ${j.doutes[k.id]} % innocent` } : {}),
+  }));
 }
+
+/** « Brouiller la piste » : quand il ne reste qu'UNE possibilité, la proposer seule la trahirait. On peut alors lui préférer une carte déjà innocentée. */
+const brouilleDispo = (cat: Categorie, j: JoueurAR) => CARTES_PAR_CAT[cat].filter((k) => !j.innocentes.includes(k.id)).length === 1;
+const OPTION_BROUILLER = { valeur: '__brouiller', libelle: '🌫️ Brouiller la piste…', badge: 'cartes déjà innocentées' };
+/** Les cartes d'une catégorie que ce joueur sait innocentes (pour brouiller). */
+const optionsInnocentes = (cat: Categorie, j: JoueurAR) => [
+  ...CARTES_PAR_CAT[cat].filter((k) => j.innocentes.includes(k.id)).map((k) => ({ valeur: k.id, libelle: k.nom, image: imgCarte(k.cat, k.id), badge: '100 % innocent' })),
+  { valeur: '__retour', libelle: '↩️ Retour à mon choix' },
+];
 
 /** Sites que ce joueur ne peut pas traverser ni rejoindre ce tour-ci : sites fermés par une faille, et Atlantide tant qu'elle lui est fermée. */
 export const sitesBloques = (d: EtatAR, p: JoueurAR) => (accesAtlantide(p) ? d.fermes : [...d.fermes, 'atlantide']);
@@ -888,9 +902,12 @@ export function descripteursAR(d: EtatAR, j: JoueurAR): Descripteur[] {
           { valeur: 'non', libelle: 'Terminer sans autre action' },
         ],
       }];
-    case 'h_suspect': return [{ id: 'suspect', type: 'choix', libelle: 'Qui soupçonnes-tu ?', options: optionsCartes('suspect', j) }];
-    case 'h_artefact': return [{ id: 'artefact', type: 'choix', libelle: 'Quel artefact a été dérobé ?', options: optionsCartes('artefact', j) }];
-    case 'h_mobile': return [{ id: 'mobile', type: 'choix', libelle: 'Pour quel mobile ?', options: optionsCartes('mobile', j) }];
+    case 'h_suspect': return [{ id: 'suspect', type: 'choix', libelle: 'Qui soupçonnes-tu ?', options: [...optionsCartes('suspect', j), ...(brouilleDispo('suspect', j) ? [OPTION_BROUILLER] : [])] }];
+    case 'h_artefact': return [{ id: 'artefact', type: 'choix', libelle: 'Quel artefact a été dérobé ?', options: [...optionsCartes('artefact', j), ...(brouilleDispo('artefact', j) ? [OPTION_BROUILLER] : [])] }];
+    case 'h_mobile': return [{ id: 'mobile', type: 'choix', libelle: 'Pour quel mobile ?', options: [...optionsCartes('mobile', j), ...(brouilleDispo('mobile', j) ? [OPTION_BROUILLER] : [])] }];
+    case 'h_suspect_b': return [{ id: 'suspect_b', type: 'choix', libelle: '🌫️ Brouiller la piste : quel suspect DÉJÀ INNOCENTÉ proposes-tu à la place ? Les autres ne sauront pas que tu le sais.', options: optionsInnocentes('suspect', j) }];
+    case 'h_artefact_b': return [{ id: 'artefact_b', type: 'choix', libelle: '🌫️ Brouiller la piste : quel artefact DÉJÀ INNOCENTÉ proposes-tu à la place ?', options: optionsInnocentes('artefact', j) }];
+    case 'h_mobile_b': return [{ id: 'mobile_b', type: 'choix', libelle: '🌫️ Brouiller la piste : quel mobile DÉJÀ INNOCENTÉ proposes-tu à la place ?', options: optionsInnocentes('mobile', j) }];
     case 'supreme':
       return [{ id: 'supreme', type: 'choix', libelle: 'Consultation suprême : quelle catégorie veux-tu éliminer avec certitude ?', options: CATEGORIES.map((x) => ({ valeur: x.cat, libelle: x.titre })) }];
     case 'pnj_dialogue': {
@@ -1033,9 +1050,12 @@ function appliquerBrut(c: Ctx, p: JoueurAR, a: ActionJoueur) {
       if (v === 'pnj') return ouvrirDialogue(c, p, p.noeud);
       d.etape = 'fin';
       return;
-    case 'h_suspect': d.brouillon.suspect = v; d.etape = 'h_artefact'; return;
-    case 'h_artefact': d.brouillon.artefact = v; d.etape = 'h_mobile'; return;
-    case 'h_mobile': d.brouillon.mobile = v; return lancerHypothese(c, p);
+    case 'h_suspect': if (v === '__brouiller') { d.etape = 'h_suspect_b'; return; } d.brouillon.suspect = v; d.etape = 'h_artefact'; return;
+    case 'h_artefact': if (v === '__brouiller') { d.etape = 'h_artefact_b'; return; } d.brouillon.artefact = v; d.etape = 'h_mobile'; return;
+    case 'h_mobile': if (v === '__brouiller') { d.etape = 'h_mobile_b'; return; } d.brouillon.mobile = v; return lancerHypothese(c, p);
+    case 'h_suspect_b': if (v === '__retour') { d.etape = 'h_suspect'; return; } d.brouillon.suspect = v; d.etape = 'h_artefact'; return;
+    case 'h_artefact_b': if (v === '__retour') { d.etape = 'h_artefact'; return; } d.brouillon.artefact = v; d.etape = 'h_mobile'; return;
+    case 'h_mobile_b': if (v === '__retour') { d.etape = 'h_mobile'; return; } d.brouillon.mobile = v; return lancerHypothese(c, p);
     case 'fin':
       if (v === 'fouille_rapide' || v === 'fouille_approfondie') return fouiller(c, p, v === 'fouille_approfondie');
       if (v === 'pnj') return ouvrirDialogue(c, p, p.noeud);
