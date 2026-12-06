@@ -25,6 +25,7 @@ export interface DonneesJoueur extends DonneesCarnet {
   pnjDernier: { n?: number; code: string; nom: string; issue: 'ecoute' | 'succes' | 'echec' | 'depart'; lignes: string[]; confiance: number; incertain: boolean; choix?: string; cout?: number } | null;
   joursRestants: number; dernierJour: boolean; quotaMax: number; supremeDispo: boolean;
   budget: number; budgetMax: number; coutAccusation: number;
+  atlantide: { cles: number; accordes: number; disponibles: number; total: number };
   partie: string;
   fouilleDernier: { n: number; lieu: string; lourde: boolean; issue: 'objet' | 'indice' | 'piste' | 'rien'; lignes: string[]; objet: { id: string; nom: string; cat: string } | null; carte: { id: string; cat: string; nom: string } | null } | null;
   refut: { n: number; reponses: { par: string; parPerso: string; carte: string }[] } | null;
@@ -118,7 +119,7 @@ export function ArchivesJoueur({ code, vue, version, pseudos, secondes, pseudo }
   const a0 = vue.actions[0];
   const estBrouille = !!a0 && a0.type === 'choix' && a0.id.endsWith('_b');
   const brouilleCarnet = !!a0 && a0.type === 'choix' && ['suspect', 'artefact', 'mobile'].includes(a0.id) && (actionsFiltrees.cachees[a0.id]?.length ?? 0) > 0
-    && a0.options.filter((o) => !o.valeur.startsWith('__')).length === 1 && !a0.options.some((o) => o.valeur === '__brouiller');
+    && !a0.options.some((o) => o.valeur === '__brouiller');
   const envoyerBrouille = async (id: string, valeur: string) => {
     setEnvoi(true); setErreur('');
     try { await appeler(`/api/salons/${code}/action`, { corps: { id, valeur } }); setBrouilleLocal(null); }
@@ -667,9 +668,9 @@ function Inspecteur({ d, n, pnj, envoi, erreur, onAller }: { d: DonneesJoueur; n
           </div>
         )}
         <div className="ap-quota"><span>Fouille</span><b>{n.fouille === 'approfondie' ? '🔦 Fouillé à fond' : n.fouille === 'rapide' ? '🔎 Fouille légère faite' : 'Non fouillé'}</b></div>
-        {n.camp && <p className="ap-doux">⛺ Ton camp de base : on y analyse les pistes (1 jour), on y déchiffre les reliques et, sous {d.ressourcement.seuil} jours restants, on s’y ressource (+{d.ressourcement.gain} jours contre ton tour).</p>}
-        {!n.acces && <div className="erreur">🔒 Atlantide est verrouillée : réunis les 3 reliques (fouilles lourdes) puis analyse-les à ton camp de base.</div>}
-        {n.id === 'atlantide' && n.acces && d.supremeDispo && <p className="ap-doux">🔱 Ici, une fois par partie : la Consultation suprême élimine une carte de ton choix, avec certitude.</p>}
+        {n.camp && <p className="ap-doux">⛺ Ton camp de base : on y analyse les pistes (1 jour), et, sous {d.ressourcement.seuil} jours restants, on s’y ressource (+{d.ressourcement.gain} jours contre ton tour).</p>}
+        {!n.acces && <div className="erreur">🔒 Atlantide est verrouillée : découvre au moins une relique (clé) avec une fouille lourde.</div>}
+        {n.id === 'atlantide' && n.acces && <p className="ap-doux">🔱 Chaque clé donne 1 indice à 100 % au choix (4 avec les 3 clés). Disponibles : <b>{d.atlantide.disponibles}</b> sur {d.atlantide.total}.</p>}
         <div className="ap-contact">
           {local ? (
             <>
@@ -773,9 +774,8 @@ export function CollectionObjets({ d }: { d: DonneesJoueur }) {
       <h2 className="ap-h2">Accès à l’Atlantide <small>({nb}/3 découvertes)</small></h2>
       <div className="ap-progres"><div style={{ width: `${(nb / 3) * 100}%` }} /></div>
       <p className="ap-doux">
-        {d.atlantideOuverte ? '🔱 Les reliques sont déchiffrées : la route de l’Atlantide est ouverte.'
-          : nb === 3 ? 'Les 3 reliques sont réunies : analyse-les à ton camp de base (1 jour) pour ouvrir l’Atlantide.'
-          : `Il te manque ${3 - nb} relique${3 - nb > 1 ? 's' : ''}. Elles sont cachées sur la carte : une fouille lourde les révèle. Tu les découvres mais elles restent sur place : chaque enquêteur peut les trouver à son tour.`}
+        {nb === 0 ? 'Les 3 reliques sont des clés cachées sur la carte : une fouille lourde les révèle. Dès la première, l’Atlantide s’ouvre. Elles restent sur place : chaque enquêteur peut les trouver à son tour.'
+          : `🔱 L’Atlantide est ouverte. Chaque clé donne 1 indice à 100 % au choix, et avec les 3 clés tu en as 4 (1 en bonus) : ${d.atlantide.total} au total, dont ${d.atlantide.accordes} déjà obtenu${d.atlantide.accordes > 1 ? 's' : ''}. Les indices ne se cumulent jamais : rapporte une nouvelle clé pour en débloquer d’autres.`}
       </p>
       <ul className="ap-galerie">
         {reliques.map((o) => <CarteObjet key={o.id} o={o} />)}

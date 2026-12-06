@@ -4,7 +4,7 @@
  */
 import type { ActionJoueur, Rng } from '../contract';
 import { CARTES_PAR_CAT, CATEGORIES, NOEUD_PAR_ID, type Categorie } from './donnees';
-import { BUDGET_TOUR, COUT_HYPOTHESE, aAnalyser, descripteursAR, joueur, joursRestants, pnjPour, trajetsDe, type EtatAR, type JoueurAR } from './regles';
+import { BUDGET_TOUR, COUT_HYPOTHESE, aAnalyser, indicesAtlantideDispo, descripteursAR, joueur, joursRestants, pnjPour, trajetsDe, type EtatAR, type JoueurAR } from './regles';
 
 /** Cartes encore possibles dans la solution pour une catégorie, selon ce que ce joueur sait. */
 export function candidats(d: EtatAR, p: JoueurAR, cat: Categorie): string[] {
@@ -59,7 +59,7 @@ export function iaAR(d: EtatAR, id: string, rng: Rng): ActionJoueur | null {
         // Une hypothèse coûte 3 jours sur un budget de 6 : au-delà de 3 jours de trajet, impossible d'en formuler une ce tour-ci.
         if (n.type === 'lieu' && (dist.get(v) ?? 0) > BUDGET_TOUR - COUT_HYPOTHESE) s -= 4;
         if (v === p.campId && v !== p.noeud && aAnalyser(p)) s += 6; // pistes à recouper ou reliques à déchiffrer
-        if (v === 'atlantide' && p.atlantideDebloquee) s += 7;
+        if (v === 'atlantide' && indicesAtlantideDispo(p) > 0) s += 7;
         const k = pnjPour(p, v); // seulement les témoins de MA partie
         if (n.type === 'secondaire') s += !k || p.vusPNJ.includes(k.code) ? -3 : 8;
         else {

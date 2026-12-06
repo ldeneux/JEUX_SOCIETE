@@ -1,6 +1,6 @@
 import type { VueConsole, VueJoueur } from '../contract';
 import { CARTE_PAR_ID, CATEGORIES, CARTES_PAR_CAT, NOEUD_PAR_ID, NOEUDS, OBJET_PAR_ID, OBJETS, PERSO_PAR_CODE, PNJS } from './donnees';
-import { BUDGET_TOUR, COUT_ACCUSATION, coutPnjPour, gainRessourcement, ICONE_INDICE, budgetDe, QUOTA_HYPOTHESES, choixDisponibles, objetsTroquables, SEUIL_RESSOURCEMENT, accesAtlantide, peutSeRessourcer, descripteursAR, destinations, destinationsRaccourci, joueur, joueurActif, joursRestants, enFinDeSablier, nbEcartees, nomCarte, pVrai, pnjPour, porteeDe, sitesBloques, trajetsDe, type ActionPub, type EtatAR, type JoueurAR } from './regles';
+import { BUDGET_TOUR, COUT_ACCUSATION, indicesAtlantideDispo, indicesAtlantideTotal, nbReliques, coutPnjPour, gainRessourcement, ICONE_INDICE, budgetDe, QUOTA_HYPOTHESES, choixDisponibles, objetsTroquables, SEUIL_RESSOURCEMENT, accesAtlantide, peutSeRessourcer, descripteursAR, destinations, destinationsRaccourci, joueur, joueurActif, joursRestants, enFinDeSablier, nbEcartees, nomCarte, pVrai, pnjPour, porteeDe, sitesBloques, trajetsDe, type ActionPub, type EtatAR, type JoueurAR } from './regles';
 
 /** `pct` : certitude d'innocence. 100 % (main, carte montrée, indice certain) : grisée d'office. Moins (témoignage non vérifié, ex. 60 %) : jamais grisée, le joueur décide. */
 export interface LigneCarnet { id: string; nom: string; statut: 'main' | 'montree' | 'innocente' | 'incertaine' | 'inconnue'; detail?: string; pct?: number }
@@ -80,7 +80,9 @@ function donneesJoueur(d: EtatAR, j: JoueurAR, perso: (typeof PERSO_PAR_CODE)[st
     } : null,
     horloges: [...d.joueurs].sort((a, b) => a.jours - b.jours).map((x) => ({ id: x.id, pseudo: x.pseudo, perso: x.perso, restants: joursRestants(d, x), elimine: x.elimine, actif: !!actif && actif.id === x.id, moi: x.id === j.id })),
     quotaMax: QUOTA_HYPOTHESES,
-    supremeDispo: !j.supremeUtilise,
+    supremeDispo: indicesAtlantideDispo(j) > 0,
+    /** Clés (reliques) possédées, indices à 100 % déjà obtenus et encore disponibles à l'Atlantide. */
+    atlantide: { cles: nbReliques(j), accordes: j.indicesAtlantide ?? 0, disponibles: indicesAtlantideDispo(j), total: indicesAtlantideTotal(nbReliques(j)) },
     etape: d.etape,
     monTour,
     actif: actif ? { id: actif.id, pseudo: actif.pseudo } : null,

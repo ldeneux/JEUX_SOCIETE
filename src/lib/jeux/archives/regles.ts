@@ -55,8 +55,10 @@ export interface JoueurAR {
   /** Hypothèses locales : 2 par lieu ; au-delà, le lieu est bloqué jusqu'à la visite de 2 autres lieux (GDD V3). */
   quotas?: Record<string, number>;
   bloques?: Record<string, string[]>;
-  /** Consultation suprême d'Atlantide : une seule fois par partie. */
+  /** (ancien) Consultation suprême d'Atlantide : remplacée par `indicesAtlantide`. */
   supremeUtilise?: boolean;
+  /** Indices à 100 % déjà obtenus à l'Atlantide (1 par clé, 4 avec les 3 clés) : on ne les recompte jamais. */
+  indicesAtlantide?: number;
   /** Sablier personnel : jours déjà consommés (voyage 1 à 3 jours, jour passé sur place = 1). Au-delà de `toursMax`, accusation obligatoire. */
   jours: number;
   /** Résultat de la dernière fouille, montré tout de suite à CE joueur seul (jamais à la table). */
@@ -78,7 +80,7 @@ export interface JoueurAR {
   pistes?: string[];
   /** Témoignages non vérifiés : carte → fiabilité (%) de la meilleure source qui la dit hors solution. Ne grise jamais la carte. */
   doutes?: Record<string, number>;
-  /** Les 3 reliques ont été analysées au camp : Atlantide ouverte. */
+  /** (ancien) Atlantide débloquée par l'analyse des 3 reliques : l'accès s'ouvre maintenant dès la 1re relique. */
   atlantideDebloquee?: boolean;
   /** Réfutations reçues pour sa dernière hypothèse : une carte par joueur capable de réfuter (liste vide = personne). Affichées en grand sur le téléphone de l'auteur. */
   refut?: { n: number; reponses: { par: string; parPerso: string; carte: string }[] } | null;
@@ -256,7 +258,7 @@ export function creerEtat(joueurs: Joueur[], mode: string, config: Config, rng: 
     joueurs: tries.map((j) => {
       const camp = rng.tirer(SECONDAIRES);
       return {
-        id: j.id, pseudo: j.pseudo, place: j.place, ia: !!j.ia, perso: persoDe.get(j.id)!, noeud: camp, campId: camp, debut: true, jours: 0, main: [],
+        id: j.id, pseudo: j.pseudo, place: j.place, ia: !!j.ia, perso: persoDe.get(j.id)!, noeud: camp, campId: camp, debut: false, jours: 0, main: [],
         elimine: false, innocentes: [], montrees: {}, alternatives: [], vusPNJ: [], lieuxVisites: [], pouvoirUtilise: false, infos: [],
         objets: [], troques: {}, fouilles: {}, pistes: [], atlantideDebloquee: false,
       };
@@ -321,11 +323,6 @@ function debutTour(c: Ctx) {
   log(c, vide
     ? `Le sablier de ${p.pseudo} est vide : dernière tentative, quitte ou double !`
     : `${p.pseudo}, ${PERSO_PAR_CODE[p.perso].nom.toLowerCase()}, mène l’enquête (${joursRestants(d, p)} jours restants, ${BUDGET_TOUR} jours à répartir ce tour).`);
-  // Camp de base aléatoire : au premier tour, on interroge le PNJ présent ou on quitte le lieu.
-  if (p.debut && !vide) {
-    if (pnjDisponible(p, p.noeud)) ouvrirDialogue(c, p, p.noeud);
-    else { p.debut = false; }
-  }
 }
 
 function evenementManche(c: Ctx) {
@@ -455,8 +452,13 @@ export const QUOTA_HYPOTHESES = 2;
 /** Jours qu'il reste à ce joueur sur son sablier personnel. */
 export const joursRestants = (d: EtatAR, p: JoueurAR) => Math.max(0, d.toursMax - p.jours);
 export const enFinDeSablier = (d: EtatAR, p: JoueurAR) => p.jours >= d.toursMax;
-/** Atlantide est verrouillée au départ : elle ne s'ouvre qu'une fois les 3 reliques réunies et analysées au camp de base. */
-export const accesAtlantide = (p: JoueurAR) => p.noeud === 'atlantide' || !!p.atlantideDebloquee;
+/** Atlantide est verrouillée au départ : elle s'ouvre dès la première relique (clé) découverte. */
+/** L'Atlantide s'ouvre dès la PREMIÈRE relique (clé) découverte. */
+export const accesAtlantide = (p: JoueurAR) => p.noeud === 'atlantide' || nbReliques(p) >= 1;
+/** Indices à 100 % que donnent les clés : 1 par clé, et 1 de plus (bonus) avec les 3 clés (1, 2, 4). */
+export const indicesAtlantideTotal = (nbCles: number) => (nbCles >= RELIQUES.length ? nbCles + 1 : nbCles);
+/** Indices encore disponibles : non cumulable, on ne recompte jamais ceux déjà accordés (indicesAtlantide). */
+export const indicesAtlantideDispo = (p: JoueurAR) => Math.max(0, indicesAtlantideTotal(nbReliques(p)) - (p.indicesAtlantide ?? 0));
 export const objetsDe = (p: JoueurAR) => p.objets ?? [];
 export const nbReliques = (p: JoueurAR) => objetsDe(p).filter((id) => OBJET_PAR_ID[id]?.cat === 'relique').length;
 export const estAuCamp = (p: JoueurAR) => !!p.campId && p.noeud === p.campId;
@@ -477,8 +479,8 @@ export const GAIN_RESSOURCEMENT = 5;
 /** Le Médecin Naturaliste regagne 8 jours au lieu de 5 (Cure de repos). */
 export const gainRessourcement = (p: JoueurAR) => (p.perso === 'medecin_naturaliste' ? 8 : GAIN_RESSOURCEMENT);
 export const peutSeRessourcer = (d: EtatAR, p: JoueurAR) => !p.elimine && estAuCamp(p) && p.jours > 0 && joursRestants(d, p) < SEUIL_RESSOURCEMENT;
-/** Reste-t-il quelque chose à analyser au camp : pistes brutes, ou 3 reliques à déchiffrer ? */
-export const aAnalyser = (p: JoueurAR) => (p.pistes?.length ?? 0) > 0 || (nbReliques(p) >= RELIQUES.length && !p.atlantideDebloquee);
+/** Reste-t-il quelque chose à analyser au camp : des pistes brutes ? */
+export const aAnalyser = (p: JoueurAR) => (p.pistes?.length ?? 0) > 0;
 
 /** Paliers du Sablier des Archives, proportionnels à sa durée : 60 / 40 / 20 / 10 jours pour 80 jours (75 % / 50 % / 25 % / 12,5 %). */
 /** Jours restants auxquels le sablier change de palier, proportionnels à sa durée : 75 / 50 / 25 / 12,5 % (60 j → 45, 30, 15, 8 · 80 j → 60, 40, 20, 10 · 100 j → 75, 50, 25, 13). */
@@ -624,7 +626,7 @@ function seRessourcer(c: Ctx, p: JoueurAR) {
   finTour(c);
 }
 
-/** Analyse au camp de base (1 jour) : les pistes brutes deviennent des indices confirmés ; les 3 reliques réunies ouvrent l'Atlantide. */
+/** Analyse au camp de base (1 jour) : les pistes brutes deviennent des indices confirmés. */
 function analyser(c: Ctx, p: JoueurAR) {
   const { d } = c;
   noter(c, p, { type: 'autre', icone: '📜', texte: 'Analyse des pistes · camp de base' });
@@ -634,11 +636,7 @@ function analyser(c: Ctx, p: JoueurAR) {
     if (p.perso === 'cryptographe') genererIndice(c, p, `Décryptage · ${nomNoeud(lieu)}`); // Décryptage : 2 indices par piste
   }
   p.pistes = [];
-  if (nbReliques(p) >= RELIQUES.length && !p.atlantideDebloquee) {
-    p.atlantideDebloquee = true;
-    info(c, p, 'Camp de base', 'Les trois reliques sont déchiffrées : la route de l’Atlantide est ouverte !');
-    log(c, `${p.pseudo} déchiffre les reliques : l’Atlantide s’ouvre à lui.`);
-  } else log(c, `${p.pseudo} analyse ses pistes au camp de base.`, false);
+  log(c, `${p.pseudo} analyse ses pistes au camp de base.`, false);
 }
 
 /** Entretien avec le PNJ du site : écouter (1 témoignage), le presser (2 témoignages, mais n/5 de chances qu'il coopère) ou partir. */
@@ -770,6 +768,12 @@ function montrer(c: Ctx, q: JoueurAR, carteId: string) {
   suiteRefutation(c, file);
 }
 
+/** Annule un « rester » qui n'a rien donné : on revient au tout premier menu du tour (rien n'a été dépensé). */
+function retourDeplacement(c: Ctx, p: JoueurAR) {
+  if (p.actions?.[0]?.texte.startsWith('Reste à')) p.actions.shift();
+  c.d.etape = aPouvoirActif(p) ? 'pouvoir' : 'deplacement';
+}
+
 function accuser(c: Ctx, p: JoueurAR) {
   const { d } = c;
   const b = d.brouillon;
@@ -799,12 +803,13 @@ function optionsCartes(cat: Categorie, j?: JoueurAR) {
   }));
 }
 
-/** « Brouiller la piste » : quand il ne reste qu'UNE possibilité, la proposer seule la trahirait. On peut alors lui préférer une carte déjà innocentée. */
-const brouilleDispo = (cat: Categorie, j: JoueurAR) => CARTES_PAR_CAT[cat].filter((k) => !j.innocentes.includes(k.id)).length === 1;
+/** « Brouiller la piste » : dès qu'on connaît une carte innocente, on peut la proposer à la place de sa vraie piste pour ne pas se trahir (surtout quand il n'en reste qu'une). */
+const connuesInnocentes = (cat: Categorie, j: JoueurAR) => CARTES_PAR_CAT[cat].filter((k) => j.innocentes.includes(k.id) || j.main.includes(k.id));
+const brouilleDispo = (cat: Categorie, j: JoueurAR) => connuesInnocentes(cat, j).length > 0;
 const OPTION_BROUILLER = { valeur: '__brouiller', libelle: '🌫️ Brouiller la piste…', badge: 'cartes déjà innocentées' };
 /** Les cartes d'une catégorie que ce joueur sait innocentes (pour brouiller). */
 const optionsInnocentes = (cat: Categorie, j: JoueurAR) => [
-  ...CARTES_PAR_CAT[cat].filter((k) => j.innocentes.includes(k.id)).map((k) => ({ valeur: k.id, libelle: k.nom, image: imgCarte(k.cat, k.id), badge: '100 % innocent' })),
+  ...connuesInnocentes(cat, j).map((k) => ({ valeur: k.id, libelle: k.nom, image: imgCarte(k.cat, k.id), badge: '100 % innocent' })),
   { valeur: '__retour', libelle: '↩️ Retour à mon choix' },
 ];
 
@@ -837,6 +842,9 @@ export const destinationsRaccourci = (d: EtatAR, p: JoueurAR) => NOEUDS.filter((
 
 /** Fouilles possibles ici : rapide (+1 jour) et approfondie (+2 jours), une fois chacune par site. Tous les sites se fouillent, secondaires compris. */
 /** Fouilles proposées : seulement celles dont le coût tient dans le budget du tour ET dans le sablier. */
+/** Rien n'a encore été dépensé ce tour : on peut revenir au choix du déplacement (utile après « Rester où je suis » quand il n'y a plus rien à faire ici). */
+const retourPossible = (d: EtatAR, j: JoueurAR) => !d.aBouge && !d.hypCeTour && budgetDe(j) === BUDGET_TOUR && !j.pnjDernier && !j.fouilleDernier;
+const OPTION_RETOUR_DEP = { valeur: '__retour_dep', libelle: '↩️ Revenir au choix du déplacement' };
 function optionsFouille(d: EtatAR, j: JoueurAR) {
   const peut = (cout: number) => budgetDe(j) >= cout && joursRestants(d, j) >= cout;
   return [
@@ -896,9 +904,10 @@ export function descripteursAR(d: EtatAR, j: JoueurAR): Descripteur[] {
           ...optionsFouille(d, j),
           // Une seule hypothèse par tour (et 2 par lieu).
           ...(j.bloques?.[j.noeud] || d.hypCeTour || budgetDe(j) < COUT_HYPOTHESE ? [] : [{ valeur: 'oui', libelle: `Formuler une hypothèse ici (${COUT_HYPOTHESE} jours)` }]),
-          ...(j.noeud === 'atlantide' && !j.supremeUtilise ? [{ valeur: 'supreme', libelle: '🔱 Consultation suprême : éliminer une carte avec certitude (1 fois par partie)' }] : []),
+          ...(j.noeud === 'atlantide' && indicesAtlantideDispo(j) > 0 ? [{ valeur: 'supreme', libelle: `🔱 Consulter l’Atlantide : 1 indice à 100 % au choix (${indicesAtlantideDispo(j)} disponible${indicesAtlantideDispo(j) > 1 ? 's' : ''}, grâce à tes ${nbReliques(j)} clé${nbReliques(j) > 1 ? 's' : ''})` }] : []),
           ...(pnjDisponible(j, j.noeud) && peutInterroger(d, j) ? [{ valeur: 'pnj', libelle: `Interroger ${pnjPour(j, j.noeud)!.nom} (${pnjPour(j, j.noeud)!.cout} jour${pnjPour(j, j.noeud)!.cout > 1 ? 's' : ''})` }] : []),
           ...(d.hypCeTour ? [] : [optionAccuser(d, j)]),
+          ...(retourPossible(d, j) ? [OPTION_RETOUR_DEP] : []),
           { valeur: 'non', libelle: 'Terminer sans autre action' },
         ],
       }];
@@ -909,7 +918,7 @@ export function descripteursAR(d: EtatAR, j: JoueurAR): Descripteur[] {
     case 'h_artefact_b': return [{ id: 'artefact_b', type: 'choix', libelle: '🌫️ Brouiller la piste : quel artefact DÉJÀ INNOCENTÉ proposes-tu à la place ?', options: optionsInnocentes('artefact', j) }];
     case 'h_mobile_b': return [{ id: 'mobile_b', type: 'choix', libelle: '🌫️ Brouiller la piste : quel mobile DÉJÀ INNOCENTÉ proposes-tu à la place ?', options: optionsInnocentes('mobile', j) }];
     case 'supreme':
-      return [{ id: 'supreme', type: 'choix', libelle: 'Consultation suprême : quelle catégorie veux-tu éliminer avec certitude ?', options: CATEGORIES.map((x) => ({ valeur: x.cat, libelle: x.titre })) }];
+      return [{ id: 'supreme', type: 'choix', libelle: `🔱 Oracle de l’Atlantide : quelle catégorie veux-tu éliminer avec certitude ? (${indicesAtlantideDispo(j)} indice${indicesAtlantideDispo(j) > 1 ? 's' : ''} disponible${indicesAtlantideDispo(j) > 1 ? 's' : ''})`, options: CATEGORIES.map((x) => ({ valeur: x.cat, libelle: x.titre })) }];
     case 'pnj_dialogue': {
       const pnj = pnjPour(j, j.noeud)!;
       const troquables = objetsTroquables(d, j, pnj);
@@ -928,15 +937,15 @@ export function descripteursAR(d: EtatAR, j: JoueurAR): Descripteur[] {
     case 'camp': {
       const pnj = pnjPour(j, j.noeud);
       const nbPistes = j.pistes?.length ?? 0;
-      const relEnAttente = nbReliques(j) >= RELIQUES.length && !j.atlantideDebloquee;
       return [{
         id: 'camp', type: 'choix',
         libelle: `Camp de base · ${nomNoeud(j.noeud)}. ${nbPistes} piste${nbPistes > 1 ? 's' : ''} brute${nbPistes > 1 ? 's' : ''} à recouper.`,
         options: [
           ...(peutSeRessourcer(d, j) ? [{ valeur: 'ressourcer', libelle: `⛺ Me ressourcer : +${gainRessourcement(j)} jours (${joursRestants(d, j)} → ${Math.min(d.toursMax, joursRestants(d, j) + gainRessourcement(j))}), mais je passe mon tour : ni fouille, ni indice` }] : []),
-          ...(aAnalyser(j) && joursRestants(d, j) >= 1 && budgetDe(j) >= 1 ? [{ valeur: 'analyser', libelle: `🧪 Analyser et recouper (1 jour)${nbPistes ? ` : ${nbPistes} piste${nbPistes > 1 ? 's' : ''} → indices confirmés` : ''}${relEnAttente ? ' · déchiffrer les 3 reliques et ouvrir l’Atlantide' : ''}` }] : []),
+          ...(aAnalyser(j) && joursRestants(d, j) >= 1 && budgetDe(j) >= 1 ? [{ valeur: 'analyser', libelle: `🧪 Analyser et recouper (1 jour)${nbPistes ? ` : ${nbPistes} piste${nbPistes > 1 ? 's' : ''} → indices confirmés` : ''}` }] : []),
           ...(pnj && pnjDisponible(j, j.noeud) ? [{ valeur: 'pnj', libelle: `Interroger ${pnj.nom}` }] : []),
           ...optionsFouille(d, j),
+          ...(retourPossible(d, j) ? [OPTION_RETOUR_DEP] : []),
           { valeur: 'quitter', libelle: 'Quitter le camp' },
         ],
       }];
@@ -951,6 +960,7 @@ export function descripteursAR(d: EtatAR, j: JoueurAR): Descripteur[] {
           ...(j.perso === 'horloger' && !j.pouvoirUtilise ? [{ valeur: 'rejouer', libelle: 'Remontage : me déplacer à nouveau (1 fois)' }] : []),
           // L'accusation se fait de n'importe quel lieu, mais pas dans le même tour qu'une hypothèse.
           ...(d.hypCeTour ? [] : [optionAccuser(d, j)]),
+          ...(retourPossible(d, j) ? [OPTION_RETOUR_DEP] : []),
         ],
       }];
     case 'a_suspect':
@@ -1025,6 +1035,7 @@ function appliquerBrut(c: Ctx, p: JoueurAR, a: ActionJoueur) {
     case 'deplacement':
       return arriver(c, p, v);
     case 'hypothese':
+      if (v === '__retour_dep') return retourDeplacement(c, p);
       if (v === 'fouille_rapide') return fouiller(c, p, false);
       if (v === 'fouille_approfondie') return fouiller(c, p, true);
       if (v === 'pnj') return ouvrirDialogue(c, p, p.noeud);
@@ -1033,17 +1044,19 @@ function appliquerBrut(c: Ctx, p: JoueurAR, a: ActionJoueur) {
       d.etape = v === 'oui' ? 'h_suspect' : 'fin';
       return;
     case 'supreme':
-      p.supremeUtilise = true;
-      noter(c, p, { type: 'autre', icone: '🔱', texte: 'Consultation suprême · Atlantide' });
+      if (indicesAtlantideDispo(p) <= 0) { d.etape = 'hypothese'; return; }
+      p.indicesAtlantide = (p.indicesAtlantide ?? 0) + 1;
+      noter(c, p, { type: 'autre', icone: '🔱', texte: 'Consultation de l’Atlantide' });
       log(c, `${p.pseudo} consulte les oracles d’Atlantide.`);
-      genererIndice(c, p, 'Consultation suprême', v as Categorie);
-      d.etape = 'fin';
+      genererIndice(c, p, 'Oracle de l’Atlantide', v as Categorie);
+      d.etape = 'hypothese'; // il peut en utiliser un autre s'il lui en reste
       return;
     case 'pnj_dialogue':
       entretien(c, p, p.noeud, v);
       if (p.debut) { p.debut = false; d.etape = 'deplacement'; } else d.etape = estAuCamp(p) ? 'camp' : NOEUD_PAR_ID[p.noeud].type === 'lieu' && budgetDe(p) > 0 ? 'hypothese' : 'fin';
       return;
     case 'camp':
+      if (v === '__retour_dep') return retourDeplacement(c, p);
       if (v === 'fouille_rapide' || v === 'fouille_approfondie') return fouiller(c, p, v === 'fouille_approfondie');
       if (v === 'ressourcer') return seRessourcer(c, p);
       if (v === 'analyser') return analyser(c, p);
@@ -1057,6 +1070,7 @@ function appliquerBrut(c: Ctx, p: JoueurAR, a: ActionJoueur) {
     case 'h_artefact_b': if (v === '__retour') { d.etape = 'h_artefact'; return; } d.brouillon.artefact = v; d.etape = 'h_mobile'; return;
     case 'h_mobile_b': if (v === '__retour') { d.etape = 'h_mobile'; return; } d.brouillon.mobile = v; return lancerHypothese(c, p);
     case 'fin':
+      if (v === '__retour_dep') return retourDeplacement(c, p);
       if (v === 'fouille_rapide' || v === 'fouille_approfondie') return fouiller(c, p, v === 'fouille_approfondie');
       if (v === 'pnj') return ouvrirDialogue(c, p, p.noeud);
       if (v === 'terminer') return finTour(c);

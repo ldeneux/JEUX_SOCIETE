@@ -61,12 +61,12 @@ Les tours des IA sont espacés d'environ 8 secondes et diffusés un par un ; l'�
 - **Camp de base :** chaque enquêteur démarre sur un site secondaire au hasard, qui devient son camp (⛺ sur la carte) ; au premier tour il interroge le PNJ présent ou quitte le lieu. Le camp est un levier stratégique pendant les 80 jours (voir « Camp de base, fouilles, objets et troc »).
 - **PNJ :** 8 PNJ seulement sur les 17 par joueur et par partie : le Gardien d'Atlantide (toujours là) + 7 tirés au hasard pour chaque joueur (sur la carte, seuls les sites de TES témoins en ont un). **Fiabilité n/5 = n chances sur 5 que l'indice soit vrai** (1/5 = 20 %, 5/5 = 100 %) ; pour les humains un indice n'est jamais coché automatiquement dans le carnet. Les IA reçoivent toujours des indices vrais. Tableau complet (choix, fiabilité, coût, troc) : `matrice_des_pnj_17_t_moins.html`, repris dans `donnees.ts`.
 - **Hypothèses :** **une seule par tour** (même s'il reste des jours) et au plus 2 par lieu ; lieu bloqué ensuite, rouvert après la visite de 2 autres lieux.
-- **Atlantide :** verrouillée au départ ; elle ne s'ouvre qu'une fois les **3 reliques** réunies et analysées au camp de base (plus d'accès par le Marin, le Cartographe ni le Fragment). **Consultation suprême** : 1 fois par partie, élimine une carte de la catégorie choisie, avec certitude.
+- **Atlantide :** verrouillée au départ ; elle s'ouvre dès que le joueur a découvert **une seule relique (clé)**. Chaque clé donne **1 indice à 100 % au choix** (une catégorie à éliminer avec certitude) ; avec les 3 clés, **4 indices** (1 en bonus). Non cumulable : on ne recompte jamais les indices déjà obtenus (1 clé → 1 indice ; revenir avec une 2e clé → 1 de plus ; arriver avec 2 clés → 2 d'un coup ; revenir avec la 3e → 2 de plus). Les reliques restent trouvables par tous.
 - **Non repris (jeu à plusieurs au tour par tour) :** action « Archives ». Les 14 enquêteurs, 14 mobiles, 12 lieux principaux et 5 secondaires restent ceux choisis pour cette version.
 
 ## Camp de base, fouilles, objets et troc
 - **Camp de base** (le site de départ de chaque enquêteur) :
-  - **Analyse et recoupement (1 jour)** : chaque piste brute (fouille légère) devient un indice confirmé. Avec les 3 reliques en poche, l'analyse les déchiffre et **ouvre l'Atlantide**.
+  - **Analyse et recoupement (1 jour)** : chaque piste brute (fouille légère) devient un indice confirmé.
   - **Ressourcement** : quand il te reste **moins de 30 jours**, tu peux te ressourcer au camp : **+5 jours**, en échange de ton tour (ni fouille, ni indice, ni analyse). Répétable (20 → 25 → 30) ; l'option disparaît dès que tu atteins 30 jours restants.
   - Rester au camp est gratuit ; seule l'analyse coûte 1 jour.
 - **Fouilles** (tous les sites, lieux d'enquête et sites secondaires, une fois chacune par site et par enquêteur) : état persistant *non fouillé / fouille rapide / fouillé à fond*, visible sur la carte.
@@ -102,3 +102,7 @@ Les tours des IA sont espacés d'environ 8 secondes et diffusés un par un ; l'�
 - **% d'innocence sur les choix** : dans les listes d'hypothèse (suspect, artefact, mobile) et d'accusation, chaque carte sur laquelle un témoignage non vérifié donne un indice affiche « 🛡 N % innocent », comme dans le carnet.
 - **Brouiller la piste** : quand il ne reste qu'UNE possibilité dans une catégorie, la proposer seule la trahirait. L'option « 🌫️ Brouiller la piste » ouvre une fenêtre pour choisir à la place une carte déjà innocentée (100 % sûre). Elle est aussi proposée sur le téléphone quand une seule carte non barrée reste dans le carnet.
 - **Fenêtres de résultat** (réfutation, fouille, témoin) : une seule à la fois, chacune une seule fois par enquête (mémorisée dans le navigateur) ; elles ne reviennent ni quand les IA jouent, ni après l'ouverture d'un dialogue.
+
+- **Début de partie** : plus de témoin imposé au premier tour. Chacun commence normalement par le choix du déplacement (rester au camp est gratuit, et on peut alors interroger le témoin du camp).
+- **Rester où je suis** : si rien n'a encore été dépensé, une option « Revenir au choix du déplacement » permet d'annuler.
+- **Brouiller la piste** : proposée dès qu'on connaît au moins une carte innocente de la catégorie (cartes de sa main comprises), pas seulement quand il ne reste qu'une possibilité.

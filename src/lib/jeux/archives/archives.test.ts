@@ -3,7 +3,7 @@ import { creerRng, type Descripteur } from '../contract';
 import { archives, type EtatAR } from './index';
 import { CARTES, CARTES_PAR_CAT, DEPART, NOEUDS, NOEUD_PAR_ID, OBJET_PAR_ID, PERSOS, PNJS, PNJ_PAR_CODE, VOISINS, LIAISONS, OBJETS, RELIQUES, distances } from './donnees';
 import { candidats } from './ia';
-import { accesAtlantide, pVrai } from './regles';
+import { accesAtlantide, indicesAtlantideDispo, indicesAtlantideTotal, pVrai } from './regles';
 // Ajoutez l'import ici :
 import { demarrerPartie, jouerIA, soumettreAction, tick, type Depot, type Deps, type EtatStocke } from '../moteur';
 type Mode = 'classique' | 'course' | 'vivantes';
@@ -156,6 +156,13 @@ describe('parties simulées', () => {
   }, 120_000);
 });
 
+function nouvelle2(seed: string) {
+  const joueurs = [0, 1, 2].map((i) => ({ id: `j${i}`, pseudo: `P${i}`, place: i }));
+  const d = structuredClone(setupTousPnj({ joueurs, mode: 'classique', config: archives.configSchema.parse({}), rng: creerRng(seed) }).etat as EtatAR);
+  const id = d.ordre[d.actif];
+  return { d, id, p: () => d.joueurs.find((x) => x.id === id)! };
+}
+
 describe('règles', () => {
   it('une accusation fausse écarte le joueur, une juste fait gagner', () => {
     const joueurs = [0, 1, 2].map((i) => ({ id: `j${i}`, pseudo: `P${i}`, place: i }));
@@ -250,25 +257,22 @@ describe('règles', () => {
     }
   });
 
-  it('GDD V3 : camp de base aléatoire sur un site secondaire, premier tour = interroger le PNJ ou quitter', () => {
+  it('camp de base aléatoire sur un site secondaire ; le premier tour laisse le choix (aucun témoin imposé), on peut rester au camp puis interroger', () => {
     const joueurs = [0, 1, 2, 3].map((i) => ({ id: `j${i}`, pseudo: `P${i}`, place: i }));
-    // Selon le tirage, le PNJ du camp du premier joueur n'est pas toujours dans ses 8 PNJ : on cherche une partie où il l'est.
-    let d: EtatAR | null = null;
-    for (let k = 0; k < 40 && !d; k++) {
-      const e = archives.setup({ joueurs, mode: 'classique', config: archives.configSchema.parse({}), rng: creerRng(`v3-debut-${k}`) }).etat as EtatAR;
-      if (e.etape === 'pnj_dialogue') d = e;
-    }
-    expect(d).not.toBeNull();
-    d = d!;
+    const { etat } = setupTousPnj({ joueurs, mode: 'classique', config: archives.configSchema.parse({}), rng: creerRng('v3-debut') });
+    let d = etat as EtatAR;
     for (const p of d.joueurs) expect(NOEUD_PAR_ID[p.noeud].type).toBe('secondaire');
     const id = d.ordre[d.actif];
-    expect(d.etape).toBe('pnj_dialogue');
-    const v = archives.vueJoueur(d, id);
-    expect((v.donnees as any).dialogue.premier).toBe(true);
-    // « Quitter le lieu » mène directement au déplacement.
-    const e = archives.appliquer(d, id, { id: 'pnj', valeur: 'partir' }, creerRng('x')).etat as EtatAR;
-    expect(e.etape).toBe('deplacement');
-    expect(e.joueurs.find((x) => x.id === id)!.debut).toBe(false);
+    expect(['deplacement', 'pouvoir']).toContain(d.etape); // plus de fenêtre de témoin d'office
+    const p = () => d.joueurs.find((x) => x.id === id)!;
+    p().pnjActifs = PNJS.map((k) => k.code); p().vusPNJ = [];
+    if (d.etape === 'pouvoir') d.etape = 'deplacement';
+    // Rester au camp (gratuit) puis interroger le témoin du camp : possible mais jamais forcé.
+    d = archives.appliquer(d, id, { id: 'dest', valeur: p().noeud }, creerRng('x')).etat as EtatAR;
+    expect(d.etape).toBe('camp');
+    const opts = (archives.vueJoueur(d, id).actions[0] as { options: { valeur: string }[] }).options.map((o) => o.valeur);
+    expect(opts).toContain('pnj');
+    expect(p().jours).toBe(0);
   });
 
   it('GDD V3 : quota de 2 hypothèses par lieu, rouvert après 2 autres lieux', () => {
@@ -290,7 +294,7 @@ describe('règles', () => {
     expect(p().quotas!.colisee).toBe(0);
   });
 
-  it('GDD V3 : Atlantide fermée tant que les 3 reliques ne sont pas analysées ; consultation suprême unique et exacte', () => {
+  it('Atlantide : fermée sans clé, ouverte dès la 1re relique ; 1 indice 100 % par clé (4 avec les 3), non cumulable en plusieurs visites', () => {
     const joueurs = [0, 1, 2].map((i) => ({ id: `j${i}`, pseudo: `P${i}`, place: i }));
     const { etat } = setupTousPnj({ joueurs, mode: 'classique', config: archives.configSchema.parse({}), rng: creerRng('v3-atl') });
     let d = structuredClone(etat as EtatAR);
@@ -298,27 +302,35 @@ describe('règles', () => {
     const p = () => d.joueurs.find((x) => x.id === id)!;
     p().debut = false; p().perso = 'explorateur'; p().main = p().main.filter((k) => k !== 'fragment'); p().vusPNJ = []; p().noeud = 'pyramides'; d.etape = 'deplacement';
     const dests = () => { const a = archives.vueJoueur(d, id).actions[0]; return a.type === 'choix' ? a.options.map((o) => o.valeur) : []; };
-    expect(dests()).not.toContain('atlantide');
+    expect(dests()).not.toContain('atlantide'); // aucune clé
     p().vusPNJ = ['marin']; // l'ancien accès par le Marin n'existe plus
     expect(dests()).not.toContain('atlantide');
-    p().objets = [...RELIQUES]; // les 3 reliques en poche, pas encore analysées au camp
-    expect(dests()).not.toContain('atlantide');
-    p().atlantideDebloquee = true;
+    p().objets = [RELIQUES[0]]; // UNE seule relique suffit pour ouvrir la route
     expect(dests()).toContain('atlantide');
-    // Consultation suprême : une catégorie, résultat toujours exact, une seule fois.
+    expect(indicesAtlantideDispo(p())).toBe(1);
+    // Sur place : 1 indice, exact, au choix de la catégorie ; ensuite plus rien tant qu'on n'a pas rapporté une autre clé.
     p().noeud = 'atlantide'; d.etape = 'hypothese';
-    const hy = archives.vueJoueur(d, id).actions[0];
-    expect(hy.type === 'choix' && hy.options.map((o) => o.valeur)).toContain('supreme');
+    const menu = () => (archives.vueJoueur(d, id).actions[0] as { options: { valeur: string }[] }).options.map((o) => o.valeur);
+    expect(menu()).toContain('supreme');
     d = archives.appliquer(d, id, { id: 'hypothese', valeur: 'supreme' }, creerRng('s')).etat as EtatAR;
     expect(d.etape).toBe('supreme');
     d = archives.appliquer(d, id, { id: 'supreme', valeur: 'lieu' }, creerRng('s2')).etat as EtatAR;
-    const sol = d.solution;
     const apprises = p().innocentes.filter((k) => CARTES_PAR_CAT.lieu.some((l) => l.id === k));
-    expect(apprises).not.toContain(sol.lieu);
-    expect(p().supremeUtilise).toBe(true);
-    d.etape = 'hypothese';
-    const hy2 = archives.vueJoueur(d, id).actions[0];
-    expect(hy2.type === 'choix' && hy2.options.map((o) => o.valeur)).not.toContain('supreme');
+    expect(apprises).not.toContain(d.solution.lieu);
+    expect(p().indicesAtlantide).toBe(1);
+    expect(d.etape).toBe('hypothese');
+    expect(menu()).not.toContain('supreme');
+    // 2e clé rapportée plus tard : 1 indice de plus (pas 2). 3e clé : 2 de plus (1 + bonus). Total 4.
+    p().objets = [RELIQUES[0], RELIQUES[1]];
+    expect(indicesAtlantideDispo(p())).toBe(1);
+    p().indicesAtlantide = 2;
+    p().objets = [...RELIQUES];
+    expect(indicesAtlantideDispo(p())).toBe(2);
+    expect(indicesAtlantideTotal(3)).toBe(4);
+    // Arriver avec 2 clés d'un coup : 2 indices tout de suite.
+    const q = nouvelle2('v3-atl-2');
+    q.p().objets = [RELIQUES[0], RELIQUES[1]];
+    expect(indicesAtlantideDispo(q.p())).toBe(2);
   });
 
   it('GDD V3 : un humain reçoit des témoignages de 2 cartes écartées, parfois faux (Antiquaire 3/5 = 60 % vrais), sans auto-coche', () => {
@@ -467,7 +479,7 @@ describe('trajets en jours, portée, raccourci et sablier de 80 jours', () => {
     expect(prepare('std2', 'archeologue', 'stonehenge').dests()).toContain('chichen');
   });
 
-  it('le Cartographe (raccourci) va partout pour 1 jour, sauf sites fermés et Atlantide tant qu’elle est bloquée', () => {
+  it('le Cartographe (raccourci) va partout pour 1 jour, sauf sites fermés et Atlantide tant qu’aucune relique n’est trouvée', () => {
     const { d, p, dests } = prepare('rac', 'archeologue', 'eiffel');
     d.etape = 'raccourci';
     p().perso = 'cartographe';
@@ -477,9 +489,10 @@ describe('trajets en jours, portée, raccourci et sablier de 80 jours', () => {
     expect(dests()).toContain('opera');
     expect(dests()).not.toContain('muraille');
     expect(dests()).not.toContain('eiffel');
-    // Atlantide : bloquée tant que les 3 reliques ne sont pas analysées, même pour le Cartographe
+    // Atlantide : bloquée tant qu'aucune relique (clé) n'est trouvée, même pour le Cartographe
+    p().objets = [];
     expect(dests()).not.toContain('atlantide');
-    p().atlantideDebloquee = true;
+    p().objets = [RELIQUES[0]];
     expect(dests()).toContain('atlantide');
   });
 
@@ -618,17 +631,13 @@ describe('camp de base, fouilles, objets et troc', () => {
     expect((etat as EtatAR).toursMax).toBe(40);
   });
 
-  it('3 reliques réunies puis analysées au camp de base : l’Atlantide s’ouvre', () => {
+  it('l’analyse au camp ne concerne plus que les pistes brutes ; les reliques n’ont rien à y déchiffrer', () => {
     const t = prepare('rel-1', 'bigben');
     t.p().campId = 'bigben'; t.p().objets = [...RELIQUES]; t.set('camp');
-    expect(accesAtlantide(t.p())).toBe(false);
+    expect(accesAtlantide(t.p())).toBe(true); // dès la 1re relique, sans passer par le camp
+    expect(t.opts()).not.toContain('analyser'); // aucune piste à recouper
+    t.p().pistes = ['colisee']; t.set('camp');
     expect(t.opts()).toContain('analyser');
-    t.agir('camp', 'analyser');
-    expect(t.p().atlantideDebloquee).toBe(true);
-    expect(accesAtlantide(t.p())).toBe(true);
-    const deux = prepare('rel-2', 'bigben');
-    deux.p().campId = 'bigben'; deux.p().objets = [RELIQUES[0], RELIQUES[1]]; deux.set('camp');
-    expect(deux.opts()).not.toContain('analyser'); // il en manque une
   });
 
   it('troc chez un témoin : l’objet est perdu, des informations sûres sont livrées ; un témoin ne reprend jamais le même objet ; les reliques ne se troquent pas', () => {
@@ -1242,10 +1251,11 @@ describe('une hypothèse par tour, vignettes, 14 personnages jouables et leurs p
     t.p().noeud = 'colisee'; t.d.etape = 'h_suspect';
     const a = archives.vueJoueur(t.d, t.id).actions[0] as { options: { valeur: string; image?: string }[] };
     expect(a.options.length).toBeGreaterThan(3);
-    expect(a.options.every((o) => /^\/archives\/persos\/.+\.webp$/.test(o.image ?? ''))).toBe(true);
+    expect(a.options.filter((o) => !o.valeur.startsWith('__')).every((o) => /^\/archives\/persos\/.+\.webp$/.test(o.image ?? ''))).toBe(true);
     t.d.etape = 'a_artefact';
     const b = archives.vueJoueur(t.d, t.id).actions[0] as { options: { image?: string }[] };
-    expect(b.options.every((o) => (o.image ?? '').startsWith('/archives/'))).toBe(true);
+    expect(b.options.filter((o) => !(o as { valeur?: string }).valeur?.startsWith('__')).every((o) => (o.image ?? '').startsWith('/archives/'))).toBe(true);
+    expect(b.options.length).toBeGreaterThan(3);
   });
 
   it('Passe-droit : l’Envoyé Diplomatique paie ses entretiens 1 jour de moins (minimum 1)', () => {
@@ -1331,7 +1341,7 @@ describe('pourcentages d’innocence et « Brouiller la piste »', () => {
     t.p().doutes = { [cible.id]: 60 };
     const o = t.options().find((x) => x.valeur === cible.id)!;
     expect(o.badge).toBe('🛡 60 % innocent');
-    expect(t.options().filter((x) => x.badge?.includes('innocent')).length).toBe(1);
+    expect(t.options().filter((x) => x.badge?.startsWith('🛡')).length).toBe(1);
   });
 
   it('une seule possibilité restante : « Brouiller la piste » propose une carte déjà innocentée à la place', () => {
@@ -1362,9 +1372,53 @@ describe('pourcentages d’innocence et « Brouiller la piste »', () => {
     expect(d.hypotheses.at(-1)!.suspect).not.toBe(sol);
   });
 
-  it('avec plusieurs possibilités restantes, l’option n’est pas proposée', () => {
+  it('« Brouiller la piste » est disponible dès le début de la partie (cartes de sa main), pas seulement quand il ne reste qu’une possibilité', () => {
     const t = nouvelle('brou-2');
     t.p().noeud = 'colisee'; t.d.etape = 'h_suspect';
-    expect(t.options().map((o) => o.valeur)).not.toContain('__brouiller');
+    expect(t.p().innocentes.length).toBeLessThanOrEqual(t.p().main.length + 1);
+    expect(t.options().filter((o) => !o.valeur.startsWith('__')).length).toBeGreaterThan(1); // plusieurs possibilités restantes
+    expect(t.options().map((o) => o.valeur)).toContain('__brouiller');
+    const d = archives.appliquer(t.d, t.id, { id: 'suspect', valeur: '__brouiller' }, creerRng('b')).etat as EtatAR;
+    const o2 = t.options(d).filter((o) => !o.valeur.startsWith('__'));
+    expect(o2.length).toBeGreaterThan(0);
+    for (const o of o2) expect(t.p().main.includes(o.valeur) || t.p().innocentes.includes(o.valeur)).toBe(true);
+  });
+});
+
+
+describe('Rester où je suis : retour possible', () => {
+  const nouvelle = (seed: string) => {
+    const joueurs = [0, 1, 2].map((i) => ({ id: `j${i}`, pseudo: `P${i}`, place: i }));
+    const d = structuredClone(setupTousPnj({ joueurs, mode: 'classique', config: archives.configSchema.parse({}), rng: creerRng(seed) }).etat as EtatAR);
+    d.joueurs.forEach((x) => { x.debut = false; x.perso = 'archeologue'; });
+    const id = d.ordre[d.actif];
+    return { d, id, p: () => d.joueurs.find((x) => x.id === id)! };
+  };
+  const opts = (d: EtatAR, id: string) => (archives.vueJoueur(d, id).actions[0] as { options: { valeur: string }[] }).options.map((o) => o.valeur);
+
+  it('après « rester » sans rien dépenser, on peut annuler et revenir au choix du déplacement', () => {
+    const t = nouvelle('ret-1');
+    t.p().noeud = 'colisee'; t.d.etape = 'deplacement';
+    let d = archives.appliquer(t.d, t.id, { id: 'dest', valeur: 'colisee' }, creerRng('a')).etat as EtatAR;
+    expect(d.etape).toBe('hypothese');
+    expect(opts(d, t.id)).toContain('__retour_dep');
+    d = archives.appliquer(d, t.id, { id: 'hypothese', valeur: '__retour_dep' }, creerRng('b')).etat as EtatAR;
+    expect(d.etape).toBe('deplacement');
+    expect(d.joueurs.find((x) => x.id === t.id)!.budget).toBe(6);
+    expect(d.joueurs.find((x) => x.id === t.id)!.jours).toBe(0);
+    expect(d.joueurs.find((x) => x.id === t.id)!.actions ?? []).toHaveLength(0); // « Reste à… » retiré de la console
+    // On peut alors réellement bouger.
+    expect(opts(d, t.id)).toContain('stonehenge');
+  });
+
+  it('plus de retour dès que quelque chose a été dépensé (trajet, fouille, hypothèse)', () => {
+    const t = nouvelle('ret-2');
+    t.p().noeud = 'colisee'; t.d.etape = 'hypothese';
+    const d = archives.appliquer(t.d, t.id, { id: 'hypothese', valeur: 'fouille_rapide' }, creerRng('c')).etat as EtatAR;
+    expect(opts(d, t.id)).not.toContain('__retour_dep');
+    const u = nouvelle('ret-3');
+    u.p().noeud = 'eiffel'; u.d.etape = 'deplacement';
+    const e = archives.appliquer(u.d, u.id, { id: 'dest', valeur: 'stonehenge' }, creerRng('d')).etat as EtatAR; // 1 jour
+    expect(opts(e, u.id)).not.toContain('__retour_dep');
   });
 });
