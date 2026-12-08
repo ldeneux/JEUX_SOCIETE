@@ -36,7 +36,7 @@ export default function Accueil() {
                   <span className="puce">{loups.modes.length} modes</span>
                   <span className="puce">🤖 IA acceptées</span>
                 </div>
-                <div><Link href="/console" className="btn btn-or">Jouer</Link> <BoutonRegles jeu="ravensburg" className="btn" /></div>
+                <div><Link href="/console" className="btn btn-or">Jouer</Link> <BoutonRegles jeu="loupgarou" className="btn" /></div>
               </div>
             </article>
 
