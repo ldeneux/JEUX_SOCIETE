@@ -81,6 +81,8 @@
 .versArriere { animation-name: arriere; }
 .annonce { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
+.diapo > * { flex: none; }
+.diapo > .galerie { flex: 1 1 auto; }
 .enteteDiapo { margin-bottom: 1.1em; }
 .titreDiapo { margin: 0; font: 700 1.9em/1.15 var(--rg-titre); letter-spacing: .03em; color: var(--rg-or-clair); text-shadow: 0 2px 16px rgba(0, 0, 0, .6); }
 .titreDiapo::after { content: ''; display: block; width: 3.2em; height: 3px; margin-top: .45em; border-radius: 3px; background: linear-gradient(90deg, var(--rg-or), transparent); }
@@ -111,8 +113,8 @@
 .points strong { color: var(--rg-or-clair); }
 .citation { margin: 1em 0 0; padding: .3em 0 .3em 1em; border-left: 3px solid var(--rg-or); font: italic 400 1.15em/1.5 Georgia, serif; color: #f1e7c8; max-width: 52ch; }
 
-.etapes { list-style: none; margin: 0; padding: 0; display: grid; gap: .8rem; counter-reset: e; }
-.etape { display: flex; gap: 1rem; align-items: flex-start; padding: .9em 1.1em; border-radius: 14px; background: var(--rg-panneau); border: 1px solid rgba(255, 255, 255, .07); }
+.etapes { list-style: none; margin: 0; padding: 0; display: grid; gap: .6rem; counter-reset: e; }
+.etape { display: flex; gap: 1rem; align-items: flex-start; padding: .55em 1em; border-radius: 14px; background: var(--rg-panneau); border: 1px solid rgba(255, 255, 255, .07); }
 .etapeNum { flex: none; width: 2.4em; height: 2.4em; display: grid; place-items: center; border-radius: 50%; font: 700 1.1em var(--rg-titre); color: #20160a; background: linear-gradient(180deg, #f2cf75, #c99a2e); }
 .etape strong { font-size: 1.1em; color: var(--rg-or-clair); }
 .etape p { margin: .2em 0 0; color: #ddd7c6; }
@@ -137,7 +139,7 @@
 
 .tableau { overflow-x: auto; border-radius: 14px; border: 1px solid var(--rg-bord); background: var(--rg-panneau); }
 .tableau table { width: 100%; border-collapse: collapse; min-width: 34em; }
-.tableau th, .tableau td { padding: .75em 1em; text-align: left; border-bottom: 1px solid rgba(255, 255, 255, .07); }
+.tableau th, .tableau td { padding: .6em 1em; text-align: left; border-bottom: 1px solid rgba(255, 255, 255, .07); }
 .tableau thead th { background: rgba(226, 180, 79, .14); color: var(--rg-or-clair); font: 700 .85em var(--rg-titre); letter-spacing: .08em; text-transform: uppercase; }
 .tableau tbody th { color: var(--rg-or-clair); font-weight: 600; white-space: nowrap; }
 .tableau tbody tr:last-child > * { border-bottom: 0; }
@@ -149,11 +151,18 @@
 .chiffres span { color: #ddd7c6; font-size: .92em; }
 
 .carteMonde { display: grid; place-items: center; border-radius: 16px; overflow: hidden; border: 1px solid var(--rg-bord); background: #05070c; }
-.carteMonde svg { display: block; width: 100%; height: auto; max-height: calc(100vh - 19em); }
+.carteMonde svg { display: block; width: 100%; height: auto; max-height: calc(100vh - 22em); }
 .legendeCarte { list-style: none; margin: .7em 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: .4rem .9rem; font-size: .82em; color: #ddd7c6; }
 .legendeCarte li { display: inline-flex; align-items: center; gap: .4em; }
 .legendeCarte i { width: 1.6em; height: .35em; border-radius: 3px; display: inline-block; }
 .legendeCarte i.rond { width: .9em; height: .9em; border-radius: 50%; border: 2px solid #0b0f18; }
+
+/* galerie de cartes entières (portrait 2:3) */
+.carteEntiere { display: grid; grid-template-rows: minmax(0, 1fr) 9.5em; background: none; border: 0; border-radius: 0; overflow: visible; }
+.carteEntiere .vignette { padding: 0; background: none; }
+.carteEntiere .vignette img { inset: 0; width: 100%; height: 100%; border-radius: 10px; filter: drop-shadow(0 10px 22px rgba(0, 0, 0, .65)); }
+.carteEntiere figcaption { padding: .55em .15em 0; text-align: center; }
+.masque { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
 /* ---------------------------------------------------------------- pied */
 .pied { display: flex; align-items: center; gap: .8rem; padding: .6rem 1rem; padding-bottom: calc(.6rem + var(--rg-bas)); border-top: 1px solid var(--rg-bord); background: rgba(8, 10, 16, .65); }
@@ -203,7 +212,9 @@
   .imageGauche .colImage { order: 0; }
   .colImage img { max-height: 26vh; }
   .grille { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .galerie { flex: none; min-height: 0; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-rows: none; }
+  .diapo > .galerie { flex: none; }
+  .galerie { min-height: 0; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-rows: none; grid-auto-rows: auto; align-content: start; }
+  .carte { min-height: auto; }
   .vignette { flex: none; height: clamp(110px, 16vh, 170px); }
 }
 @media (max-width: 640px) {
@@ -227,3 +238,14 @@
 }
 .declencheur:hover { background: rgba(255, 255, 255, .12); border-color: var(--or, #e0b14a); }
 .declencheur:active { transform: scale(.97); }
+
+/* mobile : cartes entières plus grandes, tableaux sans défilement horizontal */
+@media (max-width: 960px) {
+  .carteEntiere { grid-template-rows: auto auto; }
+  .carteEntiere .vignette { height: clamp(190px, 30vh, 280px); }
+}
+@media (max-width: 640px) {
+  .tableau table { min-width: 0; font-size: .88em; }
+  .tableau th, .tableau td { padding: .5em .6em; }
+  .tableau tbody th { white-space: normal; }
+}

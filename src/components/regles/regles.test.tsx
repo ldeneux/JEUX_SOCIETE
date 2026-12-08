@@ -6,6 +6,8 @@ import { BoutonRegles } from './BoutonRegles';
 import { DECKS } from './decks';
 import type { Diapo } from './types';
 import { ARTEFACTS, LIEUX, MOBILES, NOEUDS, PERSOS, PNJS } from '@/lib/jeux/archives/donnees';
+import { CATALOGUE } from '@/lib/jeux/loupgarou/roles';
+import { ROLES_INFO } from '@/lib/jeux/loupgarou/roles-info';
 
 const images = (d: Diapo): string[] => {
   if (d.type === 'galerie') return d.items.flatMap((i) => (i.image ? [i.image] : []));
@@ -47,6 +49,18 @@ describe('module « Règle du jeu »', () => {
     expect(noms('temoins').sort()).toEqual(PNJS.map((p) => p.nom).sort());
     const carte = galeries.length ? deck.chapitres.flatMap((c) => c.diapos).find((d) => d.type === 'carte') : undefined;
     expect(carte && carte.type === 'carte' ? carte.points.length : 0).toBe(NOEUDS.length);
+  });
+
+  it('la règle du Loup-Garou reste synchronisée avec le catalogue des rôles', async () => {
+    const deck = await DECKS.loupgarou();
+    const items = deck.chapitres.flatMap((c) => c.diapos).flatMap((d) => (d.type === 'galerie' && d.forme === 'carte' ? d.items : []));
+    const attendus = CATALOGUE.filter((r) => r.code !== 'villageois');
+    expect(items.map((i) => i.nom).sort()).toEqual(attendus.map((r) => r.nom).sort());
+    for (const r of attendus) {
+      const it = items.find((i) => i.nom === r.nom)!;
+      expect(it.texte).toBe(ROLES_INFO[r.code].resume);
+      expect(it.sous).toContain(`dès ${r.minJoueurs} joueurs`);
+    }
   });
 
   it('le bouton s’affiche sans charger le contenu', () => {

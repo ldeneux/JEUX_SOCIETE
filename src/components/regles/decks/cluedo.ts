@@ -159,7 +159,7 @@ export const cluedo: Diaporama = {
             { titre: 'Pouvoir spécial', texte: 'Si ton enquêteur en a un de disponible, tu peux l’utiliser.' },
             { titre: 'Déplacement', texte: 'Va sur un site à 0 à 4 jours de trajet (5 pour l’Explorateur). Rester sur place est gratuit. Les sites fermés sont exclus.' },
             { titre: 'Actions', texte: 'Fouille, entretien avec un témoin, analyse au camp ou hypothèse, dans la limite du solde de jours.' },
-            { titre: 'Fin de tour', texte: 'Termine ton tour, ou accuse. Quand « terminer » est la seule action possible, le tour se ferme tout seul.' },
+            { titre: 'Fin de tour', texte: 'Termine ton tour, ou accuse. Quand « terminer » est la seule action possible, le tour se ferme tout seul.' },
           ],
         },
         {

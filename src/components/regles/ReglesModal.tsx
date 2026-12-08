@@ -153,7 +153,11 @@ function Fenetre({ diaporama, onFermer, diapoInitiale, dureeDiapo }: Omit<Regles
 
   // ---- glisser sur mobile
   const toucher = useRef<{ x: number; y: number } | null>(null);
-  const debutToucher = (e: React.TouchEvent) => { toucher.current = { x: e.touches[0].clientX, y: e.touches[0].clientY }; reveiller(); };
+  const debutToucher = (e: React.TouchEvent) => {
+    // un tableau défilable ne doit pas changer de diapositive quand on le fait glisser
+    toucher.current = (e.target as HTMLElement).closest('[data-noswipe]') ? null : { x: e.touches[0].clientX, y: e.touches[0].clientY };
+    reveiller();
+  };
   const finToucher = (e: React.TouchEvent) => {
     const t = toucher.current; toucher.current = null;
     if (!t) return;
@@ -297,19 +301,19 @@ function Img({ src, alt = '', className }: { src?: string; alt?: string; classNa
   return <img src={src} alt={alt} className={className} decoding="async" draggable={false} onError={() => setKo(true)} />;
 }
 
-function Vignette({ it }: { it: ItemGalerie }) {
+function Vignette({ it, carte }: { it: ItemGalerie; carte?: boolean }) {
   const [ko, setKo] = useState(false);
   return (
-    <figure className={s.carte}>
+    <figure className={`${s.carte} ${carte ? s.carteEntiere : ''}`}>
       <div className={s.vignette}>
         {it.image && !ko
           // eslint-disable-next-line @next/next/no-img-element
-          ? <img src={it.image} alt="" decoding="async" draggable={false} onError={() => setKo(true)} />
+          ? <img src={it.image} alt={carte ? it.nom : ''} decoding="async" draggable={false} onError={() => setKo(true)} />
           : <span className={s.initiale} aria-hidden="true">{it.nom.replace(/^(L’|L'|Le |La |Les )/, '').charAt(0)}</span>}
         {it.badge && <span className={s.badge}>{it.badge}</span>}
       </div>
       <figcaption>
-        <strong>{it.nom}</strong>
+        <strong className={carte ? s.masque : undefined}>{it.nom}</strong>
         {it.sous && <span className={s.sous}>{it.sous}</span>}
         {it.texte && <span className={s.texteCarte}>{it.texte}</span>}
       </figcaption>
@@ -435,7 +439,7 @@ function Vue({ d, diaporama, onAller }: { d: Diapo; diaporama: Diaporama; onAlle
         <>
           <Entete d={d} />
           <div className={s.galerie} style={{ ['--cols' as string]: d.colonnes ?? 4, ['--rows' as string]: Math.ceil(d.items.length / (d.colonnes ?? 4)) } as CSSProperties}>
-            {d.items.map((it) => <Vignette key={it.nom} it={it} />)}
+            {d.items.map((it) => <Vignette key={it.nom} it={it} carte={d.forme === 'carte'} />)}
           </div>
           {d.legende && <p className={s.legende}>{d.legende}</p>}
         </>
@@ -444,7 +448,7 @@ function Vue({ d, diaporama, onAller }: { d: Diapo; diaporama: Diaporama; onAlle
       return (
         <>
           <Entete d={d} />
-          <div className={s.tableau}>
+          <div className={s.tableau} data-noswipe="">
             <table>
               <thead><tr>{d.colonnes.map((c) => <th key={c} scope="col">{c}</th>)}</tr></thead>
               <tbody>{d.lignes.map((l, i) => <tr key={i}>{l.map((c, j) => (j === 0 ? <th key={j} scope="row">{c}</th> : <td key={j}>{c}</td>))}</tr>)}</tbody>

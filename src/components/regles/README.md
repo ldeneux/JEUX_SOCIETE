@@ -26,7 +26,7 @@ import { BoutonRegles } from '@/components/regles';
 2. Ajouter une ligne dans `decks/index.ts` (et le code dans `CodeJeu`).
 3. Placer `<BoutonRegles jeu="<jeu>" />` à côté du bouton de lancement.
 
-Types de diapositives : `couverture`, `texte` (paragraphes, points, citation, image), `etapes`, `grille`, `galerie` (cartes illustrées), `tableau`, `chiffres`, `carte` (carte du monde avec routes), `final`.
+Types de diapositives : `couverture`, `texte` (paragraphes, points, citation, image), `etapes`, `grille`, `galerie` (vignettes ; `forme: 'carte'` pour afficher des cartes entières en portrait 2:3), `tableau`, `chiffres`, `carte` (carte du monde avec routes), `final`.
 
 ## Fichiers
 
@@ -38,6 +38,8 @@ Types de diapositives : `couverture`, `texte` (paragraphes, points, citation, im
 | `types.ts` | format des diaporamas |
 | `decks/cluedo.ts` | texte de la règle du Cluedo : Les Archives du Temps |
 | `decks/cluedo-donnees.ts` | données extraites du jeu (cartes, lieux, témoins, carte), sans import du jeu |
+| `decks/loupgarou.ts` | texte de la règle des Loups-Garous : Édition Ravensburg |
+| `decks/loupgarou-donnees.ts` | les 29 rôles (nom, camp, résumé, image), sans import du jeu |
 | `regles.test.tsx` | structure, images présentes, synchronisation avec `archives/donnees.ts` |
 
 ## Intégrer dans une autre version
