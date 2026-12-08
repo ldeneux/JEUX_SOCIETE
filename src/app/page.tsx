@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { Nav } from '@/components/Nav';
+import { BoutonRegles } from '@/components/regles';
 import { catalogue } from '@/lib/jeux/registre';
 import { ACCROCHE, NOM_PLATEFORME } from '@/lib/marque';
 
@@ -50,7 +51,7 @@ export default function Accueil() {
                   <span className="puce">3 modes de jeu</span>
                   <span className="puce">🤖 IA acceptées</span>
                 </div>
-                <div><Link href="/console" className="btn btn-or">Mener l’enquête</Link></div>
+                <div className="actions-jeu"><Link href="/console" className="btn btn-or">Mener l’enquête</Link> <BoutonRegles jeu="cluedo" className="btn" /></div>
               </div>
             </article>
 
