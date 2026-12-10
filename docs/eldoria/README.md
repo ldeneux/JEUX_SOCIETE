@@ -2,6 +2,10 @@
 
 > **Refonte en cours — « Peuples et Planète » (titre de travail).** Eldoria devient un jeu de cartes écolo et moins violent : 10 peuples réels, 24 territoires, 4 saisons, jauge d'Équilibre de la planète, victoire par Prospérité + Harmonie.
 > Étape 1 (faite) : fiche des 10 peuples (`/roles#eldoria`, données dans `src/lib/jeux/eldoria/peuples.ts`, portraits dans `public/eldoria/peuples/`) et présentation sur l'accueil (`/#jeux`, badge « bientôt jouable »).
+> **Console centrale (intégrée).** Page `/eldoria` (et console d'un salon Eldoria) : mappemonde interactive des 24 territoires **colorée selon les possessions réelles des joueurs**, jauge d'Équilibre, saisons, phases de tour, fiches joueurs (ressources, territoires, communautés, ⚔ Pression = attaque, 🛡 Résilience = défense, pièces de victoire Prospérité/Harmonie), inspecteur de territoire (défense / pression adverse, territoire menacé), **cartes jouées** (catalogue des 800 cartes de peuples + 54 cartes communes, `public/eldoria/cartes.json`), marché de la Route de la Soie, dérèglements, nouvelle partie à 2–5 peuples.
+> Code : `src/components/ConsoleEldoria.tsx` (écran), `src/lib/jeux/eldoria/console.ts` (règles pures, testées), `src/lib/jeux/eldoria/monde.ts` (territoires, biomes, saisons), `public/eldoria/mappemonde.json` (pays projetés). La partie est mémorisée dans le navigateur (`eldoria-console-<code>`), elle n'est pas encore synchronisée avec les téléphones.
+> Images de cartes : déposer `public/eldoria/cartes/<CODE>.webp` (ex. `H24.webp`) : la console les affiche automatiquement à la place de la tuile texte (4 exemples fournis : H24, H68, M19, R5).
+
 > Étape suivante : le moteur de jeu. Ce qui suit décrit l'ancienne version (conquête de royaumes), encore branchée sur la console.
 
  — notes d'intégration

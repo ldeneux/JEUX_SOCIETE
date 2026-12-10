@@ -1,6 +1,5 @@
 import Link from 'next/link';
 import { Nav } from '@/components/Nav';
-import { BoutonRegles } from '@/components/regles';
 import { catalogue } from '@/lib/jeux/registre';
 import { ACCROCHE, NOM_PLATEFORME } from '@/lib/marque';
 
@@ -36,7 +35,7 @@ export default function Accueil() {
                   <span className="puce">{loups.modes.length} modes</span>
                   <span className="puce">🤖 IA acceptées</span>
                 </div>
-                <div><Link href="/console" className="btn btn-or">Jouer</Link> <BoutonRegles jeu="loupgarou" className="btn" /></div>
+                <div><Link href="/console" className="btn btn-or">Jouer</Link> <Link href="/roles" className="btn">Les 29 rôles</Link></div>
               </div>
             </article>
 
@@ -51,7 +50,7 @@ export default function Accueil() {
                   <span className="puce">3 modes de jeu</span>
                   <span className="puce">🤖 IA acceptées</span>
                 </div>
-                <div className="actions-jeu"><Link href="/console" className="btn btn-or">Mener l’enquête</Link> <BoutonRegles jeu="cluedo" className="btn" /></div>
+                <div><Link href="/console" className="btn btn-or">Mener l’enquête</Link></div>
               </div>
             </article>
 
@@ -69,7 +68,7 @@ export default function Accueil() {
                   <span className="puce">24 territoires · 4 saisons</span>
                   <span className="puce">Écologie &amp; stratégie</span>
                 </div>
-                <div><Link href="/roles#eldoria" className="btn btn-or">Découvrir les 10 peuples</Link></div>
+                <div style={{ display: 'flex', flexWrap: 'wrap', gap: '.6rem' }}><Link href="/roles#eldoria" className="btn btn-or">Découvrir les 10 peuples</Link><Link href="/eldoria" className="btn">Ouvrir la console de table</Link></div>
               </div>
             </article>
           </div>
