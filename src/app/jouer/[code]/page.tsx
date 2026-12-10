@@ -7,6 +7,7 @@ import { useCompteARebours, useSalon, useVue } from '@/lib/client/hooks';
 import { Actions } from '@/components/Actions';
 import { CarteRole } from '@/components/CarteRole';
 import { ArchivesJoueur } from '@/components/ArchivesJoueur';
+import { BatailleJoueur } from '@/components/bataille/BatailleJoueur';
 import { LoupGarouJoueur } from '@/components/LoupGarouJoueur';
 import { TableEldoria } from '@/components/TableEldoria';
 import { CAMPS, ROLES_INFO } from '@/lib/jeux/loupgarou/roles-info';
@@ -55,6 +56,7 @@ export default function Telephone() {
   const role = vue?.carte?.code;
   const archives = salon?.jeu_code === 'archives';
   const eld = salon?.jeu_code === 'eldoria';
+  const bataille = salon?.jeu_code === 'bataille';
   const urgent = secondes !== null && secondes <= 5;
 
   // « Les Archives du Temps » a sa propre interface (carte, carnet visuel, PNJ), calquée sur la maquette.
@@ -69,8 +71,20 @@ export default function Telephone() {
     );
   }
 
+  // « Bataille navale » : carte 2D vue de dessus, ordres au pouce (composants dans src/components/bataille).
+  if (bataille && vue) {
+    return (
+      <>
+        <div className="fond leger" />
+        <main className="tel">
+          <BatailleJoueur code={code} vue={vue} version={diff.version} pseudos={pseudos} secondes={secondes} pseudo={moi ?? ''} />
+        </main>
+      </>
+    );
+  }
+
   // Loup-Garou : interface « table » (rôle secret, matrice des votes, cartographie, mode furtif).
-  if (vue && !archives && !eld && vue.donnees && (vue.donnees as { table?: unknown }).table) {
+  if (vue && !archives && !eld && !bataille && vue.donnees && (vue.donnees as { table?: unknown }).table) {
     return (
       <>
         <div className="fond leger" />

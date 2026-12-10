@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { Nav } from '@/components/Nav';
+import { BoutonRegles } from '@/components/regles';
 import { catalogue } from '@/lib/jeux/registre';
 import { ACCROCHE, NOM_PLATEFORME } from '@/lib/marque';
 
@@ -35,7 +36,7 @@ export default function Accueil() {
                   <span className="puce">{loups.modes.length} modes</span>
                   <span className="puce">🤖 IA acceptées</span>
                 </div>
-                <div><Link href="/console" className="btn btn-or">Jouer</Link> <Link href="/roles" className="btn">Les 29 rôles</Link></div>
+                <div><Link href="/console" className="btn btn-or">Jouer</Link> <BoutonRegles jeu="loupgarou" className="btn" /> <Link href="/roles" className="btn">Les 29 rôles</Link></div>
               </div>
             </article>
 
@@ -50,7 +51,23 @@ export default function Accueil() {
                   <span className="puce">3 modes de jeu</span>
                   <span className="puce">🤖 IA acceptées</span>
                 </div>
-                <div><Link href="/console" className="btn btn-or">Mener l’enquête</Link></div>
+                <div className="actions-jeu"><Link href="/console" className="btn btn-or">Mener l’enquête</Link> <BoutonRegles jeu="cluedo" className="btn" /></div>
+              </div>
+            </article>
+
+            <article className="banniere bataille visuel" style={{ backgroundImage: 'url(/bataille/fond.webp)', ['--ratio' as string]: 1.7768 }}>
+              <span className="badge badge-ok coin">Jouable</span>
+              <div className="contenu">
+                <h3>BATAILLE NAVALE : À LA CONQUÊTE DES ARCHIPELS</h3>
+                <p>La guerre pour les routes maritimes commence. Chaque île compte, chaque tir décide : traquez, esquivez, coulez, sur de vraies mers vues du ciel.</p>
+                <div className="rang">
+                  <span className="puce">2–6 joueurs</span>
+                  <span className="puce">~15 min</span>
+                  <span className="puce">3 modes de jeu</span>
+                  <span className="puce">Semi-temps réel</span>
+                  <span className="puce">🤖 IA acceptées</span>
+                </div>
+                <div className="actions-jeu"><Link href="/console" className="btn btn-or">Prendre la mer</Link> <BoutonRegles jeu="bataille" className="btn" /></div>
               </div>
             </article>
 

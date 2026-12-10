@@ -1,0 +1,63 @@
+/* Styles de « Bataille navale ». Module CSS : aucun risque de collision avec les autres jeux. Variables reprises de globals.css. */
+.carte { position: relative; width: 100%; height: 100%; touch-action: none; user-select: none; -webkit-user-select: none; overflow: hidden; background: #06223a; border-radius: 14px; }
+.carte svg { width: 100%; height: 100%; display: block; }
+.mer { fill: url(#bnMer); }
+.terre { fill: #3d5a3a; stroke: #d9c98f; stroke-width: .18; stroke-linejoin: round; }
+.anneau { fill: none; stroke: #fff; stroke-width: .35; opacity: .85; animation: bnPulse 1.2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+.zoneTir { fill: rgba(255, 106, 90, .06); stroke: #ff6a5a; stroke-width: .3; stroke-dasharray: 1.2 1; }
+.zoneBouge { fill: rgba(111, 227, 255, .06); stroke: #6fe3ff; stroke-width: .3; stroke-dasharray: 1.2 1; }
+.visee { stroke: #fff; stroke-width: .25; stroke-dasharray: .8 .8; opacity: .9; }
+.boutonsCarte { position: absolute; right: .5rem; top: .5rem; display: grid; gap: .4rem; }
+.boutonsCarte button { min-height: 40px; min-width: 40px; border-radius: 12px; border: 1px solid var(--bord); background: rgba(8, 20, 33, .78); color: var(--texte); font: 600 .85rem system-ui; cursor: pointer; padding: 0 .6rem; }
+.boutonsCarte button:hover { border-color: var(--or); }
+@keyframes bnPulse { 50% { opacity: .35; } }
+
+.telephone { display: flex; flex-direction: column; gap: .6rem; min-height: calc(100svh - 2rem); }
+.bandeau { display: flex; justify-content: space-between; align-items: center; gap: .6rem; font-size: .9rem; color: var(--doux); }
+.bandeau b { color: var(--or-clair); font-family: var(--titre); font-size: 1.15rem; }
+.urgent { color: var(--rouge) !important; font-weight: 700; }
+.zoneCarte { flex: 1; min-height: 42svh; max-height: 62svh; }
+.flotte { display: grid; grid-template-columns: repeat(4, 1fr); gap: .4rem; }
+.navire { border: 1px solid var(--bord); background: rgba(255, 255, 255, .05); border-radius: 12px; padding: .4rem .35rem; color: var(--texte); text-align: center; font: 600 .72rem/1.25 system-ui; cursor: pointer; position: relative; overflow: hidden; }
+.navire.choisi { border-color: var(--or); background: rgba(224, 177, 74, .16); color: var(--or-clair); }
+.navire.coule { opacity: .35; cursor: default; }
+.navire small { display: block; color: var(--doux); font-weight: 500; }
+.barre { height: 5px; border-radius: 3px; background: rgba(255, 255, 255, .15); margin: .25rem 0; overflow: hidden; }
+.barre i { display: block; height: 100%; background: #4cd964; }
+.barre i.moyen { background: #ffcc00; }
+.barre i.bas { background: #ff3b30; }
+.actions { display: grid; grid-template-columns: repeat(2, 1fr); gap: .5rem; }
+.actions button { min-height: 50px; border-radius: 14px; font-size: .95rem; }
+.aide { color: var(--doux); font-size: .85rem; min-height: 2.4em; }
+.confirm { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; }
+.journal { font-size: .78rem; color: var(--doux); display: grid; gap: .15rem; max-height: 4.6em; overflow: hidden; }
+.journal div:last-child { color: var(--texte); }
+.fin { text-align: center; display: grid; gap: .6rem; }
+.fin h2 { font-family: var(--titre); color: var(--or-clair); font-size: 1.6rem; }
+.table { width: 100%; border-collapse: collapse; font-size: .9rem; }
+.table td { padding: .25rem .4rem; border-bottom: 1px solid var(--bord); text-align: left; }
+.table td:not(:first-child) { text-align: right; }
+
+/* Console (télé) : plein écran par-dessus la page, sous le bouton de voix qui est ajouté après. */
+.console { position: fixed; inset: 0; display: grid; grid-template-columns: 1fr 20rem; grid-template-rows: auto 1fr auto; gap: .8rem; padding: calc(.8rem + var(--haut, 0px)) 1rem calc(.8rem + var(--bas, 0px)); color: var(--texte); }
+.consoleHaut { grid-column: 1 / -1; display: flex; justify-content: space-between; align-items: flex-end; gap: 1rem; }
+.consoleHaut h1 { font-family: var(--titre); color: var(--or-clair); font-size: clamp(1.1rem, 2.4vw, 2rem); letter-spacing: .04em; margin: 0; }
+.consoleHaut p { margin: .1rem 0 0; color: var(--doux); font-size: .9rem; }
+.chronoBN { font-family: var(--titre); font-size: clamp(1.6rem, 3vw, 2.6rem); color: var(--or-clair); font-variant-numeric: tabular-nums; }
+.consoleCarte { min-height: 0; position: relative; }
+.consoleCote { display: flex; flex-direction: column; gap: .8rem; min-height: 0; }
+.panneauBN { background: var(--panneau); border: 1px solid var(--bord); border-radius: 16px; padding: .8rem .9rem; backdrop-filter: blur(8px); }
+.scores { display: grid; gap: .45rem; }
+.score { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: .6rem; font-size: 1.05rem; }
+.score.mort { opacity: .4; text-decoration: line-through; }
+.pastille { width: 14px; height: 14px; border-radius: 50%; border: 1px solid rgba(0, 0, 0, .5); }
+.score b { font-family: var(--titre); color: var(--or-clair); font-size: 1.3rem; }
+.score small { display: block; color: var(--doux); font-size: .72rem; }
+.consoleBas { grid-column: 1 / -1; }
+.fil { display: grid; gap: .2rem; font-size: clamp(.8rem, 1.3vw, 1.05rem); }
+.fil div { color: var(--doux); }
+.fil div:last-child { color: var(--texte); font-weight: 600; }
+.voile { position: absolute; inset: 0; display: grid; place-items: center; background: rgba(5, 10, 18, .72); border-radius: 14px; }
+.victoire { text-align: center; display: grid; gap: .8rem; max-width: 36rem; padding: 1rem; }
+.victoire h2 { font-family: var(--titre); color: var(--or-clair); font-size: clamp(1.8rem, 4vw, 3.2rem); margin: 0; }
+@media (max-width: 900px) { .console { grid-template-columns: 1fr; grid-template-rows: auto minmax(0, 1fr) auto auto; overflow-y: auto; } }

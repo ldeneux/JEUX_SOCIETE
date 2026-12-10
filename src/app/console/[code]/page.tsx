@@ -8,6 +8,7 @@ import { useCompteARebours, useSalon, useVue } from '@/lib/client/hooks';
 import { PlateauConsole } from '@/components/PlateauConsole';
 import { CompteurIA } from '@/components/CompteurIA';
 import { PlateauArchives } from '@/components/PlateauArchives';
+import { PlateauBataille } from '@/components/bataille/PlateauBataille';
 import { ConsoleEldoria } from '@/components/ConsoleEldoria';
 
 export default function ConsolePartie() {
@@ -105,7 +106,7 @@ export default function ConsolePartie() {
       <>
         <div className={`fond ${salon?.jeu_code === 'archives' ? 'archives' : 'vote leger'}`} />
         <main className="conteneur plateau">
-          {salon?.jeu_code === 'archives' ? <PlateauArchives vue={diff.vue} secondes={secondes} onFin={suiteFin} occupe={occupe} erreur={erreur} /> : salon?.jeu_code === 'eldoria' ? <ConsoleEldoria code={code} /> : <PlateauConsole vue={diff.vue} secondes={secondes} />}
+          {salon?.jeu_code === 'archives' ? <PlateauArchives vue={diff.vue} secondes={secondes} onFin={suiteFin} occupe={occupe} erreur={erreur} /> : salon?.jeu_code === 'eldoria' ? <ConsoleEldoria code={code} /> : salon?.jeu_code === 'bataille' ? <PlateauBataille vue={diff.vue} secondes={secondes} /> : <PlateauConsole vue={diff.vue} secondes={secondes} />}
           <button className="btn" style={{ position: 'fixed', bottom: 'calc(.8rem + var(--bas))', left: '1rem', minHeight: 40, padding: '.4rem .9rem' }} onClick={() => { setVoix(!voix); speechSynthesis?.cancel(); }}>
             {voix ? '🔊' : '🔇'}
           </button>
