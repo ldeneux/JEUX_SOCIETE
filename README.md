@@ -6,7 +6,8 @@ Plateforme de jeux de société à information cachée : **une console au centre
 |---|---|
 | **LOUPS-GAROUS : ÉDITION RAVENSBURG** — 29 rôles dont le Comte Dracula, 5 modes, joueurs IA | ✅ jouable |
 | **CLUEDO : LES ARCHIVES DU TEMPS** — enquête et déduction sur la carte du monde, 2–6 joueurs, 3 modes, joueurs IA | ✅ jouable (règles : `docs/archives-du-temps/REGLES.md`) |
-| **ELDORIA : L’ÉVEIL DES BIOMES** — jeu de cartes de conquête et d'objectifs secrets, 2–5 joueurs | 🚧 en construction (fiche projet dans `docs/eldoria/`) |
+| **ELDORIA : L’ÉVEIL DES BIOMES** — jeu de cartes de conquête et d'objectifs secrets, 2–5 joueurs | ✅ jouable sur téléphones + console centrale (règles et intégration : `docs/eldoria/BIOMES.md`) ; l'ancien scénario de guerre reste dans `docs/eldoria/` |
+| **BATAILLE NAVALE : À LA CONQUÊTE DES ARCHIPELS** — semi-temps réel sur de vraies cartes de mer, 2–6 joueurs, 3 modes (équipe, individuel, découverte), joueurs IA | ✅ jouable (règles : `docs/bataille-navale/REGLES.md`, intégration : `docs/bataille-navale/INTEGRATION.md`) |
 
 Stack : **Next.js 16** (App Router) · **Supabase** (Postgres, Auth, Realtime) · **Vercel**.
 Le nom de la plateforme se change en un seul endroit : `src/lib/marque.ts`.

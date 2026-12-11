@@ -1,8 +1,9 @@
 import type { JeuModule } from './contract';
 import { archives } from './archives';
 import { loupgarou } from './loupgarou';
-import { eldoria } from './eldoria';
 import { bataille } from './bataille';
+// « ELDORIA : L'ÉVEIL DES BIOMES » (téléphones + console centrale). L'ancien scénario de guerre (src/lib/jeux/eldoria/) n'est plus enregistré.
+import { biomes as eldoria } from './biomes';
 
 const modules: Record<string, JeuModule<any, any>> = {
   loupgarou,

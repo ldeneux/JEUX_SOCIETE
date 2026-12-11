@@ -8,7 +8,9 @@
     "start": "next start",
     "test": "vitest run",
     "typecheck": "tsc --noEmit",
-    "seed:roles": "tsx scripts/seed-roles.ts"
+    "seed:roles": "tsx scripts/seed-roles.ts",
+    "sim:bataille": "tsx scripts/simuler-bataille.ts",
+    "sim:biomes": "tsx scripts/simuler-biomes.ts"
   },
   "dependencies": {
     "@fontsource/cinzel": "^5.3.0",

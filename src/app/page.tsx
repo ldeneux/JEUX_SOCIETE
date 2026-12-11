@@ -72,7 +72,7 @@ export default function Accueil() {
             </article>
 
             <article className="banniere eldoria visuel" style={{ backgroundImage: 'url(/eldoria/fond.webp)', ['--ratio' as string]: 1.7917 }}>
-              <span className="badge badge-bientot coin">Nouvelle version · bientôt jouable</span>
+              <span className="badge badge-ok coin">Nouvelle version · jouable</span>
               <div className="contenu">
                 <h3>ELDORIA : L’ÉVEIL DES BIOMES</h3>
                 <p>Dix peuples réels, des falaises du Mali aux banquises de l’Arctique, se disputent une planète fragile. Prospérez sans détruire : celui qui domine trop vite épuise le monde, celui qui le protège trop se fait dépasser. Territoires, saisons, ressources et équilibre écologique : un jeu de cartes de stratégie et d’écologie.</p>
@@ -85,7 +85,7 @@ export default function Accueil() {
                   <span className="puce">24 territoires · 4 saisons</span>
                   <span className="puce">Écologie &amp; stratégie</span>
                 </div>
-                <div style={{ display: 'flex', flexWrap: 'wrap', gap: '.6rem' }}><Link href="/roles#eldoria" className="btn btn-or">Découvrir les 10 peuples</Link><Link href="/eldoria" className="btn">Ouvrir la console de table</Link></div>
+                <div style={{ display: 'flex', flexWrap: 'wrap', gap: '.6rem' }}><Link href="/console" className="btn btn-or">Jouer</Link> <Link href="/roles#eldoria" className="btn">Découvrir les 10 peuples</Link><Link href="/eldoria" className="btn">Ouvrir la console de table</Link></div>
               </div>
             </article>
           </div>
