@@ -17,6 +17,10 @@ export interface JoueurB {
   pioche: string[];
   main: string[];
   defausse: string[];
+  /** Points de vie du peuple (vitalité). Règle provisoire : voir `parametres` de regles.ts. */
+  pv: number;
+  /** Dernière action publique, pour le radar des adversaires. */
+  derniere: string | null;
   /** A fini de jouer cette phase (permet d'abréger le temps). */
   pret: boolean;
   /** IA : temps de jeu avant lequel elle ne rejoue pas. */
@@ -29,6 +33,8 @@ export interface TerritoireB {
   /** Tour de la prise de possession. */
   depuis: number;
   amenagement: Amenagement;
+  /** Nom de la carte d'aménagement posée (affiché sur la console). */
+  amenagementNom: string | null;
   /** Réserve naturelle : interdit l'extractif et rapporte de l'Équilibre chaque tour. */
   reserve: number;
   especes: number;
@@ -54,6 +60,12 @@ export interface OffreB {
   contres: Record<JoueurId, Ressource>;
   conclue: boolean;
 }
+
+/** Carte récemment jouée sur la table (flux de la console). */
+export interface CarteJouee { n: number; code: string; nom: string; type: string; peuple: string; joueur: string; texte: string; tour: number; phase: Phase }
+
+/** Dernier événement tiré par le maître du jeu : il reste affiché jusqu'au suivant. */
+export interface EvenementB { titre: string; texte: string; biome: string; impact: number; pv: string[]; tour: number }
 
 export interface EntreeJournal { n: number; tour: number; icone: string; texte: string }
 
@@ -82,6 +94,8 @@ export interface EtatB {
   marche: { offres: OffreB[]; revele: boolean };
   journal: EntreeJournal[];
   annonce: Annonce | null;
+  recentes: CarteJouee[];
+  evenement: EvenementB | null;
   /** Texte lu par la narration de la console pendant le dernier avancement. */
   narr: string | null;
   compteur: number;

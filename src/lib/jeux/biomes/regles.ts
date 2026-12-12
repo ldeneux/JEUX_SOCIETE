@@ -21,6 +21,8 @@ export const MAIN_DEPART = 6;
 export const MAIN_MAX = 8;
 export const PIOCHE_PAR_TOUR = 2;
 export const POSES_MAX_PAR_TERRITOIRE = 6;
+/** PV d'un peuple (règle provisoire à valider) : −1 quand il perd un territoire, −1 par dérèglement qui frappe un biome où il n'a aucun aménagement renouvelable, +1 par tour s'il en a au moins un. Ils comptent en fin d'année (1 point de score par tranche de 3 PV). */
+export const PV_MAX = 12;
 export const CLES: Ressource[] = ['eau', 'energie', 'terres', 'minerais'];
 const arrondir = (v: number) => Math.round(v * 1000) / 1000;
 
@@ -101,7 +103,7 @@ export function moinsPollueur(d: EtatB): JoueurId[] {
 /** Score de fin d'année (si personne n'a réuni Prospérité et Harmonie). */
 export function scoreAnnee(d: EtatB, id: JoueurId): number {
   const s = statsJoueur(d, id);
-  return s.territoires * 3 + s.renouvelables * 2 + s.natals - s.extractifs;
+  return s.territoires * 3 + s.renouvelables * 2 + s.natals - s.extractifs + Math.floor(joueurDe(d, id)!.pv / 3);
 }
 
 // ------------------------------------------------------------------ Journal et équilibre
@@ -167,7 +169,7 @@ export function creerEtatB(joueurs: Joueur[], _mode: string, config: Config, rng
     const j: JoueurB = {
       id: p.id, pseudo: p.pseudo, place: p.place, ia: !!p.ia, peuple,
       ressources: { eau: NB_RESSOURCES_DEPART, energie: NB_RESSOURCES_DEPART, terres: NB_RESSOURCES_DEPART, minerais: NB_RESSOURCES_DEPART },
-      pioche, main: [], defausse: [], pret: false, iaPret: p.ia ? 2 + Math.floor(rng.suivant() * 30) / 10 : 0,
+      pioche, main: [], defausse: [], pv: PV_MAX, derniere: null, pret: false, iaPret: p.ia ? 2 + Math.floor(rng.suivant() * 30) / 10 : 0,
     };
     piocher(j, MAIN_DEPART, rng);
     // Une main de départ jouable : au moins 2 Communautés pour prendre pied sur la carte.
@@ -184,8 +186,8 @@ export function creerEtatB(joueurs: Joueur[], _mode: string, config: Config, rng
     config, t: 0, phase: 'expansion', phaseDebut: 0, phaseFin: 0, tour: 1, saisonIdx: 0, tourSaison: 1, annee: 1, equilibre: 50,
     joueurs: js,
     // Tous les territoires sont VIDES au départ : il faut les conquérir.
-    territoires: TERRITOIRES.map((t): TerritoireB => ({ id: t.id, proprietaire: null, depuis: 0, amenagement: 'none', reserve: 0, especes: 0 })),
-    poses: [], marche: { offres: [], revele: false }, journal: [], annonce: null, narr: null, compteur: 0, fin: null,
+    territoires: TERRITOIRES.map((t): TerritoireB => ({ id: t.id, proprietaire: null, depuis: 0, amenagement: 'none', amenagementNom: null, reserve: 0, especes: 0 })),
+    poses: [], marche: { offres: [], revele: false }, journal: [], annonce: null, recentes: [], evenement: null, narr: null, compteur: 0, fin: null,
   };
   d.phaseFin = dureePhase(d, 'expansion');
   const c: Ctx = { d, ev: [], rng };
@@ -324,6 +326,7 @@ export function appliquerB(c: Ctx, j: JoueurB, action: ActionJoueur): void {
         }
         case 'Aménagement': {
           t!.amenagement = /extractif/i.test(def.famille ?? '') ? 'extractive' : 'renewable';
+          t!.amenagementNom = def.nom;
           note(c, t!.amenagement === 'renewable' ? '🌿' : '⛏️', `${nom} installe un aménagement ${t!.amenagement === 'renewable' ? 'renouvelable' : 'extractif'} sur ${lieu}.`);
           break;
         }
@@ -343,6 +346,9 @@ export function appliquerB(c: Ctx, j: JoueurB, action: ActionJoueur): void {
           break;
       }
       if (!surLaTable) j.defausse.push(def.code);
+      j.derniere = `${def.type === 'Communauté' || def.type === 'Guide' ? (t!.proprietaire === j.id ? 'renforce' : 'avance sur') : 'joue'} ${def.nom}${lieu ? ` · ${lieu}` : ''}`;
+      d.recentes.unshift({ n: ++d.compteur, code: def.code, nom: def.nom, type: def.type, peuple: nom, joueur: j.pseudo, texte: def.texte, tour: d.tour, phase: d.phase });
+      if (d.recentes.length > 3) d.recentes.length = 3;
       if (def.impact) ajusterEquilibre(c, def.impact, `« ${def.nom} » (${nom})`);
       verifierVictoire(c);
       break;
@@ -393,6 +399,7 @@ function recolte(c: Ctx) {
     const txt = CLES.filter((k) => gains[k]).map((k) => `+${gains[k]} ${k}`).join(', ');
     if (txt) note(c, '🌾', `${PEUPLE_CONSOLE_PAR_CODE[j.peuple].nom} récolte ${txt}.`);
     piocher(j, PIOCHE_PAR_TOUR, c.rng);
+    if (statsJoueur(d, j.id).renouvelables > 0 && j.pv < PV_MAX) j.pv++;
   }
   for (const t of d.territoires) if (t.reserve > 0 && t.proprietaire !== null) ajusterEquilibre(c, t.reserve);
   verifierVictoire(c);
@@ -414,7 +421,10 @@ function resoudreConflits(c: Ctx) {
     t.proprietaire = gagnant;
     t.depuis = d.tour;
     t.amenagement = 'none';
+    t.amenagementNom = null;
     t.reserve = 0;
+    ancien.pv = Math.max(0, ancien.pv - 1);
+    nouveau.derniere = `conquiert ${TERRITOIRE_PAR_ID[t.id].nom}`;
     note(c, '🚩', `${PEUPLE_CONSOLE_PAR_CODE[nouveau.peuple].nom} conquiert ${TERRITOIRE_PAR_ID[t.id].nom} (pression ${f.attaque} contre résilience ${f.defense}) : ${PEUPLE_CONSOLE_PAR_CODE[ancien.peuple].nom} le perd.`, true);
   }
   verifierVictoire(c);
@@ -428,6 +438,13 @@ function dereglement(c: Ctx) {
   const ev = c.rng.tirer(EVENEMENTS_CLIMAT);
   const biome = BIOMES[ev.biome];
   annoncer(c, '🌪️', `Dérèglement : ${ev.titre}`, `${biome.icone} ${biome.libelle} — ${ev.texte}`);
+  const touches: string[] = [];
+  for (const j of d.joueurs) {
+    const ici = d.territoires.filter((t) => t.proprietaire === j.id && TERRITOIRE_PAR_ID[t.id].biome === ev.biome);
+    if (ici.length && !ici.some((t) => t.amenagement === 'renewable')) { j.pv = Math.max(0, j.pv - 1); touches.push(PEUPLE_CONSOLE_PAR_CODE[j.peuple].nom); }
+  }
+  d.evenement = { titre: ev.titre, texte: ev.texte, biome: `${biome.icone} ${biome.libelle}`, impact: ev.impact, pv: touches, tour: d.tour };
+  if (touches.length) note(c, '💔', `${touches.join(', ')} perd${touches.length > 1 ? 'ent' : ''} 1 PV (aucun aménagement renouvelable dans ce biome).`);
   ajusterEquilibre(c, ev.impact, `Dérèglement : ${ev.titre} (${biome.libelle})`);
 }
 

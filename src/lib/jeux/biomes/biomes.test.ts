@@ -374,3 +374,62 @@ describe('parties complètes entre IA, via le moteur générique', () => {
     }, 120_000);
   }
 });
+
+describe('PV des peuples, cartes récentes, dernier événement (nouveau design)', () => {
+  it('chaque peuple démarre avec 12 PV ; une conquête fait perdre 1 PV au perdant', () => {
+    let d = creer(2);
+    expect(d.joueurs.every((j) => j.pv === 12)).toBe(true);
+    const t = libre(d);
+    d = jouer(d, 'j0', 'jouer', { carte: donner(d, 'j0', (x) => x === 'Communauté').code, territoire: t }).d;
+    const j1 = joueurDe(d, 'j1')!;
+    j1.ressources = { eau: 30, energie: 30, terres: 30, minerais: 30 };
+    for (let i = 0; i < 4; i++) {
+      const def = cartesDuPeuple(j1.peuple).filter((c) => c.type === 'Communauté').sort((a, b) => (b.pression ?? 0) - (a.pression ?? 0))[i];
+      j1.main.push(def.code);
+      d = jouer(d, 'j1', 'jouer', { carte: def.code, territoire: t }).d;
+    }
+    const fin = avancer(d, d.phaseFin - d.t + d.config.pasSecondes);
+    expect(fin.territoires.find((x) => x.id === t)!.proprietaire).toBe('j1');
+    expect(joueurDe(fin, 'j0')!.pv).toBe(11);
+    expect(joueurDe(fin, 'j1')!.derniere).toContain('conquiert');
+  });
+  it('mémorise les 3 dernières cartes jouées, la dernière action de chacun et le nom des aménagements', () => {
+    let d = creer(2);
+    const j = joueurDe(d, 'j0')!;
+    j.ressources = { eau: 20, energie: 20, terres: 20, minerais: 20 };
+    const t = libre(d);
+    for (let i = 0; i < 2; i++) d = jouer(d, 'j0', 'jouer', { carte: donner(d, 'j0', (x) => x === 'Communauté').code, territoire: t }).d;
+    const am = donner(d, 'j0', (x, f) => x === 'Aménagement' && /renouvelable/i.test(f ?? ''));
+    d = jouer(d, 'j0', 'jouer', { carte: am.code, territoire: t }).d;
+    d = jouer(d, 'j0', 'jouer', { carte: donner(d, 'j0', (x) => x === 'Communauté').code, territoire: t }).d;
+    expect(d.recentes).toHaveLength(3);
+    expect(d.recentes[0].joueur).toBe('P0');
+    expect(d.territoires.find((x) => x.id === t)!.amenagementNom).toBe(am.nom);
+    expect(joueurDe(d, 'j0')!.derniere).toBeTruthy();
+    const rival = (biomes.vueJoueur(d, 'j1').donnees as { bio: DonneesJoueurB }).bio.rivaux[0];
+    expect(rival).toMatchObject({ territoires: 1, pvMax: 12 });
+    expect(rival.derniere).toBeTruthy();
+    expect(Object.keys(rival)).not.toContain('ressources'); // rien de privé sur le radar
+    const c = (biomes.vueConsole(d).donnees as { bio: DonneesConsoleB }).bio;
+    expect(c.joueurs[0].terres[0].amenagements).toContain(am.nom);
+    expect(c.recentes).toHaveLength(3);
+  });
+  it('un dérèglement mémorise l’événement et retire 1 PV aux peuples sans aménagement renouvelable dans ce biome', () => {
+    let touches = 0;
+    for (let g = 0; g < 30 && !touches; g++) {
+      let d = creer(2, { rythme: 'rapide', toursMax: 24 }, `pv${g}`);
+      d.equilibre = 20;
+      for (const t of d.territoires) t.proprietaire = t.id.length % 2 ? 'j0' : 'j1';
+      d = avancer(d, 80, `ev${g}`);
+      if (d.evenement) { expect(d.evenement.titre.length).toBeGreaterThan(2); touches += d.evenement.pv.length; expect(d.joueurs.some((j) => j.pv < 12)).toBe(d.evenement.pv.length > 0 || d.joueurs.some((j) => j.pv < 12)); }
+    }
+    expect(touches).toBeGreaterThan(0);
+  });
+  it('+1 PV à la récolte pour un peuple qui a un aménagement renouvelable', () => {
+    let d = creer(2, { rythme: 'rapide' });
+    d.territoires[0].proprietaire = 'j0'; d.territoires[0].amenagement = 'renewable';
+    joueurDe(d, 'j0')!.pv = 8;
+    d = avancer(d, 60);
+    expect(joueurDe(d, 'j0')!.pv).toBeGreaterThan(8);
+  });
+});

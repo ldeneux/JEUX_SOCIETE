@@ -1,122 +1,173 @@
 'use client';
 import type { VueConsole } from '@/lib/jeux/contract';
-import { BIOMES, PHASES, RESSOURCES, TOURS_PAR_SAISON } from '@/lib/jeux/eldoria/monde';
-import { imgPeuple } from '@/lib/jeux/eldoria/peuples';
-import { SEUIL_PROSPERITE } from '@/lib/jeux/biomes/regles';
-import type { DonneesConsoleB, JoueurConsole } from '@/lib/jeux/biomes/vues';
-import { CarteBiomes } from './CarteBiomes';
+import type { DonneesConsoleB } from '@/lib/jeux/biomes/vues';
+import { SEUIL_HARMONIE_EQUILIBRE } from '@/lib/jeux/biomes/regles';
+import './observateur.css';
+import { Mappemonde } from './Mappemonde';
 import { useDecompte } from './decompte';
 
-const PHASES_ORDRE = ['recolte', 'marche', 'expansion', 'fin'] as const;
-const SAISONS_COULEUR = ['#6ee7b7', '#fcd34d', '#fdba74', '#93c5fd'];
-const SAISONS_SEGMENT = ['#34d399', '#fbbf24', '#fb923c', '#60a5fa'];
-
-function Barre({ valeur, max, couleur, libelle }: { valeur: number; max: number; couleur: string; libelle: string }) {
-  return <div className="el-barre-mini"><div style={{ width: `${Math.min(100, (valeur / max) * 100)}%`, background: couleur }} /><span>{libelle}</span></div>;
-}
-
-function Peuple({ j, equilibre }: { j: JoueurConsole; equilibre: number }) {
-  const s = j.stats;
-  return (
-    <article className={`el-joueur${s.victoire ? ' gagnant' : ''}`} style={{ ['--c' as string]: j.couleur }}>
-      <header>
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <div className="el-portrait"><img src={imgPeuple(j.peuple)} alt="" /></div>
-        <div className="el-id"><b>{s.victoire ? '🏆 ' : ''}{j.nom}</b><small>{j.ia ? '🤖 ' : ''}{j.pseudo}{j.pret ? ' · ✓ prêt' : ''}</small></div>
-      </header>
-      <div className="el-ressources">
-        {RESSOURCES.map((r) => <div key={r.cle} className="el-res" title={r.nom}><span>{r.icone} <b>{j.ressources[r.cle]}</b></span></div>)}
-      </div>
-      <div className="el-stats">
-        <span title="Territoires">🗺 <b>{s.territoires}</b></span>
-        <span title="Aménagements renouvelables">🌿 <b>{s.renouvelables}</b></span>
-        <span title="Aménagements extractifs">⛏️ <b>{s.extractifs}</b></span>
-        <span title="Cartes en main">🃏 <b>{j.cartes}</b></span>
-      </div>
-      <Barre valeur={s.territoires} max={SEUIL_PROSPERITE} couleur="#fbbf24" libelle={`👑 Prospérité ${Math.min(5, s.territoires)}/5 territoires${s.prosperite ? ' ✔' : ''}`} />
-      <Barre valeur={s.renouvelables} max={2} couleur="#34d399" libelle={`🌿 Harmonie : ${s.renouvelables}/2 renouvelables · Éq. ${equilibre}/75 %${s.harmonie ? ' ✔' : ''}`} />
-    </article>
-  );
-}
+const PHASES = ['1 · Récolte', '2 · Marché', '3 · Expansion', '4 · Fin de tour'] as const;
+const ORDRE = ['recolte', 'marche', 'expansion', 'fin'] as const;
+const ICONES_ALEA = ['🌪️', '⚠️', '💔', '💥'];
+const ICONES_CARTE = ['🏘️', '🚩', '⚔️', '🌿', '⛏️', '📦', '🌳', '🦌'];
 
 /**
- * CONSOLE CENTRALE d'« Éveil des Biomes » : même design que la console de table, mais sans aucun bouton de pilotage.
- * Un maître du jeu automatique enchaîne les phases, les saisons et les dérèglements ; les joueurs agissent depuis leur téléphone.
+ * CONSOLE OBSERVATEUR d'« Éveil des Biomes » (maquette « console observateur, mode 100 % automatique »).
+ * Un écran à regarder : aucun bouton. Le maître du jeu enchaîne phases, saisons et dérèglements ; les joueurs agissent sur leur téléphone.
  */
 export function PlateauBiomes({ vue }: { vue: VueConsole; secondes?: number | null }) {
   const bio = (vue.donnees as unknown as { bio: DonneesConsoleB }).bio;
   const reste = useDecompte(`${bio.temps.tour}-${bio.temps.phase}-${bio.temps.restant}`, bio.temps.restant);
   const e = bio.equilibre;
-  const idxPhase = PHASES_ORDRE.indexOf(bio.temps.phase);
-  const couleur = SAISONS_COULEUR[bio.temps.saisonIdx] ?? '#fff';
-  const segment = SAISONS_SEGMENT[bio.temps.saisonIdx] ?? '#fff';
-  const etatPlanete = e >= 75 ? 'Planète saine' : e >= 40 ? 'Équilibre fragile' : e >= 15 ? 'Planète en danger' : 'Effondrement imminent';
-  const libres = bio.territoires.filter((t) => !t.proprio).length;
+  const idx = ORDRE.indexOf(bio.temps.phase);
+  const dernier = bio.recentes[0]?.joueur;
+  const ev = bio.evenement;
 
   return (
-    <div className="el-console">
-      <header className="el-barre">
-        <div className="el-titre"><b>ELDORIA</b><span>L’ÉVEIL DES BIOMES · Console centrale</span></div>
-        <div className="el-tour">Tour <b>{bio.temps.tour}</b>/{bio.temps.toursMax} · cycle {bio.temps.annee}</div>
-        <div className="el-saison" style={{ color: couleur }}>
-          <span>{bio.temps.saisonIcone} {bio.temps.saison}</span>
-          <div className="el-segments">{Array.from({ length: TOURS_PAR_SAISON }, (_, i) => <i key={i} style={{ background: i < bio.temps.tourSaison ? segment : 'rgba(255,255,255,.12)' }} />)}</div>
-        </div>
-        <nav className="el-phases" aria-label="Phases du tour">
-          {PHASES.map((p, i) => <span key={p} className={`el-phase${idxPhase === i ? ' on' : ''}${i < idxPhase ? ' faite' : ''}`}>{p}</span>)}
-          <span className="el-phase on" style={{ marginLeft: 'auto' }}>⏱ {Math.ceil(reste)} s</span>
-        </nav>
-        <div className="el-outils"><span className="el-phase">🤖 Maître du jeu automatique</span></div>
-      </header>
-
-      <div className={`el-equilibre ${e >= 75 ? 'sain' : e >= 40 ? 'moyen' : 'critique'}`}>
-        <span>🌍 Équilibre de la planète</span>
-        <div className="el-jauge" role="meter" aria-valuenow={e} aria-valuemin={0} aria-valuemax={100}>
-          <div style={{ width: `${e}%` }} /><i style={{ left: '25%' }} /><i style={{ left: '50%' }} /><i className="harmonie" style={{ left: '75%' }} />
-        </div>
-        <b>{e} %</b><em>{etatPlanete}</em>
-      </div>
-
-      <div className="el-corps">
-        <section className="el-carte" aria-label="Mappemonde">
-          <CarteBiomes territoires={bio.territoires} etiquettes="utiles" plein />
-          <div className="el-legende">
-            {Object.values(BIOMES).map((b) => <span key={b.libelle}><i style={{ background: b.couleur }} />{b.icone} {b.libelle}</span>)}
-            <span><i className="route" />Route de la Soie</span>
-            <span>🚩 {libres} territoire{libres > 1 ? 's' : ''} libre{libres > 1 ? 's' : ''}</span>
-          </div>
-        </section>
-        <aside className="el-droite">
-          <section className="el-bloc">
-            <header><h3>🐫 Route de la Soie</h3></header>
-            <div style={{ fontSize: '.95em' }}>
-              {bio.marche.ouvert ? `Marché ouvert · ${bio.marche.offres} offre${bio.marche.offres > 1 ? 's' : ''} · ${bio.marche.revele ? 'contre-offres révélées' : 'contre-offres secrètes'}` : 'Marché fermé : il s’ouvre à la phase 2.'}
+    <div className="eldc">
+      <div className="console-backdrop">
+        <div className="console-shell">
+          <header className="console-topbar">
+            <div className="brand-block">
+              <div className="brand-badge" aria-hidden="true">🎲</div>
+              <div>
+                <div className="brand-title">ELDORIA · CONSOLE AUTO</div>
+                <div className="brand-sub">{bio.temps.saisonIcone} {bio.temps.saison} · Tour {bio.temps.tour}/{bio.temps.toursMax} · Phase {PHASES[idx].replace(' · ', ' : ')}</div>
+              </div>
             </div>
-          </section>
-          <section className="el-bloc el-chronique">
-            <header><h3>📜 Chronique</h3></header>
-            <ol>{bio.journal.slice(0, 12).map((l) => <li key={l.n}><span>{l.icone}</span>{l.texte}</li>)}</ol>
-          </section>
-        </aside>
-      </div>
+            <div className="world-gauge-block">
+              <div className="wg-head">
+                <span>🌍 <strong>Équilibre Planétaire</strong> : <strong style={{ color: e >= 75 ? '#7ef0bc' : e >= 40 ? '#ffd374' : '#ff9d9d' }}>{e} %</strong></span>
+                <span style={{ color: 'var(--gold-bright)', fontSize: '0.72rem', fontWeight: 700 }}>Seuil victoire ≥ {SEUIL_HARMONIE_EQUILIBRE} %</span>
+              </div>
+              <div className="wg-track" role="progressbar" aria-valuemin={0} aria-valuemax={100} aria-valuenow={e}>
+                <div className="wg-fill" style={{ width: `${e}%` }} />
+                <div className="wg-marker" title="Seuil victoire 75 %" />
+              </div>
+              <div className="phase-stepper">
+                {PHASES.map((p, i) => <span key={p} className={`phase-pill${i === idx ? ' active' : ''}`}>{p}</span>)}
+              </div>
+            </div>
+            <div className="auto-status-box">
+              <span className="pulse-dot" aria-hidden="true" />
+              <span>Flux aléatoire actif · <strong>{Math.ceil(reste)} s</strong></span>
+            </div>
+          </header>
 
-      <footer className="el-joueurs">
-        {bio.joueurs.map((j) => <Peuple key={j.id} j={j} equilibre={e} />)}
-      </footer>
+          <div className="console-grid">
+            <aside className="left-col">
+              <section className="panel">
+                <div className="panel-title"><span>🛡️ Joueurs · PV &amp; Territoires</span><span style={{ color: 'var(--text-dim)' }}>Objectifs secrets</span></div>
+                <div className="players-list">
+                  {bio.joueurs.map((j) => {
+                    const pct = Math.max(0, Math.min(100, Math.round((j.pv / j.pvMax) * 100)));
+                    return (
+                      <div key={j.id} className={`player-card${dernier === j.pseudo ? ' active-turn' : ''}`}>
+                        <div className="pc-top">
+                          <span className="pc-player-name">{j.ia ? '🤖 ' : ''}{j.pseudo}{j.pret ? ' ✓' : ''}</span>
+                          <span className={`pc-people-badge${j.ia ? '' : ' human'}`}>{j.nom}</span>
+                        </div>
+                        <div className="hp-row">
+                          <div className="hp-label-line"><span>❤️ Points de vie</span><strong style={{ color: pct <= 35 ? '#ff9d9d' : '#7ef0bc' }}>{j.pv} / {j.pvMax} PV</strong></div>
+                          <div className="hp-bar-track"><div className={`hp-bar-fill${pct <= 35 ? ' low' : pct <= 65 ? ' mid' : ''}`} style={{ width: `${pct}%` }} /></div>
+                        </div>
+                        <div className="terr-list">
+                          {j.terres.length === 0 && <div className="terr-item"><div className="terr-item-head"><span style={{ color: 'var(--text-muted)' }}>Aucun territoire conquis</span></div></div>}
+                          {j.terres.map((t) => (
+                            <div key={t.id} className="terr-item">
+                              <div className="terr-item-head"><span>📍 {t.nom}</span><span style={{ color: 'var(--text-muted)', fontSize: '0.69rem' }}>{t.amenagements.length} aménag.</span></div>
+                              <div className="terr-amenagements">
+                                {t.amenagements.length ? t.amenagements.map((a) => <span key={a} className="am-pill">🌱 {a}</span>) : <span className="am-pill none">Aucun aménagement</span>}
+                              </div>
+                            </div>
+                          ))}
+                        </div>
+                      </div>
+                    );
+                  })}
+                </div>
+              </section>
+            </aside>
+
+            <main className="panel center-stage">
+              <div className="panel-title" style={{ marginBottom: 0 }}><span>🗺️ Mappemonde 3D · Richesse &amp; Occupation</span><span style={{ color: 'var(--gold-bright)' }}>Synchronisé tables joueurs</span></div>
+              <div className="map-legend">
+                <div className="legend-group">
+                  <span>🌀 <strong>Éolienne 3D</strong> : Énergie</span>
+                  <span>🌱 <strong>Pousse</strong> : Terres fertiles</span>
+                  <span>💧 <strong>Eau 3D</strong> : Hydrique</span>
+                  <span>💎 <strong>Cristal 3D</strong> : Minerais</span>
+                </div>
+                <span style={{ color: 'var(--text-muted)' }}>{bio.territoires.filter((t) => !t.proprio).length} territoires libres</span>
+              </div>
+              <div className="map-box"><Mappemonde territoires={bio.territoires} etiquettes="tenus" /></div>
+              <div className="played-cards-section">
+                <div className="panel-title" style={{ marginBottom: 2 }}><span>🃏 Cartes récemment jouées sur la table</span><span style={{ color: 'var(--emerald)' }}>{bio.recentes.length} carte{bio.recentes.length > 1 ? 's' : ''} active{bio.recentes.length > 1 ? 's' : ''}</span></div>
+                <div className="played-cards-grid">
+                  {bio.recentes.length === 0 && <article className="played-card-tile"><div className="pct-title">Aucune carte jouée</div><div className="pct-effect">Les cartes posées par les peuples apparaîtront ici.</div></article>}
+                  {bio.recentes.map((c, i) => (
+                    <article key={c.n} className={`played-card-tile${i === 0 ? ' fresh' : ''}`}>
+                      <div className="pct-top"><span className="pct-code">{c.code} · {c.type}</span><span className="pct-people">{c.joueur}</span></div>
+                      <div className="pct-title">{c.nom}</div>
+                      <div className="pct-effect">{c.texte.length > 150 ? `${c.texte.slice(0, 148)}…` : c.texte}</div>
+                      <div className="pct-foot"><span>Tour {c.tour} · {c.peuple}</span><span>{i === 0 ? '✦ Récente' : 'En jeu'}</span></div>
+                    </article>
+                  ))}
+                </div>
+              </div>
+            </main>
+
+            <aside className="right-col">
+              <section className="panel">
+                <div className="panel-title"><span>🌪️ Événement aléatoire actif</span><span style={{ color: 'var(--amber)' }}>Auto-généré</span></div>
+                <div className="random-event-banner">
+                  <div className="reb-label">Événement aléatoire</div>
+                  {ev ? (
+                    <>
+                      <div className="reb-title">{ev.titre} · {ev.biome}</div>
+                      <div className="reb-desc">{ev.texte} Équilibre {ev.impact > 0 ? '+' : ''}{ev.impact} %{ev.pv.length ? ` · −1 PV : ${ev.pv.join(', ')}` : ''}.</div>
+                    </>
+                  ) : (
+                    <>
+                      <div className="reb-title">Aucun dérèglement pour l’instant</div>
+                      <div className="reb-desc">Le maître du jeu en tire un à la fin de chaque tour ; plus l’Équilibre est bas, plus ils sont fréquents.</div>
+                    </>
+                  )}
+                </div>
+              </section>
+              <section className="panel">
+                <div className="panel-title"><span>🐫 Route de la Soie</span><span style={{ color: 'var(--gold-bright)' }}>{bio.marche.ouvert ? 'Ouvert' : 'Fermé'}</span></div>
+                <div className="bio-ligne">{bio.marche.ouvert ? `${bio.marche.offres} offre${bio.marche.offres > 1 ? 's' : ''} · contre-offres ${bio.marche.revele ? 'révélées' : 'secrètes'}` : 'Le marché s’ouvre à la phase 2.'}</div>
+              </section>
+              <section className="panel">
+                <div className="panel-title"><span>📡 Chronique automatique</span><span style={{ color: 'var(--cyan)' }}>Lecture seule</span></div>
+                <div className="log-stream">
+                  {bio.journal.slice(0, 10).map((l) => (
+                    <div key={l.n} className={`log-entry ${ICONES_ALEA.includes(l.icone) ? 'rnd' : ICONES_CARTE.includes(l.icone) ? 'card' : ''}`}>
+                      <div className="log-meta">Tour {l.tour}</div>
+                      <div>{l.icone} {l.texte}</div>
+                    </div>
+                  ))}
+                </div>
+              </section>
+            </aside>
+          </div>
+        </div>
+      </div>
 
       {bio.annonce && !bio.fin && (
-        <div className="el-modale" role="status" style={{ pointerEvents: 'none' }}>
-          <div className={`el-modale-carte${bio.annonce.icone === '🌪️' ? ' alerte' : ''}`}>
-            <div className="el-grand-icone">{bio.annonce.icone}</div>
+        <div className="bio-voile" role="status" style={{ pointerEvents: 'none' }}>
+          <div className={`bio-carte-annonce${bio.annonce.icone === '🌪️' ? ' alerte' : ''}`}>
+            <div className="icone">{bio.annonce.icone}</div>
             <h2>{bio.annonce.titre}</h2>
-            <p style={{ whiteSpace: 'pre-line' }}>{bio.annonce.texte}</p>
+            <p>{bio.annonce.texte}</p>
           </div>
         </div>
       )}
       {bio.fin && (
-        <div className="el-modale" role="alertdialog" aria-modal="true">
-          <div className="el-modale-carte">
-            <div className="el-grand-icone">🏆</div>
+        <div className="bio-voile" role="alertdialog" aria-modal="true">
+          <div className="bio-carte-annonce">
+            <div className="icone">🏆</div>
             <h2>{bio.fin.titre}</h2>
             <p>{bio.fin.texte}</p>
           </div>
@@ -125,4 +176,3 @@ export function PlateauBiomes({ vue }: { vue: VueConsole; secondes?: number | nu
     </div>
   );
 }
-

@@ -30,24 +30,26 @@ describe('écrans d’Éveil des Biomes (rendu serveur)', () => {
     const d = partie();
     const vue = biomes.vueJoueur(d, 'j0') as VueJoueur;
     const html = texte(renderToString(h(BiomesJoueur, { code: 'ABCDE', vue, version: 1 })));
-    for (const mot of ['Ma main', 'Prospérité', 'Harmonie', 'Équilibre', 'Journal du monde', '3. Expansion']) expect(html).toContain(mot);
-    expect(html).toContain(PEUPLE_CONSOLE_PAR_CODE[joueurDe(d, 'j0')!.peuple].nom);
+    for (const mot of ['Main (', 'Territoires', 'Aménagements', 'Équilibre Planétaire', 'Conseils', 'Radar Adversaires', 'Expansion', 'Mappemonde 3D']) expect(html).toContain(mot);
+    expect(html.toUpperCase()).toContain(PEUPLE_CONSOLE_PAR_CODE[joueurDe(d, 'j0')!.peuple].nom.toUpperCase());
     for (const j of d.joueurs.slice(1)) expect(html).not.toContain(j.pseudo);
+    // le radar ne montre que du public : ni main ni ressources des adversaires
+    for (const j of d.joueurs.slice(1)) for (const code of j.main.filter((c) => !joueurDe(d, 'j0')!.main.includes(c))) expect(html).not.toContain(`>${code} ·`);
   });
   it('affiche le marché pendant la phase marché, avec contre-offres cachées', () => {
     const d = partie();
     d.phase = 'marche';
     const html = texte(renderToString(h(BiomesJoueur, { code: 'ABCDE', vue: biomes.vueJoueur(d, 'j0') as VueJoueur, version: 2 })));
     expect(html).toContain('Marché de la Route de la Soie');
-    expect(html).toContain('Propose 1 ressource');
+    expect(html).toContain('Proposer 1 ressource');
   });
   it('la console montre tous les peuples, l’horloge du maître du jeu et une annonce', () => {
     let d = partie();
     d.annonce = { icone: '🌪️', titre: 'Dérèglement : Sécheresse', texte: 'Test', t: d.t };
     const html = texte(renderToString(h(PlateauBiomes, { vue: biomes.vueConsole(d) as VueConsole })));
     for (const j of d.joueurs) expect(html).toContain(PEUPLE_CONSOLE_PAR_CODE[j.peuple].nom);
-    for (const mot of ['L’ÉVEIL DES BIOMES', 'Console centrale', 'Équilibre de la planète', 'Sécheresse', 'Chronique', 'Expansion', 'Maître du jeu automatique']) expect(html).toContain(mot);
-    expect(html).not.toContain('Suivant'); // aucun bouton de pilotage : la console est un écran à regarder
+    for (const mot of ['CONSOLE AUTO', 'Équilibre Planétaire', 'Sécheresse', 'Chronique automatique', 'Expansion', 'Points de vie', 'Cartes récemment jouées', 'Flux aléatoire actif']) expect(html).toContain(mot);
+    expect(html).not.toContain('<button'); // aucun bouton de pilotage : la console est un écran à regarder
     d = { ...d, annonce: null };
     for (let i = 0; i < 400 && !d.fin; i++) { const c = { d: structuredClone(d), ev: [] as Evenement[], rng: creerRng(`s${i}`) }; avancerB(c); d = c.d; }
     expect(d.fin).not.toBeNull();

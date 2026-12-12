@@ -8,7 +8,7 @@ import type { VueConsole, VueJoueur } from '../contract';
 import { PEUPLE_CONSOLE_PAR_CODE, SAISONS, TERRITOIRE_PAR_ID, type Ressource } from '../eldoria/monde';
 import { carteDuPeuple, type CarteDef } from './catalogue';
 import type { Amenagement, EtatB, JoueurB, Phase } from './etat';
-import { biomeNatalDe, conditionActuelle, forceTerritoire, joueurDe, statsJoueur, totalRessources, type Stats } from './regles';
+import { MAIN_MAX, PV_MAX, biomeNatalDe, conditionActuelle, forceTerritoire, joueurDe, statsJoueur, totalRessources, type Stats } from './regles';
 
 export interface TerritoireVue {
   id: string;
@@ -17,6 +17,8 @@ export interface TerritoireVue {
   couleur: string | null;
   moi: boolean;
   amenagement: Amenagement;
+  /** Nom de la carte d'aménagement posée. */
+  amenagementNom: string | null;
   reserve: number;
   especes: number;
   condition: string;
@@ -35,6 +37,7 @@ export interface CarteVue {
   type: string;
   famille: string | null;
   nom: string;
+  peuple: string;
   cout: number;
   pression: number | null;
   resilience: number | null;
@@ -69,20 +72,29 @@ export interface MarcheVue {
   autres: OffreVue[];
 }
 
+export interface CarteJoueeVue { n: number; code: string; nom: string; type: string; peuple: string; joueur: string; texte: string; tour: number; phase: string }
+export interface EvenementVue { titre: string; texte: string; biome: string; impact: number; pv: string[]; tour: number }
+/** Ce qu'un joueur a le droit de savoir d'un adversaire : rien de sa main ni de ses ressources. */
+export interface RivalVue { id: string; code: string; nom: string; couleur: string; pv: number; pvMax: number; territoires: number; renouvelables: number; extractifs: number; derniere: string | null }
+
 export interface AnnonceVue { icone: string; titre: string; texte: string }
 export interface FinVue { type: string; titre: string; texte: string; gagnant: boolean }
 
 export interface DonneesJoueurB {
-  moi: { peuple: string; nom: string; couleur: string; missionTitre: string; missionDesc: string; ressources: Record<Ressource, number>; stats: Stats; pret: boolean; biomeNatal: string };
+  moi: { pv: number; pvMax: number; peuple: string; nom: string; couleur: string; missionTitre: string; missionDesc: string; ressources: Record<Ressource, number>; stats: Stats; pret: boolean; biomeNatal: string };
   temps: TempsVue;
   equilibre: number;
   territoires: TerritoireVue[];
   main: CarteVue[];
+  maxMain: number;
   pioche: number;
+  rivaux: RivalVue[];
+  recentes: CarteJoueeVue[];
+  evenement: EvenementVue | null;
   menaces: { territoire: string; attaque: number; defense: number }[];
   marche: MarcheVue;
   annonce: AnnonceVue | null;
-  journal: { n: number; icone: string; texte: string }[];
+  journal: { n: number; tour: number; icone: string; texte: string }[];
   fin: FinVue | null;
 }
 
@@ -97,6 +109,10 @@ export interface JoueurConsole {
   stats: Stats;
   pret: boolean;
   ia: boolean;
+  pv: number;
+  pvMax: number;
+  /** Territoires tenus, avec leurs aménagements (affichage de la console). */
+  terres: { id: string; nom: string; amenagements: string[] }[];
 }
 
 export interface DonneesConsoleB {
@@ -105,8 +121,10 @@ export interface DonneesConsoleB {
   territoires: TerritoireVue[];
   joueurs: JoueurConsole[];
   marche: { ouvert: boolean; revele: boolean; offres: number };
+  recentes: CarteJoueeVue[];
+  evenement: EvenementVue | null;
   annonce: AnnonceVue | null;
-  journal: { n: number; icone: string; texte: string }[];
+  journal: { n: number; tour: number; icone: string; texte: string }[];
   fin: FinVue | null;
 }
 
@@ -133,7 +151,7 @@ function territoiresVue(d: EtatB, qui: string | null): TerritoireVue[] {
     const p = proprio ? PEUPLE_CONSOLE_PAR_CODE[proprio.peuple] : null;
     return {
       id: t.id, proprio: p?.code ?? null, couleur: p?.couleur ?? null, moi: !!qui && t.proprietaire === qui,
-      amenagement: t.amenagement, reserve: t.reserve, especes: t.especes, condition: conditionActuelle(d, t.id),
+      amenagement: t.amenagement, amenagementNom: t.amenagementNom, reserve: t.reserve, especes: t.especes, condition: conditionActuelle(d, t.id),
       defense: f.defense, attaque: f.attaque, menace: f.menace,
       communautes: t.proprietaire ? d.poses.filter((x) => x.territoire === t.id && x.joueurId === t.proprietaire).length : 0,
       miennes: qui ? d.poses.filter((x) => x.territoire === t.id && x.joueurId === qui).length : 0,
@@ -141,7 +159,10 @@ function territoiresVue(d: EtatB, qui: string | null): TerritoireVue[] {
   });
 }
 
-const journalVue = (d: EtatB, n = 8) => d.journal.slice(-n).reverse().map(({ n, icone, texte }) => ({ n, icone, texte }));
+const recentesVue = (d: EtatB): CarteJoueeVue[] => d.recentes.map(({ n, code, nom, type, peuple, joueur, texte, tour, phase }) => ({ n, code, nom, type, peuple, joueur, texte, tour, phase }));
+const evenementVue = (d: EtatB): EvenementVue | null => (d.evenement ? { ...d.evenement, pv: [...d.evenement.pv] } : null);
+
+const journalVue = (d: EtatB, n = 8) => d.journal.slice(-n).reverse().map(({ n, tour, icone, texte }) => ({ n, tour, icone, texte }));
 const annonceVue = (d: EtatB): AnnonceVue | null => (d.annonce ? { icone: d.annonce.icone, titre: d.annonce.titre, texte: d.annonce.texte } : null);
 
 function carteVue(d: EtatB, j: JoueurB, def: CarteDef): CarteVue {
@@ -150,7 +171,7 @@ function carteVue(d: EtatB, j: JoueurB, def: CarteDef): CarteVue {
   else if (d.phase !== 'expansion') raison = 'À jouer pendant la phase Expansion';
   else if (totalRessources(j) < def.cout) raison = `Il te faut ${def.cout} ressource${def.cout > 1 ? 's' : ''}`;
   return {
-    code: def.code, type: def.type, famille: def.famille, nom: def.nom, cout: def.cout, pression: def.pression, resilience: def.resilience, impact: def.impact,
+    code: def.code, type: def.type, famille: def.famille, nom: def.nom, peuple: PEUPLE_CONSOLE_PAR_CODE[j.peuple].nom, cout: def.cout, pression: def.pression, resilience: def.resilience, impact: def.impact,
     texte: def.texte, jouable: !raison, ...(raison ? { raison } : {}),
   };
 }
@@ -164,12 +185,16 @@ export function vueJoueurB(d: EtatB, joueurId: string): VueJoueur {
   const gagnant = !!d.fin?.gagnants.includes(joueurId);
 
   const donnees: DonneesJoueurB = {
-    moi: { peuple: j.peuple, nom: p.nom, couleur: p.couleur, missionTitre: p.missionTitre, missionDesc: p.missionDesc, ressources: { ...j.ressources }, stats: statsJoueur(d, joueurId), pret: j.pret, biomeNatal: biomeNatalDe(j) },
+    moi: { pv: j.pv, pvMax: PV_MAX, peuple: j.peuple, nom: p.nom, couleur: p.couleur, missionTitre: p.missionTitre, missionDesc: p.missionDesc, ressources: { ...j.ressources }, stats: statsJoueur(d, joueurId), pret: j.pret, biomeNatal: biomeNatalDe(j) },
     temps: temps(d),
     equilibre: d.equilibre,
     territoires,
     main: j.main.map((code) => carteDuPeuple(j.peuple, code)).filter((c): c is CarteDef => !!c).map((c) => carteVue(d, j, c)),
+    maxMain: MAIN_MAX,
     pioche: j.pioche.length + j.defausse.length,
+    rivaux: d.joueurs.filter((x) => x.id !== joueurId).map((x) => { const q = PEUPLE_CONSOLE_PAR_CODE[x.peuple]; const st = statsJoueur(d, x.id); return { id: x.id, code: x.peuple, nom: q.nom, couleur: q.couleur, pv: x.pv, pvMax: PV_MAX, territoires: st.territoires, renouvelables: st.renouvelables, extractifs: st.extractifs, derniere: x.derniere }; }),
+    recentes: recentesVue(d),
+    evenement: evenementVue(d),
     menaces: territoires.filter((t) => t.moi && t.menace).map((t) => ({ territoire: t.id, attaque: t.attaque, defense: t.defense })),
     marche: {
       ouvert: d.phase === 'marche', revele: d.marche.revele,
@@ -180,7 +205,7 @@ export function vueJoueurB(d: EtatB, joueurId: string): VueJoueur {
       autres: d.marche.offres.filter((o) => o.de !== joueurId && !o.conclue).map((o) => ({ id: o.id, donne: o.donne, de: o.de, deNom: identite(o.de).nom, deCouleur: identite(o.de).couleur, monContre: o.contres[joueurId] ?? null })),
     },
     annonce: annonceVue(d),
-    journal: journalVue(d),
+    journal: journalVue(d, 20),
     fin: d.fin ? { type: d.fin.type, ...NOM_FIN(d), gagnant } : null,
   };
 
@@ -199,10 +224,15 @@ export function vueConsoleB(d: EtatB): VueConsole {
     temps: temps(d), equilibre: d.equilibre, territoires: territoiresVue(d, null),
     joueurs: d.joueurs.map((j) => {
       const p = PEUPLE_CONSOLE_PAR_CODE[j.peuple];
-      return { id: j.id, pseudo: j.pseudo, peuple: j.peuple, nom: p.nom, couleur: p.couleur, ressources: { ...j.ressources }, cartes: j.main.length, stats: statsJoueur(d, j.id), pret: j.pret, ia: j.ia };
+      return {
+        id: j.id, pseudo: j.pseudo, peuple: j.peuple, nom: p.nom, couleur: p.couleur, ressources: { ...j.ressources }, cartes: j.main.length, stats: statsJoueur(d, j.id), pret: j.pret, ia: j.ia,
+        pv: j.pv, pvMax: PV_MAX,
+        terres: d.territoires.filter((t) => t.proprietaire === j.id).map((t) => ({ id: t.id, nom: TERRITOIRE_PAR_ID[t.id].nom, amenagements: t.amenagementNom ? [t.amenagementNom] : t.amenagement !== 'none' ? [t.amenagement === 'renewable' ? 'Aménagement renouvelable' : 'Site extractif'] : [] })),
+      };
     }),
     marche: { ouvert: d.phase === 'marche', revele: d.marche.revele, offres: d.marche.offres.filter((o) => !o.conclue).length },
-    annonce: annonceVue(d), journal: journalVue(d, 10),
+    recentes: recentesVue(d), evenement: evenementVue(d),
+    annonce: annonceVue(d), journal: journalVue(d, 12),
     fin: d.fin ? { type: d.fin.type, ...NOM_FIN(d), gagnant: false } : null,
   };
   return {

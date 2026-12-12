@@ -4,8 +4,8 @@ Version jouable sur téléphones + console centrale, avec un **maître du jeu au
 
 ## Le principe
 
-- **Les joueurs agissent depuis leur téléphone.** L'écran joueur ne montre que ce qui sert à jouer : sa main de cartes, ses ressources, ses objectifs, les menaces sur ses territoires, la carte, le marché. Il n'y a **ni liste des autres joueurs ni leurs mains**.
-- **La console est un écran central à regarder, pas à piloter** : même design que la console de table (`ConsoleEldoria`), mais sans bouton « Suivant », « Dérèglement » ou « Saison ». Elle montre la carte, l'Équilibre, la progression de chaque peuple, les annonces du maître du jeu et la chronique.
+- **Les joueurs agissent depuis leur téléphone** (maquette « HUD compact, table tactique 3D »). L'écran joueur montre ce qui sert à jouer et à réagir : l'Équilibre et les objectifs, les ressources, la main, les conseils, la mappemonde, la fiche du territoire choisi, la carte mise en avant avec son analyse, les actions et le marché. Un **radar des adversaires** ne montre que leurs informations publiques (territoires, PV, aménagements, dernière action) : **jamais** leur main ni leurs ressources.
+- **La console est un écran central à regarder, pas à piloter** (maquette « console observateur, mode 100 % automatique ») : aucun bouton. Elle montre la mappemonde, l'Équilibre, les peuples avec leurs PV, territoires et aménagements, les trois dernières cartes jouées, l'événement aléatoire en cours et la chronique.
 - **Le maître du jeu enchaîne tout seul** les phases, les tours, les saisons et les dérèglements climatiques (`attente` + `avancer` : un tick fait avancer le temps de jeu de quelques secondes, sans horloge murale).
 - **Tous les territoires sont libres au départ** : ils se conquièrent en posant des communautés.
 
@@ -32,6 +32,22 @@ Version jouable sur téléphones + console centrale, avec un **maître du jeu au
 4. **Main** : 6 cartes au départ (dont au moins 2 Communautés), +2 par tour, 8 maximum ; la défausse est remélangée quand la pioche est vide.
 5. **Mission du peuple** : narrative, elle n'influence pas la victoire.
 6. **Cartes non encore automatisées** : seules les cartes dont l'effet se déduit de leurs chiffres sont distribuées (Communauté, Guide, Aménagement renouvelable/extractif, Ressource « Fournit N… », Réserve, Espèce), soit environ 58 cartes par peuple sur 80. Stratégie, Dérèglement (cartes), Spécialité et les cartes communes (Événement, Mission, Innovation, Défi, Sommet, Traité) restent à modéliser : `jouable()` dans `catalogue.ts` indique ce qui est géré.
+
+## Design des écrans : ce qui est repris des maquettes et ce qui diffère
+
+Les feuilles de style des deux maquettes sont reprises telles quelles (`src/components/biomes/observateur.css` et `hud.css`, limitées à leur écran), générées par `scope_css.py` à partir des fichiers HTML ; les composants suivent leur balisage.
+
+| Maquette | Dans le jeu |
+|---|---|
+| Carte stylisée à 6 territoires | **Vraie mappemonde à 24 territoires** avec les icônes 3D : éolienne = énergie, goutte = eau, cristal = minerais, pousse = terres, maison aux couleurs du peuple pour une terre fertile conquise. Un territoire menacé clignote en rouge. |
+| Phases « Aube, Récolte, Expansion, Diplomatie » | Les phases du moteur : **Récolte, Marché, Expansion, Fin de tour** (le marché vient avant l'expansion). |
+| Points de vie des peuples | **Règle provisoire ajoutée** : 12 PV ; −1 quand on perd un territoire, −1 par dérèglement sur un biome où l'on n'a aucun aménagement renouvelable, +1 par tour avec au moins un renouvelable ; 1 point de score par tranche de 3 PV en fin d'année. À valider. |
+| Événement aléatoire, cartes récemment jouées, chronique | Données réelles du moteur : dernier dérèglement, 3 dernières cartes posées, journal. |
+| Conseiller « Objectif / Réaction / Ajustement » | Calculé à partir de la partie (écart aux objectifs, menaces, adversaire en tête, carte et territoire choisis). |
+| Fiche d'analyse du territoire et de la carte | Générée à partir des chiffres (production, condition de saison, défense, pression adverse ; coût, pression, résilience, impact). Aucun texte stratégique propre à chaque carte n'existe dans les données. |
+| Image de la carte | Utilisée quand elle existe (4 cartes d'exemple dans `public/eldoria/cartes/`), sinon un cadre aux couleurs du type de carte. |
+
+**Éléments de la maquette joueur non repris, car ils supposent des règles absentes du moteur :** le bouton « + Piocher » et le quota « Expansions 0/1 » ; « Défausser (revendre) » contre des ressources ; les actions directes « Aménagement renouvelable (1 Eau + 1 Énergie) » et « Récolte de saison » (ici l'aménagement passe par une carte et la récolte est automatique à la phase 1) ; l'expansion conditionnée au réseau de territoires voisins. Les trois boutons d'action de la colonne droite jouent donc la carte sélectionnée selon son type.
 
 ## Données : un piège corrigé
 
