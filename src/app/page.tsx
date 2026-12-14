@@ -71,6 +71,21 @@ export default function Accueil() {
               </div>
             </article>
 
+            <article className="banniere cartes visuel" style={{ backgroundImage: 'url(/cartes/fond.webp)', ['--ratio' as string]: 1.7768 }}>
+              <span className="badge badge-ok coin">Jouable</span>
+              <div className="contenu">
+                <h3>JEUX DE CARTES : UNO</h3>
+                <p>La table de casino à la maison : chacun sa main sur son téléphone, la table sur la télé. Skyjo et Scopa arrivent ensuite.</p>
+                <div className="rang">
+                  <span className="puce">2–8 joueurs</span>
+                  <span className="puce">~20 min</span>
+                  <span className="puce">Cumul des +2 en option</span>
+                  <span className="puce">🤖 IA acceptées</span>
+                </div>
+                <div className="actions-jeu"><Link href="/console" className="btn btn-or">Jouer</Link></div>
+              </div>
+            </article>
+
             <article className="banniere eldoria visuel" style={{ backgroundImage: 'url(/eldoria/fond.webp)', ['--ratio' as string]: 1.7917 }}>
               <span className="badge badge-ok coin">Nouvelle version · jouable</span>
               <div className="contenu">
