@@ -9,7 +9,7 @@ import type { ActionJoueur, Attente, Joueur, JoueurId, Rng, Transition, Validati
 import { estTerre, ligneLibre, obtenirCarte, trouverMer, type Carte } from './carte';
 import type { Config } from './config';
 import type { Ctx, EtatBN, JoueurBN, ModeBN, NavireBN, VainqueurBN } from './etat';
-import { CLASSES, flotteDe, PARAMS } from './parametres';
+import { CLASSES, FLOTTE, PARAMS } from './parametres';
 
 // ------------------------------------------------------------------ Accès et utilitaires
 
@@ -111,7 +111,7 @@ export function creerEtat(joueurs: Joueur[], mode: string, config: Config, rng: 
     const zone = zones[gi % zones.length];
     let k = 0;
     for (const j of groupe) {
-      for (const classe of flotteDe(config)) {
+      for (const classe of FLOTTE) {
         const angle = k * 2.4 + rng.suivant() * 0.4;
         const rayon = k === 0 ? 0 : 2 + 1.5 * Math.sqrt(k);
         const p = trouverMer(carte, zone.x + Math.cos(angle) * rayon, zone.y + Math.sin(angle) * rayon);

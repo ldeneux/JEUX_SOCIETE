@@ -4,7 +4,7 @@
  */
 import type { VueConsole, VueJoueur } from '../contract';
 import type { EtatBN } from './etat';
-import { CLASSES, flotteDe, PARAMS, type Classe } from './parametres';
+import { CLASSES, PARAMS, type Classe } from './parametres';
 import { allieConnu, joueurDe, pvMax, visiblesPour } from './regles';
 
 const r2 = (v: number) => Math.round(v * 100) / 100;
@@ -51,8 +51,6 @@ export interface JoueurVue {
 export interface FinVue { titre: string; histoire: string; gagnant: boolean; scores: { nom: string; points: number; navires: number; pv: number }[] }
 
 export interface DonneesJoueurBN {
-  /** Composition de départ de CHAQUE flotte (pour afficher « coulé » à la place d'un navire perdu). */
-  flotte: Classe[];
   carte: string;
   mode: string;
   t: number;
@@ -130,7 +128,6 @@ export function vueJoueurBN(d: EtatBN, joueurId: string): VueJoueur {
   const gagnant = !!d.vainqueur?.vainqueurs.includes(joueurId);
 
   const donnees: DonneesJoueurBN = {
-    flotte: flotteDe(d.config),
     carte: d.config.carte, mode: d.mode, t: r2(d.t), fin: d.config.dureeMinutes * 60, pas: d.config.pasSecondes,
     moi: {
       id: joueurId, couleur: moi.couleur, score: moi.score, elimine: moi.elimine,

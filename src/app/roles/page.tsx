@@ -7,14 +7,11 @@ import { CATALOGUE } from '@/lib/jeux/loupgarou/roles';
 import { CAMPS, ROLES_INFO } from '@/lib/jeux/loupgarou/roles-info';
 import { PERSOS } from '@/lib/jeux/archives/donnees';
 import { ADAPTATION_INFO, PEUPLES, REPERES, VICTOIRE, imgPeuple } from '@/lib/jeux/eldoria/peuples';
-import { CLASSES, COULEURS, MAX_NAVIRES_PAR_JOUEUR, MAX_PAR_TYPE } from '@/lib/jeux/bataille/parametres';
-import { FLOTTE_INFO, ORDRE_FLOTTE } from '@/lib/jeux/bataille/flotte-info';
-import { LONGUEUR, Silhouette } from '@/components/bataille/silhouettes';
 
 const FILTRES = [['tous', 'Tous'], ['village', 'Village'], ['loups', 'Loups'], ['solo', 'Solitaires']] as const;
-const JEUX = [['loupgarou', '🐺 Loup-Garou de Ravensburg'], ['archives', '🕵️ CLUEDO : Les Archives du Temps'], ['eldoria', '🌍 ELDORIA : L’Éveil des Biomes'], ['bataille', '⚓ BATAILLE NAVALE : La flotte']] as const;
+const JEUX = [['loupgarou', '🐺 Loup-Garou de Ravensburg'], ['archives', '🕵️ CLUEDO : Les Archives du Temps'], ['eldoria', '🌍 ELDORIA : L’Éveil des Biomes']] as const;
 
-/** Les rôles dépendent du jeu : cartes de rôle pour le Loup-Garou, enquêteurs (personnages) pour CLUEDO, peuples pour ELDORIA, navires pour la BATAILLE NAVALE. */
+/** Les rôles dépendent du jeu : cartes de rôle pour le Loup-Garou, enquêteurs (personnages) pour CLUEDO, peuples pour ELDORIA. */
 export default function PageRoles() {
   const [jeu, setJeu] = useState<string>('loupgarou');
   const [f, setF] = useState<string>('tous');
@@ -52,48 +49,6 @@ export default function PageRoles() {
                   <p>{ROLES_INFO[r.code]?.resume}</p>
                 </div>
               ))}
-            </div>
-          </>
-        ) : jeu === 'bataille' ? (
-          <>
-            <div className="etiquette">La flotte</div>
-            <h2>Les {ORDRE_FLOTTE.length} navires de la Bataille navale</h2>
-            <p style={{ color: 'var(--doux)', maxWidth: 720 }}>
-              Chaque joueur commande sa flotte depuis son téléphone. En flotte standard : un cuirassé, une frégate, un éclaireur et un soutien.
-              À la création du salon, on peut choisir un navire principal (cuirassé ou porte-avions) puis ajouter jusqu’à {MAX_PAR_TYPE} navires légers de chaque type,
-              dans la limite de {MAX_NAVIRES_PAR_JOUEUR} navires par joueur. Les chiffres des navires optionnels sont provisoires.
-            </p>
-            <div className="grille-peuples">
-              {ORDRE_FLOTTE.map((code) => {
-                const c = CLASSES[code];
-                const info = FLOTTE_INFO[code];
-                return (
-                  <article key={code} className="fiche-peuple panneau">
-                    <div className="portrait">
-                      {info.image ? (
-                        // eslint-disable-next-line @next/next/no-img-element
-                        <img src={info.image} alt={`Rendu 3D : ${c.nom}`} loading="lazy" />
-                      ) : (
-                        <svg viewBox="-0.55 -0.22 1.1 0.44" role="img" aria-label={`Silhouette : ${c.nom}`}>
-                          <Silhouette classe={code} couleur={COULEURS[0]} echelle={1 / LONGUEUR[code]} />
-                        </svg>
-                      )}
-                    </div>
-                    <h3>{c.nom}</h3>
-                    <div className="sous-titre">{c.role}</div>
-                    <div className="rang-peuple">
-                      <span className="puce">❤️ {c.pv} PV</span>
-                      <span className="puce">⛵ {String(c.allure).replace('.', ',')} cases/s</span>
-                      <span className="puce">🚀 {c.torpilles} torpilles</span>
-                      <span className="puce">💥 {c.degats} dégâts</span>
-                      <span className="puce">🏅 {c.points} pt{c.points > 1 ? 's' : ''}</span>
-                    </div>
-                    <p className="imaginaire">{info.resume}</p>
-                    <p className="mot-cle"><b>Spécial</b> — {info.special}</p>
-                    <p className="style"><b>Modèle 3D</b> · {info.modele === 'glb' ? 'fourni (GLB)' : 'à venir (silhouette provisoire)'}</p>
-                  </article>
-                );
-              })}
             </div>
           </>
         ) : jeu === 'eldoria' ? (
