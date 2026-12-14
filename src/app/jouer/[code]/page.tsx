@@ -8,8 +8,6 @@ import { Actions } from '@/components/Actions';
 import { CarteRole } from '@/components/CarteRole';
 import { ArchivesJoueur } from '@/components/ArchivesJoueur';
 import { BatailleJoueur } from '@/components/bataille/BatailleJoueur';
-import { CartesJoueur } from '@/components/cartes/CartesJoueur';
-import { estJeuDeCartes } from '@/lib/jeux/cartes/registre';
 import { BiomesJoueur } from '@/components/biomes/BiomesJoueur';
 import { LoupGarouJoueur } from '@/components/LoupGarouJoueur';
 import { TableEldoria } from '@/components/TableEldoria';
@@ -74,9 +72,6 @@ export default function Telephone() {
       </>
     );
   }
-
-  // Jeux de cartes (UNO…) : un seul répartiteur pour tous (composants dans src/components/cartes).
-  if (estJeuDeCartes(salon?.jeu_code) && vue) return <CartesJoueur jeu={salon!.jeu_code} code={code} vue={vue} version={diff.version} />;
 
   // « Éveil des Biomes » : main de cartes, objectifs, menaces, marché (composants dans src/components/biomes).
   if (biomes && vue) {

@@ -30,8 +30,13 @@ export function BatailleJoueur({ code, vue, version, pseudos }: Props) {
   const [focus, setFocus] = useState<{ x: number; y: number; zoom: number; cle: number } | null>(null);
 
   const miens = useMemo(() => d.navires.filter((n) => n.joueurId === d.moi.id), [d]);
-  const parClasse = (c: Classe) => miens.find((n) => n.classe === c);
-  const sel = miens.find((n) => n.id === selId) ?? FLOTTE.map(parClasse).find(Boolean) ?? null;
+  const flotte: Classe[] = d.flotte ?? FLOTTE;
+  // Un emplacement par navire de départ : le k-ième navire d'une classe occupe le k-ième emplacement de cette classe (vide = coulé).
+  const emplacements = useMemo(() => {
+    const vus: Record<string, number> = {};
+    return flotte.map((c) => { const k = vus[c] ?? 0; vus[c] = k + 1; return { c, n: miens.filter((n) => n.classe === c)[k] }; });
+  }, [flotte, miens]);
+  const sel = miens.find((n) => n.id === selId) ?? miens[0] ?? null;
   const fin = vue.ecran === 'fin';
   const elimine = vue.ecran === 'elimine';
 
@@ -46,7 +51,7 @@ export function BatailleJoueur({ code, vue, version, pseudos }: Props) {
   // Vibration quand un de ses navires est touché.
   const pvAvant = useRef<number | null>(null);
   useEffect(() => {
-    const total = miens.reduce((s, n) => s + (n.pvAbs ?? 0), 0) + (FLOTTE.length - miens.length) * 0;
+    const total = miens.reduce((s, n) => s + (n.pvAbs ?? 0), 0);
     if (pvAvant.current !== null && total < pvAvant.current) navigator.vibrate?.([120, 60, 120]);
     pvAvant.current = total;
   }, [miens]);
@@ -147,12 +152,11 @@ export function BatailleJoueur({ code, vue, version, pseudos }: Props) {
       {!fin && (
         <>
           <div className={css.flotte}>
-            {FLOTTE.map((c) => {
-              const n = parClasse(c);
-              if (!n) return <div key={c} className={`${css.navire} ${css.coule}`}>{CLASSES[c].nom}<small>coulé</small></div>;
+            {emplacements.map(({ c, n }, i) => {
+              if (!n) return <div key={`${c}-${i}`} className={`${css.navire} ${css.coule}`}>{CLASSES[c].nom}<small>coulé</small></div>;
               const v = Math.max(0, (n.verrou ?? 0) - dt);
               return (
-                <button key={c} type="button" className={`${css.navire} ${sel?.id === n.id ? css.choisi : ''}`} onClick={() => { setSelId(n.id); setMode('bouge'); }}>
+                <button key={n.id} type="button" className={`${css.navire} ${sel?.id === n.id ? css.choisi : ''}`} onClick={() => { setSelId(n.id); setMode('bouge'); }}>
                   <span style={{ color: COULEURS[d.moi.couleur % COULEURS.length] }}>●</span> {CLASSES[c].nom}
                   <span className={css.barre}><i className={classeEtat(n.pv)} style={{ width: `${n.pv}%` }} /></span>
                   <small>{n.torp} torp. · {n.act === 'reparer' ? 'répare' : n.act ? 'ravitaille' : v > 0 ? `${Math.ceil(v)} s` : 'prêt'}</small>

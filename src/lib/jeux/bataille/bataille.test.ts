@@ -6,9 +6,9 @@ import { cheminTerre, estTerre, ligneLibre, obtenirCarte } from './carte';
 import { configSchema } from './config';
 import type { EtatBN, NavireBN } from './etat';
 import { bataille } from './index';
-import { CLASSES, FLOTTE, PARAMS } from './parametres';
+import { CLASSES, FLOTTE, flotteDe, MAX_NAVIRES_PAR_JOUEUR, PARAMS } from './parametres';
 import { allieConnu, appliquerBN, avancerBN, creerEtat, distance, joueurDe, validerBN, visiblesPour } from './regles';
-import type { DonneesConsoleBN, DonneesJoueurBN } from './vues';
+import { vueJoueurBN, type DonneesConsoleBN, type DonneesJoueurBN } from './vues';
 
 // ---------------------------------------------------------------- Aides
 
@@ -550,5 +550,48 @@ describe('parties complètes joueuses par des IA, via le moteur générique', ()
     expect(bataille.configSchema.parse({})).toMatchObject({ carte: 'mediterranee', dureeMinutes: 15, pasSecondes: 3, tailleEquipe: 2 });
     expect(() => bataille.configSchema.parse({ dureeMinutes: 1 })).toThrow();
     expect(bataille.manifeste.modes.map((x) => x.code)).toEqual(['classique', 'individuel', 'decouverte']);
+  });
+});
+
+// ---------------------------------------------------------------- Composition de la flotte
+
+describe('composition de la flotte', () => {
+  it('sans réglage, la flotte est la flotte standard (même ordre)', () => {
+    expect(flotteDe(cfg())).toEqual(FLOTTE);
+    expect(flotteDe()).toEqual(FLOTTE);
+  });
+  it('un navire principal (cuirassé ou porte-avions) puis les légers, dans un ordre stable', () => {
+    const f = flotteDe(cfg({ flottePrincipale: 'porte_avions', nbDestroyers: 2, nbSousMarins: 1, nbFregates: 0, nbEclaireurs: 2, nbSoutiens: 1 }));
+    expect(f).toEqual(['porte_avions', 'destroyer', 'destroyer', 'sous_marin', 'eclaireur', 'eclaireur', 'soutien']);
+  });
+  it(`ne dépasse jamais ${MAX_NAVIRES_PAR_JOUEUR} navires et garde toujours le principal`, () => {
+    const f = flotteDe(cfg({ nbDestroyers: 3, nbFregates: 3, nbAmphibies: 3, nbSousMarins: 3, nbEclaireurs: 3, nbSoutiens: 3 }));
+    expect(f).toHaveLength(MAX_NAVIRES_PAR_JOUEUR);
+    expect(f[0]).toBe('cuirasse');
+  });
+  it('refuse les effectifs hors limites', () => {
+    expect(() => cfg({ nbFregates: 4 })).toThrow();
+    expect(() => cfg({ nbSoutiens: -1 })).toThrow();
+    expect(() => cfg({ flottePrincipale: 'frégate' })).toThrow();
+  });
+  it('crée la composition choisie pour chaque joueur, avec les bons stocks', () => {
+    const o = { flottePrincipale: 'porte_avions', nbDestroyers: 2, nbSousMarins: 1, nbFregates: 0, nbEclaireurs: 0, nbSoutiens: 1 };
+    const d = creer(4, 'individuel', o);
+    const attendu = flotteDe(cfg(o)).sort();
+    expect(d.navires).toHaveLength(4 * attendu.length);
+    for (const j of d.joueurs) expect(d.navires.filter((n) => n.joueurId === j.id).map((n) => n.classe).sort()).toEqual(attendu);
+    for (const n of d.navires) { expect(n.pv).toBe(CLASSES[n.classe].pv); expect(n.torp).toBe(CLASSES[n.classe].torpilles); }
+  });
+  it('la vue joueur transmet la composition de départ', () => {
+    const d = creer(2, 'individuel', { nbDestroyers: 1 });
+    const bn = (vueJoueurBN(d, 'j0').donnees as unknown as { bn: DonneesJoueurBN }).bn;
+    expect(bn.flotte).toEqual(flotteDe(d.config));
+  });
+  it('le Soutien reste le seul à avoir sonar et ravitaillement, même avec plusieurs soutiens', () => {
+    const d = creer(2, 'individuel', { nbSoutiens: 2, nbDestroyers: 1 });
+    const mes = d.navires.filter((n) => n.joueurId === 'j0');
+    expect(mes.filter((n) => n.classe === 'soutien')).toHaveLength(2);
+    const dest = mes.find((n) => n.classe === 'destroyer')!;
+    expect(validerBN(d, 'j0', { id: 'sonar', valeur: { navire: dest.id } }).ok).toBe(false);
   });
 });

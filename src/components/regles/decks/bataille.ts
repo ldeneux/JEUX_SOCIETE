@@ -37,7 +37,7 @@ export const bataille: Diaporama = {
       id: 'flotte', titre: 'Ta flotte', icone: '⚓',
       diapos: [
         {
-          id: 'navires', type: 'tableau', titre: 'Quatre navires par joueur',
+          id: 'navires', type: 'tableau', titre: 'Les navires (4 par joueur en flotte standard)',
           colonnes: ['Navire', 'PV', 'Allure (cases/s)', 'Torpilles', 'Dégâts', 'Points si coulé', 'Rôle'],
           lignes: NAVIRES.map((n) => [n.nom, String(n.pv), String(n.allure).replace('.', ','), String(n.torpilles), String(n.degats), String(n.points), n.role]),
           legende: 'Valeurs de départ : elles sont réglées au fil des parties.',
