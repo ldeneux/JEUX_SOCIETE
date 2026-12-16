@@ -1,7 +1,7 @@
 import type { Classe } from '@/lib/jeux/bataille/parametres';
 
 /** Longueur (en cases) de chaque silhouette à l'échelle 1. */
-export const LONGUEUR: Record<Classe, number> = { eclaireur: 3.2, fregate: 4.4, soutien: 4.6, cuirasse: 6 };
+export const LONGUEUR: Record<Classe, number> = { eclaireur: 3.2, fregate: 4.4, soutien: 4.6, cuirasse: 6, destroyer: 5, amphibie: 5.4, porte_avions: 7, sous_marin: 4 };
 
 /**
  * Silhouettes vectorielles vues de dessus, orientées vers +x, centrées sur l'origine, de longueur 1.
@@ -45,6 +45,38 @@ export function Silhouette({ classe, couleur, echelle = 1 }: { classe: Classe; c
           <rect x="-.4" y="-.09" width=".3" height=".18" fill={pont} />
           <circle cx=".12" cy="0" r=".07" fill="none" stroke={pont} strokeWidth=".022" />
           <path d="M.12 0 L.19 -.05" stroke={pont} strokeWidth=".022" />
+        </>
+      )}
+      {classe === 'destroyer' && (
+        <>
+          <path d="M.5 0 L.2 .1 L-.5 .09 L-.5 -.09 L.2 -.1Z" fill={couleur} {...trait} />
+          <path d="M-.18 -.05 L.1 -.04 L.1 .04 L-.18 .05Z" fill={pont} />
+          <circle cx=".3" cy="0" r=".035" fill={pont} />
+          <rect x=".3" y="-.008" width=".1" height=".016" fill={pont} />
+          <circle cx="-.34" cy="0" r=".045" fill="none" stroke={pont} strokeWidth=".02" />
+        </>
+      )}
+      {classe === 'amphibie' && (
+        <>
+          <path d="M.5 0 L.34 .14 L-.5 .15 L-.5 -.15 L.34 -.14Z" fill={couleur} {...trait} />
+          <rect x="-.44" y="-.11" width=".74" height=".22" fill={pont} />
+          <rect x=".02" y=".05" width=".1" height=".07" fill={couleur} />
+          {[-0.3, -0.12].map((x) => (<circle key={x} cx={x} cy="0" r=".04" fill="none" stroke={couleur} strokeWidth=".016" />))}
+        </>
+      )}
+      {classe === 'porte_avions' && (
+        <>
+          <path d="M.5 0 L.38 .11 L.3 .15 L-.5 .15 L-.5 -.15 L.3 -.15 L.38 -.11Z" fill={couleur} {...trait} />
+          <path d="M-.47 -.13 L.34 -.13 L.45 0 L.34 .13 L-.47 .13Z" fill={pont} />
+          <path d="M-.4 -.02 L.38 -.02" stroke={couleur} strokeWidth=".012" strokeDasharray=".05 .04" />
+          <rect x="-.02" y=".075" width=".12" height=".06" fill={couleur} />
+        </>
+      )}
+      {classe === 'sous_marin' && (
+        <>
+          <path d="M.5 0 C.4 .07 .2 .08 -.4 .07 L-.5 .035 L-.5 -.035 L-.4 -.07 C.2 -.08 .4 -.07 .5 0Z" fill={couleur} {...trait} />
+          <rect x=".06" y="-.03" width=".13" height=".06" rx=".02" fill={pont} />
+          <path d="M-.46 .03 L-.5 .1 M-.46 -.03 L-.5 -.1" stroke={couleur} strokeWidth=".022" />
         </>
       )}
     </g>

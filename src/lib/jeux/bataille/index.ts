@@ -34,6 +34,13 @@ const manifeste: Manifeste = {
     { code: 'pasSecondes', type: 'nombre', libelle: 'Pas de simulation (s) : plus petit = plus fluide, plus de trafic', defaut: 3, min: 1, max: 10 },
     { code: 'ligneDeVue', type: 'booleen', libelle: 'Les côtes coupent la vue de proximité', defaut: true },
     { code: 'narrationVocale', type: 'booleen', libelle: 'Narration vocale', defaut: true },
+    { code: 'flottePrincipale', type: 'choix', libelle: 'Navire principal (1 par joueur)', defaut: 'cuirasse', choix: [{ valeur: 'cuirasse', libelle: 'Cuirassé · lent et dévastateur' }, { valeur: 'porte_avions', libelle: 'Porte-avions · base aérienne' }] },
+    { code: 'nbFregates', type: 'nombre', libelle: 'Frégates (0 à 3)', defaut: 1, min: 0, max: 3 },
+    { code: 'nbEclaireurs', type: 'nombre', libelle: 'Éclaireurs (0 à 3)', defaut: 1, min: 0, max: 3 },
+    { code: 'nbSoutiens', type: 'nombre', libelle: 'Soutiens (0 à 3)', defaut: 1, min: 0, max: 3 },
+    { code: 'nbDestroyers', type: 'nombre', libelle: 'Destroyers (0 à 3)', defaut: 0, min: 0, max: 3 },
+    { code: 'nbAmphibies', type: 'nombre', libelle: 'Navires amphibies (0 à 3)', defaut: 0, min: 0, max: 3 },
+    { code: 'nbSousMarins', type: 'nombre', libelle: 'Sous-marins (0 à 3)', defaut: 0, min: 0, max: 3 },
   ],
 };
 

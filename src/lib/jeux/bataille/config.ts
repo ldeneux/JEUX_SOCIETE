@@ -14,5 +14,13 @@ export const configSchema = z.object({
   /** Les côtes coupent la vue de proximité. */
   ligneDeVue: z.boolean().default(true),
   narrationVocale: z.boolean().default(true),
+  /** Composition de la flotte de chaque joueur : 1 navire principal + des légers (voir `flotteDe` dans `parametres.ts`). Défaut = flotte standard. */
+  flottePrincipale: z.enum(['cuirasse', 'porte_avions']).default('cuirasse'),
+  nbDestroyers: z.number().int().min(0).max(3).default(0),
+  nbFregates: z.number().int().min(0).max(3).default(1),
+  nbAmphibies: z.number().int().min(0).max(3).default(0),
+  nbSousMarins: z.number().int().min(0).max(3).default(0),
+  nbEclaireurs: z.number().int().min(0).max(3).default(1),
+  nbSoutiens: z.number().int().min(0).max(3).default(1),
 });
 export type Config = z.infer<typeof configSchema>;
