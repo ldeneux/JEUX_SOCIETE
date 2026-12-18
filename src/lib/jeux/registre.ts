@@ -4,12 +4,15 @@ import { loupgarou } from './loupgarou';
 import { bataille } from './bataille';
 // « ELDORIA : L'ÉVEIL DES BIOMES » (téléphones + console centrale). L'ancien scénario de guerre (src/lib/jeux/eldoria/) n'est plus enregistré.
 import { biomes as eldoria } from './biomes';
+// Jeux de cartes (UNO, puis Skyjo, Scopa…) : un seul point d'entrée, voir cartes/registre.ts.
+import { JEUX_DE_CARTES } from './cartes/registre';
 
 const modules: Record<string, JeuModule<any, any>> = {
   loupgarou,
   archives,
   eldoria,
   bataille,
+  ...JEUX_DE_CARTES,
 };
 
 export function obtenirModule(code: string): JeuModule<any, any> {

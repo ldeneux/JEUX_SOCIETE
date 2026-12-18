@@ -1,5 +1,6 @@
 'use client';
 import { useEffect, useMemo, useRef, useState } from 'react';
+import { createPortal } from 'react-dom';
 import type { VueJoueur } from '@/lib/jeux/contract';
 import { appeler } from '@/lib/client/api';
 import { RESSOURCES, TERRITOIRE_PAR_ID, type Ressource } from '@/lib/jeux/eldoria/monde';
@@ -15,12 +16,38 @@ interface Props { code: string; vue: VueJoueur; version: number; pseudos?: Recor
 const PHASES = { recolte: 'Phase 1 : Récolte', marche: 'Phase 2 : Marché', expansion: 'Phase 3 : Expansion', fin: 'Phase 4 : Fin de tour' } as const;
 const COULEUR_RES: Record<Ressource, string> = { eau: 'var(--cyan)', energie: 'var(--amber)', terres: 'var(--emerald)', minerais: '#c5b3f8' };
 
-/** Illustration de la carte : l'image officielle quand elle existe, sinon un cadre aux couleurs du type. */
-function ArtCarte({ c }: { c: CarteVue }) {
-  const [sans, setSans] = useState(false);
+/**
+ * Illustration de la carte : l'image officielle quand elle existe, sinon un cadre aux couleurs du type.
+ * Clic sur la carte = version agrandie (l'image source fait 1024×1536 : on la voit à la taille réelle).
+ */
+export function ArtCarte({ c }: { c: CarteVue }) {
+  // On retient le CODE de la carte dont l'image a échoué (et non un simple booléen) : en changeant de carte,
+  // l'image de la nouvelle carte est réessayée au lieu de rester bloquée sur le cadre de secours.
+  const [echec, setEchec] = useState<string | null>(null);
+  const [zoom, setZoom] = useState(false);
+  const sans = echec === c.code;
+  useEffect(() => { setZoom(false); }, [c.code]);
+  useEffect(() => {
+    if (!zoom) return;
+    const fermer = (e: KeyboardEvent) => { if (e.key === 'Escape') setZoom(false); };
+    window.addEventListener('keydown', fermer);
+    return () => window.removeEventListener('keydown', fermer);
+  }, [zoom]);
+  const src = `/eldoria/cartes/${c.code}.webp`;
   if (!sans) {
-    // eslint-disable-next-line @next/next/no-img-element
-    return <img src={`/eldoria/cartes/${c.code}.webp`} alt={c.nom} style={{ width: '100%', height: '100%', objectFit: 'cover' }} onError={() => setSans(true)} />;
+    return (
+      <>
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img key={c.code} src={src} alt={c.nom} decoding="async" title="Cliquer pour agrandir" onClick={() => setZoom(true)} onError={() => setEchec(c.code)} style={{ width: '100%', height: '100%', objectFit: 'cover', cursor: 'zoom-in' }} />
+        {zoom && createPortal(
+          <div role="dialog" aria-label={`Carte ${c.nom} agrandie`} onClick={() => setZoom(false)} style={{ position: 'fixed', inset: 0, zIndex: 1000, background: 'rgba(4,8,14,0.92)', display: 'grid', placeItems: 'center', cursor: 'zoom-out', padding: 16 }}>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={src} alt={c.nom} style={{ maxHeight: '94vh', maxWidth: '94vw', width: 'auto', height: 'auto', borderRadius: 18, boxShadow: '0 20px 60px rgba(0,0,0,0.8)' }} />
+          </div>,
+          document.body,
+        )}
+      </>
+    );
   }
   return (
     <div style={{ width: '100%', height: '100%', display: 'grid', placeItems: 'center', background: 'linear-gradient(160deg,#1c2a3e,#0b1220)', textAlign: 'center', padding: 12 }}>

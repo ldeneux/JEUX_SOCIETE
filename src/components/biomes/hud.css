@@ -723,7 +723,7 @@
     }
 .eldh .featured-layout {
       display: grid;
-      grid-template-columns: 245px minmax(0, 1fr);
+      grid-template-columns: 300px minmax(0, 1fr);
       gap: 14px;
       align-items: start;
     }
@@ -740,8 +740,8 @@
     }
 .eldh .card-art-frame {
       width: 100%;
-      max-width: 240px;
-      aspect-ratio: 2 / 3.05;
+      max-width: 300px;
+      aspect-ratio: 2 / 3;
       border-radius: 14px;
       overflow: hidden;
       box-shadow: var(--shadow-gold), 0 14px 30px rgba(0, 0, 0, 0.65);

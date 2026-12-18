@@ -26,7 +26,8 @@ describe('écrans (rendu serveur)', () => {
     const vue = bataille.vueJoueur(d, 'j0') as VueJoueur;
     const html = renderToString(h(BatailleJoueur, { code: 'ABCDE', vue, version: 1, pseudos, secondes: 3, pseudo: 'Joueur0' }));
     for (const mot of ['Cuirassé', 'Frégate', 'Éclaireur', 'Soutien', 'Déplacer', 'Tirer', 'Réparer', 'Score']) expect(html).toContain(mot);
-    expect(html).toContain('<svg');
+    // la carte (3D chargée côté navigateur, 2D en secours) occupe sa zone : le conteneur est déjà présent au rendu serveur
+    expect(html).toMatch(/class="_carte_/);
   });
   it('la console affiche scores et journal, et jamais le stock d’un navire', () => {
     const d = enCours('individuel', 3);

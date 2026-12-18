@@ -4,7 +4,7 @@ import type { VueConsole } from '@/lib/jeux/contract';
 import { obtenirCarte } from '@/lib/jeux/bataille/carte';
 import { COULEURS } from '@/lib/jeux/bataille/parametres';
 import type { DonneesConsoleBN, JoueurVue } from '@/lib/jeux/bataille/vues';
-import { Carte2D } from './Carte2D';
+import { CarteBataille } from './CarteBataille';
 import css from './bataille.module.css';
 import { useHorloge } from './horloge';
 
@@ -49,7 +49,7 @@ export function PlateauBataille({ vue, secondes: _secondes }: { vue: VueConsole;
       </header>
 
       <section className={css.consoleCarte}>
-        <Carte2D carteId={d.carte} navires={d.navires} torpilles={d.torpilles} joueurs={d.joueurs} dt={dt} />
+        <CarteBataille carteId={d.carte} navires={d.navires} torpilles={d.torpilles} joueurs={d.joueurs} dt={dt} />
         {d.resultat && (
           <div className={css.voile}>
             <div className={css.victoire}>

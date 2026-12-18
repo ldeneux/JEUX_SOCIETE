@@ -117,4 +117,74 @@ Tout est dans un seul fichier ; les repères ci-dessous sont des **noms de fonct
 ## 4. Ce qui reste provisoire / à décider
 - Chiffres et pouvoirs de PA, destroyer, amphibie, sous-marin dans le moteur Ravensburg : à équilibrer.
 - GLB manquants : cuirassé, frégate, éclaireur, amphibie, sous-marin (modèles procéduraux en attendant).
-- La console 3D du dépôt (port de la maquette) reste à faire : ce lot prépare les données (`flotteDe`, `d.flotte`) et les assets, pas l'écran 3D.
+- La console et la page joueur utilisent maintenant la vue 3D (section 6) ; restent à porter les ports, phares, routes, la nuit et l'animation de naufrage.
+
+---
+
+## 5. Correctifs Eldoria (carte mise en avant)
+
+| Fichier | Modification |
+|---|---|
+| `src/components/biomes/BiomesJoueur.tsx` | `ArtCarte` est maintenant **exporté** et corrigé. **Bug 1 (la carte I24 disparaît après être passé par une carte sans image)** : l'état « image introuvable » était un simple booléen conservé d'une carte à l'autre ; après l'échec de I68, le composant restait bloqué sur le cadre de secours quand on revenait sur I24 (il fallait rafraîchir). Il mémorise désormais le **code de la carte** en échec et recharge l'image (`key={c.code}`) à chaque changement de carte. **Qualité** : clic sur la carte = version **agrandie** (portail plein écran, Échap ou clic pour fermer) qui affiche l'image source 1024×1536 à sa taille réelle ; `decoding="async"`. |
+| `src/components/biomes/hud.css` | Carte mise en avant plus grande : colonne 245 → 300 px, `max-width` 240 → 300 px, ratio 2/3,05 → **2/3** (le ratio réel des cartes, plus de rognage). |
+| `public/eldoria/cartes/I24.webp` | Ajout de ton fichier 1024×1536 (absent de l'archive reçue). |
+
+À savoir : les 4 cartes présentes dans l'archive (`H24`, `H68`, `M19`, `R5`) font **420×630** : trop petites pour un écran haute définition, d'où une qualité « moyenne ». Remplace-les par des versions **1024×1536** comme `I24.webp` (109 Ko environ en WebP).
+Vérification : test temporaire sous jsdom (échec d'image sur une carte, puis retour sur I24 : l'image revient ; clic = agrandi ; Échap = fermé), non ajouté au dépôt car `jsdom` et `@testing-library/react` ne sont pas dans les dépendances.
+
+---
+
+## 6. Vue 3D dans la console et la page joueur (remplace la carte 2D)
+
+Ce lot branche enfin la 3D sur les écrans : la **console** (TV) et la **page joueur** affichent maintenant une carte 3D (terrain, mer, ciel, navires GLB, torpilles, effets, noms de villes et de mers). La carte 2D est conservée : en secours (WebGL absent) et au choix du joueur (bouton **2D / 3D**, préférence mémorisée sur l'appareil).
+
+**Principe : la grille du jeu reste la seule vérité.** Le terrain 3D est déduit de la grille de la carte (terre / mer) ; rien n'est lu ailleurs. Les positions, caps, PV, torpilles et joueurs viennent des mêmes `NavireVue` / `TorpilleVue` / `JoueurVue` que `Carte2D`, avec la même extrapolation (`posNavire`, `posTorpille` de `horloge.ts`).
+
+### Nouveaux fichiers
+| Fichier | Rôle |
+|---|---|
+| `src/components/bataille/CarteBataille.tsx` | **Point d'entrée** : choisit 3D (chargée à la demande, `ssr: false`) ou 2D ; bouton 2D/3D ; mêmes propriétés que `Carte2D` (type `Props` de `Carte2D.tsx`). |
+| `src/components/bataille/carte3d/Carte3D.tsx` | Composant React : crée/détruit la scène, envoie les données à chaque rendu, gère les gestes (glisser = déplacer, pincer / molette = zoom, toucher = choisir ou viser, clic droit ou Maj + glisser = tourner) et les boutons ＋ － Tout ↺ ↻ Vue. Appelle `onEchec` si WebGL est indisponible. |
+| `carte3d/scene3d.ts` | Classe `Scene3D` : caméra orbitale, éclairage, boucle de rendu, navires, torpilles, zone de portée, ligne et marque de visée, sélection par pixel (`pick`), noms. Mode « télé » de la console : la caméra dérive lentement (`cinema`). |
+| `carte3d/terrain.ts` | Relief et mer déduits de la grille : distance à la côte, plateau continental, vraies chaînes de montagnes (`geo.ts`), couleurs par altitude, détail procédural, texture de profondeur pour l'écume. |
+| `carte3d/eau.ts` | Ciel (dôme + soleil) et mer (shader : vagues, reflets, profondeur, écume côtière). |
+| `carte3d/modeles.ts` | Registre `MODELES_GLB` (porte-avions, destroyer, soutien), chargement Draco/WebP avec **repli sur la version non compressée**, normalisation (longueur 1, proue +x, flottaison y = 0), fusion des maillages fixes par matériau, couleur d'équipe, radars et tourelle. |
+| `carte3d/visuel-simple.ts` | Modèles simplifiés faits en code pour les classes sans GLB (cuirassé, frégate, éclaireur, amphibie, sous-marin) et pendant le chargement d'un GLB. |
+| `carte3d/navires.ts` | `NavireObj` : modèle, sillage, écume de coque, anneaux (sélection, surbrillance, allié, exposé), barre de vie, roulis, radars qui tournent, tourelle qui vise. |
+| `carte3d/effets.ts` | Particules (fumée des navires avariés, feu, éclaboussures, écume des sillages, bulles de torpilles) et explosions. Une torpille qui disparaît près d'un navire = explosion ; sinon éclaboussure. |
+| `carte3d/geo.ts` | Villes, mers et chaînes de montagnes de la Méditerranée (lon/lat) et conversion `versCase`. |
+| `carte3d/carte3d.test.ts` | 8 tests : cohérence terrain/grille (toutes les cases), hauteurs bornées, maillage, projection, création et nettoyage des navires et torpilles, sélection au pixel, caméra. Rendu WebGL simulé sous Node. |
+| `public/bataille/draco/` | Décodeur Draco (3 fichiers, à servir tel quel). |
+| `public/bataille/modeles/normal/*.glb` | GLB non compressés (repli). |
+
+### Fichiers modifiés
+| Fichier | Modification |
+|---|---|
+| `src/components/bataille/PlateauBataille.tsx` | `Carte2D` → `CarteBataille` (console, sans interaction : caméra « télé »). |
+| `src/components/bataille/BatailleJoueur.tsx` | `Carte2D` → `CarteBataille` (page joueur, avec interaction). |
+| `src/components/bataille/bataille.module.css` | Styles du conteneur, du canevas, du bouton 2D/3D et des noms (`.carteBN`, `.basculeVue`, `.etiquettes`, `.lblVille`, `.lblMajeure`, `.lblMer`). |
+| `package.json` / `package-lock.json` | Nouvelles dépendances : `three` et `@types/three`. |
+| `docs/bataille-navale/INTEGRATION.md` | Mention de la 3D mise à jour. |
+
+### Choix techniques à connaître
+- **Couleurs** : la vue travaille en « couleurs d'écran » (`ColorManagement` désactivé, sortie linéaire) : la palette a été réglée ainsi ; les couleurs des GLB sont converties à la lecture. Ne pas activer la gestion des couleurs de three sans reprendre palette et shaders.
+- **Lumières** : intensités = anciens réglages × π (lumières physiques de three récent).
+- **Qualité** : appareil tactile = qualité « basse » (pas d'ombres, maillage plus léger, 1,5 pixel par pixel écran maximum) ; ordinateur / TV = « haute » (ombres, antialiasing).
+- **Taille des navires** : longueur = `LONGUEUR[classe]` cases, agrandie quand on dézoome (comme la 2D).
+- **Pas de nouvelle donnée serveur** : aucune modification du moteur, des vues ni de la base pour la 3D.
+- Non repris pour l'instant : ports, phares et routes, nuit, fumée de naufrage (les navires coulés disparaissent des vues).
+
+### Ajouter ou remplacer un modèle GLB
+1. Déposer le fichier dans `public/bataille/modeles/` (optimisé) et sa version non compressée dans `modeles/normal/`.
+2. Ajouter une entrée dans `MODELES_GLB` (`modeles.ts`) : côté de la proue (`proue`), hauteur de la ligne de flottaison dans le fichier (`flottaison`), matériaux d'équipe, radars, tourelle.
+3. Rien d'autre : le navire passe du modèle simplifié au GLB dès qu'il est chargé.
+
+### Vérifications faites
+`tsc --noEmit` sans erreur ; `next build` de production réussi ; 8 tests 3D ; **prototypes GLB vérifiés avec les vrais fichiers** (longueur 1, centrés, flottaison à 0, tourelle du destroyer vers l'avant, mât du porte-avions à tribord et à l'arrière). **Non vérifié** : le rendu WebGL dans un vrai navigateur et le décodage Draco (aucun GPU ici) : en cas de souci de décodeur, la version non compressée prend le relais, puis le modèle simplifié.
+
+---
+
+## 7. Nouveau jeu : jeux de cartes (lot UNO)
+
+Le lot `jeux-de-cartes-lot.zip` a été intégré tel quel (dossiers copiés + les 6 diffs appliqués sans conflit) : `src/lib/jeux/uno/`, `src/lib/jeux/cartes/`, `src/components/cartes/`, `public/cartes/`, `supabase/migrations/20260109000000_jeux_de_cartes.sql`, `scripts/simuler-uno.ts`, `docs/cartes/` ; modifiés : `src/lib/jeux/registre.ts`, `src/app/page.tsx` (bannière), `src/app/console/page.tsx` (menu de création), `src/app/console/[code]/page.tsx`, `src/app/jouer/[code]/page.tsx`, `package.json` (script `sim:uno`).
+**À faire de ton côté : exécuter la migration SQL `20260109000000_jeux_de_cartes.sql` sur Supabase.** Vérifié : typage sans erreur, 38 tests UNO verts, simulation d'équité (`npm run sim:uno`) correcte.

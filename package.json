@@ -10,15 +10,18 @@
     "typecheck": "tsc --noEmit",
     "seed:roles": "tsx scripts/seed-roles.ts",
     "sim:bataille": "tsx scripts/simuler-bataille.ts",
-    "sim:biomes": "tsx scripts/simuler-biomes.ts"
+    "sim:biomes": "tsx scripts/simuler-biomes.ts",
+    "sim:uno": "tsx scripts/simuler-uno.ts"
   },
   "dependencies": {
     "@fontsource/cinzel": "^5.3.0",
     "@supabase/supabase-js": "^2.119.2",
+    "@types/three": "^0.187.0",
     "next": "^16.4.6",
     "qrcode.react": "^4.2.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
+    "three": "^0.187.0",
     "zod": "^4.6.7"
   },
   "devDependencies": {

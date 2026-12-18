@@ -54,7 +54,7 @@ Puis créer `src/lib/jeux/bataille/cartes/egee.ts` sur le modèle de `mediterran
 
 ## 6. Ce qui n’est pas encore fait
 
-- La **console est un radar 2D** ; la 3D du prototype Méditerranée reste à porter (Three.js, nouvelle dépendance).
+- La **console et la page joueur affichent une carte 3D** (Three.js, modèles GLB) avec la carte 2D en secours : voir `src/components/bataille/CarteBataille.tsx`, `carte3d/` et la section 6 de `README_INTEGRATION_FLOTTE.md`.
 - Les écrans ont été **compilés (`next build`) et rendus côté serveur dans les tests**, mais **pas essayés dans un navigateur** avec de vrais téléphones : le tactile (zoom à deux doigts, appui sur la carte), la lisibilité et les temps de réponse sont à valider.
 - Règles non codées : dérive à tribord, effet de l’avarie, points d’assistance, ordre « Zigzag », objectifs de conquête (voir `REGLES.md` § 14 et § 15).
 - Pas d’effets visuels d’explosion ni de sons.

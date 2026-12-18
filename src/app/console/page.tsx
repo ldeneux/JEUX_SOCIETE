@@ -5,6 +5,7 @@ import { Nav } from '@/components/Nav';
 import { appeler, session } from '@/lib/client/api';
 import { sb } from '@/lib/client/supabase';
 import { CompteurIA } from '@/components/CompteurIA';
+import { useAdulteSecret } from '@/lib/client/adulte';
 
 interface Manifeste {
   code: string; nom: string; description: string; statut: string;
@@ -25,6 +26,8 @@ export default function Console() {
   const [erreur, setErreur] = useState('');
   const [occupe, setOccupe] = useState(false);
   const [ia, setIa] = useState(0);
+  // Option « Adulte » : invisible sauf après Ctrl+Maj+H ; masquée de nouveau au retour au menu.
+  const adulteVisible = useAdulteSecret(jeu?.code ?? null, () => setOpts((o) => (o.adulte ? { ...o, adulte: false } : o)));
 
   useEffect(() => {
     session(false).then((s) => setConnecte(!!s));
@@ -126,7 +129,7 @@ export default function Console() {
             ))}
             <details>
               <summary style={{ cursor: 'pointer', color: 'var(--or-clair)', marginBottom: '.6rem' }}>Options de la partie</summary>
-              {jeu.options.filter((o) => !o.preselections).map((o) => (
+              {jeu.options.filter((o) => !o.preselections && (o.code !== 'adulte' || adulteVisible)).map((o) => (
                 <div key={o.code} className="interrupteur">
                   <span>{o.libelle}</span>
                   {o.type === 'booleen' ? (

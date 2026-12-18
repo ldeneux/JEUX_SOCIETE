@@ -4,7 +4,7 @@ import type { VueJoueur } from '@/lib/jeux/contract';
 import { appeler } from '@/lib/client/api';
 import { COULEURS, CLASSES, FLOTTE, PARAMS, type Classe } from '@/lib/jeux/bataille/parametres';
 import type { DonneesJoueurBN, NavireVue } from '@/lib/jeux/bataille/vues';
-import { Carte2D } from './Carte2D';
+import { CarteBataille } from './CarteBataille';
 import css from './bataille.module.css';
 import { posNavire, useHorloge } from './horloge';
 
@@ -129,7 +129,7 @@ export function BatailleJoueur({ code, vue, version, pseudos }: Props) {
       </div>
 
       <div className={css.zoneCarte}>
-        <Carte2D
+        <CarteBataille
           carteId={d.carte} navires={d.navires} torpilles={d.torpilles} joueurs={d.joueurs} dt={dt}
           interactive={!fin} selection={fin || elimine ? null : sel?.id ?? null}
           zone={sel && !fin && !elimine && prete(sel) && mode !== 'ravitaille' ? { rayon: mode === 'tir' ? PARAMS.torpille.portee : portee, mode: mode === 'tir' ? 'tir' : 'bouge' } : null}
