@@ -122,6 +122,24 @@ for (const [fichier, variante] of [['src/components/cartes/UnoConsole.tsx', 'ple
         ? s.replace('<div className={`${css.fenetre} ${css.gage}`}>', "<div className={`${css.fenetre} ${css.gage}`} style={u.gage.code ? { maxWidth: 'min(94vw, 980px)' } : undefined}>")
         : s.replace("<div className={`${css.fenetre} ${css.gage}`} style={{ pointerEvents: 'auto' }}>", "<div className={`${css.fenetre} ${css.gage}`} style={{ pointerEvents: 'auto', ...(u.gage.code ? { maxHeight: '92vh', overflowY: 'auto' } : {}) }}>");
     }],
+    ['fin de manche (carte + Fermer)', (s) => s.includes('setFinFerme'), (s) => {
+      const pseudo = '{u.joueurs.find((j) => j.id === u.gage!.pour)?.pseudo}';
+      if (variante === 'plein') {
+        s = rep(s, /^('use client';\n)/, "$1import { useEffect, useState } from 'react';\n");
+        s = rep(s, /(\n  const u = \(vue\.donnees as unknown as \{ uno: InfosUno \}\)\.uno;)/, "$1\n  const [finFerme, setFinFerme] = useState(false);\n  useEffect(() => { if (!u.fin) setFinFerme(false); }, [u.fin]);");
+        s = rep(s, /\{u\.fin && \(\n(\s*<div className=\{css\.voile\} role="alertdialog" aria-modal="true">\n\s*)<div className=\{css\.fenetre\}>/,
+          "{u.fin && !finFerme && (\n$1<div className={css.fenetre} style={u.gage?.code ? { maxWidth: 'min(94vw, 980px)', maxHeight: '92vh', overflowY: 'auto' } : undefined}>");
+      } else {
+        s = rep(s, /(\n  const \[erreur, setErreur\] = useState\(''\);)/, "$1\n  const [finFerme, setFinFerme] = useState(false);\n  useEffect(() => { if (!u.fin) setFinFerme(false); }, [u.fin]);");
+        s = rep(s, /\{fin && u\.fin && \(\n(\s*<div className=\{css\.voile\} role="alertdialog" aria-modal="true">\n\s*)<div className=\{css\.fenetre\}>/,
+          "{fin && u.fin && !finFerme && (\n$1<div className={css.fenetre} style={u.gage?.code ? { maxHeight: '92vh', overflowY: 'auto' } : undefined}>");
+      }
+      return rep(s, /\{u\.gage && <div className=\{css\.texte\} style=\{\{ color: '#e0a1c9' \}\}>🎭 Gage pour [^\n]*<\/div>\}/,
+`{u.gage && (u.gage.code
+              ? <><div className={css.texte} style={{ color: '#e0a1c9' }}>🎭 Gage pour ${pseudo}</div><GageCarte code={u.gage.code} variante="${variante}" /></>
+              : <div className={css.texte} style={{ color: '#e0a1c9' }}>🎭 Gage pour ${pseudo} : {u.gage.texte}</div>)}
+            <button type="button" className={\`\${css.bouton} \${css.or}\`} onClick={() => setFinFerme(true)}>Fermer</button>`);
+    }],
   ]);
 }
 

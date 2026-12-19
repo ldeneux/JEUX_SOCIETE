@@ -1,4 +1,5 @@
 'use client';
+import { useEffect, useState } from 'react';
 import type { VueConsole } from '@/lib/jeux/contract';
 import { NOM_COULEUR_UNO } from '@/lib/jeux/cartes/paquets';
 import type { InfosUno } from '@/lib/jeux/uno/vues';
@@ -10,6 +11,8 @@ import { GageCarte } from '@/components/couple/GageCarte';
 /** Console du UNO : la table vue de dessus. Aucune main n'est jamais affichée. */
 export function UnoConsole({ vue }: { vue: VueConsole; secondes?: number | null }) {
   const u = (vue.donnees as unknown as { uno: InfosUno }).uno;
+  const [finFerme, setFinFerme] = useState(false);
+  useEffect(() => { if (!u.fin) setFinFerme(false); }, [u.fin]);
   const reste = useDecompte(`${u.manche}-${u.courantId}-${u.journal[0]?.n}`, u.restant);
   const n = u.joueurs.length;
   const courant = u.joueurs.find((j) => j.courant);
@@ -62,13 +65,16 @@ export function UnoConsole({ vue }: { vue: VueConsole; secondes?: number | null 
           </div>
         </div>
       )}
-      {u.fin && (
+      {u.fin && !finFerme && (
         <div className={css.voile} role="alertdialog" aria-modal="true">
-          <div className={css.fenetre}>
+          <div className={css.fenetre} style={u.gage?.code ? { maxWidth: 'min(94vw, 980px)', maxHeight: '92vh', overflowY: 'auto' } : undefined}>
             <h2>🏆 {u.fin.titre}</h2>
             <p>{u.fin.resume}</p>
             <table className={css.tableau}><tbody>{u.fin.scores.map((s, i) => <tr key={s.id}><td>{i + 1}. {s.pseudo}</td><td>{s.score} pt</td><td>{s.manchesGagnees} manche{s.manchesGagnees > 1 ? 's' : ''}</td></tr>)}</tbody></table>
-            {u.gage && <div className={css.texte} style={{ color: '#e0a1c9' }}>🎭 Gage pour {u.joueurs.find((j) => j.id === u.gage!.pour)?.pseudo} : {u.gage.texte}</div>}
+            {u.gage && (u.gage.code
+              ? <><div className={css.texte} style={{ color: '#e0a1c9' }}>🎭 Gage pour {u.joueurs.find((j) => j.id === u.gage!.pour)?.pseudo}</div><GageCarte code={u.gage.code} variante="plein" /></>
+              : <div className={css.texte} style={{ color: '#e0a1c9' }}>🎭 Gage pour {u.joueurs.find((j) => j.id === u.gage!.pour)?.pseudo} : {u.gage.texte}</div>)}
+            <button type="button" className={`${css.bouton} ${css.or}`} onClick={() => setFinFerme(true)}>Fermer</button>
           </div>
         </div>
       )}
