@@ -154,6 +154,7 @@ export function validerU(d: EtatU, joueurId: JoueurId, action: ActionJoueur): Va
       return d.sansUno === v.cible ? { ok: true } : ko('Personne à attraper');
     }
     case 'gage_fait':
+    case 'gage_change':
       return d.gage && d.gage.pour === joueurId ? { ok: true } : ko('Aucun gage pour toi');
   }
   return ko('Ordre inconnu');
@@ -176,17 +177,7 @@ function finDeManche(c: Ctx, gagnant: JoueurU) {
   if (d.config.adulte) {
     const perdant = [...d.joueurs].filter((j) => j !== gagnant).sort((a, b) => pointsMain(b) - pointsMain(a))[0];
     if (perdant) {
-      const pool = d.config.gagesCouple;
-      if (pool?.length) {
-        // Gage = une carte du jeu de couple (affichée telle quelle sur les écrans).
-        const t = tirerGageCouple(c.rng, d.gagesVus, pool);
-        d.gagesVus = t.vus;
-        d.gage = { pour: perdant.id, texte: `Carte ${t.code}`, categorie: 'couple', code: t.code, manche: d.manche };
-      } else {
-        const t = tirerGage(c.rng, d.gagesVus);
-        d.gagesVus = t.vus;
-        d.gage = { pour: perdant.id, texte: t.gage.texte, categorie: t.gage.categorie, image: t.gage.image, manche: d.manche };
-      }
+      attribuerGage(c, perdant.id);
       note(c, `Gage pour ${perdant.pseudo}.`, true);
     }
   }
@@ -204,6 +195,21 @@ function finDeManche(c: Ctx, gagnant: JoueurU) {
     note(c, d.fin.titre + '.', true);
     c.ev.push({ type: 'fin', visibilite: { type: 'public' }, donnees: { titre: d.fin.titre } });
   } else d.entreManches = true;
+}
+
+/** Attribue un nouveau gage à `pour` : une carte du jeu de couple si la liste est chargée, sinon un gage intégré. */
+function attribuerGage(c: Ctx, pour: string) {
+  const d = c.d;
+  const pool = d.config.gagesCouple;
+  if (pool?.length) {
+    const t = tirerGageCouple(c.rng, d.gagesVus, pool);
+    d.gagesVus = t.vus;
+    d.gage = { pour, texte: `Carte ${t.code}`, categorie: 'couple', code: t.code, manche: d.manche };
+  } else {
+    const t = tirerGage(c.rng, d.gagesVus);
+    d.gagesVus = t.vus;
+    d.gage = { pour, texte: t.gage.texte, categorie: t.gage.categorie, image: t.gage.image, manche: d.manche };
+  }
 }
 
 function effetCarte(c: Ctx, j: JoueurU, code: string) {
@@ -247,6 +253,10 @@ export function appliquerU(c: Ctx, j: JoueurU, action: ActionJoueur): void {
     case 'gage_fait':
       note(c, `${j.pseudo} a accompli son gage.`);
       d.gage = null;
+      break;
+    case 'gage_change':
+      note(c, `${j.pseudo} change de gage.`, true);
+      attribuerGage(c, j.id);
       break;
     case 'jouer': {
       const code = v.carte as string;

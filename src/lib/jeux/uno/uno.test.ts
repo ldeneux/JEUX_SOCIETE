@@ -295,6 +295,18 @@ describe('mode adulte caché : gages', () => {
     d = jouer(d, perdant, 'gage_fait').d;
     expect(d.gage).toBeNull();
   });
+  it('le perdant peut changer de gage : un autre lui est attribué, personne d’autre ne peut le demander', () => {
+    let d = scenario(creer(2, 'points', { adulte: true }), ['r1'], 'r5');
+    const gagnant = courant(d).id;
+    const perdant = d.joueurs.find((j) => j.id !== gagnant)!.id;
+    d = jouer(d, gagnant, 'jouer', { carte: 'r1' }).d;
+    const avant = d.gage!.texte;
+    expect(validerU(d, gagnant, { id: 'gage_change', valeur: {} }).ok).toBe(false);
+    d = jouer(d, perdant, 'gage_change').d;
+    expect(d.gage?.pour).toBe(perdant);
+    expect(d.gage!.texte).not.toBe(avant);
+    expect(d.gagesVus).toHaveLength(2);
+  });
   it('les gages tirés ne se répètent pas avant d’avoir tous été vus', () => {
     let d = creer(2, 'points', { adulte: true, objectif: 1000 });
     const vus = new Set<string>();

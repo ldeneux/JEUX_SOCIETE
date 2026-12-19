@@ -34,7 +34,10 @@ export default function Console() {
     fetch('/api/jeux').then((r) => r.json()).then((d) => {
       const dispo = (d.jeux as Manifeste[]).filter((j) => j.statut === 'jouable');
       setJeux(dispo);
-      if (dispo[0]) choisir(dispo[0]);
+      // Arrivée depuis l'accueil : /console?jeu=uno ouvre directement ce jeu.
+      const voulu = new URLSearchParams(window.location.search).get('jeu');
+      const premier = dispo.find((j) => j.code === voulu) ?? dispo[0];
+      if (premier) choisir(premier);
     });
   }, []);
 
@@ -42,6 +45,12 @@ export default function Console() {
     setJeu(j);
     setMode(j.modes.find((m) => m.code === 'equilibre')?.code ?? j.modes[0]?.code ?? '');
     setOpts(Object.fromEntries(j.options.map((o) => [o.code, o.defaut])));
+  }
+
+  /** Bouton unique : passe au jeu suivant, et revient au premier après le dernier. */
+  function suivant() {
+    const i = jeux.findIndex((j) => j.code === jeu?.code);
+    choisir(jeux[(i + 1) % jeux.length]);
   }
 
   async function connexion(e: React.FormEvent) {
@@ -95,12 +104,14 @@ export default function Console() {
           <div className="panneau">
             {jeux.length > 1 && (
               <div className="choix-modes">
-                {jeux.map((j) => (
-                  <button key={j.code} className={`mode${jeu.code === j.code ? ' actif' : ''}`} onClick={() => choisir(j)}><strong>{j.nom}</strong><small>{j.description}</small></button>
-                ))}
+                <button type="button" className="mode actif" onClick={suivant} aria-label={`Jeu : ${jeu.nom}. Toucher pour passer au jeu suivant.`}>
+                  <strong>{jeu.nom}</strong>
+                  <small>{jeu.description}</small>
+                  <small style={{ opacity: .7 }}>🔄 Jeu {jeux.findIndex((j) => j.code === jeu.code) + 1} sur {jeux.length} · toucher pour changer de jeu</small>
+                </button>
               </div>
             )}
-            <h3 style={{ fontSize: '1.1rem' }}>{jeu.nom} · {jeu.joueurs.min} à {jeu.joueurs.max} joueurs</h3>
+            <h3 style={{ fontSize: '1.1rem' }}>{jeux.length > 1 ? '' : `${jeu.nom} · `}{jeu.joueurs.min} à {jeu.joueurs.max} joueurs</h3>
             <div className="choix-modes">
               {jeu.modes.map((m) => (
                 <button key={m.code} className={`mode${mode === m.code ? ' actif' : ''}`} onClick={() => setMode(m.code)}>

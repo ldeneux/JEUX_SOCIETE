@@ -16,8 +16,8 @@ export type { Config, EtatU };
 
 const manifeste: Manifeste = {
   code: 'uno',
-  nom: 'UNO',
-  description: 'Le classique à défausser : couleur, chiffre ou symbole, jusqu’à ce qu’il ne vous reste plus qu’une carte… et que vous l’annonciez !',
+  nom: 'La Tour des As',
+  description: 'Tous les classiques réunis pour toute la famille.',
   visuel: '/cartes/fond.webp',
   joueurs: { min: 2, max: 8 },
   dureeMinutes: 20,

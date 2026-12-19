@@ -36,7 +36,7 @@ export default function Accueil() {
                   <span className="puce">{loups.modes.length} modes</span>
                   <span className="puce">🤖 IA acceptées</span>
                 </div>
-                <div><Link href="/console" className="btn btn-or">Jouer</Link> <BoutonRegles jeu="loupgarou" className="btn" /> <Link href="/roles" className="btn">Les 29 rôles</Link></div>
+                <div><Link href="/console?jeu=loupgarou" className="btn btn-or">Jouer</Link> <BoutonRegles jeu="loupgarou" className="btn" /> <Link href="/roles" className="btn">Les 29 rôles</Link></div>
               </div>
             </article>
 
@@ -51,7 +51,7 @@ export default function Accueil() {
                   <span className="puce">3 modes de jeu</span>
                   <span className="puce">🤖 IA acceptées</span>
                 </div>
-                <div className="actions-jeu"><Link href="/console" className="btn btn-or">Mener l’enquête</Link> <BoutonRegles jeu="cluedo" className="btn" /></div>
+                <div className="actions-jeu"><Link href="/console?jeu=archives" className="btn btn-or">Mener l’enquête</Link> <BoutonRegles jeu="cluedo" className="btn" /></div>
               </div>
             </article>
 
@@ -67,22 +67,22 @@ export default function Accueil() {
                   <span className="puce">Semi-temps réel</span>
                   <span className="puce">🤖 IA acceptées</span>
                 </div>
-                <div className="actions-jeu"><Link href="/console" className="btn btn-or">Prendre la mer</Link> <BoutonRegles jeu="bataille" className="btn" /></div>
+                <div className="actions-jeu"><Link href="/console?jeu=bataille" className="btn btn-or">Prendre la mer</Link> <BoutonRegles jeu="bataille" className="btn" /></div>
               </div>
             </article>
 
             <article className="banniere cartes visuel" style={{ backgroundImage: 'url(/cartes/fond.webp)', ['--ratio' as string]: 1.7768 }}>
               <span className="badge badge-ok coin">Jouable</span>
               <div className="contenu">
-                <h3>JEUX DE CARTES : UNO</h3>
-                <p>La table de casino à la maison : chacun sa main sur son téléphone, la table sur la télé. Skyjo et Scopa arrivent ensuite.</p>
+                <h3>LA TOUR DES AS</h3>
+                <p>Tous les classiques réunis pour toute la famille. La table de casino à la maison : chacun sa main sur son téléphone, la table sur la télé. Skyjo et Scopa arrivent ensuite.</p>
                 <div className="rang">
                   <span className="puce">2–8 joueurs</span>
                   <span className="puce">~20 min</span>
                   <span className="puce">Cumul des +2 en option</span>
                   <span className="puce">🤖 IA acceptées</span>
                 </div>
-                <div className="actions-jeu"><Link href="/console" className="btn btn-or">Jouer</Link></div>
+                <div className="actions-jeu"><Link href="/console?jeu=uno" className="btn btn-or">Jouer</Link></div>
               </div>
             </article>
 
@@ -100,7 +100,7 @@ export default function Accueil() {
                   <span className="puce">24 territoires · 4 saisons</span>
                   <span className="puce">Écologie &amp; stratégie</span>
                 </div>
-                <div style={{ display: 'flex', flexWrap: 'wrap', gap: '.6rem' }}><Link href="/console" className="btn btn-or">Jouer</Link> <Link href="/roles#eldoria" className="btn">Découvrir les 10 peuples</Link><Link href="/eldoria" className="btn">Ouvrir la console de table</Link></div>
+                <div style={{ display: 'flex', flexWrap: 'wrap', gap: '.6rem' }}><Link href="/console?jeu=eldoria" className="btn btn-or">Jouer</Link> <Link href="/roles#eldoria" className="btn">Découvrir les 10 peuples</Link><Link href="/eldoria" className="btn">Ouvrir la console de table</Link></div>
               </div>
             </article>
           </div>

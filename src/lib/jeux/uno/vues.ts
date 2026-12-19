@@ -55,7 +55,7 @@ export function vueJoueurU(d: EtatU, joueurId: string): VueJoueur {
   const gagnant = !!d.fin?.vainqueurs.includes(joueurId);
   return {
     ecran: d.fin ? 'fin' : 'jeu',
-    titre: d.fin ? d.fin.titre : 'UNO',
+    titre: d.fin ? d.fin.titre : 'La Tour des As',
     message: d.fin ? (gagnant ? 'Victoire !' : 'Perdu') : undefined,
     secrets: [],
     actions: [],
@@ -66,7 +66,7 @@ export function vueJoueurU(d: EtatU, joueurId: string): VueJoueur {
 export function vueConsoleU(d: EtatU): VueConsole {
   return {
     ecran: d.fin ? 'fin' : 'jeu',
-    titre: d.fin ? d.fin.titre : 'UNO',
+    titre: d.fin ? d.fin.titre : 'La Tour des As',
     narration: d.narr ?? undefined,
     joueurs: d.joueurs.map((j) => ({ id: j.id, pseudo: j.pseudo, place: j.place, vivant: true, badges: [`${j.main.length} 🃏`, `${j.score} pt`] })),
     donnees: { uno: infos(d) } as unknown as Record<string, unknown>,

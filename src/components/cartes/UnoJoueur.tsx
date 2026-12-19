@@ -116,6 +116,7 @@ export function UnoJoueur({ code, vue, version }: { code: string; vue: VueJoueur
               <div className={css.texte}>{u.gage.texte}</div>
             </>}
             {gagePourMoi && <button type="button" className={`${css.bouton} ${css.or}`} disabled={envoi} onClick={() => void envoyer('gage_fait')}>C’est fait ✓</button>}
+            {gagePourMoi && <button type="button" className={css.bouton} disabled={envoi} onClick={() => void envoyer('gage_change')}>🔄 Changer de gage</button>}
           </div>
         </div>
       )}
