@@ -74,6 +74,7 @@ export function UnoConsole({ vue }: { vue: VueConsole; secondes?: number | null 
             {u.gage && (u.gage.code
               ? <><div className={css.texte} style={{ color: '#e0a1c9' }}>🎭 Gage pour {u.joueurs.find((j) => j.id === u.gage!.pour)?.pseudo}</div><GageCarte code={u.gage.code} variante="plein" /></>
               : <div className={css.texte} style={{ color: '#e0a1c9' }}>🎭 Gage pour {u.joueurs.find((j) => j.id === u.gage!.pour)?.pseudo} : {u.gage.texte}</div>)}
+            {u.gage && <div className={css.texte} style={{ opacity: .7, fontSize: '.85rem' }}>Le joueur concerné peut valider ou changer son gage depuis son téléphone.</div>}
             <button type="button" className={`${css.bouton} ${css.or}`} onClick={() => setFinFerme(true)}>Fermer</button>
           </div>
         </div>

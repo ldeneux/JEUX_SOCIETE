@@ -307,6 +307,20 @@ describe('mode adulte caché : gages', () => {
     expect(d.gage!.texte).not.toBe(avant);
     expect(d.gagesVus).toHaveLength(2);
   });
+  it('même après la fin de la partie, le perdant peut changer de gage ou le valider (le reste est refusé)', () => {
+    let d = scenario(creer(2, 'manche', { adulte: true }), ['r1'], 'r5');
+    const gagnant = courant(d).id;
+    const perdant = d.joueurs.find((j) => j.id !== gagnant)!.id;
+    d = jouer(d, gagnant, 'jouer', { carte: 'r1' }).d;
+    expect(d.fin).not.toBeNull();
+    const avant = d.gage!.texte;
+    expect(validerU(d, gagnant, { id: 'gage_change', valeur: {} }).ok).toBe(false);
+    expect(validerU(d, perdant, { id: 'piocher', valeur: {} }).ok).toBe(false);
+    d = jouer(d, perdant, 'gage_change').d;
+    expect(d.gage!.texte).not.toBe(avant);
+    d = jouer(d, perdant, 'gage_fait').d;
+    expect(d.gage).toBeNull();
+  });
   it('les gages tirés ne se répètent pas avant d’avoir tous été vus', () => {
     let d = creer(2, 'points', { adulte: true, objectif: 1000 });
     const vus = new Set<string>();

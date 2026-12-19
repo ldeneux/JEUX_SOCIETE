@@ -130,7 +130,9 @@ export function UnoJoueur({ code, vue, version }: { code: string; vue: VueJoueur
             {u.gage && (u.gage.code
               ? <><div className={css.texte} style={{ color: '#e0a1c9' }}>🎭 Gage pour {u.joueurs.find((j) => j.id === u.gage!.pour)?.pseudo}</div><GageCarte code={u.gage.code} variante="mobile" /></>
               : <div className={css.texte} style={{ color: '#e0a1c9' }}>🎭 Gage pour {u.joueurs.find((j) => j.id === u.gage!.pour)?.pseudo} : {u.gage.texte}</div>)}
-            <button type="button" className={`${css.bouton} ${css.or}`} onClick={() => setFinFerme(true)}>Fermer</button>
+            {gagePourMoi && u.gage && <button type="button" className={`${css.bouton} ${css.or}`} disabled={envoi} onClick={() => void envoyer('gage_fait')}>C’est fait ✓</button>}
+            {gagePourMoi && u.gage && <button type="button" className={css.bouton} disabled={envoi} onClick={() => void envoyer('gage_change')}>🔄 Changer de gage</button>}
+            <button type="button" className={css.bouton} onClick={() => setFinFerme(true)}>Fermer</button>
           </div>
         </div>
       )}

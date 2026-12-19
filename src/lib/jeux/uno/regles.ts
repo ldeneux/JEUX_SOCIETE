@@ -122,7 +122,8 @@ const ko = (raison: string): Validation => ({ ok: false, raison });
 const estObj = (v: unknown): v is Record<string, unknown> => typeof v === 'object' && v !== null;
 
 export function validerU(d: EtatU, joueurId: JoueurId, action: ActionJoueur): Validation {
-  if (d.fin) return ko('La partie est terminée');
+  // Après la fin, seuls les gages restent possibles (le perdant doit pouvoir le valider ou en changer).
+  if (d.fin && action.id !== 'gage_fait' && action.id !== 'gage_change') return ko('La partie est terminée');
   const j = joueurDe(d, joueurId);
   if (!j) return ko('Joueur inconnu');
   const v = action.valeur;
