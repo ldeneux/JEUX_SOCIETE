@@ -15,11 +15,12 @@ Le tableur (225 cartes) vit dans Supabase ; la carte (marine/or) se dessine seul
 | `src/app/couple/` | Page `/couple` : porte 18+, filtres, tirage, parcours |
 
 ## 2. Les gages du UNO (fichiers existants modifiés)
-Pour ne pas écraser votre version en cours : **appliquez le patch** (testé sur le dépôt fourni, 10 fichiers, ~100 lignes) :
+Copiez d'abord les nouveaux fichiers du §1, puis, à la racine du projet :
 ```
-git apply --3way patches/gages-uno-couple.patch
+node appliquer_gages_couple.mjs
+npx tsc --noEmit
 ```
-(`fichiers-modifies/` contient les fichiers complets, seulement si votre version n'a pas bougé sur ces fichiers.)
+Le script modifie 10 fichiers existants par remplacements ciblés (comme `appliquer_pnj.mjs`) : il fonctionne en CRLF comme en LF, peut être relancé sans risque, et signale tout repère introuvable sans toucher au fichier. (Le patch `patches/gages-uno-couple.patch` est gardé en secours ; il échoue avec les fins de ligne Windows.)
 
 Fonctionnement :
 - À la création d'une partie en **mode adulte** (Ctrl+Maj+H dans le menu), le serveur lit en base les cartes actives d'intensité ≤ **« Gages : intensité maximale »** (nouvelle option cachée, **3 par défaut**), et les met dans la config (`gagesCouple`, liste de codes).
@@ -31,7 +32,7 @@ Fonctionnement :
 ## Mise en route
 1. Supabase → SQL editor : migration, puis `seed_couple.sql`.
 2. Photos dans `public/cartes/cartes/` : `PF01.webp`, `PF02.webp`… (sans photo : fond avec le code).
-3. Appliquer le patch, `git push` : Vercel déploie. Aucune variable d'environnement nouvelle.
+3. `node appliquer_gages_couple.mjs`, puis `git push` : Vercel déploie. Aucune variable d'environnement nouvelle.
 4. Optionnel : lien `/couple` dans `Nav.tsx`.
 
 ## Nouvelle version du tableur
