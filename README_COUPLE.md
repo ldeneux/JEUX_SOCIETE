@@ -20,8 +20,7 @@ Copiez d'abord les nouveaux fichiers du §1, puis, à la racine du projet :
 node appliquer_gages_couple.mjs
 npx tsc --noEmit
 ```
-Le script modifie 10 fichiers existants par remplacements ciblés (comme `appliquer_pnj.mjs`) : il fonctionne en CRLF comme en LF, peut être relancé sans risque, et signale tout repère introuvable sans toucher au fichier. (Le patch `patches/gages-uno-couple.patch` est gardé en secours ; il échoue avec les fins de ligne Windows.)
-
+Le script modifie 10 fichiers existants par remplacements ciblés (comme `appliquer_pnj.mjs`) : il fonctionne en CRLF comme en LF, peut être relancé sans risque, et signale tout repère introuvable sans toucher au fichier. 
 Fonctionnement :
 - À la création d'une partie en **mode adulte** (Ctrl+Maj+H dans le menu), le serveur lit en base les cartes actives d'intensité ≤ **« Gages : intensité maximale »** (nouvelle option cachée, **3 par défaut**), et les met dans la config (`gagesCouple`, liste de codes).
 - Le perdant de chaque manche reçoit une carte ; elles ne se répètent pas avant d'avoir toutes été vues.
@@ -30,6 +29,7 @@ Fonctionnement :
 - Test : `src/lib/jeux/cartes/adulte-couple.test.ts`.
 
 ## Mise en route
+0. `npm i -D read-excel-file@9.3.29` (script d'import ; sinon `tsc` échoue sur `scripts/import-couple.ts`). Ne copiez que les dossiers `src/`, `supabase/`, `scripts/` et le fichier `.mjs` : jamais le dossier `couple-addon` entier à la racine du projet (tsc compilerait aussi `couple-addon/`).
 1. Supabase → SQL editor : migration, puis `seed_couple.sql`.
 2. Photos dans `public/cartes/cartes/` : `PF01.webp`, `PF02.webp`… (sans photo : fond avec le code).
 3. `node appliquer_gages_couple.mjs`, puis `git push` : Vercel déploie. Aucune variable d'environnement nouvelle.
