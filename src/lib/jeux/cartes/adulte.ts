@@ -13,6 +13,9 @@ export const OPTION_ADULTE: OptionDef = { code: 'adulte', type: 'booleen', libel
 
 export interface Gage { texte: string; categorie: 'tendre' | 'joueur' | 'coquin'; image?: string }
 
+/** Option cachée (avec « adulte ») : intensité maximale des cartes du jeu de couple tirées comme gage (1 à 5 ★). */
+export const OPTION_GAGES_INTENSITE: OptionDef = { code: 'gagesIntensiteMax', type: 'nombre', libelle: 'Gages : intensité maximale (★)', defaut: 3, min: 1, max: 5 };
+
 export const GAGES: Gage[] = [
   { categorie: 'tendre', texte: 'Dis à ton/ta partenaire trois choses que tu adores chez lui/elle.' },
   { categorie: 'tendre', texte: 'Raconte ton plus beau souvenir à deux.' },
@@ -41,4 +44,17 @@ export function tirerGage(rng: Rng, vus: number[]): { gage: Gage; index: number;
   if (!restants.length) { restants = GAGES.map((_, i) => i); base = []; }
   const index = restants[Math.floor(rng.suivant() * restants.length)];
   return { gage: GAGES[index], index, vus: [...base, index] };
+}
+
+/**
+ * Gage tiré dans le jeu de couple (jeux.couple_cartes, voir src/lib/couple) : `pool` = codes des cartes éligibles, chargés
+ * à la création de la partie. Le gage ne porte que le code ; l'écran affiche la carte complète (components/couple/GageCarte).
+ * `vus` = indices déjà tirés dans `pool` ; recommence quand toutes sont passées.
+ */
+export function tirerGageCouple(rng: Rng, vus: number[], pool: string[]): { code: string; vus: number[] } {
+  let restants = pool.map((_, i) => i).filter((i) => !vus.includes(i));
+  let base = vus;
+  if (!restants.length) { restants = pool.map((_, i) => i); base = []; }
+  const index = restants[Math.floor(rng.suivant() * restants.length)];
+  return { code: pool[index], vus: [...base, index] };
 }

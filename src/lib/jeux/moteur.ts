@@ -55,6 +55,8 @@ export interface Deps {
   maintenant?: () => number; // injectable pour les tests
   /** Attente réelle entre deux tours d'IA (absente en test : les IA jouent alors sans délai). */
   pause?: (ms: number) => Promise<void>;
+  /** Mode adulte : codes des cartes du jeu de couple éligibles comme gages (serveur : Supabase). Absent ou vide => gages intégrés. */
+  gagesCouple?: (intensiteMax: number) => Promise<string[]>;
 }
 
 export class ErreurJeu extends Error {
@@ -131,7 +133,12 @@ export async function demarrerPartie(
   graine?: string,
 ) {
   const mod = obtenirModule(jeuCode);
-  const config = mod.configSchema.parse(optionsBrutes ?? {});
+  let config = mod.configSchema.parse(optionsBrutes ?? {});
+  const c = config as { adulte?: boolean; gagesIntensiteMax?: number };
+  if (c.adulte && deps.gagesCouple) {
+    const codes = await deps.gagesCouple(c.gagesIntensiteMax ?? 3).catch(() => [] as string[]);
+    if (codes.length) config = { ...(config as object), gagesCouple: codes } as typeof config;
+  }
   const joueurs = await deps.depot.joueurs(salonId);
   const { min, max } = mod.manifeste.joueurs;
   if (joueurs.length < min || joueurs.length > max) {

@@ -4,7 +4,7 @@
  * mode adulte caché (gages) commun à tous les jeux de cartes.
  */
 import type { JeuModule, JoueurId, Manifeste, Resultat, SetupCtx, Transition } from '../contract';
-import { OPTION_ADULTE } from '../cartes/adulte';
+import { OPTION_ADULTE, OPTION_GAGES_INTENSITE } from '../cartes/adulte';
 import { configSchema, type Config } from './config';
 import type { EtatU } from './etat';
 import { iaU } from './ia';
@@ -32,6 +32,7 @@ const manifeste: Manifeste = {
     { code: 'tempsTour', type: 'nombre', libelle: 'Temps pour jouer (secondes)', defaut: 45, min: 10, max: 180, preselections: [{ valeur: 20, libelle: 'Rapide · 20 s' }, { valeur: 45, libelle: 'Normal · 45 s' }, { valeur: 90, libelle: 'Tranquille · 90 s' }] },
     { code: 'objectif', type: 'nombre', libelle: 'Objectif en mode points', defaut: 500, min: 100, max: 1000 },
     OPTION_ADULTE,
+    OPTION_GAGES_INTENSITE,
   ],
 };
 

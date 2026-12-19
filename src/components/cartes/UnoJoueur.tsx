@@ -7,6 +7,7 @@ import type { DonneesUnoJoueur } from '@/lib/jeux/uno/vues';
 import css from './cartes.module.css';
 import { CarteUno, CouleurRonde, FOND_COULEUR } from './CarteUnoSvg';
 import { useDecompte } from './decompte';
+import { GageCarte } from '@/components/couple/GageCarte';
 
 const ORDRE = ['r', 'j', 'v', 'b', 'n'];
 const trier = (a: string, b: string) => ORDRE.indexOf(a[0]) - ORDRE.indexOf(b[0]) || valeurCarte(a).localeCompare(valeurCarte(b), 'fr', { numeric: true });
@@ -106,10 +107,12 @@ export function UnoJoueur({ code, vue, version }: { code: string; vue: VueJoueur
 
       {u.gage && !fin && (
         <div className={css.voile} role="dialog" aria-modal="true" style={gagePourMoi ? undefined : { alignItems: 'end', background: 'transparent', pointerEvents: 'none' }}>
-          <div className={`${css.fenetre} ${css.gage}`} style={{ pointerEvents: 'auto' }}>
+          <div className={`${css.fenetre} ${css.gage}`} style={{ pointerEvents: 'auto', ...(u.gage.code ? { maxHeight: '92vh', overflowY: 'auto' } : {}) }}>
             <h2>🎭 Gage pour {u.joueurs.find((j) => j.id === u.gage!.pour)?.pseudo}</h2>
-            {u.gage.image && /* eslint-disable-next-line @next/next/no-img-element */ <img src={u.gage.image} alt="" />}
-            <div className={css.texte}>{u.gage.texte}</div>
+            {u.gage.code ? <GageCarte code={u.gage.code} variante="mobile" /> : <>
+              {u.gage.image && /* eslint-disable-next-line @next/next/no-img-element */ <img src={u.gage.image} alt="" />}
+              <div className={css.texte}>{u.gage.texte}</div>
+            </>}
             {gagePourMoi && <button type="button" className={`${css.bouton} ${css.or}`} disabled={envoi} onClick={() => void envoyer('gage_fait')}>C’est fait ✓</button>}
           </div>
         </div>

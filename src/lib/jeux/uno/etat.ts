@@ -17,7 +17,7 @@ export interface JoueurU {
   manchesGagnees: number;
 }
 
-export interface GageU { pour: JoueurId; texte: string; categorie: string; image?: string; manche: number }
+export interface GageU { pour: JoueurId; texte: string; categorie: string; image?: string; /** Carte du jeu de couple (ex. PF02) quand le gage vient de jeux.couple_cartes. */ code?: string; manche: number }
 
 export interface Resume { id: JoueurId; pseudo: string; score: number; manchesGagnees: number }
 

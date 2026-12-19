@@ -50,8 +50,20 @@ export async function estMembre(sb: Sb, salon: Salon, userId: string): Promise<b
   return !!data;
 }
 
+/** Codes des cartes du jeu de couple éligibles comme gages (actives, intensité ≤ max). Vide si la table n'existe pas encore. */
+async function codesGagesCouple(sb: Sb, intensiteMax: number): Promise<string[]> {
+  const { data, error } = await sb.from('couple_cartes').select('code').eq('actif', true).lte('intensite', intensiteMax).order('ordre');
+  if (error) return [];
+  return (data ?? []).map((x: { code: string }) => x.code);
+}
+
 export function creerDeps(sb: Sb, salon: Salon) {
-  return { depot: creerDepot(sb), diffuseur: creerDiffuseur(sb, salon.hote_id), pause: (ms: number) => new Promise<void>((r) => setTimeout(r, ms)) };
+  return {
+    depot: creerDepot(sb),
+    diffuseur: creerDiffuseur(sb, salon.hote_id),
+    pause: (ms: number) => new Promise<void>((r) => setTimeout(r, ms)),
+    gagesCouple: (intensiteMax: number) => codesGagesCouple(sb, intensiteMax),
+  };
 }
 
 /** Si la partie vient de se terminer : statut du salon + mise à jour de la fraîcheur des rôles. */

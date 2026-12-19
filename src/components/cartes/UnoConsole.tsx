@@ -5,6 +5,7 @@ import type { InfosUno } from '@/lib/jeux/uno/vues';
 import css from './cartes.module.css';
 import { CarteUno, CouleurRonde } from './CarteUnoSvg';
 import { useDecompte } from './decompte';
+import { GageCarte } from '@/components/couple/GageCarte';
 
 /** Console du UNO : la table vue de dessus. Aucune main n'est jamais affichée. */
 export function UnoConsole({ vue }: { vue: VueConsole; secondes?: number | null }) {
@@ -52,10 +53,12 @@ export function UnoConsole({ vue }: { vue: VueConsole; secondes?: number | null 
 
       {u.gage && !u.fin && (
         <div className={css.voile} style={{ pointerEvents: 'none', alignItems: 'end' }} role="status">
-          <div className={`${css.fenetre} ${css.gage}`}>
+          <div className={`${css.fenetre} ${css.gage}`} style={u.gage.code ? { maxWidth: 'min(94vw, 980px)' } : undefined}>
             <h2>🎭 Gage pour {u.joueurs.find((j) => j.id === u.gage!.pour)?.pseudo}</h2>
-            {u.gage.image && /* eslint-disable-next-line @next/next/no-img-element */ <img src={u.gage.image} alt="" />}
-            <div className={css.texte}>{u.gage.texte}</div>
+            {u.gage.code ? <GageCarte code={u.gage.code} variante="plein" /> : <>
+              {u.gage.image && /* eslint-disable-next-line @next/next/no-img-element */ <img src={u.gage.image} alt="" />}
+              <div className={css.texte}>{u.gage.texte}</div>
+            </>}
           </div>
         </div>
       )}

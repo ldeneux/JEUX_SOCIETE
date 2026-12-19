@@ -3,7 +3,7 @@
  * Règles officielles par défaut ; le cumul des +2/+4 et l'obligation d'annoncer UNO sont des options.
  */
 import type { ActionJoueur, Attente, Evenement, Joueur, JoueurId, Rng, Transition, Validation } from '../contract';
-import { tirerGage } from '../cartes/adulte';
+import { tirerGage, tirerGageCouple } from '../cartes/adulte';
 import { COULEURS_UNO, NOM_COULEUR_UNO, couleurCarte, paquetUno, valeurCarte, type CouleurUno } from '../cartes/paquets';
 import type { Config } from './config';
 import type { EtatU, JoueurU, ModeU } from './etat';
@@ -176,9 +176,17 @@ function finDeManche(c: Ctx, gagnant: JoueurU) {
   if (d.config.adulte) {
     const perdant = [...d.joueurs].filter((j) => j !== gagnant).sort((a, b) => pointsMain(b) - pointsMain(a))[0];
     if (perdant) {
-      const t = tirerGage(c.rng, d.gagesVus);
-      d.gagesVus = t.vus;
-      d.gage = { pour: perdant.id, texte: t.gage.texte, categorie: t.gage.categorie, image: t.gage.image, manche: d.manche };
+      const pool = d.config.gagesCouple;
+      if (pool?.length) {
+        // Gage = une carte du jeu de couple (affichée telle quelle sur les écrans).
+        const t = tirerGageCouple(c.rng, d.gagesVus, pool);
+        d.gagesVus = t.vus;
+        d.gage = { pour: perdant.id, texte: `Carte ${t.code}`, categorie: 'couple', code: t.code, manche: d.manche };
+      } else {
+        const t = tirerGage(c.rng, d.gagesVus);
+        d.gagesVus = t.vus;
+        d.gage = { pour: perdant.id, texte: t.gage.texte, categorie: t.gage.categorie, image: t.gage.image, manche: d.manche };
+      }
       note(c, `Gage pour ${perdant.pseudo}.`, true);
     }
   }

@@ -129,7 +129,7 @@ export default function Console() {
             ))}
             <details>
               <summary style={{ cursor: 'pointer', color: 'var(--or-clair)', marginBottom: '.6rem' }}>Options de la partie</summary>
-              {jeu.options.filter((o) => !o.preselections && (o.code !== 'adulte' || adulteVisible)).map((o) => (
+              {jeu.options.filter((o) => !o.preselections && ((o.code !== 'adulte' && o.code !== 'gagesIntensiteMax') || adulteVisible)).map((o) => (
                 <div key={o.code} className="interrupteur">
                   <span>{o.libelle}</span>
                   {o.type === 'booleen' ? (
