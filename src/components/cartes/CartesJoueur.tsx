@@ -1,12 +1,16 @@
 'use client';
 import type { VueJoueur } from '@/lib/jeux/contract';
 import { PokerJoueur } from './PokerJoueur';
+import { SkyjoJoueur } from './SkyjoJoueur';
+import { TarotJoueur } from './TarotJoueur';
 import { UnoJoueur } from './UnoJoueur';
 
 /** Répartiteur de l'écran joueur des jeux de cartes : un nouveau jeu = un `case` ici et une ligne dans lib/jeux/cartes/registre.ts. */
 export function CartesJoueur({ jeu, code, vue, version }: { jeu: string; code: string; vue: VueJoueur; version: number }) {
   switch (jeu) {
     case 'uno': return <UnoJoueur code={code} vue={vue} version={version} />;
+    case 'skyjo': return <SkyjoJoueur code={code} vue={vue} version={version} />;
+    case 'tarot': return <TarotJoueur code={code} vue={vue} version={version} />;
     case 'poker': return <PokerJoueur code={code} vue={vue} version={version} />;
     default: return null;
   }

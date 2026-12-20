@@ -1,11 +1,18 @@
-LA TOUR DES AS : menu cyclique + POKER Texas Hold'em (+ variantes adultes gage / strip)
+SKYJO + TAROT integres a La Tour des As (sous-menu : UNO, Poker, Skyjo, Tarot)
 
-INSTALLATION (Windows, a la racine du projet JEUX_SOCIETE) :
-  1. Dezipper DIRECTEMENT a la racine du projet (le zip contient deja src\ et supabase\ : accepter de remplacer les fichiers).
-     Ne pas creer de sous-dossier : il ne doit y avoir ni components\ ni lib\ a la racine.
-  2. Supabase > SQL editor : coller et executer supabase\migrations\20260111000000_poker.sql
-     (sans cela, la creation d'un salon de poker echoue : cle etrangere sur le catalogue).
+PREREQUIS : avoir deja installe le lot precedent (tour-des-as-poker.zip : famille, poker, menu cyclique).
+
+INSTALLATION (Windows, a la racine du projet) :
+  1. Dezipper DIRECTEMENT a la racine du projet (src\, supabase\, scripts\, docs\ existent deja) et accepter de remplacer.
+  2. Supabase > SQL editor, dans l'ordre :
+       supabase\migrations\20260112000000_skyjo.sql
+       supabase\migrations\20260113000000_tarot.sql
+     (ils ont ete renumerotes : dans votre lot ils portaient 20260110 et 20260111, deja pris par le jeu de couple et le poker).
   3. npx tsc --noEmit   puis   git push
+  4. Facultatif, package.json > "scripts" : ajouter
+       "sim:skyjo": "tsx scripts/simuler-skyjo.ts",
+       "sim:tarot": "tsx scripts/simuler-tarot.ts"
 
-Fichiers MODIFIES : contract.ts, cartes/adulte.ts, cartes/registre.ts, uno/index.ts, CartesConsole.tsx, CartesJoueur.tsx, app/console/page.tsx, app/page.tsx
-Fichiers NOUVEAUX : cartes/famille.ts, poker/* (moteur, IA, vues, tests), CartePoker / PokerConsole / PokerJoueur + poker.module.css, la migration SQL.
+GAGES : comme pour UNO. En mode adulte, le perdant de chaque manche (Skyjo) ou donne (Tarot) recoit une carte du jeu de couple,
+affichee en carte ; il peut la valider ou en changer, meme apres la fin de la partie. Sans table couple_cartes : anciens gages.
+Votre console Skyjo et Tarot (ecrans) est conservee ; seuls les blocs de gage ont change.

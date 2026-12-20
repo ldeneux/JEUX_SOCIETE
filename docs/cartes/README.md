@@ -1,4 +1,4 @@
-# Jeux de cartes (UNO, puis Skyjo et Scopa)
+# La Tour des As : jeux de cartes (UNO, Poker, Skyjo, Tarot ; Scopa à venir)
 
 Principe : **chaque joueur voit la table et sa main sur son téléphone ; la console voit la table, jamais une main.** Les cartes sont dessinées en SVG (créations originales, aucune image officielle). Usage familial.
 
@@ -10,7 +10,28 @@ Principe : **chaque joueur voit la table et sa main sur son téléphone ; la con
 - **IA** : prudente, elle annonce UNO, attrape les oublis et garde ses jokers. `npm run sim:uno` mesure l'équité des places (aucune partie bloquée, victoires bien réparties).
 - **Temps de jeu** : un tour dure `tempsTour` secondes ; passé ce délai, le joueur pioche et passe. Aucun tick permanent : le moteur n'écrit que lorsqu'il se passe quelque chose.
 
+## SKYJO (code `skyjo`)
+
+- **2 à 8 joueurs.** Règles officielles : 150 cartes de −2 à 12, grille de 12 cartes face cachée (3 lignes × 4 colonnes), chacun retourne 2 cartes, la plus grosse somme commence. À son tour : prendre la défausse (et la poser sur sa grille) ou piocher (poser sur sa grille, ou défausser et retourner une carte cachée).
+- **Colonnes** : trois cartes visibles identiques dans une colonne la retirent. **Fin de manche** : quand une grille est entièrement visible, les autres jouent un dernier tour ; le déclencheur voit son score **doublé** s'il n'a pas strictement le plus petit (jamais doublé si négatif ou nul). La partie s'arrête au total de **100** (réglable) ; le plus petit total gagne. Mode « une manche » disponible.
+- Les cartes face cachée ne montrent jamais leur valeur, même à leur propriétaire, dans aucune vue (testé). Un tour dépassé joue le coup prudent. `npm run sim:skyjo` mesure les parties IA (≈ 3,5 manches, aucune partie bloquée).
+
+## TAROT FRANÇAIS (code `tarot`)
+
+- **3, 4 ou 5 joueurs.** 78 cartes ; donnes de 24+6, 18+6 ou 15+3 (chien). **Enchères** : prise, garde, garde sans le chien, garde contre le chien (une parole chacun, il faut surenchérir ; si tout le monde passe la donne est redistribuée). **Prise et garde** : le chien est montré à tous et le preneur écarte autant de cartes (ni roi, ni bout, atouts seulement faute de couleurs, et alors montrés). **Garde sans / contre** : le chien reste caché et compte pour le preneur / la défense.
+- **À 5 joueurs** : le preneur appelle un roi *avant* de voir le chien ; le porteur est son **partenaire secret**, révélé quand le roi est joué ; si le roi est chez le preneur ou dans le chien, il joue seul.
+- **Jeu** : obligation de fournir, sinon de couper, et de monter à l'atout ; l'Excuse se joue à tout moment, ne gagne jamais et reste à son camp contre une carte d'un demi-point. **Poignées** (simple, double, triple, annoncées avant sa première carte, tous les atouts montrés), **petit au bout**, **chelem non annoncé** (+200).
+- **Décompte** : bouts du preneur 0/1/2/3 → 56/51/41/36 points ; (25 + écart + petit au bout) × 1/2/4/6, plus poignées et chelem ; preneur ×3 (4 joueurs), ×2 (3 joueurs), ×2 avec partenaire ×1 (5 joueurs) ou ×4 seul, chaque défenseur ×1. Jeu à somme nulle.
+- **Non géré** : le chelem annoncé. L'IA enchérit d'après la force de sa main, appelle le roi, écarte pour faire des coupes, annonce ses poignées et joue prudemment (aucune partie bloquée, preneur qui réussit ≈ 55 à 65 %). `npm run sim:tarot`.
+
+## La Tour des As (menu) et POKER
+
+- Les jeux de cartes sont regroupés sous **une seule entrée** du menu console (`famille` dans le manifeste : `src/lib/jeux/cartes/famille.ts`). Sur cette entrée, un **sous-menu cyclique** (UNO → Poker → Skyjo → Tarot) précède les options ; les options adultes déjà choisies sont conservées d'un jeu à l'autre.
+- **POKER Texas Hold'em** (code `poker`, 2 à 8 joueurs) : blinds croissantes, relances, tapis, pots annexes, abattage ; en mode adulte, variante **gage** (une carte gage pour regagner des jetons) ou **strip** (vendre ses vêtements contre des jetons), et le gagnant choisit un gage final pour le joueur de son choix.
+
 ## Mode « Adulte » (couples, gages) — caché
+
+> **Gages du jeu de couple (Supabase).** Pour UNO, Poker, Skyjo et Tarot, les gages sont des **cartes du jeu de couple** (`jeux.couple_cartes`) : au démarrage d'une partie en mode adulte, le serveur charge les codes des cartes actives d'intensité ≤ « Gages : intensité maximale » (3 par défaut) et le gage est affiché en carte. Le joueur concerné peut **valider** ou **changer** son gage, y compris après la fin de la partie. Si la table est vide ou absente, les gages intégrés ci-dessous servent de secours.
 
 - L'option `adulte` est déclarée dans le manifeste du jeu mais **le menu de création de partie la cache**. Elle n'apparaît qu'après **Ctrl + Maj + H** (même combinaison pour la masquer) et **se masque de nouveau** dès qu'on change de jeu ou qu'on revient au menu. Elle repasse à « désactivée » à chaque masquage.
 - Cochée, le **perdant de chaque manche reçoit un gage**, affiché sur son téléphone (avec un bouton « C'est fait ») et sur la console. Les gages ne se répètent pas avant d'avoir tous été vus.
@@ -18,7 +39,7 @@ Principe : **chaque joueur voit la table et sa main sur son téléphone ; la con
 - **Ce n'est pas une vérification d'âge** : la combinaison de touches masque l'option, elle ne l'interdit pas. Si vous voulez un vrai verrou (code à saisir), il suffit de le demander dans `useAdulteSecret`.
 - Pour qu'un autre jeu en profite : ajouter `OPTION_ADULTE` à ses options et lire `config.adulte`. Les jeux qui ne le font pas ignorent simplement l'option (le menu ne la propose que pour les jeux qui la déclarent).
 
-## Ajouter un jeu de cartes (Skyjo, Scopa…)
+## Ajouter un jeu de cartes (Scopa…)
 
 1. Créer `src/lib/jeux/<jeu>/` sur le modèle de `uno/` (config, état, règles, vues, IA, tests, simulation).
 2. L'ajouter dans `src/lib/jeux/cartes/registre.ts`.
@@ -38,5 +59,5 @@ Tout le code nouveau est dans des dossiers à part : `src/lib/jeux/cartes/`, `sr
 | `src/app/console/[code]/page.tsx` | 1 branche dans la chaîne : `estJeuDeCartes(...)` → `<CartesConsole …/>` |
 | `src/app/console/page.tsx` | le hook `useAdulteSecret` et un filtre sur la liste des options |
 | `src/lib/client/adulte.ts` | nouveau fichier (le hook) |
-| `package.json` | script `sim:uno` |
+| `package.json` | scripts `sim:uno`, `sim:skyjo`, `sim:tarot` |
 | `src/app/page.tsx` | bannière d'accueil (facultative) |

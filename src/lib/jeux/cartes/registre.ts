@@ -4,11 +4,15 @@
  */
 import type { JeuModule } from '../contract';
 import { poker } from '../poker';
+import { skyjo } from '../skyjo';
+import { tarot } from '../tarot';
 import { uno } from '../uno';
 
 export const JEUX_DE_CARTES: Record<string, JeuModule<any, any>> = {
   uno,
   poker,
+  skyjo,
+  tarot,
 };
 
 export const estJeuDeCartes = (code: string | null | undefined): boolean => !!code && code in JEUX_DE_CARTES;

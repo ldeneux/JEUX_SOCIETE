@@ -68,3 +68,30 @@
 .scores { display: flex; gap: .8rem; flex-wrap: wrap; justify-content: flex-end; font-size: clamp(.8rem, 1.2vw, 1rem); }
 .scores span { padding: .2rem .6rem; border-radius: 99px; background: rgba(0, 0, 0, .5); }
 @media (max-width: 700px) { .console { padding: .6rem; } .ovale { height: 58vh; } .consoleBas { grid-template-columns: 1fr; } }
+
+/* Skyjo */
+.grille { display: grid; grid-template-columns: repeat(4, auto); gap: .35rem; justify-content: center; padding: .6rem; border-radius: 16px; background: rgba(0, 0, 0, .35); border: 2px solid transparent; }
+.grille.courant { border-color: #ffd374; box-shadow: 0 0 18px rgba(255, 211, 116, .5); }
+.grille.mini { gap: .15rem; padding: .3rem; }
+.colonne { display: grid; gap: .35rem; }
+.mini .colonne { gap: .15rem; }
+.joueurSkyjo { display: grid; gap: .3rem; justify-items: center; font-size: .8rem; }
+.joueurSkyjo b { font-size: .95rem; }
+.joueursSkyjo { display: flex; flex-wrap: wrap; gap: .6rem; justify-content: center; }
+.jeuxPiles { display: flex; gap: 1.2rem; align-items: flex-end; justify-content: center; padding: .6rem; border-radius: 20px; background: rgba(8, 60, 36, .55); border: 1px solid rgba(255, 211, 116, .3); }
+.tenue { outline: 3px solid #ffd374; border-radius: 10px; box-shadow: 0 0 16px rgba(255, 211, 116, .7); }
+.consoleGrilles { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 1rem; align-content: start; }
+
+/* Tarot */
+.pliTarot { display: flex; gap: .6rem; justify-content: center; flex-wrap: wrap; min-height: 6.4rem; align-items: flex-end; }
+.carteJoueuse { display: grid; justify-items: center; gap: .2rem; font-size: .75rem; color: #d8cf9a; }
+.carteJoueuse.gagnante { color: #ffd374; font-weight: 800; }
+.mainTarot { display: flex; flex-wrap: wrap; justify-content: center; gap: .2rem 0; padding: .9rem .2rem .3rem; }
+.mainTarot > * { margin-left: -1.7rem; }
+.mainTarot > *:first-child { margin-left: 0; }
+.panneauTarot { display: grid; gap: .5rem; padding: .7rem; border-radius: 16px; background: rgba(0, 0, 0, .5); border: 1px solid rgba(255, 211, 116, .35); text-align: center; }
+.panneauTarot h3 { margin: 0; color: #ffd374; font-size: 1rem; }
+.boutonsContrat { display: flex; gap: .4rem; flex-wrap: wrap; justify-content: center; }
+.etiquette { display: inline-block; padding: 0 .45rem; border-radius: 99px; font-size: .68rem; font-weight: 800; background: #2a2a2a; color: #ffd374; margin-left: .25rem; }
+.etiquette.rouge { background: #d92d2d; color: #fff; }
+.bandeauContrat { text-align: center; font-size: .85rem; color: #ffe9b0; }
