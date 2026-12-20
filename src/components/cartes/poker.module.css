@@ -38,3 +38,47 @@
 .proposition { display: grid; gap: .4rem; padding: .5rem; border-radius: 14px; background: rgba(0, 0, 0, .4); border: 2px solid transparent; text-align: left; cursor: pointer; color: inherit; font: inherit; }
 .proposition.choisie { border-color: #ffd374; }
 .fenetreLarge { max-width: min(94vw, 980px); max-height: 92vh; overflow-y: auto; }
+
+/* Aide au joueur : statistiques + combinaisons (maquette « Tour des As v5 ») */
+.disposition { display: flex; flex-direction: column; position: relative; }
+.disposition > .contenu { order: 1; }
+.aide { display: none; order: 2; margin: 0 .8rem 1rem; padding: .8rem; border-radius: 18px; background: rgba(5, 16, 24, .88); border: 1px solid rgba(216, 178, 76, .5); box-shadow: 0 8px 28px rgba(0, 0, 0, .45); }
+.aide.ouvert { display: block; }
+.boutonsAide { display: flex; gap: .5rem; justify-content: center; flex-wrap: wrap; }
+.boutonsAide button[aria-pressed='true'] { background: #ffd374; color: #2a1c00; }
+@media (min-width: 1000px) {
+  .disposition { display: grid; grid-template-columns: minmax(250px, 300px) minmax(0, 640px) minmax(250px, 300px); justify-content: center; gap: 1rem; align-items: start; padding: .7rem 1rem; }
+  .disposition > .contenu { order: 0; padding-left: 0; padding-right: 0; }
+  .aide { display: block; order: 0; margin: .7rem 0 0; position: sticky; top: .8rem; max-height: calc(100vh - 1.6rem); overflow-y: auto; }
+  .boutonsAide { display: none; }
+}
+.titrePanneau { margin: 0 0 .6rem; display: flex; justify-content: space-between; align-items: center; font-size: .85rem; letter-spacing: .12em; text-transform: uppercase; color: #ffd374; }
+.phaseAide { color: #38d39f; }
+.filtre { display: flex; align-items: center; gap: .4rem; margin-bottom: .6rem; font-size: .76rem; color: #cbd5e1; cursor: pointer; user-select: none; }
+.filtre input { accent-color: #ffd374; }
+.listeCombos { list-style: none; margin: 0; padding: 0; display: grid; gap: .4rem; }
+.combo { border-radius: 10px; border: 1px solid rgba(255, 255, 255, .08); background: rgba(255, 255, 255, .04); font-size: .85rem; overflow: hidden; }
+.comboBouton { all: unset; box-sizing: border-box; width: 100%; display: grid; gap: .35rem; padding: .5rem .6rem; cursor: pointer; }
+.comboHaut { display: flex; justify-content: space-between; align-items: center; gap: .5rem; }
+.comboNom { font-weight: 700; }
+.comboBadge { font-size: .72rem; font-weight: 800; padding: .1rem .5rem; border-radius: 99px; background: rgba(255, 255, 255, .08); white-space: nowrap; }
+.miniCartes { display: flex; gap: .2rem; }
+.comboInfo { padding: .4rem .6rem .55rem; font-size: .76rem; line-height: 1.35; color: #e2e8f0; background: rgba(5, 14, 24, .96); border-top: 1px solid rgba(216, 178, 76, .4); }
+.combo.obtenue { background: rgba(56, 211, 159, .14); border-color: rgba(56, 211, 159, .65); }
+.combo.obtenue .comboBadge { background: rgba(56, 211, 159, .25); color: #38d39f; }
+.combo.possible { background: rgba(216, 178, 76, .1); border-color: rgba(216, 178, 76, .45); }
+.combo.possible .comboBadge { background: rgba(216, 178, 76, .2); color: #ffd374; }
+.combo.impossible { opacity: .4; filter: grayscale(1); }
+.combo.impossible .comboNom { text-decoration: line-through; }
+.heros { text-align: center; padding: .7rem; margin-bottom: .8rem; border-radius: 14px; background: rgba(216, 178, 76, .12); border: 1px solid rgba(216, 178, 76, .45); }
+.herosLabel { font-size: .72rem; letter-spacing: .06em; text-transform: uppercase; color: #cbd5e1; }
+.herosValeur { font-size: 2.2rem; font-weight: 900; color: #ffd374; line-height: 1.1; }
+.herosSous { font-size: .85rem; font-weight: 700; color: #38d39f; }
+.herosPetit { margin-top: .2rem; font-size: .7rem; color: #94a3b8; }
+.barres { display: grid; gap: .6rem; }
+.barreHaut { display: flex; justify-content: space-between; gap: .5rem; font-size: .8rem; }
+.barrePct { color: #ffd374; font-weight: 800; white-space: nowrap; }
+.barrePiste { height: 8px; margin-top: .2rem; border-radius: 99px; background: rgba(255, 255, 255, .09); overflow: hidden; }
+.barreRemplie { height: 100%; border-radius: 99px; background: linear-gradient(90deg, #b8912f, #ffd374); transition: width .35s ease; }
+.barreRemplie.vert { background: linear-gradient(90deg, #1ea87a, #38d39f); }
+.noteAide { margin: .8rem 0 0; padding-top: .6rem; border-top: 1px solid rgba(255, 255, 255, .1); font-size: .72rem; line-height: 1.4; color: #94a3b8; }

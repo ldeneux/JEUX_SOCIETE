@@ -1,5 +1,6 @@
 /** VUES du poker. La console voit la table ; un téléphone voit SES cartes. Les cartes des autres ne sortent qu'à l'abattage, et seulement celles des joueurs restés en main. */
 import type { VueConsole, VueJoueur } from '../contract';
+import { calculerAide, type AidePoker } from './aide';
 import type { Abattage, EtatP, GageP, PhaseP, Proposition } from './etat';
 import { enTour, joueurDe, potTotal, SECONDES_ABATTAGE, SECONDES_RACHAT, variante } from './regles';
 
@@ -41,6 +42,8 @@ export interface DonneesPokerJoueur extends InfosPoker {
     gage: GageP | null;
     /** Propositions de récompense, seulement pour le gagnant. */
     propositions: Proposition[] | null;
+    /** Statistiques de ma main et probabilités des combinaisons (option « aide », seulement quand je suis en main). */
+    aide: AidePoker | null;
   };
 }
 
@@ -87,6 +90,10 @@ export function vueJoueurP(d: EtatP, joueurId: string): VueJoueur {
       vetements: j.vetements, jetonsVetement: d.config.jetonsVetement || Math.round(d.config.jetons / 2), jetonsGage: d.config.jetonsGage || Math.round(d.config.jetons / 5),
       gage: d.config.adulte ? j.gage : null,
       propositions: d.recompense && !d.recompense.choisie && d.recompense.gagnant === joueurId ? d.recompense.propositions : null,
+      // Calculée avec MES cartes, le tableau et le NOMBRE d'adversaires seulement : jamais leurs cartes.
+      aide: d.config.aide && enTour(d) && !j.couche && !j.elimine && j.main.length === 2
+        ? calculerAide(j.main, d.tableau, d.joueurs.filter((o) => o.id !== j.id && !o.couche && !o.elimine).length)
+        : null,
     },
   };
   const gagnant = !!d.fin?.vainqueurs.includes(joueurId);

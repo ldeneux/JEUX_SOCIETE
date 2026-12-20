@@ -11,6 +11,8 @@ export const configSchema = z.object({
   tempsTour: z.number().int().min(10).max(120).default(30),
   /** Nombre de mains maximum (0 = jusqu'au dernier joueur ; en variante « gage », 20 si 0). Le plus de jetons gagne. */
   mainsMax: z.number().int().min(0).max(100).default(0),
+  /** Aide au joueur : chances de victoire de sa main et liste des combinaisons (écran téléphone). */
+  aide: z.boolean().default(true),
   /** Mode adulte (commun aux jeux de cartes, option cachée) : voir cartes/adulte.ts. */
   adulte: z.boolean().default(false),
   /** Variante adulte : « gage » (une carte gage fait regagner des jetons) ou « strip » (on vend ses vêtements pour des jetons). */

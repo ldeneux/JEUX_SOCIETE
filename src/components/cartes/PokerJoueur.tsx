@@ -6,6 +6,7 @@ import type { Proposition } from '@/lib/jeux/poker/etat';
 import type { DonneesPokerJoueur } from '@/lib/jeux/poker/vues';
 import { GageCarte } from '@/components/couple/GageCarte';
 import css from './cartes.module.css';
+import { PanneauCombinaisons, PanneauStats } from './AideJoueurPoker';
 import { CartePoker } from './CartePoker';
 import { useDecompte } from './decompte';
 import pk from './poker.module.css';
@@ -26,6 +27,7 @@ export function PokerJoueur({ code, vue, version }: { code: string; vue: VueJoue
   const [choix, setChoix] = useState(0);
   const [cible, setCible] = useState('');
   const [finFerme, setFinFerme] = useState(false);
+  const [panneau, setPanneau] = useState<'stats' | 'combos' | null>(null);
   useEffect(() => { if (!u.fin) setFinFerme(false); }, [u.fin]);
   useEffect(() => { if (!erreur) return; const t = setTimeout(() => setErreur(''), 3500); return () => clearTimeout(t); }, [erreur]);
   useEffect(() => { setRelance(null); }, [u.moi.monTour, u.numeroMain, u.phase]);
@@ -38,6 +40,13 @@ export function PokerJoueur({ code, vue, version }: { code: string; vue: VueJoue
   }
 
   const m = u.moi;
+  const aide = m.aide;
+  /** Ouvre/ferme un panneau d'aide (téléphone) et le fait défiler à l'écran. */
+  function basculer(p: 'stats' | 'combos') {
+    const ouvre = panneau !== p;
+    setPanneau(ouvre ? p : null);
+    if (ouvre) setTimeout(() => document.getElementById(`aide-${p}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 60);
+  }
   const nom = (id: string | null) => u.joueurs.find((j) => j.id === id)?.pseudo ?? '';
   const autres = u.joueurs.filter((j) => j.id !== m.id);
   const cibles = autres;
@@ -56,6 +65,8 @@ export function PokerJoueur({ code, vue, version }: { code: string; vue: VueJoue
 
   return (
     <div className={css.racine}>
+      <div className={pk.disposition}>
+      {aide && <aside id="aide-combos" className={`${pk.aide} ${panneau === 'combos' ? pk.ouvert : ''}`}><PanneauCombinaisons aide={aide} /></aside>}
       <div className={css.contenu}>
         <div className={css.haut}>
           <span><b>POKER</b> · main {u.numeroMain}{u.mainsMax ? `/${u.mainsMax}` : ''} · {u.blinds.pb}/{u.blinds.gb}</span>
@@ -91,6 +102,13 @@ export function PokerJoueur({ code, vue, version }: { code: string; vue: VueJoue
           {m.mise > 0 && <span>mise : <strong>{m.mise}</strong></span>}
           {u.variante === 'strip' && <span>👕 <strong>{m.vetements.length}</strong></span>}
         </div>
+
+        {aide && (
+          <div className={`${pk.boutonsAide} ${css.actions}`}>
+            <button type="button" className={css.bouton} aria-pressed={panneau === 'stats'} onClick={() => basculer('stats')}>📊 Mes chances : {aide.victoire} %</button>
+            <button type="button" className={css.bouton} aria-pressed={panneau === 'combos'} onClick={() => basculer('combos')}>📋 Combinaisons</button>
+          </div>
+        )}
 
         {m.monTour && (
           <>
@@ -132,6 +150,8 @@ export function PokerJoueur({ code, vue, version }: { code: string; vue: VueJoue
         )}
 
         <div className={css.journal}>{u.journal.slice(0, 4).map((l) => <div key={l.n}>{l.texte}</div>)}</div>
+      </div>
+      {aide && <aside id="aide-stats" className={`${pk.aide} ${panneau === 'stats' ? pk.ouvert : ''}`} style={{ order: 3 }}><PanneauStats aide={aide} /></aside>}
       </div>
 
       {fin && u.fin && !finFerme && (

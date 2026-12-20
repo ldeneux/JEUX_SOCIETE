@@ -22,6 +22,20 @@ describe('écrans du poker (rendu serveur)', () => {
     expect(html).toContain('Tapis (1000)');
     expect((html.match(/role="img"/g) ?? []).length).toBe(2); // mes 2 cartes (les emplacements vides du tableau sont décoratifs)
   });
+  it('l’aide affiche les chances de victoire et la liste des combinaisons (et disparaît si on la désactive)', () => {
+    const d = partie();
+    const id = d.joueurs[d.courant].id;
+    const html = txt(renderToString(h(CartesJoueur, { jeu: 'poker', code: 'ABCDE', vue: poker.vueJoueur(d, id) as VueJoueur, version: 1 })));
+    expect(html).toContain('Chances de victoire (estimation)');
+    expect(html).toContain('Statistiques main');
+    expect(html).toContain('Mes chances');
+    expect(html).toContain('Combinaisons');
+    expect(html).toContain('AVANT-FLOP');
+    expect(html).toMatch(/Mes chances : \d+ %/);
+    const sans = txt(renderToString(h(CartesJoueur, { jeu: 'poker', code: 'ABCDE', vue: poker.vueJoueur(partie({ aide: false }), id) as VueJoueur, version: 1 })));
+    expect(sans).not.toContain('Chances de victoire');
+    expect(sans).not.toContain('Combinaisons');
+  });
   it('sans la parole, pas de bouton d’action', () => {
     const d = partie();
     const autre = d.joueurs.find((_, i) => i !== d.courant)!.id;

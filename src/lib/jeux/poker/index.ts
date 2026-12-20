@@ -32,6 +32,7 @@ const manifeste: Manifeste = {
     { code: 'mainsParPalier', type: 'nombre', libelle: 'Les blinds doublent toutes les N mains (0 = jamais)', defaut: 8, min: 0, max: 30 },
     { code: 'tempsTour', type: 'nombre', libelle: 'Temps pour jouer (secondes)', defaut: 30, min: 10, max: 120, preselections: [{ valeur: 15, libelle: 'Rapide · 15 s' }, { valeur: 30, libelle: 'Normal · 30 s' }, { valeur: 60, libelle: 'Tranquille · 60 s' }] },
     { code: 'mainsMax', type: 'nombre', libelle: 'Nombre de mains maximum (0 = jusqu’au dernier)', defaut: 0, min: 0, max: 100 },
+    { code: 'aide', type: 'booleen', libelle: 'Aide : statistiques de ma main et liste des combinaisons', defaut: true },
     OPTION_ADULTE,
     { code: 'adulteMode', type: 'choix', libelle: 'Variante adulte', defaut: 'gage', choix: [{ valeur: 'gage', libelle: 'Gage : une carte gage pour regagner des jetons' }, { valeur: 'strip', libelle: 'Strip poker : vendre ses vêtements pour des jetons' }], reserveAdulte: true },
     { code: 'vetements', type: 'nombre', libelle: 'Strip : vêtements par joueur', defaut: 5, min: 2, max: 8, reserveAdulte: true },

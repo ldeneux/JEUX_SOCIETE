@@ -4,7 +4,7 @@ import type { Rng } from '../contract';
 export const RANGS = '23456789TJQKA';
 export const COULEURS_P = ['s', 'h', 'd', 'c'] as const;
 export const SYMBOLE: Record<string, string> = { s: '♠', h: '♥', d: '♦', c: '♣' };
-export const NOMS_MAINS = ['Carte haute', 'Paire', 'Double paire', 'Brelan', 'Suite', 'Couleur', 'Full', 'Carré', 'Quinte flush'];
+export const NOMS_MAINS = ['Carte haute', 'Paire', 'Double paire', 'Brelan', 'Quinte', 'Couleur', 'Full', 'Carré', 'Quinte flush'];
 const NOM_RANG: Record<number, string> = { 14: 'As', 13: 'Rois', 12: 'Dames', 11: 'Valets', 10: '10', 9: '9', 8: '8', 7: '7', 6: '6', 5: '5', 4: '4', 3: '3', 2: '2' };
 const NOM_RANG_1: Record<number, string> = { ...NOM_RANG, 13: 'Roi', 12: 'Dame', 11: 'Valet' };
 
@@ -49,7 +49,7 @@ export function decrire(score: number): { categorie: number; nom: string } {
     `Paire ${de(d[0])}`,
     `Double paire (${NOM_RANG[d[0]]} et ${NOM_RANG[d[2]]})`,
     `Brelan ${de(d[0])}`,
-    `Suite au ${NOM_RANG_1[d[0]]}`,
+    `Quinte au ${NOM_RANG_1[d[0]]}`,
     `Couleur au ${NOM_RANG_1[d[0]]}`,
     `Full (${NOM_RANG[d[0]]} par ${NOM_RANG[d[3]]})`,
     `Carré ${de(d[0])}`,
