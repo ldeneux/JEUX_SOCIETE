@@ -11,7 +11,22 @@ interface Manifeste {
   code: string; nom: string; description: string; statut: string;
   joueurs: { min: number; max: number };
   modes: { code: string; nom: string; description: string }[];
-  options: { code: string; type: 'booleen' | 'nombre' | 'choix'; libelle: string; defaut: any; min?: number; max?: number; preselections?: { valeur: number; libelle: string }[] }[];
+  options: { code: string; type: 'booleen' | 'nombre' | 'choix'; libelle: string; defaut: any; min?: number; max?: number; preselections?: { valeur: number; libelle: string }[]; choix?: { valeur: string; libelle: string }[]; reserveAdulte?: boolean }[];
+  /** Sous-jeu d'une famille (ex. La Tour des As : UNO, Poker…). */
+  famille?: { code: string; nom: string; description: string };
+}
+
+/** Entrée du menu : un jeu seul, ou une famille de jeux (sous-menu cyclique). */
+interface Entree { cle: string; nom: string; description: string; jeux: Manifeste[] }
+function grouper(jeux: Manifeste[]): Entree[] {
+  const m = new Map<string, Entree>();
+  for (const j of jeux) {
+    const cle = j.famille?.code ?? j.code;
+    const e = m.get(cle);
+    if (e) e.jeux.push(j);
+    else m.set(cle, { cle, nom: j.famille?.nom ?? j.nom, description: j.famille?.description ?? j.description, jeux: [j] });
+  }
+  return [...m.values()];
 }
 
 export default function Console() {
@@ -27,7 +42,7 @@ export default function Console() {
   const [occupe, setOccupe] = useState(false);
   const [ia, setIa] = useState(0);
   // Option « Adulte » : invisible sauf après Ctrl+Maj+H ; masquée de nouveau au retour au menu.
-  const adulteVisible = useAdulteSecret(jeu?.code ?? null, () => setOpts((o) => (o.adulte ? { ...o, adulte: false } : o)));
+  const adulteVisible = useAdulteSecret(jeu ? (jeu.famille?.code ?? jeu.code) : null, () => setOpts((o) => (o.adulte ? { ...o, adulte: false } : o)));
 
   useEffect(() => {
     session(false).then((s) => setConnecte(!!s));
@@ -41,16 +56,29 @@ export default function Console() {
     });
   }, []);
 
-  function choisir(j: Manifeste) {
+  /** `garder` : on change de sous-jeu dans la même famille, les options adultes déjà choisies sont conservées. */
+  function choisir(j: Manifeste, garder = false) {
     setJeu(j);
     setMode(j.modes.find((m) => m.code === 'equilibre')?.code ?? j.modes[0]?.code ?? '');
-    setOpts(Object.fromEntries(j.options.map((o) => [o.code, o.defaut])));
+    setOpts((prec) => ({
+      ...Object.fromEntries(j.options.map((o) => [o.code, o.defaut])),
+      ...(garder ? Object.fromEntries(j.options.filter((o) => o.reserveAdulte && o.code in prec).map((o) => [o.code, prec[o.code]])) : {}),
+    }));
   }
 
-  /** Bouton unique : passe au jeu suivant, et revient au premier après le dernier. */
+  const entrees = grouper(jeux);
+  const iEntree = entrees.findIndex((e) => e.jeux.some((j) => j.code === jeu?.code));
+  const entree = entrees[iEntree];
+
+  /** Bouton principal (roulant) : passe au jeu suivant, et revient au premier après le dernier. */
   function suivant() {
-    const i = jeux.findIndex((j) => j.code === jeu?.code);
-    choisir(jeux[(i + 1) % jeux.length]);
+    choisir(entrees[(iEntree + 1) % entrees.length].jeux[0]);
+  }
+  /** Sous-menu cyclique d'une famille (La Tour des As) : UNO → Poker → … → UNO. */
+  function suivantSousJeu() {
+    if (!entree) return;
+    const i = entree.jeux.findIndex((j) => j.code === jeu?.code);
+    choisir(entree.jeux[(i + 1) % entree.jeux.length], true);
   }
 
   async function connexion(e: React.FormEvent) {
@@ -102,16 +130,25 @@ export default function Console() {
 
         {connecte && jeu && (
           <div className="panneau">
-            {jeux.length > 1 && (
+            {entrees.length > 1 && (
               <div className="choix-modes">
-                <button type="button" className="mode actif" onClick={suivant} aria-label={`Jeu : ${jeu.nom}. Toucher pour passer au jeu suivant.`}>
-                  <strong>{jeu.nom}</strong>
-                  <small>{jeu.description}</small>
-                  <small style={{ opacity: .7 }}>🔄 Jeu {jeux.findIndex((j) => j.code === jeu.code) + 1} sur {jeux.length} · toucher pour changer de jeu</small>
+                <button type="button" className="mode actif" onClick={suivant} aria-label={`Jeu : ${entree?.nom}. Toucher pour passer au jeu suivant.`}>
+                  <strong>{entree?.nom}</strong>
+                  <small>{entree?.description}</small>
+                  <small style={{ opacity: .7 }}>🔄 Jeu {iEntree + 1} sur {entrees.length} · toucher pour changer de jeu</small>
                 </button>
               </div>
             )}
-            <h3 style={{ fontSize: '1.1rem' }}>{jeux.length > 1 ? '' : `${jeu.nom} · `}{jeu.joueurs.min} à {jeu.joueurs.max} joueurs</h3>
+            {entree && entree.jeux.length > 1 && (
+              <div className="choix-modes">
+                <button type="button" className="mode actif" onClick={suivantSousJeu} aria-label={`Jeu de cartes : ${jeu.nom}. Toucher pour passer au suivant.`}>
+                  <strong>🃏 {jeu.nom}</strong>
+                  <small>{jeu.description}</small>
+                  <small style={{ opacity: .7 }}>🔄 {entree.jeux.findIndex((j) => j.code === jeu.code) + 1} sur {entree.jeux.length} · toucher pour changer de jeu de cartes</small>
+                </button>
+              </div>
+            )}
+            <h3 style={{ fontSize: '1.1rem' }}>{jeu.nom} · {jeu.joueurs.min} à {jeu.joueurs.max} joueurs</h3>
             <div className="choix-modes">
               {jeu.modes.map((m) => (
                 <button key={m.code} className={`mode${mode === m.code ? ' actif' : ''}`} onClick={() => setMode(m.code)}>
@@ -140,11 +177,15 @@ export default function Console() {
             ))}
             <details>
               <summary style={{ cursor: 'pointer', color: 'var(--or-clair)', marginBottom: '.6rem' }}>Options de la partie</summary>
-              {jeu.options.filter((o) => !o.preselections && ((o.code !== 'adulte' && o.code !== 'gagesIntensiteMax') || adulteVisible)).map((o) => (
+              {jeu.options.filter((o) => !o.preselections && (!o.reserveAdulte || adulteVisible)).map((o) => (
                 <div key={o.code} className="interrupteur">
                   <span>{o.libelle}</span>
                   {o.type === 'booleen' ? (
                     <input type="checkbox" checked={!!opts[o.code]} onChange={(e) => setOpts({ ...opts, [o.code]: e.target.checked })} style={{ width: 24, height: 24 }} />
+                  ) : o.type === 'choix' ? (
+                    <select value={opts[o.code] ?? o.defaut} onChange={(e) => setOpts({ ...opts, [o.code]: e.target.value })} style={{ maxWidth: 260 }}>
+                      {(o.choix ?? []).map((c) => <option key={c.valeur} value={c.valeur}>{c.libelle}</option>)}
+                    </select>
                   ) : (
                     <input type="number" style={{ width: 100 }} min={o.min} max={o.max} value={opts[o.code] ?? o.defaut} onChange={(e) => setOpts({ ...opts, [o.code]: Number(e.target.value) })} />
                   )}

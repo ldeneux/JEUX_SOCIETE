@@ -75,14 +75,17 @@ export default function Accueil() {
               <span className="badge badge-ok coin">Jouable</span>
               <div className="contenu">
                 <h3>LA TOUR DES AS</h3>
-                <p>Tous les classiques réunis pour toute la famille. La table de casino à la maison : chacun sa main sur son téléphone, la table sur la télé. Skyjo et Scopa arrivent ensuite.</p>
+                <p>Tous les classiques réunis pour toute la famille. La table de casino à la maison : chacun sa main sur son téléphone, la table sur la télé. UNO et Poker Texas Hold’em sont jouables ; Tarot et Scopa arrivent ensuite.</p>
                 <div className="rang">
                   <span className="puce">2–8 joueurs</span>
-                  <span className="puce">~20 min</span>
-                  <span className="puce">Cumul des +2 en option</span>
+                  <span className="puce">UNO · ~20 min</span>
+                  <span className="puce">Poker Texas Hold’em · ~45 min</span>
                   <span className="puce">🤖 IA acceptées</span>
                 </div>
-                <div className="actions-jeu"><Link href="/console?jeu=uno" className="btn btn-or">Jouer</Link></div>
+                <div className="actions-jeu">
+                  <Link href="/console?jeu=uno" className="btn btn-or">Jouer à UNO</Link>
+                  <Link href="/console?jeu=poker" className="btn btn-or">Jouer au Poker</Link>
+                </div>
               </div>
             </article>
 

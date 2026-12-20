@@ -4,6 +4,7 @@
  * mode adulte caché (gages) commun à tous les jeux de cartes.
  */
 import type { JeuModule, JoueurId, Manifeste, Resultat, SetupCtx, Transition } from '../contract';
+import { FAMILLE_TOUR_DES_AS } from '../cartes/famille';
 import { OPTION_ADULTE, OPTION_GAGES_INTENSITE } from '../cartes/adulte';
 import { configSchema, type Config } from './config';
 import type { EtatU } from './etat';
@@ -16,8 +17,9 @@ export type { Config, EtatU };
 
 const manifeste: Manifeste = {
   code: 'uno',
-  nom: 'La Tour des As',
-  description: 'Tous les classiques réunis pour toute la famille.',
+  nom: 'UNO',
+  description: 'Le classique à défausser : couleur, chiffre ou symbole, jusqu’à ce qu’il ne vous reste plus qu’une carte… et que vous l’annonciez !',
+  famille: FAMILLE_TOUR_DES_AS,
   visuel: '/cartes/fond.webp',
   joueurs: { min: 2, max: 8 },
   dureeMinutes: 20,

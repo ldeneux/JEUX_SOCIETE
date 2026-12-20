@@ -28,10 +28,14 @@ export interface ModeDef {
   description: string;
 }
 
+/** `reserveAdulte` : option cachée dans le menu de création, visible seulement après Ctrl + Maj + H (mode adulte des jeux de cartes). */
 export type OptionDef =
-  | { code: string; type: 'booleen'; libelle: string; defaut: boolean }
-  | { code: string; type: 'nombre'; libelle: string; defaut: number; min: number; max: number; preselections?: { valeur: number; libelle: string }[] }
-  | { code: string; type: 'choix'; libelle: string; defaut: string; choix: { valeur: string; libelle: string }[] };
+  | { code: string; type: 'booleen'; libelle: string; defaut: boolean; reserveAdulte?: boolean }
+  | { code: string; type: 'nombre'; libelle: string; defaut: number; min: number; max: number; preselections?: { valeur: number; libelle: string }[]; reserveAdulte?: boolean }
+  | { code: string; type: 'choix'; libelle: string; defaut: string; choix: { valeur: string; libelle: string }[]; reserveAdulte?: boolean };
+
+/** Famille de jeux regroupés sous une seule entrée du menu console (ex. « La Tour des As » : UNO, Poker…). */
+export interface FamilleJeux { code: string; nom: string; description: string }
 
 export interface Manifeste {
   code: string; // 'loupgarou' : identique à jeux.plateforme_catalogue.code et au préfixe des tables
@@ -42,6 +46,8 @@ export interface Manifeste {
   dureeMinutes: number;
   modes: ModeDef[];
   options: OptionDef[]; // la console génère l'écran d'options à partir de cette liste
+  /** Si présent, le jeu est un sous-jeu de cette famille : le menu console affiche la famille, puis un sous-menu cyclique. */
+  famille?: FamilleJeux;
 }
 
 // ---------------------------------------------------------------- Aléatoire déterministe

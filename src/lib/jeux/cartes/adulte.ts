@@ -9,12 +9,12 @@
  */
 import type { OptionDef, Rng } from '../contract';
 
-export const OPTION_ADULTE: OptionDef = { code: 'adulte', type: 'booleen', libelle: 'Mode adulte (couple, gages)', defaut: false };
+export const OPTION_ADULTE: OptionDef = { code: 'adulte', type: 'booleen', libelle: 'Mode adulte (couple, gages)', defaut: false, reserveAdulte: true };
 
 export interface Gage { texte: string; categorie: 'tendre' | 'joueur' | 'coquin'; image?: string }
 
 /** Option cachée (avec « adulte ») : intensité maximale des cartes du jeu de couple tirées comme gage (1 à 5 ★). */
-export const OPTION_GAGES_INTENSITE: OptionDef = { code: 'gagesIntensiteMax', type: 'nombre', libelle: 'Gages : intensité maximale (★)', defaut: 3, min: 1, max: 5 };
+export const OPTION_GAGES_INTENSITE: OptionDef = { code: 'gagesIntensiteMax', type: 'nombre', libelle: 'Gages : intensité maximale (★)', defaut: 3, min: 1, max: 5, reserveAdulte: true };
 
 export const GAGES: Gage[] = [
   { categorie: 'tendre', texte: 'Dis à ton/ta partenaire trois choses que tu adores chez lui/elle.' },
