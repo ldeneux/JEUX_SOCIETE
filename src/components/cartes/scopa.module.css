@@ -1,0 +1,30 @@
+/* Scopa : s'ajoute à cartes.module.css (racine, console, voile, fenetre, bouton…). */
+.carte { display: inline-block; flex: none; padding: 0; border: 0; background: none; line-height: 0; position: relative; color: inherit; transition: transform .12s ease, opacity .15s ease; }
+button.carte { cursor: pointer; }
+.carte svg { display: block; width: 100%; height: auto; filter: drop-shadow(0 2px 5px rgba(0, 0, 0, .55)); }
+.carte.choisissable { transform: translateY(-4px); }
+.carte.choisissable svg { filter: drop-shadow(0 0 7px rgba(255, 211, 116, .95)); }
+.carte.selectionnee { transform: translateY(-14px) scale(1.04); }
+.carte.selectionnee svg { filter: drop-shadow(0 0 10px #38d39f); }
+.carte.grise { opacity: .4; }
+.carte.recente svg { filter: drop-shadow(0 0 9px rgba(120, 220, 255, .95)); }
+.carte:disabled { cursor: default; }
+
+.tableScopa { display: flex; flex-wrap: wrap; gap: .5rem; justify-content: center; align-items: center; min-height: 6rem; padding: .8rem; border-radius: 22px; background: rgba(8, 60, 36, .6); border: 1px solid rgba(255, 211, 116, .35); }
+.vide { color: #b9c9bd; font-style: italic; }
+.dernierCoup { text-align: center; padding: .35rem .8rem; border-radius: 99px; background: rgba(0, 0, 0, .5); border: 1px solid rgba(255, 211, 116, .4); font-size: .9rem; }
+.scopaFlash { font-size: 2rem; font-weight: 900; color: #ffd374; letter-spacing: .15em; text-shadow: 0 0 18px rgba(255, 211, 116, .8); }
+.rangeeJoueurs { display: flex; flex-wrap: wrap; gap: .8rem; justify-content: center; }
+.joueurSc { min-width: 7.5rem; padding: .5rem .8rem; border-radius: 14px; text-align: center; background: rgba(0, 0, 0, .5); border: 2px solid transparent; }
+.joueurSc.courant { border-color: #ffd374; box-shadow: 0 0 14px rgba(255, 211, 116, .55); }
+.mains { display: flex; gap: .2rem; justify-content: center; margin: .3rem 0; }
+.camp { display: inline-block; padding: 0 .5rem; border-radius: 99px; font-size: .72rem; font-weight: 800; background: #4aa3ff; color: #06223f; }
+.camp.b { background: #ff9d6b; color: #3b1500; }
+.tableauScores { display: grid; gap: .4rem; }
+.ligneScore { display: grid; grid-template-columns: 1fr auto; gap: .6rem; padding: .4rem .7rem; border-radius: 12px; background: rgba(0, 0, 0, .45); font-size: .85rem; align-items: center; }
+.ligneScore b { color: #ffd374; }
+.ligneScore small { display: block; opacity: .8; }
+.points { font-size: 1.4rem; font-weight: 900; color: #ffd374; font-variant-numeric: tabular-nums; }
+.pioche { display: grid; gap: .2rem; justify-items: center; font-size: .8rem; }
+.zoneMain { display: flex; gap: .6rem; justify-content: center; padding: .6rem 0 1rem; }
+.sommeSel { text-align: center; font-weight: 800; color: #ffd374; }

@@ -1,4 +1,4 @@
-# La Tour des As : jeux de cartes (UNO, Poker, Skyjo, Tarot ; Scopa à venir)
+# La Tour des As : jeux de cartes (UNO, Poker, Skyjo, Tarot, Scopa)
 
 Principe : **chaque joueur voit la table et sa main sur son téléphone ; la console voit la table, jamais une main.** Les cartes sont dessinées en SVG (créations originales, aucune image officielle). Usage familial.
 
@@ -28,6 +28,14 @@ Principe : **chaque joueur voit la table et sa main sur son téléphone ; la con
 
 - Les jeux de cartes sont regroupés sous **une seule entrée** du menu console (`famille` dans le manifeste : `src/lib/jeux/cartes/famille.ts`). Sur cette entrée, un **sous-menu cyclique** (UNO → Poker → Skyjo → Tarot) précède les options ; les options adultes déjà choisies sont conservées d'un jeu à l'autre.
 - **POKER Texas Hold'em** (code `poker`, 2 à 8 joueurs) : blinds croissantes, relances, tapis, pots annexes, abattage ; en mode adulte, variante **gage** (une carte gage pour regagner des jetons) ou **strip** (vendre ses vêtements contre des jetons), et le gagnant choisit un gage final pour le joueur de son choix.
+
+## SCOPA (code `scopa`)
+
+- **2 à 4 joueurs** (à 4 : deux équipes de deux, au choix), 40 cartes italiennes dessinées en SVG (Deniers, Coupes, Épées, Bâtons ; 1 à 7, Valet, Cavalier, Roi). 4 cartes sur la table (jamais trois rois), 3 cartes chacun à chaque donne.
+- **Prises** : une carte de même valeur sur la table est à prendre en priorité (jamais une somme à la place) ; sinon, une combinaison dont la somme égale la carte jouée ; sinon on pose. **Table vidée = scopa** (1 point), sauf à la toute dernière prise ; les cartes restantes vont à celui qui a pris en dernier.
+- **Points** : Cartes (le plus), Deniers (le plus), Settebello (7 de deniers), Primiera (meilleure carte de chaque couleur : 7 = 21, 6 = 18, as = 16, 5 = 15, 4 = 14, 3 = 13, 2 = 12, figures = 10 ; il faut les quatre couleurs), plus 1 par scopa ; égalité = personne. Partie à l'objectif (11 par défaut) ou une manche.
+- **Téléphone** : on touche une carte de sa main, puis la ou les cartes de la table à prendre (seules les prises autorisées sont proposées) ; à défaut, on pose. Un tour trop long joue le coup prudent. **IA** : vise settebello, deniers, scopa et primiera, et évite de laisser une scopa facile.
+- **Gages** : comme pour UNO, Skyjo et Tarot (voir plus bas) : le camp qui marque le moins à la manche désigne un joueur qui reçoit une carte du jeu de couple.
 
 ## Mode « Adulte » (couples, gages) — caché
 

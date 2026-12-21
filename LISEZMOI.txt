@@ -1,12 +1,15 @@
-POKER : statistiques de ma main + liste des combinaisons (d'apres la maquette v5)
+SCOPA : 5e jeu de La Tour des As (sous-menu : UNO, Poker, Skyjo, Tarot, Scopa)
 
-INSTALLATION (a la racine du projet) :
-  1. Dezipper DIRECTEMENT a la racine (src\ existe deja), accepter de remplacer.
-  2. npx tsc --noEmit   puis   git push      (aucune migration SQL, aucune dependance)
+PREREQUIS : lots precedents installes (tour-des-as-poker.zip, skyjo-tarot-integres.zip).
 
-PREREQUIS : lot poker deja installe (tour-des-as-poker.zip). Compatible avec skyjo-tarot-integres.zip.
+INSTALLATION (Windows, a la racine du projet) :
+  1. Dezipper DIRECTEMENT a la racine (src\, supabase\, scripts\, docs\ existent deja) et accepter de remplacer.
+  2. Supabase > SQL editor : executer supabase\migrations\20260114000000_scopa.sql
+     (sans cela, la creation d'un salon de Scopa echoue : cle etrangere sur le catalogue).
+  3. npx tsc --noEmit   puis   git push
+  4. Facultatif : mesurer l'equite des places entre IA :  npx tsx scripts/simuler-scopa.ts
 
-OPTION : « Aide : statistiques de ma main et liste des combinaisons » (activee par defaut) dans les options du poker.
-Calcul cote serveur, uniquement avec MES cartes, le tableau et le NOMBRE d'adversaires : jamais les cartes des autres.
-Fichiers MODIFIES : poker/cartes.ts (« Suite » devient « Quinte »), config.ts, index.ts, vues.ts, ecrans.test.ts, CartePoker.tsx, PokerJoueur.tsx, poker.module.css
-Fichiers NOUVEAUX : poker/rapide.ts, aide.ts, combinaisons.ts, aide.test.ts, AideJoueurPoker.tsx
+REGLES : 40 cartes italiennes, 2 a 4 joueurs (a 4 : equipes de deux, au choix). Prise obligatoire a valeur egale, sinon somme, sinon on pose.
+Scopa = table videe (sauf derniere prise). Points : cartes, deniers, settebello, primiera, + 1 par scopa. Objectif 11 par defaut.
+GAGES : comme UNO/Skyjo/Tarot (carte du jeu de couple, changer, valider, meme apres la fin). Le camp qui marque le moins a la manche designe un joueur.
+Fichiers MODIFIES : cartes/registre.ts, CartesConsole.tsx, CartesJoueur.tsx, app/page.tsx, docs/cartes/README.md
