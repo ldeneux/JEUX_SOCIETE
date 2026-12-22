@@ -67,16 +67,6 @@ export function SkyjoJoueur({ code, vue, version }: { code: string; vue: VueJoue
         </div>
         {u.declencheur && u.phase === 'tour' && <div className={css.message} style={{ color: '#ff9d9d' }}>Dernier tour ! {u.joueurs.find((j) => j.id === u.declencheur)?.pseudo} a retourné toute sa grille.</div>}
 
-        <div className={css.joueursSkyjo}>
-          {autres.map((j) => (
-            <div key={j.id} className={css.joueurSkyjo}>
-              <b>{j.ia ? '🤖 ' : ''}{j.pseudo}{j.courant ? ' ◀' : ''}</b>
-              <GrilleSkyjo j={j} largeur={24} mini />
-              <span>total {j.total} · visible {j.visible}</span>
-            </div>
-          ))}
-        </div>
-
         <div className={css.jeuxPiles}>
           <div className={css.pile}>
             <button type="button" aria-label="Piocher" disabled={!u.moi.monTour || !!u.tenue || u.aReveler || u.phase !== 'tour' || envoi} onClick={() => void envoyer('piocher')}><CarteSkyjo largeur={66} choisissable={u.moi.monTour && !u.tenue && !u.aReveler} /></button>
@@ -104,6 +94,16 @@ export function SkyjoJoueur({ code, vue, version }: { code: string; vue: VueJoue
         <div className={css.actions}>
           {u.moi.monTour && u.tenue?.source === 'pioche' && <button type="button" className={css.bouton} disabled={envoi} onClick={() => void envoyer('defausser')}>Défausser et retourner une carte</button>}
         </div>
+        <div className={css.joueursSkyjo}>
+          {autres.map((j) => (
+            <div key={j.id} className={css.joueurSkyjo}>
+              <b>{j.ia ? '🤖 ' : ''}{j.pseudo}{j.courant ? ' ◀' : ''}</b>
+              <GrilleSkyjo j={j} largeur={24} mini />
+              <span>total {j.total} · visible {j.visible}</span>
+            </div>
+          ))}
+        </div>
+
         <div className={css.journal}>{u.journal.slice(0, 4).map((l) => <div key={l.n}>{l.texte}</div>)}</div>
       </div>
 

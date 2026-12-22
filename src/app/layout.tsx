@@ -6,7 +6,7 @@ import { ACCROCHE, NOM_PLATEFORME } from '@/lib/marque';
 
 export const metadata: Metadata = {
   title: { default: `${NOM_PLATEFORME} — jeux de société à secrets`, template: `%s · ${NOM_PLATEFORME}` },
-  description: `${ACCROCHE} Loups-garous édition Ravensburg, et bientôt Cluedo : les Archives du Temps.`,
+  description: `${ACCROCHE} Loups-garous, Cluedo, Eldoria, bataille navale et, au casino de La Tour des As, UNO, poker, Skyjo, tarot et scopa.`,
   applicationName: NOM_PLATEFORME,
   appleWebApp: { capable: true, title: NOM_PLATEFORME, statusBarStyle: 'black-translucent' },
   formatDetection: { telephone: false },

@@ -61,6 +61,7 @@ export default function Telephone() {
   const eld = salon?.jeu_code === 'eldoria';
   const bataille = salon?.jeu_code === 'bataille';
   const biomes = salon?.jeu_code === 'eldoria';
+  const loups = salon?.jeu_code === 'loupgarou'; // ailleurs : au casino, autour d'une table
   const urgent = secondes !== null && secondes <= 5;
 
   // « Les Archives du Temps » a sa propre interface (carte, carnet visuel, PNJ), calquée sur la maquette.
@@ -119,16 +120,16 @@ export default function Telephone() {
       <div className={`fond ${archives ? 'archives' : 'leger'}`} />
       <main className={`tel${eld ? ' large' : ''}`}>
         <div className="tel-haut">
-          <span className="tel-pseudo">{moi || (archives ? 'Archives du Temps' : eld ? 'Eldoria' : 'Ravensburg')}</span>
+          <span className="tel-pseudo">{moi || (archives ? 'Archives du Temps' : eld ? 'Eldoria' : loups ? 'Ravensburg' : 'Casino')}</span>
           <span className={`mini-chrono${urgent ? ' urgent' : ''}`}>{secondes !== null && vue && vue.ecran !== 'fin' ? `${secondes}s` : ''}</span>
         </div>
 
         <div className="tel-centre">
           {!vue && (
             <>
-              <div className="lune-grande">{archives ? '⏳' : '🌕'}</div>
-              <h1>{archives ? 'Ton dossier est prêt' : eld ? 'Ton royaume t’attend' : 'Tu es dans le village'}</h1>
-              <p style={{ color: 'var(--doux)' }}>Salon <strong style={{ color: 'var(--or-clair)', letterSpacing: '.2em' }}>{code}</strong> · {joueurs.length} {archives ? 'enquêteur(s)' : eld ? 'seigneur(s)' : 'habitant(s)'}.<br />
+              <div className="lune-grande">{archives ? '⏳' : loups ? '🌕' : '🃏'}</div>
+              <h1>{archives ? 'Ton dossier est prêt' : eld ? 'Ton royaume t’attend' : loups ? 'Tu es dans le village' : 'Tu as pris place à la table'}</h1>
+              <p style={{ color: 'var(--doux)' }}>{loups || archives || eld ? 'Salon' : 'Table'} <strong style={{ color: 'var(--or-clair)', letterSpacing: '.2em' }}>{code}</strong> · {joueurs.length} {archives ? 'enquêteur(s)' : eld ? 'seigneur(s)' : loups ? 'habitant(s)' : 'joueur(s)'}.<br />
                 {salon?.statut === 'en_cours' ? 'La partie démarre…' : 'En attente du lancement par la console.'}</p>
             </>
           )}

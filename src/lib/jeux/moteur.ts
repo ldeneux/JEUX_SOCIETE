@@ -98,13 +98,13 @@ async function persister(
     echeance = secondes === null ? null : new Date(now + secondes * 1000).toISOString();
   }
 
-  const ok = await deps.depot.sauver(salonId, courant.version, etat, echeance);
+  // La liste des joueurs se lit pendant la sauvegarde (et n'est donc plus un aller-retour de plus).
+  const [ok, joueurs] = await Promise.all([deps.depot.sauver(salonId, courant.version, etat, echeance), deps.depot.joueurs(salonId)]);
   if (!ok) throw new ErreurJeu('conflit', 'État modifié entre-temps, réessayer');
 
-  await deps.depot.journaliser(salonId, version, evenements);
-
-  const joueurs = await deps.depot.joueurs(salonId);
+  // Journal et diffusion partent ensemble : le journal ne retarde plus l'affichage chez les joueurs.
   await Promise.all([
+    deps.depot.journaliser(salonId, version, evenements),
     deps.diffuseur.console(salonId, { version, echeance, vue: mod.vueConsole(etat) }),
     ...joueurs.map((j) =>
       deps.diffuseur.joueur(salonId, j.id, { version, echeance, vue: mod.vueJoueur(etat, j.id) }),
@@ -154,8 +154,7 @@ export async function demarrerPartie(
 
 /** Appelé par la route serveur quand un téléphone envoie une action. */
 export async function soumettreAction(deps: Deps, salonId: string, userId: string, action: ActionJoueur) {
-  const { s, mod } = await chargerOuErreur(deps, salonId);
-  const joueurId = await deps.depot.joueurDeUser(salonId, userId);
+  const [{ s, mod }, joueurId] = await Promise.all([chargerOuErreur(deps, salonId), deps.depot.joueurDeUser(salonId, userId)]);
   if (!joueurId) throw new ErreurJeu('interdit');
 
   const v = mod.valider(s.etat, joueurId, action);
@@ -185,8 +184,7 @@ export async function tick(deps: Deps, salonId: string): Promise<boolean> {
 
 /** Reconnexion d'un téléphone : recalcule sa vue depuis l'état serveur. */
 export async function vuePourJoueur(deps: Deps, salonId: string, userId: string) {
-  const { s, mod } = await chargerOuErreur(deps, salonId);
-  const joueurId = await deps.depot.joueurDeUser(salonId, userId);
+  const [{ s, mod }, joueurId] = await Promise.all([chargerOuErreur(deps, salonId), deps.depot.joueurDeUser(salonId, userId)]);
   if (!joueurId) throw new ErreurJeu('interdit');
   return { version: s.version, echeance: s.echeance, vue: mod.vueJoueur(s.etat, joueurId) };
 }

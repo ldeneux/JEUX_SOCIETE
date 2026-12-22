@@ -54,7 +54,7 @@ export const tarot: JeuModule<EtatT, Config> = {
   vueJoueur: vueJoueurT,
   resultat,
   ia: iaT,
-  pauseIASecondes: 2,
+  pauseIASecondes: 1,
   prochaineIA: (d) => d.iaPretA,
   planifierIA: (d, quand) => ({ ...d, iaPretA: quand }),
 };

@@ -63,7 +63,7 @@ export const poker: JeuModule<EtatP, Config> = {
   vueJoueur: vueJoueurP,
   resultat,
   ia: iaP,
-  pauseIASecondes: 2,
+  pauseIASecondes: 1,
   prochaineIA: (d) => d.iaPretA,
   planifierIA: (d, quand) => ({ ...d, iaPretA: quand }),
 };

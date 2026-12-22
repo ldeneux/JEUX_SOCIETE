@@ -17,10 +17,12 @@ export interface BoutonReglesProps {
   className?: string;
   /** Diapositive affichée à l'ouverture (id de diapo). */
   diapoInitiale?: string;
+  /** Libellé accessible (et infobulle) quand le bouton n'a qu'une icône. */
+  etiquette?: string;
 }
 
 /** Bouton « Règle du jeu » : ouvre la modale de présentation du jeu. À placer à côté du bouton qui lance la partie. */
-export function BoutonRegles({ jeu, children = '📖 Règle du jeu', className, diapoInitiale }: BoutonReglesProps) {
+export function BoutonRegles({ jeu, children = '📖 Règle du jeu', className, diapoInitiale, etiquette }: BoutonReglesProps) {
   const [ouvert, setOuvert] = useState(false);
   const [deck, setDeck] = useState<Diaporama | null>(null);
   const [erreur, setErreur] = useState(false);
@@ -36,7 +38,7 @@ export function BoutonRegles({ jeu, children = '📖 Règle du jeu', className, 
     <>
       <button
         type="button" className={className ?? s.declencheur}
-        aria-haspopup="dialog" onClick={ouvrir} onPointerEnter={() => { if (!deck) precharger(); }} onFocus={() => { if (!deck) precharger(); }}
+        aria-haspopup="dialog" aria-label={etiquette} title={etiquette} onClick={ouvrir} onPointerEnter={() => { if (!deck) precharger(); }} onFocus={() => { if (!deck) precharger(); }}
       >
         {children}
       </button>

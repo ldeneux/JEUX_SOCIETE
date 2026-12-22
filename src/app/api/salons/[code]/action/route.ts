@@ -1,3 +1,4 @@
+import { after } from 'next/server';
 import { soumettreAction } from '@/lib/jeux/moteur';
 import { ErreurHttp } from '@/lib/serveur/supabase';
 import { apresTransition, creerDeps, repondre, salonParCode, sbService, utilisateur, type Params } from '@/lib/serveur/api';
@@ -9,16 +10,19 @@ export const maxDuration = 60;
 export async function POST(req: Request, { params }: Params) {
   return repondre(async () => {
     const sb = sbService();
-    const user = await utilisateur(req, sb);
-    const salon = await salonParCode(sb, (await params).code);
+    // Vérification du jeton et lecture du salon en parallèle.
+    const [user, salon] = await Promise.all([utilisateur(req, sb), params.then((p) => salonParCode(sb, p.code))]);
     const { id, valeur } = await req.json();
     if (typeof id !== 'string') throw new ErreurHttp(400, 'Action invalide');
+    const deps = creerDeps(sb, salon, { joueursEnCache: true });
 
     // Un conflit de version (deux actions simultanées) est rejoué automatiquement.
     for (let essai = 0; ; essai++) {
       try {
-        const res = await soumettreAction(creerDeps(sb, salon), salon.id, user.id, { id, valeur });
-        await apresTransition(sb, salon); // les IA jouent à leur tour, puis fin de partie éventuelle
+        const res = await soumettreAction(deps, salon.id, user.id, { id, valeur });
+        // Les IA jouent APRÈS la réponse (rythme compris) : le téléphone est libéré tout de suite,
+        // chaque coup d'IA arrive ensuite en temps réel.
+        after(async () => { try { await apresTransition(sb, salon, deps); } catch (e) { console.error('ia', e); } });
         return { version: res.version };
       } catch (e: any) {
         if (e?.code === 'conflit' && essai < 2) continue;

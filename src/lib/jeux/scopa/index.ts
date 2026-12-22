@@ -58,7 +58,7 @@ export const scopa: JeuModule<EtatSc, Config> = {
   vueJoueur: vueJoueurSc,
   resultat,
   ia: iaSc,
-  pauseIASecondes: 2,
+  pauseIASecondes: 1,
   prochaineIA: (d) => d.iaPretA,
   planifierIA: (d, quand) => ({ ...d, iaPretA: quand }),
 };

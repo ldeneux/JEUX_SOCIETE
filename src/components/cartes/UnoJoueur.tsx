@@ -56,17 +56,6 @@ export function UnoJoueur({ code, vue, version }: { code: string; vue: VueJoueur
           {!u.entreManches && !fin && <span className={`${css.timer}${u.moi.monTour && reste < 10 ? ` ${css.urgent}` : ''}`}>⏱ {Math.ceil(reste)} s</span>}
         </div>
 
-        <div className={css.adversaires}>
-          {autres.map((j) => (
-            <div key={j.id} className={`${css.adv}${j.courant ? ` ${css.courant}` : ''}`}>
-              {j.unoDit && j.cartes === 1 && <span className={css.uno}>UNO</span>}
-              <b>{j.ia ? '🤖 ' : ''}{j.pseudo}</b>
-              <span className={css.cartes}>🃏 {j.cartes}</span>
-              {u.contreUno && j.attrapable && <button type="button" onClick={() => void envoyer('contre', { cible: j.id })}>Attraper !</button>}
-            </div>
-          ))}
-        </div>
-
         <div className={css.table}>
           <div className={`${css.pile}${u.moi.monTour && !u.moi.aPioche ? ` ${css.pret}` : ''}`}>
             <button type="button" aria-label="Piocher une carte" disabled={!u.moi.monTour || !!u.moi.aPioche || envoi} onClick={() => void envoyer('piocher')}><CarteUno dos largeur={70} /></button>
@@ -90,6 +79,17 @@ export function UnoJoueur({ code, vue, version }: { code: string; vue: VueJoueur
           {u.contreUno && u.moi.main.length <= 2 && !u.moi.unoDit && <button type="button" className={`${css.bouton} ${css.uno}`} disabled={envoi} onClick={() => void envoyer('uno')}>UNO !</button>}
           {u.moi.monTour && u.moi.aPioche && <button type="button" className={css.bouton} disabled={envoi} onClick={() => void envoyer('passer')}>Passer</button>}
           {u.moi.monTour && !u.moi.aPioche && <button type="button" className={`${css.bouton} ${css.or}`} disabled={envoi} onClick={() => void envoyer('piocher')}>{u.table.aPiocher > 0 ? `Piocher ${u.table.aPiocher}` : 'Piocher'}</button>}
+        </div>
+
+        <div className={css.adversaires}>
+          {autres.map((j) => (
+            <div key={j.id} className={`${css.adv}${j.courant ? ` ${css.courant}` : ''}`}>
+              {j.unoDit && j.cartes === 1 && <span className={css.uno}>UNO</span>}
+              <b>{j.ia ? '🤖 ' : ''}{j.pseudo}</b>
+              <span className={css.cartes}>🃏 {j.cartes}</span>
+              {u.contreUno && j.attrapable && <button type="button" onClick={() => void envoyer('contre', { cible: j.id })}>Attraper !</button>}
+            </div>
+          ))}
         </div>
 
         <div className={css.journal}>{u.journal.slice(0, 4).map((l) => <div key={l.n}>{l.texte}</div>)}</div>

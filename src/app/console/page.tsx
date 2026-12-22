@@ -5,6 +5,8 @@ import { Nav } from '@/components/Nav';
 import { appeler, session } from '@/lib/client/api';
 import { sb } from '@/lib/client/supabase';
 import { CompteurIA } from '@/components/CompteurIA';
+import { BoutonRegles } from '@/components/regles';
+import { jeuxAvecRegles, type CodeJeu } from '@/components/regles/decks';
 import { useAdulteSecret } from '@/lib/client/adulte';
 
 interface Manifeste {
@@ -66,6 +68,8 @@ export default function Console() {
     }));
   }
 
+  /** Code de la règle illustrée du jeu choisi (Cluedo = « archives » côté moteur). */
+  const codeRegles = jeu ? ((jeuxAvecRegles as string[]).includes(jeu.code === 'archives' ? 'cluedo' : jeu.code) ? ((jeu.code === 'archives' ? 'cluedo' : jeu.code) as CodeJeu) : null) : null;
   const entrees = grouper(jeux);
   const iEntree = entrees.findIndex((e) => e.jeux.some((j) => j.code === jeu?.code));
   const entree = entrees[iEntree];
@@ -148,7 +152,7 @@ export default function Console() {
                 </button>
               </div>
             )}
-            <h3 style={{ fontSize: '1.1rem' }}>{jeu.nom} · {jeu.joueurs.min} à {jeu.joueurs.max} joueurs</h3>
+            <h3 style={{ fontSize: '1.1rem' }}>{jeu.nom} · {jeu.joueurs.min} à {jeu.joueurs.max} joueurs{codeRegles && <> <BoutonRegles jeu={codeRegles} className="btn" /></>}</h3>
             <div className="choix-modes">
               {jeu.modes.map((m) => (
                 <button key={m.code} className={`mode${mode === m.code ? ' actif' : ''}`} onClick={() => setMode(m.code)}>

@@ -1,15 +1,14 @@
-SCOPA : 5e jeu de La Tour des As (sous-menu : UNO, Poker, Skyjo, Tarot, Scopa)
+FLUIDITE + ACCUEIL + REGLES + VOCABULAIRE CASINO
 
-PREREQUIS : lots precedents installes (tour-des-as-poker.zip, skyjo-tarot-integres.zip).
+INSTALLATION (a la racine du projet) : dezipper DIRECTEMENT a la racine (src\ existe deja), accepter de remplacer,
+puis  npx tsc --noEmit  et  git push.   Aucune migration SQL, aucune dependance.
+PREREQUIS : tous les lots precedents (poker, skyjo/tarot, scopa, aide poker).
 
-INSTALLATION (Windows, a la racine du projet) :
-  1. Dezipper DIRECTEMENT a la racine (src\, supabase\, scripts\, docs\ existent deja) et accepter de remplacer.
-  2. Supabase > SQL editor : executer supabase\migrations\20260114000000_scopa.sql
-     (sans cela, la creation d'un salon de Scopa echoue : cle etrangere sur le catalogue).
-  3. npx tsc --noEmit   puis   git push
-  4. Facultatif : mesurer l'equite des places entre IA :  npx tsx scripts/simuler-scopa.ts
+ATTENTION : src\app\globals.css (ajout en fin de fichier) et src\app\page.tsx sont REMPLACES. Si votre autre version les a modifies,
+reportez seulement : le bloc « Accueil : presentations de jeux compactes » en bas de globals.css, et le bloc « La Tour des As » de page.tsx.
 
-REGLES : 40 cartes italiennes, 2 a 4 joueurs (a 4 : equipes de deux, au choix). Prise obligatoire a valeur egale, sinon somme, sinon on pose.
-Scopa = table videe (sauf derniere prise). Points : cartes, deniers, settebello, primiera, + 1 par scopa. Objectif 11 par defaut.
-GAGES : comme UNO/Skyjo/Tarot (carte du jeu de couple, changer, valider, meme apres la fin). Le camp qui marque le moins a la manche designe un joueur.
-Fichiers MODIFIES : cartes/registre.ts, CartesConsole.tsx, CartesJoueur.tsx, app/page.tsx, docs/cartes/README.md
+A FAIRE DANS VERCEL (le plus gros gain de fluidite) :
+  Settings > Functions > Function Region : choisir la region la plus proche de votre base Supabase
+  (Supabase > Project Settings > Infrastructure : eu-west-3 = Paris => cdg1 ; eu-central-1 = Francfort => fra1 ; eu-west-1 = Irlande => dub1).
+  Par defaut Vercel execute vos fonctions a Washington (iad1) : chaque acces a la base traverse l'Atlantique (~90 ms) et une action en fait une dizaine.
+  Redeployer ensuite.

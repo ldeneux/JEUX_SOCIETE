@@ -75,19 +75,20 @@ export default function Accueil() {
               <span className="badge badge-ok coin">Jouable</span>
               <div className="contenu">
                 <h3>LA TOUR DES AS</h3>
-                <p>Tous les classiques réunis pour toute la famille. La table de casino à la maison : chacun sa main sur son téléphone, la table sur la télé. UNO, Poker Texas Hold’em, Skyjo, Tarot et Scopa sont jouables.</p>
+                <p>Tous les classiques réunis pour toute la famille. La table de casino à la maison : chacun sa main sur son téléphone, la table sur la télé. UNO, Poker, Skyjo, Tarot et Scopa : touche 📖 pour lire la règle.</p>
                 <div className="rang">
                   <span className="puce">2–8 joueurs</span>
                   <span className="puce">UNO · Poker · Skyjo · Tarot · Scopa</span>
                   <span className="puce">20 à 45 min</span>
                   <span className="puce">🤖 IA acceptées</span>
                 </div>
-                <div className="actions-jeu">
-                  <Link href="/console?jeu=uno" className="btn btn-or">Jouer à UNO</Link>
-                  <Link href="/console?jeu=poker" className="btn btn-or">Jouer au Poker</Link>
-                  <Link href="/console?jeu=skyjo" className="btn btn-or">Jouer à Skyjo</Link>
-                  <Link href="/console?jeu=tarot" className="btn btn-or">Jouer au Tarot</Link>
-                  <Link href="/console?jeu=scopa" className="btn btn-or">Jouer à la Scopa</Link>
+                <div className="actions-jeu jeux-mini">
+                  {([['uno', 'UNO'], ['poker', 'Poker'], ['skyjo', 'Skyjo'], ['tarot', 'Tarot'], ['scopa', 'Scopa']] as const).map(([code, nom]) => (
+                    <span key={code} className="duo">
+                      <Link href={`/console?jeu=${code}`} className="btn btn-or">{nom}</Link>
+                      <BoutonRegles jeu={code} className="btn" etiquette={`Règle du jeu : ${nom}`}>📖</BoutonRegles>
+                    </span>
+                  ))}
                 </div>
               </div>
             </article>

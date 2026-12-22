@@ -64,16 +64,6 @@ export function TarotJoueur({ code, vue, version }: { code: string; vue: VueJoue
         </div>
         {u.contratNom && <div className={css.bandeauContrat}>{nom(u.preneurId!)} : <strong>{u.contratNom}</strong>{u.roiAppele ? ` · roi de ${NOM_COULEUR[u.roiAppele]} appelé${u.partenaireId ? ` · partenaire : ${nom(u.partenaireId)}` : ''}` : ''}{u.moi.estPartenaire ? ' · (tu es son partenaire, en secret)' : ''}</div>}
 
-        <div className={css.adversaires}>
-          {u.joueurs.filter((j) => j.id !== u.moi.id).map((j) => (
-            <div key={j.id} className={`${css.adv}${j.courant ? ` ${css.courant}` : ''}`}>
-              <b>{j.ia ? '🤖 ' : ''}{j.pseudo}</b>
-              <span className={css.cartes}>🃏 {j.cartes}</span>
-              <small>{j.victoires} pli{j.victoires > 1 ? 's' : ''}{j.preneur ? <span className={`${css.etiquette} ${css.rouge}`}>Preneur</span> : j.partenaire ? <span className={css.etiquette}>Partenaire</span> : j.enchere && u.phase === 'encheres' ? <span className={css.etiquette}>{j.enchere}</span> : null}</small>
-            </div>
-          ))}
-        </div>
-
         <div className={css.table} style={{ flexDirection: 'column', gap: '.6rem' }}>
           {u.phase === 'jeu' || u.phase === 'entre' ? (
             <>
@@ -127,6 +117,16 @@ export function TarotJoueur({ code, vue, version }: { code: string; vue: VueJoue
             return <div key={c.code} style={duChien ? { outline: '2px solid #ffd374', borderRadius: 6 } : undefined}><CarteTarot code={c.code} largeur={64} jouable={clair} choisie={choisie} onClick={() => toucher(c)} /></div>;
           })}
         </div>
+        <div className={css.adversaires}>
+          {u.joueurs.filter((j) => j.id !== u.moi.id).map((j) => (
+            <div key={j.id} className={`${css.adv}${j.courant ? ` ${css.courant}` : ''}`}>
+              <b>{j.ia ? '🤖 ' : ''}{j.pseudo}</b>
+              <span className={css.cartes}>🃏 {j.cartes}</span>
+              <small>{j.victoires} pli{j.victoires > 1 ? 's' : ''}{j.preneur ? <span className={`${css.etiquette} ${css.rouge}`}>Preneur</span> : j.partenaire ? <span className={css.etiquette}>Partenaire</span> : j.enchere && u.phase === 'encheres' ? <span className={css.etiquette}>{j.enchere}</span> : null}</small>
+            </div>
+          ))}
+        </div>
+
         {u.poignees.length > 0 && <div className={css.journal}>{u.poignees.map((p) => <div key={p.joueur}>Poignée {p.niveau} de {nom(p.joueur)} : {p.atouts.map((a) => a.slice(1)).join(', ')}</div>)}</div>}
         <div className={css.journal}>{u.journal.slice(0, 3).map((l) => <div key={l.n}>{l.texte}</div>)}</div>
       </div>

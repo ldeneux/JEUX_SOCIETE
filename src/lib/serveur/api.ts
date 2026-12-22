@@ -3,6 +3,7 @@ import { ErreurJeu, jouerIA } from '../jeux/moteur';
 import { obtenirModule } from '../jeux/registre';
 import { creerDepot } from './depot';
 import { creerDiffuseur } from './diffuseur';
+import { creerRoster } from './roster';
 import { ErreurHttp, sbService, type Sb } from './supabase';
 import { mettreAJourFraicheur } from './fraicheur';
 
@@ -24,11 +25,19 @@ export async function repondre(f: () => Promise<unknown>): Promise<Response> {
   }
 }
 
+type Utilisateur = NonNullable<Awaited<ReturnType<Sb['auth']['getUser']>>['data']['user']>;
+/** Vérifier un jeton coûte un aller-retour vers Supabase Auth : on mémorise le résultat 60 s (instance « chaude » de la fonction). */
+const jetonsVerifies = new Map<string, { user: Utilisateur; expire: number }>();
+
 export async function utilisateur(req: Request, sb: Sb) {
   const token = req.headers.get('authorization')?.replace(/^Bearer\s+/i, '');
   if (!token) throw new ErreurHttp(401, 'Non connecté');
+  const connu = jetonsVerifies.get(token);
+  if (connu && connu.expire > Date.now()) return connu.user;
   const { data, error } = await sb.auth.getUser(token);
   if (error || !data.user) throw new ErreurHttp(401, 'Session invalide');
+  if (jetonsVerifies.size > 500) jetonsVerifies.clear();
+  jetonsVerifies.set(token, { user: data.user, expire: Date.now() + 60_000 });
   return data.user;
 }
 
@@ -57,10 +66,12 @@ async function codesGagesCouple(sb: Sb, intensiteMax: number): Promise<string[]>
   return (data ?? []).map((x: { code: string }) => x.code);
 }
 
-export function creerDeps(sb: Sb, salon: Salon) {
+/** `joueursEnCache` : la liste des joueurs est lue une seule fois (actions de jeu, où elle ne change pas). */
+export function creerDeps(sb: Sb, salon: Salon, opts: { joueursEnCache?: boolean } = {}) {
+  const roster = opts.joueursEnCache ? creerRoster(sb) : undefined;
   return {
-    depot: creerDepot(sb),
-    diffuseur: creerDiffuseur(sb, salon.hote_id),
+    depot: creerDepot(sb, roster),
+    diffuseur: creerDiffuseur(sb, salon.hote_id, roster),
     pause: (ms: number) => new Promise<void>((r) => setTimeout(r, ms)),
     gagesCouple: (intensiteMax: number) => codesGagesCouple(sb, intensiteMax),
   };
@@ -82,8 +93,8 @@ export async function finaliserSiBesoin(sb: Sb, salon: Salon, etat: unknown) {
  * À appeler après chaque démarrage / action / tick : fait jouer les IA, puis, si la partie est finie,
  * met à jour le salon et la fraîcheur des rôles.
  */
-export async function apresTransition(sb: Sb, salon: Salon) {
-  await jouerIA(creerDeps(sb, salon), salon.id);
+export async function apresTransition(sb: Sb, salon: Salon, deps: ReturnType<typeof creerDeps> = creerDeps(sb, salon)) {
+  await jouerIA(deps, salon.id);
   const { data } = await sb.from('plateforme_etats').select('etat').eq('salon_id', salon.id).maybeSingle();
   if (data?.etat) await finaliserSiBesoin(sb, salon, data.etat);
 }

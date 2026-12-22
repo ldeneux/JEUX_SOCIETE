@@ -1,5 +1,6 @@
 import { demarrerPartie } from '@/lib/jeux/moteur';
 import { obtenirModule } from '@/lib/jeux/registre';
+import { after } from 'next/server';
 import { ErreurHttp } from '@/lib/serveur/supabase';
 import { chargerFraicheur } from '@/lib/serveur/fraicheur';
 import { creerDepot } from '@/lib/serveur/depot';
@@ -44,6 +45,7 @@ export async function POST(req: Request, { params }: Params) {
       throw e;
     }
     await sb.from('plateforme_salons').update({ statut: 'en_cours' }).eq('id', salon.id);
-    await apresTransition(sb, { ...salon, statut: 'en_cours' }); // les IA jouent leurs premières actions
+    // Les IA jouent leurs premières actions APRÈS la réponse : la console n'attend plus leur rythme.
+    after(async () => { try { await apresTransition(sb, { ...salon, statut: 'en_cours' }); } catch (e) { console.error('ia', e); } });
   });
 }

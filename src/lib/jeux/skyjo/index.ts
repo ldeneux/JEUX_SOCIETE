@@ -57,7 +57,7 @@ export const skyjo: JeuModule<EtatS, Config> = {
   vueJoueur: vueJoueurS,
   resultat,
   ia: iaS,
-  pauseIASecondes: 2,
+  pauseIASecondes: 1,
   prochaineIA: (d) => d.iaPretA,
   planifierIA: (d, quand) => ({ ...d, iaPretA: quand }),
 };

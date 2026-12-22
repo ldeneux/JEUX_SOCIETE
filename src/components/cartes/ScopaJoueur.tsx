@@ -78,15 +78,6 @@ export function ScopaJoueur({ code, vue, version }: { code: string; vue: VueJoue
           {u.phase === 'jeu' && !fin && <span className={`${css.timer}${m.monTour && reste < 10 ? ` ${css.urgent}` : ''}`}>⏱ {Math.ceil(reste)} s</span>}
         </div>
 
-        <div className={sc.rangeeJoueurs}>
-          {autres.map((j) => (
-            <div key={j.id} className={`${sc.joueurSc}${j.courant ? ` ${sc.courant}` : ''}`} style={{ minWidth: '5.5rem', padding: '.3rem .6rem' }}>
-              <b style={{ fontSize: '.85rem' }}>{j.ia ? '🤖 ' : ''}{j.pseudo}</b>
-              <div className={sc.mains}>{Array.from({ length: j.cartesEnMain }, (_, k) => <CarteScopa key={k} dos largeur={18} />)}</div>
-            </div>
-          ))}
-        </div>
-
         <div className={sc.tableScopa}>
           {u.table.length ? u.table.map((t) => {
             const actif = carte !== null && options.length > 0;
@@ -121,6 +112,15 @@ export function ScopaJoueur({ code, vue, version }: { code: string; vue: VueJoue
               : <button type="button" className={`${css.bouton} ${css.or}`} disabled={envoi || !valide} onClick={() => void envoyer('jouer', { carte, prise })}>Prendre{prise.length ? ` (${prise.length})` : ''}</button>}
           </div>
         )}
+
+        <div className={sc.rangeeJoueurs}>
+          {autres.map((j) => (
+            <div key={j.id} className={`${sc.joueurSc}${j.courant ? ` ${sc.courant}` : ''}`} style={{ minWidth: '5.5rem', padding: '.3rem .6rem' }}>
+              <b style={{ fontSize: '.85rem' }}>{j.ia ? '🤖 ' : ''}{j.pseudo}</b>
+              <div className={sc.mains}>{Array.from({ length: j.cartesEnMain }, (_, k) => <CarteScopa key={k} dos largeur={18} />)}</div>
+            </div>
+          ))}
+        </div>
 
         <div className={sc.tableauScores}>
           {u.unites.map((x) => (

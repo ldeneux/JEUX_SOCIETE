@@ -2,6 +2,7 @@ import { creerRng } from '@/lib/jeux/contract';
 import { tirerNomsIA } from '@/lib/jeux/ia-noms';
 import { demarrerPartie } from '@/lib/jeux/moteur';
 import { obtenirModule } from '@/lib/jeux/registre';
+import { after } from 'next/server';
 import { ErreurHttp } from '@/lib/serveur/supabase';
 import { chargerFraicheur } from '@/lib/serveur/fraicheur';
 import { apresTransition, creerDeps, nbIA, repondre, salonParCode, sbService, utilisateur, type Params } from '@/lib/serveur/api';
@@ -49,6 +50,7 @@ export async function POST(req: Request, { params }: Params) {
       throw e;
     }
     await sb.from('plateforme_salons').update({ statut: 'en_cours' }).eq('id', salon.id);
-    await apresTransition(sb, { ...salon, statut: 'en_cours' }); // les IA jouent leurs premières actions
+    // Les IA jouent leurs premières actions APRÈS la réponse : la console n'attend plus leur rythme.
+    after(async () => { try { await apresTransition(sb, { ...salon, statut: 'en_cours' }); } catch (e) { console.error('ia', e); } });
   });
 }

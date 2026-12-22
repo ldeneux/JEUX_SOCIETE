@@ -907,3 +907,18 @@ div.ap-pill { cursor: default; }
 .el-peuples-choix { display: flex; flex-wrap: wrap; justify-content: center; gap: .35em; }
 .el-contre { padding: .3em .5em; border-radius: .6em; background: rgba(255,255,255,.04); } .el-contre .el-etiq { display: inline-flex; align-items: center; gap: .3em; color: #e5e7eb; } .el-contre .el-etiq i { width: .7em; height: .7em; border-radius: 50%; background: var(--c); } .el-reponse { color: #9ca3af; font-size: .85em; }
 @media (max-width: 1000px) { .el-console { height: auto; min-height: 100svh; overflow: visible; } .el-corps { grid-template-columns: 1fr; } .el-svg { min-height: 40vh; } .el-joueurs { grid-auto-flow: row; } }
+
+/* Accueil : présentations de jeux compactes, deux par ligne (1/4 de la surface d'avant) */
+.liste-bannieres { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; align-items: start; }
+@media (max-width: 640px) { .liste-bannieres { grid-template-columns: 1fr; } }
+.liste-bannieres .banniere { border-radius: 16px; }
+.liste-bannieres .banniere.visuel > .contenu { padding: .75rem .9rem .95rem; gap: .45rem; }
+.liste-bannieres .banniere h3 { font-size: clamp(.95rem, 1.5vw, 1.15rem); }
+.liste-bannieres .banniere p { font-size: .8rem; line-height: 1.35; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.liste-bannieres .banniere .rang { gap: .3rem; }
+.liste-bannieres .banniere .rang .puce { font-size: .66rem; padding: .08rem .45rem; }
+.liste-bannieres .banniere .btn { padding: .3rem .75rem; font-size: .78rem; border-radius: 999px; }
+.liste-bannieres .banniere .coin { top: .5rem; left: .5rem; font-size: .66rem; padding: .1rem .5rem; }
+.liste-bannieres .actions-jeu, .liste-bannieres .banniere .contenu > div:last-child { display: flex; flex-wrap: wrap; gap: .35rem; align-items: center; }
+.jeux-mini .duo { display: inline-flex; gap: .15rem; align-items: center; }
+.jeux-mini .duo .btn:last-child { padding-inline: .5rem; }

@@ -73,17 +73,6 @@ export function PokerJoueur({ code, vue, version }: { code: string; vue: VueJoue
           {u.phase !== 'abattage' && !fin && <span className={`${css.timer}${m.monTour && reste < 10 ? ` ${css.urgent}` : ''}`}>⏱ {Math.ceil(reste)} s</span>}
         </div>
 
-        <div className={pk.rangee}>
-          {autres.map((j) => (
-            <div key={j.id} className={`${pk.mini}${j.courant ? ` ${pk.courant}` : ''}`} style={{ opacity: j.elimine ? .45 : 1 }}>
-              <b>{j.donneur ? 'Ⓓ ' : ''}{j.ia ? '🤖 ' : ''}{j.pseudo}</b>
-              <div>🪙 {j.jetons}{j.mise > 0 ? ` · mise ${j.mise}` : ''}</div>
-              <small>{j.elimine ? 'éliminé' : j.rachat ? 'à sec' : j.tapis ? 'tapis' : j.couche ? 'couché' : u.variante === 'strip' ? `👕 ${j.vetements}` : ' '}</small>
-              {j.reveles && <div className={pk.cartesSiege}>{j.reveles.map((c) => <CartePoker key={c} code={c} largeur={26} />)}</div>}
-            </div>
-          ))}
-        </div>
-
         <div className={pk.zoneTable}>
           <span className={pk.phase}>{PHASES[u.phase]}</span>
           <div className={pk.tableau}>{Array.from({ length: 5 }, (_, i) => <CartePoker key={i} code={u.tableau[i]} largeur={54} />)}</div>
@@ -148,6 +137,17 @@ export function PokerJoueur({ code, vue, version }: { code: string; vue: VueJoue
             <button type="button" className={css.bouton} disabled={envoi} onClick={() => void envoyer('abandonner')}>Abandonner (je sors de la partie)</button>
           </div>
         )}
+
+        <div className={pk.rangee}>
+          {autres.map((j) => (
+            <div key={j.id} className={`${pk.mini}${j.courant ? ` ${pk.courant}` : ''}`} style={{ opacity: j.elimine ? .45 : 1 }}>
+              <b>{j.donneur ? 'Ⓓ ' : ''}{j.ia ? '🤖 ' : ''}{j.pseudo}</b>
+              <div>🪙 {j.jetons}{j.mise > 0 ? ` · mise ${j.mise}` : ''}</div>
+              <small>{j.elimine ? 'éliminé' : j.rachat ? 'à sec' : j.tapis ? 'tapis' : j.couche ? 'couché' : u.variante === 'strip' ? `👕 ${j.vetements}` : ' '}</small>
+              {j.reveles && <div className={pk.cartesSiege}>{j.reveles.map((c) => <CartePoker key={c} code={c} largeur={26} />)}</div>}
+            </div>
+          ))}
+        </div>
 
         <div className={css.journal}>{u.journal.slice(0, 4).map((l) => <div key={l.n}>{l.texte}</div>)}</div>
       </div>

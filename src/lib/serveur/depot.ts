@@ -1,9 +1,11 @@
 import type { Evenement, Joueur } from '../jeux/contract';
 import type { Depot, EtatStocke } from '../jeux/moteur';
+import type { Roster } from './roster';
 import type { Sb } from './supabase';
 
 /** Implémentation Supabase du dépôt d'état (jeux.plateforme_etats, jeux.plateforme_journal). */
-export function creerDepot(sb: Sb): Depot {
+/** `roster` (facultatif) : liste des joueurs lue une seule fois par requête (voir roster.ts). */
+export function creerDepot(sb: Sb, roster?: Roster): Depot {
   return {
     async charger(salonId) {
       const { data, error } = await sb.from('plateforme_etats').select('*').eq('salon_id', salonId).maybeSingle();
@@ -35,6 +37,7 @@ export function creerDepot(sb: Sb): Depot {
     },
 
     async joueurs(salonId): Promise<Joueur[]> {
+      if (roster) return (await roster(salonId)).map((j) => ({ id: j.id, pseudo: j.pseudo, place: j.place, ia: j.est_ia })) as Joueur[];
       const { data, error } = await sb.from('plateforme_joueurs').select('id,pseudo,place,est_ia').eq('salon_id', salonId).order('place');
       if (error) throw error;
       return (data ?? []).map((j: { id: string; pseudo: string; place: number; est_ia: boolean }) => ({
@@ -43,6 +46,7 @@ export function creerDepot(sb: Sb): Depot {
     },
 
     async joueurDeUser(salonId, userId) {
+      if (roster) return (await roster(salonId)).find((j) => j.user_id === userId)?.id ?? null;
       const { data, error } = await sb.from('plateforme_joueurs').select('id').eq('salon_id', salonId).eq('user_id', userId).maybeSingle();
       if (error) throw error;
       return data?.id ?? null;

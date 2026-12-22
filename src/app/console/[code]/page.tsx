@@ -132,6 +132,7 @@ export default function ConsolePartie() {
   const total = humains + ia;
   const enquete = salon?.jeu_code === 'archives';
   const eld = salon?.jeu_code === 'eldoria';
+  const loups = salon?.jeu_code === 'loupgarou';
   const modeNom = manifeste?.modes.find((m) => m.code === salon?.mode)?.nom ?? salon?.mode;
 
   async function changerIA(n: number) {
@@ -151,19 +152,19 @@ export default function ConsolePartie() {
         </div>
         <div className="salon-corps">
           <div className="panneau" style={{ textAlign: 'center' }}>
-            <div className="etiquette">Rejoindre la partie</div>
+            <div className="etiquette">{loups || enquete || eld ? 'Rejoindre la partie' : 'Prendre place à la table'}</div>
             <div className="qr">{url && <QRCodeSVG value={url} size={220} level="M" />}</div>
             <div className="code-geant">{code}</div>
             <div style={{ color: 'var(--doux)', fontSize: '.9rem' }}>Scanne le QR code ou va sur <strong style={{ color: 'var(--texte)' }}>{url.replace(/^https?:\/\//, '').split('?')[0]}</strong> et saisis le code.</div>
           </div>
           <div className="panneau">
-            <h2 style={{ fontSize: '1.4rem' }}>{enquete ? 'Aux Archives' : eld ? 'Dans le royaume' : 'Au village'} : {humains} {enquete ? 'enquêteur' : 'humain'}{humains > 1 ? 's' : ''}{ia > 0 ? ` + ${ia} IA` : ''}</h2>
+            <h2 style={{ fontSize: '1.4rem' }}>{enquete ? 'Aux Archives' : eld ? 'Dans le royaume' : loups ? 'Au village' : 'À la table'} : {humains} {enquete ? 'enquêteur' : 'humain'}{humains > 1 ? 's' : ''}{ia > 0 ? ` + ${ia} IA` : ''}</h2>
             <div className="joueurs-salle">
               {joueurs.filter((j) => !j.est_ia).map((j) => (
                 <div key={j.id} className="joueur-puce"><span className="avatar">{j.pseudo.slice(0, 1).toUpperCase()}</span>{j.pseudo}</div>
               ))}
               {ia > 0 && <div className="joueur-puce"><span className="avatar">🤖</span>{ia} {enquete ? 'enquêteur' : 'joueur'}{ia > 1 ? 's' : ''} IA</div>}
-              {humains === 0 && ia === 0 && <span style={{ color: 'var(--doux)' }}>{enquete ? 'En attente des premiers enquêteurs…' : eld ? 'En attente des premiers seigneurs…' : 'En attente des premiers habitants…'}</span>}
+              {humains === 0 && ia === 0 && <span style={{ color: 'var(--doux)' }}>{enquete ? 'En attente des premiers enquêteurs…' : eld ? 'En attente des premiers seigneurs…' : loups ? 'En attente des premiers habitants…' : 'En attente des premiers joueurs…'}</span>}
             </div>
 
             <div className="ligne-ia">
