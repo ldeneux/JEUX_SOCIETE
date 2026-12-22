@@ -920,5 +920,3 @@ div.ap-pill { cursor: default; }
 .liste-bannieres .banniere .btn { padding: .3rem .75rem; font-size: .78rem; border-radius: 999px; }
 .liste-bannieres .banniere .coin { top: .5rem; left: .5rem; font-size: .66rem; padding: .1rem .5rem; }
 .liste-bannieres .actions-jeu, .liste-bannieres .banniere .contenu > div:last-child { display: flex; flex-wrap: wrap; gap: .35rem; align-items: center; }
-.jeux-mini .duo { display: inline-flex; gap: .15rem; align-items: center; }
-.jeux-mini .duo .btn:last-child { padding-inline: .5rem; }

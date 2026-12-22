@@ -7,6 +7,7 @@ import { poker } from '../poker';
 import { scopa } from '../scopa';
 import { skyjo } from '../skyjo';
 import { tarot } from '../tarot';
+import { trivial } from '../trivial';
 import { uno } from '../uno';
 
 export const JEUX_DE_CARTES: Record<string, JeuModule<any, any>> = {
@@ -15,6 +16,7 @@ export const JEUX_DE_CARTES: Record<string, JeuModule<any, any>> = {
   skyjo,
   tarot,
   scopa,
+  trivial,
 };
 
 export const estJeuDeCartes = (code: string | null | undefined): boolean => !!code && code in JEUX_DE_CARTES;

@@ -1,0 +1,58 @@
+/**
+ * BANQUE DE QUESTIONS : thèmes + questions d'une édition. Les données vivent dans data/*.ts (générées depuis le classeur Excel).
+ * Une question porte la bonne réponse et trois mauvaises, chacune avec sa ligne d'explication ; l'ordre des choix est mélangé à chaque tirage.
+ */
+import { TRANCHES, type Tranche } from './config';
+import { BANQUE_CLASSIQUE } from './data/classique';
+
+export interface ThemeTr { id: string; nom: string; emoji?: string; couleur?: string; image?: string }
+export interface QuestionTr {
+  id: string;
+  theme: string;
+  /** Première tranche = principale ; les suivantes sont des passerelles. */
+  ages: Tranche[];
+  difficulte: 1 | 2 | 3;
+  question: string;
+  bonne: string;
+  faux: [string, string, string];
+  /** Une ligne par mauvaise réponse (même ordre que `faux`). */
+  explFaux: [string, string, string];
+  /** Explication courte, faite pour être lue à voix haute (1 à 3 phrases). */
+  orale: string;
+  /** Anecdote détaillée (facultative à l'affichage). */
+  detail: string;
+  /** Image affichée à la révélation (jamais avec la question, elle donnerait la réponse). */
+  image?: string;
+}
+export interface Banque { edition: { id: string; nom: string }; themes: ThemeTr[]; questions: QuestionTr[] }
+
+let active: Banque = BANQUE_CLASSIQUE;
+export const banqueActive = (): Banque => active;
+/** Pour les tests (ou une autre édition) : remplace la banque courante. */
+export const utiliserBanque = (b: Banque): void => { active = b; };
+export const banqueParDefaut = (): Banque => BANQUE_CLASSIQUE;
+
+/** Thèmes qui possèdent au moins une question. */
+export const themesJouables = (b: Banque = active): ThemeTr[] => b.themes.filter((t) => b.questions.some((q) => q.theme === t.id));
+
+/** Liste des anomalies d'une banque (vide = saine). Sert aux tests et à l'import. */
+export function validerBanque(b: Banque): string[] {
+  const err: string[] = [];
+  const ids = new Set<string>();
+  const themes = new Set(b.themes.map((t) => t.id));
+  for (const q of b.questions) {
+    const p = q.id;
+    if (ids.has(q.id)) err.push(`${p} : identifiant en double`);
+    ids.add(q.id);
+    if (!themes.has(q.theme)) err.push(`${p} : thème inconnu (${q.theme})`);
+    if (!q.ages.length || !q.ages.every((a) => (TRANCHES as readonly string[]).includes(a))) err.push(`${p} : tranches d’âge invalides`);
+    if (![1, 2, 3].includes(q.difficulte)) err.push(`${p} : difficulté invalide`);
+    const choix = [q.bonne, ...q.faux];
+    if (choix.some((c) => !c.trim())) err.push(`${p} : choix vide`);
+    if (new Set(choix).size !== 4) err.push(`${p} : choix en double`);
+    if (q.explFaux.some((e) => !e.trim())) err.push(`${p} : explication de mauvaise réponse manquante`);
+    if (!q.orale.trim()) err.push(`${p} : explication orale manquante`);
+    if (q.question.length > 160) err.push(`${p} : question trop longue pour être lue à voix haute`);
+  }
+  return err;
+}

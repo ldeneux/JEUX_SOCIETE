@@ -4,6 +4,7 @@ import { PokerJoueur } from './PokerJoueur';
 import { ScopaJoueur } from './ScopaJoueur';
 import { SkyjoJoueur } from './SkyjoJoueur';
 import { TarotJoueur } from './TarotJoueur';
+import { TrivialJoueur } from './TrivialJoueur';
 import { UnoJoueur } from './UnoJoueur';
 
 /** Répartiteur de l'écran joueur des jeux de cartes : un nouveau jeu = un `case` ici et une ligne dans lib/jeux/cartes/registre.ts. */
@@ -13,6 +14,7 @@ export function CartesJoueur({ jeu, code, vue, version }: { jeu: string; code: s
     case 'scopa': return <ScopaJoueur code={code} vue={vue} version={version} />;
     case 'skyjo': return <SkyjoJoueur code={code} vue={vue} version={version} />;
     case 'tarot': return <TarotJoueur code={code} vue={vue} version={version} />;
+    case 'trivial': return <TrivialJoueur code={code} vue={vue} version={version} />;
     case 'poker': return <PokerJoueur code={code} vue={vue} version={version} />;
     default: return null;
   }

@@ -1,0 +1,63 @@
+/**
+ * Importe un ou plusieurs lots de questions (classeurs Excel du Trivial Poursuit) vers la banque du jeu.
+ *
+ *   npx tsx scripts/importer-trivial.ts lot1.xlsx [lot2.xlsx …] [--valides] > src/lib/jeux/trivial/data/classique.ts
+ *
+ * Feuille « Questions » : question_id (ex. CLA-DA-001 = édition CLA, thème DA, n° 001), ages_cibles, difficulte, question, choix_a à choix_d,
+ * reponse_code, explication_orale, explication_detaillee, expl_a à expl_d, image_url, statut. Feuille « Themes » : code, nom, emoji, couleur.
+ * `--valides` : n'importe que les questions au statut « valide » (par défaut : tout, brouillons compris). Les doublons d'identifiant sont refusés.
+ */
+import readXlsxFile from 'read-excel-file/node';
+import type { Banque, QuestionTr, ThemeTr } from '../src/lib/jeux/trivial/banque';
+import { validerBanque } from '../src/lib/jeux/trivial/banque';
+
+type Ligne = unknown[];
+const txt = (v: unknown) => (v == null ? '' : String(v).trim());
+
+async function main() {
+  const args = process.argv.slice(2);
+  const valides = args.includes('--valides');
+  const fichiers = args.filter((a) => !a.startsWith('--'));
+  if (!fichiers.length) throw new Error('Usage : tsx scripts/importer-trivial.ts <lot.xlsx> [...] [--valides] > src/lib/jeux/trivial/data/classique.ts');
+  const themes = new Map<string, ThemeTr>();
+  const questions: QuestionTr[] = [];
+  let edition = { id: 'ED_CLA', nom: 'Classique' };
+
+  for (const f of fichiers) {
+    const feuilles = (await readXlsxFile(f)) as unknown as { sheet: string; data: Ligne[] }[];
+    const lire = (nom: string) => {
+      const lignes = feuilles.find((x) => x.sheet === nom)?.data;
+      if (!lignes?.length) return [] as Record<string, string>[];
+      const ent = lignes[0].map(txt);
+      return lignes.slice(1).filter((r) => r.some((c) => txt(c))).map((r) => Object.fromEntries(ent.map((h, i) => [h, txt(r[i])])));
+    };
+    const th = new Map(lire('Themes').map((t) => [t.code, t]));
+    for (const r of lire('Questions')) {
+      if (valides && r.statut !== 'valide') continue;
+      const [ed, code] = r.question_id.split('-');
+      const themeId = `TH_${ed}_${code}`;
+      if (!themes.has(themeId)) {
+        const t = th.get(code);
+        themes.set(themeId, { id: themeId, nom: t?.nom || code, emoji: t?.emoji || '🎲', couleur: t?.couleur || '#d4af5a' });
+      }
+      if (r.edition_id) edition = { id: r.edition_id, nom: edition.nom };
+      const ch: Record<string, string> = { A: r.choix_a, B: r.choix_b, C: r.choix_c, D: r.choix_d };
+      const ex: Record<string, string> = { A: r.expl_a, B: r.expl_b, C: r.expl_c, D: r.expl_d };
+      const autres = ['A', 'B', 'C', 'D'].filter((l) => l !== r.reponse_code);
+      const q: QuestionTr = {
+        id: r.question_id, theme: themeId, ages: r.ages_cibles.split(',').map((a) => a.trim()) as QuestionTr['ages'],
+        difficulte: Number(r.difficulte) as QuestionTr['difficulte'], question: r.question, bonne: ch[r.reponse_code],
+        faux: autres.map((l) => ch[l]) as QuestionTr['faux'], explFaux: autres.map((l) => ex[l]) as QuestionTr['explFaux'],
+        orale: r.explication_orale, detail: r.explication_detaillee,
+      };
+      if (r.image_url) q.image = r.image_url;
+      questions.push(q);
+    }
+  }
+  const banque: Banque = { edition, themes: [...themes.values()], questions };
+  const err = validerBanque(banque);
+  if (err.length) { console.error(`${err.length} anomalie(s) :\n- ${err.join('\n- ')}`); process.exit(1); }
+  process.stdout.write(`/** Banque de questions de l’édition ${edition.nom} (générée par scripts/importer-trivial.ts depuis les classeurs Excel : ne pas modifier à la main). */\nimport type { Banque } from '../banque';\n\nexport const BANQUE_CLASSIQUE: Banque = ${JSON.stringify(banque, null, 1)};\n`);
+  console.error(`${questions.length} questions, ${themes.size} thème(s).`);
+}
+main().catch((e) => { console.error(e); process.exit(1); });

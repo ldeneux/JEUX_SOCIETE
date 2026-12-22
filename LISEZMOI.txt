@@ -1,14 +1,19 @@
-FLUIDITE + ACCUEIL + REGLES + VOCABULAIRE CASINO
+REGLE UNIQUE + TRIVIAL POURSUIT (6e jeu de La Tour des As)
 
-INSTALLATION (a la racine du projet) : dezipper DIRECTEMENT a la racine (src\ existe deja), accepter de remplacer,
-puis  npx tsc --noEmit  et  git push.   Aucune migration SQL, aucune dependance.
-PREREQUIS : tous les lots precedents (poker, skyjo/tarot, scopa, aide poker).
+PREREQUIS : lots precedents installes (jusqu'a fluidite-accueil-regles.zip).
 
-ATTENTION : src\app\globals.css (ajout en fin de fichier) et src\app\page.tsx sont REMPLACES. Si votre autre version les a modifies,
-reportez seulement : le bloc « Accueil : presentations de jeux compactes » en bas de globals.css, et le bloc « La Tour des As » de page.tsx.
+INSTALLATION (a la racine du projet) :
+  1. Dezipper DIRECTEMENT a la racine (src\, scripts\, docs\, supabase\ et lots\ ) et accepter de remplacer.
+  2. Supabase > SQL editor : executer supabase\migrations\20260115000000_trivial.sql
+     (sans cela, la creation d'une table de Trivial Poursuit echoue : cle etrangere sur le catalogue).
+  3. package.json > "scripts" : ajouter
+       "sim:trivial": "tsx scripts/simuler-trivial.ts",
+       "import:trivial": "tsx scripts/importer-trivial.ts"
+  4. npx tsc --noEmit   puis   git push
 
-A FAIRE DANS VERCEL (le plus gros gain de fluidite) :
-  Settings > Functions > Function Region : choisir la region la plus proche de votre base Supabase
-  (Supabase > Project Settings > Infrastructure : eu-west-3 = Paris => cdg1 ; eu-central-1 = Francfort => fra1 ; eu-west-1 = Irlande => dub1).
-  Par defaut Vercel execute vos fonctions a Washington (iad1) : chaque acces a la base traverse l'Atlantique (~90 ms) et une action en fait une dizaine.
-  Redeployer ensuite.
+REGLE UNIQUE : une seule regle du jeu pour toute La Tour des As (introduction + un chapitre par jeu).
+Les anciens fichiers decks\uno.ts, poker.ts, skyjo.ts, tarot.ts, scopa.ts RESTENT : ce sont les sources des chapitres (ne pas les supprimer).
+Sur l'accueil : un seul bouton « Regle du jeu » ; dans la console : le bouton ouvre la regle au chapitre du jeu choisi.
+
+TRIVIAL POURSUIT : nom affiche partout (console, telephone, catalogue). Code technique inchange : trivial (/console?jeu=trivial).
+Questions : docs\cartes\TRIVIAL.md (34 questions « brouillon » a relire avant de les passer en « valide »).

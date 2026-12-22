@@ -1,0 +1,45 @@
+/* Trivial Poursuit : module CSS, aucune collision avec le reste de l'application. S'appuie sur cartes.module.css pour le fond, les boutons et les fenêtres. */
+.carteQ { display: grid; gap: .9rem; padding: 1.1rem 1.3rem; border-radius: 20px; background: #0f2447; border: 1px solid #6fa88a; box-shadow: 0 12px 40px rgba(0, 0, 0, .55); }
+.theme { display: inline-flex; align-items: center; gap: .4rem; justify-self: start; padding: .25rem .8rem; border-radius: 99px; color: #0b1b3a; font-weight: 800; font-size: .85rem; }
+.question { margin: 0; font: 700 clamp(1.25rem, 2.6vw, 2.3rem)/1.25 Georgia, 'Times New Roman', serif; color: #f2f4f8; }
+.choix { display: grid; grid-template-columns: 1fr 1fr; gap: .7rem; }
+.choix.mobile { grid-template-columns: 1fr; }
+.choixCase { display: flex; align-items: center; gap: .8rem; padding: .8rem 1rem; border-radius: 14px; background: #14294f; border: 2px solid #2c4a7a; color: #f2f4f8; font: 600 clamp(1rem, 1.8vw, 1.5rem) system-ui, sans-serif; text-align: left; }
+button.choixCase { cursor: pointer; min-height: 56px; }
+button.choixCase:disabled { opacity: .55; cursor: default; }
+.lettre { flex: none; display: grid; place-items: center; width: 2.3rem; height: 2.3rem; border-radius: 50%; background: #d4af5a; color: #0b1b3a; font-weight: 900; }
+.bonne { border-color: #8fc9a8; background: #1d4b3b; }
+.bonne .lettre { background: #8fc9a8; }
+.faute { border-color: #e0795f; background: #4a2a2a; }
+.faute .lettre { background: #e0795f; }
+.ligneExpl { display: block; font: 400 .82rem/1.35 system-ui, sans-serif; color: #b8c4d6; margin-top: .15rem; }
+.texteChoix { display: grid; }
+.revele { display: grid; gap: .6rem; padding: .9rem 1.1rem; border-radius: 16px; background: rgba(0, 0, 0, .45); border: 1px solid rgba(255, 211, 116, .4); }
+.revele.juste { border-color: #8fc9a8; }
+.revele h3 { margin: 0; font-size: 1.15rem; color: #ffd374; }
+.revele p { margin: 0; font-size: clamp(1rem, 1.7vw, 1.35rem); line-height: 1.45; color: #fff; }
+.revele img { max-width: 100%; max-height: 38vh; object-fit: contain; border-radius: 12px; justify-self: center; }
+.plus { font-size: .85rem; color: #b8c4d6; }
+.onde { display: inline-flex; align-items: flex-end; gap: 3px; height: 1.3rem; margin-right: .5rem; vertical-align: middle; }
+.onde i { width: 4px; background: #d4af5a; border-radius: 2px; animation: onde 1s ease-in-out infinite; }
+.onde i:nth-child(1) { height: 40%; animation-delay: 0s; } .onde i:nth-child(2) { height: 90%; animation-delay: .15s; } .onde i:nth-child(3) { height: 60%; animation-delay: .3s; }
+.onde i:nth-child(4) { height: 100%; animation-delay: .45s; } .onde i:nth-child(5) { height: 50%; animation-delay: .6s; }
+@keyframes onde { 0%, 100% { transform: scaleY(.45); } 50% { transform: scaleY(1); } }
+@media (prefers-reduced-motion: reduce) { .onde i { animation: none; } }
+.joueursQ { display: flex; gap: .5rem; flex-wrap: wrap; justify-content: center; }
+.joueurQ { min-width: 6.4rem; padding: .4rem .7rem; border-radius: 12px; background: rgba(0, 0, 0, .5); border: 2px solid transparent; text-align: center; font-size: .85rem; }
+.joueurQ.courant { border-color: #ffd374; box-shadow: 0 0 16px rgba(255, 211, 116, .55); }
+.joueurQ b { display: block; font-size: .95rem; }
+.joueurQ small { color: #d8cf9a; }
+.pastilles { display: flex; gap: .2rem; justify-content: center; margin-top: .2rem; }
+.pastilles i { width: .55rem; height: .55rem; border-radius: 50%; background: rgba(255, 255, 255, .22); }
+.pastilles i.ok { background: #ffd374; }
+.ages { display: grid; gap: .6rem; }
+.ages button, .cartesTheme button { display: flex; align-items: center; gap: .7rem; min-height: 56px; padding: .6rem 1rem; border-radius: 14px; border: 2px solid #2c4a7a; background: #14294f; color: #fff; font: 700 1rem system-ui, sans-serif; text-align: left; cursor: pointer; }
+.ages button:disabled, .cartesTheme button:disabled { opacity: .5; cursor: default; }
+.cartesTheme { display: grid; grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr)); gap: .7rem; }
+.cartesTheme button { flex-direction: column; justify-content: center; text-align: center; min-height: 110px; }
+.cartesTheme .puce { display: grid; place-items: center; width: 3.4rem; height: 3.4rem; border-radius: 14px; color: #0b1b3a; font-size: 1.6rem; }
+.attendus { display: flex; gap: .4rem; flex-wrap: wrap; justify-content: center; }
+.attendus span { padding: .2rem .7rem; border-radius: 99px; background: rgba(0, 0, 0, .5); font-size: .9rem; }
+.attendus span.pret { background: #1d4b3b; }

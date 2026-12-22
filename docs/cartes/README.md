@@ -1,4 +1,4 @@
-# La Tour des As : jeux de cartes (UNO, Poker, Skyjo, Tarot, Scopa)
+# La Tour des As : jeux de cartes (UNO, Poker, Skyjo, Tarot, Scopa) et Trivial Poursuit
 
 Principe : **chaque joueur voit la table et sa main sur son téléphone ; la console voit la table, jamais une main.** Les cartes sont dessinées en SVG (créations originales, aucune image officielle). Usage familial.
 
@@ -36,6 +36,17 @@ Principe : **chaque joueur voit la table et sa main sur son téléphone ; la con
 - **Points** : Cartes (le plus), Deniers (le plus), Settebello (7 de deniers), Primiera (meilleure carte de chaque couleur : 7 = 21, 6 = 18, as = 16, 5 = 15, 4 = 14, 3 = 13, 2 = 12, figures = 10 ; il faut les quatre couleurs), plus 1 par scopa ; égalité = personne. Partie à l'objectif (11 par défaut) ou une manche.
 - **Téléphone** : on touche une carte de sa main, puis la ou les cartes de la table à prendre (seules les prises autorisées sont proposées) ; à défaut, on pose. Un tour trop long joue le coup prudent. **IA** : vise settebello, deniers, scopa et primiera, et évite de laisser une scopa facile.
 - **Gages** : comme pour UNO, Skyjo et Tarot (voir plus bas) : le camp qui marque le moins à la manche désigne un joueur qui reçoit une carte du jeu de couple.
+
+## TRIVIAL POURSUIT (code `trivial`)
+
+- **2 à 8 joueurs.** Quiz de culture générale en famille : la console **lit la question et les quatre choix à voix haute**, chacun répond à son tour sur son téléphone, puis la console révèle la bonne réponse avec une courte explication (lue aussi) et une ligne par mauvaise réponse.
+- **Zéro bonus, zéro malus.** `objectif` bonnes réponses valident un thème ; il faut valider `parts` thèmes (au plus le nombre de thèmes disponibles) pour gagner, vérifié en fin de tour de table.
+- **Modes** : *Adapté à chaque joueur* (défaut : chacun choisit sa tranche d'âge sur son téléphone) ; *Table commune* (tranches d'âge réglables dans les options). Pas de répétition de question tant qu'il en reste dans le thème.
+- **Questions** : voir `docs/cartes/TRIVIAL.md` (classeurs Excel → `npm run import:trivial`). `npm run sim:trivial` vérifie qu'aucune partie ne reste bloquée. La bonne réponse n'est envoyée aux écrans qu'à la révélation.
+
+## Règle du jeu (diaporama)
+
+Une **seule règle pour toute La Tour des As** : `src/components/regles/decks/tourdesas.ts` assemble une introduction puis un chapitre par jeu (à partir de `uno.ts`, `poker.ts`, `skyjo.ts`, `tarot.ts`, `scopa.ts`, `trivial.ts`, qui sont les sources). Un nouveau jeu : créer son `decks/<jeu>.ts`, l'ajouter à `JEUX` dans `tourdesas.ts`. Dans la console, le bouton ouvre la règle au chapitre du jeu choisi.
 
 ## Mode « Adulte » (couples, gages) — caché
 
