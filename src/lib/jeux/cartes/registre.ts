@@ -3,8 +3,10 @@
  * (registre.ts n'importe que ce fichier, et les écrans passent par les répartiteurs de src/components/cartes/).
  */
 import type { JeuModule } from '../contract';
+import { flip7 } from '../flip7';
 import { poker } from '../poker';
 import { scopa } from '../scopa';
+import { sixquiprend } from '../sixquiprend';
 import { skyjo } from '../skyjo';
 import { tarot } from '../tarot';
 import { trivial } from '../trivial';
@@ -17,6 +19,8 @@ export const JEUX_DE_CARTES: Record<string, JeuModule<any, any>> = {
   tarot,
   scopa,
   trivial,
+  sixquiprend,
+  flip7,
 };
 
 export const estJeuDeCartes = (code: string | null | undefined): boolean => !!code && code in JEUX_DE_CARTES;

@@ -1,7 +1,9 @@
 'use client';
 import type { VueJoueur } from '@/lib/jeux/contract';
+import { Flip7Joueur } from './Flip7Joueur';
 import { PokerJoueur } from './PokerJoueur';
 import { ScopaJoueur } from './ScopaJoueur';
+import { SixQuiPrendJoueur } from './SixQuiPrendJoueur';
 import { SkyjoJoueur } from './SkyjoJoueur';
 import { TarotJoueur } from './TarotJoueur';
 import { TrivialJoueur } from './TrivialJoueur';
@@ -12,9 +14,11 @@ export function CartesJoueur({ jeu, code, vue, version }: { jeu: string; code: s
   switch (jeu) {
     case 'uno': return <UnoJoueur code={code} vue={vue} version={version} />;
     case 'scopa': return <ScopaJoueur code={code} vue={vue} version={version} />;
+    case 'sixquiprend': return <SixQuiPrendJoueur code={code} vue={vue} version={version} />;
     case 'skyjo': return <SkyjoJoueur code={code} vue={vue} version={version} />;
     case 'tarot': return <TarotJoueur code={code} vue={vue} version={version} />;
     case 'trivial': return <TrivialJoueur code={code} vue={vue} version={version} />;
+    case 'flip7': return <Flip7Joueur code={code} vue={vue} version={version} />;
     case 'poker': return <PokerJoueur code={code} vue={vue} version={version} />;
     default: return null;
   }

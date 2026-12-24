@@ -1,4 +1,4 @@
-# La Tour des As : jeux de cartes (UNO, Poker, Skyjo, Tarot, Scopa) et Trivial Poursuit
+# La Tour des As : jeux de cartes (UNO, Poker, Skyjo, Tarot, Scopa, 6 qui prend !, Flip 7) et Trivial Poursuit
 
 Principe : **chaque joueur voit la table et sa main sur son téléphone ; la console voit la table, jamais une main.** Les cartes sont dessinées en SVG (créations originales, aucune image officielle). Usage familial.
 
@@ -36,6 +36,21 @@ Principe : **chaque joueur voit la table et sa main sur son téléphone ; la con
 - **Points** : Cartes (le plus), Deniers (le plus), Settebello (7 de deniers), Primiera (meilleure carte de chaque couleur : 7 = 21, 6 = 18, as = 16, 5 = 15, 4 = 14, 3 = 13, 2 = 12, figures = 10 ; il faut les quatre couleurs), plus 1 par scopa ; égalité = personne. Partie à l'objectif (11 par défaut) ou une manche.
 - **Téléphone** : on touche une carte de sa main, puis la ou les cartes de la table à prendre (seules les prises autorisées sont proposées) ; à défaut, on pose. Un tour trop long joue le coup prudent. **IA** : vise settebello, deniers, scopa et primiera, et évite de laisser une scopa facile.
 - **Gages** : comme pour UNO, Skyjo et Tarot (voir plus bas) : le camp qui marque le moins à la manche désigne un joueur qui reçoit une carte du jeu de couple.
+
+## 6 QUI PREND ! (code `sixquiprend`)
+
+- **2 à 10 joueurs**, 104 cartes de 1 à 104 portant de 1 à 7 têtes de bœuf (55 = 7 ; multiples de 11 = 5 ; de 10 = 3 ; de 5 = 2 ; autres = 1). 10 cartes chacun, 4 rangées d'une carte.
+- **Choix simultanés et secrets** : chacun choisit sa carte sur son téléphone ; quand tous ont choisi (ou au bout du temps : une carte prudente est jouée), les cartes sont posées par ordre croissant à la suite de la rangée dont la dernière carte est la plus proche en dessous. La 6e carte d'une rangée fait ramasser les 5 premières ; une carte plus petite que toutes les rangées oblige à en ramasser une au choix.
+- **Fin** : 10 tours par manche ; partie à l'objectif (66 têtes par défaut, 20 à 200) ou une manche ; le moins de têtes gagne. La carte choisie par les autres n'est jamais envoyée avant la révélation (testé). Pause des IA à 0 : elles choisissent toutes d'un coup, sans que cela se voie.
+- **Gages** : comme les autres jeux de cartes ; en mode adulte, celui qui ramasse le plus à la manche reçoit un gage.
+
+## FLIP 7 (code `flip7`)
+
+- **2 à 8 joueurs**, 94 cartes : nombres 0 à 12 (autant d'exemplaires que la valeur, un seul 0), modificateurs +2 +4 +6 +8 +10 et ×2, et cartes action Gel, Flip Three et Seconde chance (3 de chaque).
+- **Tour** : piocher une carte de plus (posée face visible devant soi) ou s'arrêter pour marquer. Un nombre déjà posé fait **brûler** (0 pour la manche), sauf Seconde chance. **7 nombres différents = Flip 7** : +15 et la manche s'arrête aussitôt. Gel : la cible s'arrête et marque ; Flip Three : la cible pioche 3 cartes (les cartes action piochées pendant ce temps sont résolues après) ; une Seconde chance en double est donnée à un autre joueur.
+- **Score** : somme des nombres (×2 les double), plus les +n, plus 15 pour un Flip 7. Partie à l'objectif (200, réglable ; égalité en tête = manche supplémentaire) ou manche unique.
+- **Téléphone** : jauge « risque de brûler à la prochaine carte », calculée avec les seules cartes visibles. Invariant testé : 94 cartes en permanence (pioche, défausse, devant les joueurs, cartes action en attente de cible).
+- **Gages** : le plus petit score de la manche reçoit un gage (mode adulte).
 
 ## TRIVIAL POURSUIT (code `trivial`)
 

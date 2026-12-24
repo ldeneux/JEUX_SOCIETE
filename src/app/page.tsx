@@ -75,15 +75,15 @@ export default function Accueil() {
               <span className="badge badge-ok coin">Jouable</span>
               <div className="contenu">
                 <h3>LA TOUR DES AS</h3>
-                <p>Tous les classiques réunis pour toute la famille. La table de casino à la maison : chacun sa main sur son téléphone, la table sur la télé. UNO, Poker, Skyjo, Tarot, Scopa et Trivial Poursuit : une seule règle du jeu pour toute la table.</p>
+                <p>Tous les classiques réunis pour toute la famille. La table de casino à la maison : chacun sa main sur son téléphone, la table sur la télé. UNO, Poker, Skyjo, Tarot, Scopa, 6 qui prend !, Flip 7 et Trivial Poursuit : une seule règle du jeu pour toute la table.</p>
                 <div className="rang">
                   <span className="puce">2–8 joueurs</span>
-                  <span className="puce">UNO · Poker · Skyjo · Tarot · Scopa · Trivial</span>
+                  <span className="puce">8 jeux de cartes et de quiz</span>
                   <span className="puce">20 à 45 min</span>
                   <span className="puce">🤖 IA acceptées</span>
                 </div>
                 <div className="actions-jeu">
-                  {([['uno', 'UNO'], ['poker', 'Poker'], ['skyjo', 'Skyjo'], ['tarot', 'Tarot'], ['scopa', 'Scopa'], ['trivial', 'Trivial Poursuit']] as const).map(([code, nom]) => (
+                  {([['uno', 'UNO'], ['poker', 'Poker'], ['skyjo', 'Skyjo'], ['tarot', 'Tarot'], ['scopa', 'Scopa'], ['sixquiprend', '6 qui prend !'], ['flip7', 'Flip 7'], ['trivial', 'Trivial Poursuit']] as const).map(([code, nom]) => (
                     <Link key={code} href={`/console?jeu=${code}`} className="btn btn-or">{nom}</Link>
                   ))}
                   <BoutonRegles jeu="tourdesas" className="btn">📖 Règle du jeu</BoutonRegles>

@@ -1,6 +1,8 @@
 import type { Diaporama, Diapo } from '../types';
 import { poker } from './poker';
+import { flip7 } from './flip7';
 import { scopa } from './scopa';
+import { sixquiprend } from './sixquiprend';
 import { skyjo } from './skyjo';
 import { tarot } from './tarot';
 import { trivial } from './trivial';
@@ -17,6 +19,8 @@ const JEUX: { deck: Diaporama; icone: string }[] = [
   { deck: skyjo, icone: '🔢' },
   { deck: tarot, icone: '🃏' },
   { deck: scopa, icone: '🪙' },
+  { deck: sixquiprend, icone: '🐂' },
+  { deck: flip7, icone: '🔄' },
   { deck: trivial, icone: '❓' },
 ];
 
@@ -42,7 +46,7 @@ export const tourdesas: Diaporama = {
         {
           id: 'couverture', type: 'couverture', titre: 'La Tour des As', image: '/cartes/fond.webp',
           accroche: 'Tous les classiques réunis pour toute la famille : la table de casino à la maison.',
-          puces: ['UNO', 'Poker Texas Hold’em', 'Skyjo', 'Tarot', 'Scopa', 'Trivial Poursuit'],
+          puces: ['UNO', 'Poker Texas Hold’em', 'Skyjo', 'Tarot', 'Scopa', '6 qui prend !', 'Flip 7', 'Trivial Poursuit'],
         },
         {
           id: 'table', type: 'etapes', titre: 'Comment on joue',
@@ -61,6 +65,8 @@ export const tourdesas: Diaporama = {
             { icone: '🔢', titre: 'Skyjo', texte: 'Gardez le plus petit total de points.' },
             { icone: '🃏', titre: 'Tarot', texte: 'Enchères, chien, preneur contre défense.' },
             { icone: '🪙', titre: 'Scopa', texte: 'Prenez les cartes de la table, faites une scopa.' },
+            { icone: '🐂', titre: '6 qui prend !', texte: 'Choix secrets, évitez la sixième carte.' },
+            { icone: '🔄', titre: 'Flip 7', texte: 'Piochez ou arrêtez-vous : gare au doublon.' },
             { icone: '❓', titre: 'Trivial Poursuit', texte: 'Quiz familial lu à voix haute.' },
           ],
         },

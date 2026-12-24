@@ -1,19 +1,16 @@
-REGLE UNIQUE + TRIVIAL POURSUIT (6e jeu de La Tour des As)
+6 QUI PREND ! + FLIP 7 : 7e et 8e jeux de La Tour des As (sous-menu : UNO, Poker, Skyjo, Tarot, Scopa, 6 qui prend !, Flip 7, Trivial Poursuit)
 
-PREREQUIS : lots precedents installes (jusqu'a fluidite-accueil-regles.zip).
+PREREQUIS : lots precedents installes (jusqu'a regle-unique-trivial.zip).
 
 INSTALLATION (a la racine du projet) :
-  1. Dezipper DIRECTEMENT a la racine (src\, scripts\, docs\, supabase\ et lots\ ) et accepter de remplacer.
-  2. Supabase > SQL editor : executer supabase\migrations\20260115000000_trivial.sql
-     (sans cela, la creation d'une table de Trivial Poursuit echoue : cle etrangere sur le catalogue).
-  3. package.json > "scripts" : ajouter
-       "sim:trivial": "tsx scripts/simuler-trivial.ts",
-       "import:trivial": "tsx scripts/importer-trivial.ts"
-  4. npx tsc --noEmit   puis   git push
+  1. Dezipper DIRECTEMENT a la racine (src\, supabase\, docs\ existent deja) et accepter de remplacer.
+  2. Supabase > SQL editor, dans l'ordre :
+       supabase\migrations\20260116000000_sixquiprend.sql
+       supabase\migrations\20260117000000_flip7.sql
+     (sans cela, la creation d'une table de ces jeux echoue : cle etrangere sur le catalogue).
+  3. npx tsc --noEmit   puis   git push   (aucune dependance a ajouter)
 
-REGLE UNIQUE : une seule regle du jeu pour toute La Tour des As (introduction + un chapitre par jeu).
-Les anciens fichiers decks\uno.ts, poker.ts, skyjo.ts, tarot.ts, scopa.ts RESTENT : ce sont les sources des chapitres (ne pas les supprimer).
-Sur l'accueil : un seul bouton « Regle du jeu » ; dans la console : le bouton ouvre la regle au chapitre du jeu choisi.
-
-TRIVIAL POURSUIT : nom affiche partout (console, telephone, catalogue). Code technique inchange : trivial (/console?jeu=trivial).
-Questions : docs\cartes\TRIVIAL.md (34 questions « brouillon » a relire avant de les passer en « valide »).
+REGLE UNIQUE : deux nouveaux chapitres (6 qui prend !, Flip 7) ajoutes a la regle de La Tour des As (decks\tourdesas.ts).
+Les fichiers decks\sixquiprend.ts et decks\flip7.ts sont les SOURCES de ces chapitres (comme uno.ts, poker.ts…).
+GAGES : comme les autres jeux de cartes (mode adulte cache : carte du jeu de couple, changer, valider, meme apres la fin).
+ATTENTION : src\app\page.tsx est REMPLACE (accueil) ; si votre autre version l'a modifie, reportez seulement la liste des boutons de La Tour des As.
