@@ -1,0 +1,100 @@
+diff -u a/docs/cartes/README.md b/docs/cartes/README.md
+--- a/docs/cartes/README.md	2026-12-25 09:32:44.726815130 +0000
++++ b/docs/cartes/README.md	2026-12-25 09:32:44.727835103 +0000
+@@ -1,4 +1,4 @@
+-# La Tour des As : jeux de cartes (UNO, Poker, Skyjo, Tarot, Scopa) et Quiz
++# La Tour des As : jeux de cartes (UNO, Poker, Skyjo, Tarot, Scopa, 5 Rois, Blackjack) et Quiz
+ 
+ Principe : **chaque joueur voit la table et sa main sur son téléphone ; la console voit la table, jamais une main.** Les cartes sont dessinées en SVG (créations originales, aucune image officielle). Usage familial.
+ 
+@@ -37,6 +37,15 @@
+ - **Téléphone** : on touche une carte de sa main, puis la ou les cartes de la table à prendre (seules les prises autorisées sont proposées) ; à défaut, on pose. Un tour trop long joue le coup prudent. **IA** : vise settebello, deniers, scopa et primiera, et évite de laisser une scopa facile.
+ - **Gages** : comme pour UNO, Skyjo et Tarot (voir plus bas) : le camp qui marque le moins à la manche désigne un joueur qui reçoit une carte du jeu de couple.
+ 
++## LES 5 ROIS (code `cinqrois`) et BLACKJACK (code `blackjack`)
++
++Construits sur la même base que le **Skyjo** : manches (ou mains), pause récapitulative entre les manches, **option « adulte » cachée** (le perdant de chaque manche reçoit un gage, texte ou carte du jeu de couple) et minuteurs avec coup automatique. Détails : `docs/cartes/CINQROIS_BLACKJACK.md`.
++
++- **Les 5 Rois** (2 à 7 joueurs) : rami à 5 couleurs, 116 cartes, 11 manches de 3 à 13 cartes (mode « Partie courte » : 6 manches). La valeur de la manche et les jokers sont sauvages. Rangement des cartes **automatique** (meilleur rangement possible) : on pioche, on défausse, et on se couche quand toute la main est rangée ; les autres jouent un dernier tour. Le plus petit total gagne. Perdant d'une manche = le plus de points.
++- **Blackjack** (1 à 7 joueurs) : chacun contre le croupier (la console), jetons virtuels, sabot de 6 jeux, Blackjack payé 3 contre 2, le croupier reste sur tous les 17, doublement possible (pas de split ni d'assurance). Perdant d'une main = celui qui perd le plus de jetons.
++- **IA** pour les deux jeux ; `npm run sim:cinqrois` et `npm run sim:blackjack` vérifient qu'aucune partie ne reste bloquée.
++- **Sécurité** : main des autres joueurs, pioche et sabot jamais envoyés aux écrans ; la carte cachée du croupier n'apparaît qu'à la révélation (testé).
++
+ ## QUIZ DES AS (code `trivial`)
+ 
+ - **2 à 8 joueurs.** Quiz de culture générale en famille, pensé pour les longs trajets : la console **lit la question et les quatre choix à voix haute** (narration vocale), chacun répond à son tour sur son téléphone, la console révèle la bonne réponse avec une explication courte (lue aussi) et une ligne par mauvaise réponse. Détails et ajout de questions : `docs/cartes/TRIVIAL.md`.
+diff -u a/package.json b/package.json
+--- a/package.json	2026-12-25 09:32:44.720915681 +0000
++++ b/package.json	2026-12-25 09:32:44.722316544 +0000
+@@ -13,6 +13,8 @@
+     "sim:biomes": "tsx scripts/simuler-biomes.ts",
+     "sim:uno": "tsx scripts/simuler-uno.ts",
+     "sim:trivial": "tsx scripts/simuler-trivial.ts",
++    "sim:cinqrois": "tsx scripts/simuler-cinqrois.ts",
++    "sim:blackjack": "tsx scripts/simuler-blackjack.ts",
+     "import:trivial": "tsx scripts/importer-trivial.ts"
+   },
+   "dependencies": {
+diff -u a/src/components/cartes/CartesConsole.tsx b/src/components/cartes/CartesConsole.tsx
+--- a/src/components/cartes/CartesConsole.tsx	2026-12-25 09:32:44.707829564 +0000
++++ b/src/components/cartes/CartesConsole.tsx	2026-12-25 09:32:44.709326645 +0000
+@@ -5,6 +5,8 @@
+ import { SkyjoConsole } from './SkyjoConsole';
+ import { TarotConsole } from './TarotConsole';
+ import { TrivialConsole } from './TrivialConsole';
++import { BlackjackConsole } from './BlackjackConsole';
++import { CinqRoisConsole } from './CinqRoisConsole';
+ import { UnoConsole } from './UnoConsole';
+ 
+ /** Répartiteur de la console des jeux de cartes. */
+@@ -16,6 +18,8 @@
+     case 'tarot': return <TarotConsole vue={vue} secondes={secondes} />;
+     case 'poker': return <PokerConsole vue={vue} secondes={secondes} />;
+     case 'trivial': return <TrivialConsole vue={vue} secondes={secondes} />;
++    case 'cinqrois': return <CinqRoisConsole vue={vue} secondes={secondes} />;
++    case 'blackjack': return <BlackjackConsole vue={vue} secondes={secondes} />;
+     default: return null;
+   }
+ }
+diff -u a/src/components/cartes/CartesJoueur.tsx b/src/components/cartes/CartesJoueur.tsx
+--- a/src/components/cartes/CartesJoueur.tsx	2026-12-25 09:32:44.714005534 +0000
++++ b/src/components/cartes/CartesJoueur.tsx	2026-12-25 09:32:44.715472449 +0000
+@@ -5,6 +5,8 @@
+ import { SkyjoJoueur } from './SkyjoJoueur';
+ import { TarotJoueur } from './TarotJoueur';
+ import { TrivialJoueur } from './TrivialJoueur';
++import { BlackjackJoueur } from './BlackjackJoueur';
++import { CinqRoisJoueur } from './CinqRoisJoueur';
+ import { UnoJoueur } from './UnoJoueur';
+ 
+ /** Répartiteur de l'écran joueur des jeux de cartes : un nouveau jeu = un `case` ici et une ligne dans lib/jeux/cartes/registre.ts. */
+@@ -16,6 +18,8 @@
+     case 'tarot': return <TarotJoueur code={code} vue={vue} version={version} />;
+     case 'poker': return <PokerJoueur code={code} vue={vue} version={version} />;
+     case 'trivial': return <TrivialJoueur code={code} vue={vue} version={version} />;
++    case 'cinqrois': return <CinqRoisJoueur code={code} vue={vue} version={version} />;
++    case 'blackjack': return <BlackjackJoueur code={code} vue={vue} version={version} />;
+     default: return null;
+   }
+ }
+diff -u a/src/lib/jeux/cartes/registre.ts b/src/lib/jeux/cartes/registre.ts
+--- a/src/lib/jeux/cartes/registre.ts	2026-12-25 09:32:44.700318177 +0000
++++ b/src/lib/jeux/cartes/registre.ts	2026-12-25 09:32:44.702556942 +0000
+@@ -3,6 +3,8 @@
+  * (registre.ts n'importe que ce fichier, et les écrans passent par les répartiteurs de src/components/cartes/).
+  */
+ import type { JeuModule } from '../contract';
++import { blackjack } from '../blackjack';
++import { cinqrois } from '../cinqrois';
+ import { poker } from '../poker';
+ import { scopa } from '../scopa';
+ import { skyjo } from '../skyjo';
+@@ -17,6 +19,8 @@
+   tarot,
+   scopa,
+   trivial,
++  cinqrois,
++  blackjack,
+ };
+ 
+ export const estJeuDeCartes = (code: string | null | undefined): boolean => !!code && code in JEUX_DE_CARTES;

@@ -1,0 +1,29 @@
+/* Cartes à jouer et blocs communs du Blackjack et des 5 Rois (palette bleu nuit et or, comme le Quiz). */
+.carte { display: inline-block; line-height: 0; border: 0; padding: 0; background: none; border-radius: 9px; vertical-align: top; }
+button.carte { cursor: pointer; transition: transform .12s; }
+button.carte:disabled { cursor: default; }
+.choisie { transform: translateY(-12px); filter: drop-shadow(0 0 8px #ffd374); }
+.interdite { opacity: .45; }
+.sauvage { filter: drop-shadow(0 0 5px #8fe0ff); }
+.groupe { display: inline-flex; gap: 2px; padding: 6px 8px; border-radius: 12px; background: rgba(60, 140, 90, .28); border: 1px solid rgba(143, 201, 168, .6); }
+.isolees { display: inline-flex; gap: 2px; padding: 6px 8px; border-radius: 12px; background: rgba(0, 0, 0, .3); border: 1px dashed rgba(255, 255, 255, .3); }
+.main { display: flex; flex-wrap: wrap; gap: .6rem; justify-content: center; align-items: flex-end; }
+.pile { display: flex; gap: 1rem; justify-content: center; align-items: flex-start; flex-wrap: wrap; }
+.pileBloc { display: grid; gap: .3rem; justify-items: center; text-align: center; font-size: .85rem; color: #e8e2c8; }
+.rangee { display: flex; gap: .5rem; flex-wrap: wrap; justify-content: center; }
+.siege { min-width: 9.5rem; padding: .5rem .7rem; border-radius: 14px; background: rgba(0, 0, 0, .45); border: 2px solid transparent; display: grid; gap: .3rem; justify-items: center; text-align: center; }
+.siege.courant { border-color: #ffd374; box-shadow: 0 0 16px rgba(255, 211, 116, .5); }
+.siege.elimine { opacity: .5; }
+.siege b { font-size: 1rem; }
+.siege small { color: #d8cf9a; }
+.badge { display: inline-block; padding: .1rem .6rem; border-radius: 99px; background: #14294f; border: 1px solid #6fa88a; color: #fff; font-size: .8rem; font-weight: 700; }
+.badge.gagne { background: #1d4b3b; border-color: #8fc9a8; }
+.badge.perd { background: #4a2a2a; border-color: #e0795f; }
+.croupier { display: grid; gap: .4rem; justify-items: center; padding: .6rem; border-radius: 16px; background: rgba(0, 0, 0, .35); }
+.mises { display: grid; grid-template-columns: repeat(auto-fit, minmax(5.5rem, 1fr)); gap: .5rem; }
+.grosBouton { min-height: 56px; padding: .6rem 1rem; border-radius: 14px; border: 2px solid #2c4a7a; background: #14294f; color: #fff; font: 700 1.05rem system-ui, sans-serif; cursor: pointer; }
+.grosBouton:disabled { opacity: .5; cursor: default; }
+.grosBouton.or { background: #d4af5a; color: #0b1b3a; border-color: #d4af5a; }
+.infoMain { text-align: center; font-size: .95rem; color: #e8e2c8; }
+.tableauScores { width: 100%; border-collapse: collapse; font-size: .9rem; }
+.tableauScores td, .tableauScores th { padding: .25rem .5rem; text-align: left; border-bottom: 1px solid rgba(255, 255, 255, .15); }
