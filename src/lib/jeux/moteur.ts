@@ -96,6 +96,7 @@ async function persister(
     const att = mod.attente(etat);
     const secondes = att.attendus.length > 0 ? att.dureeSecondes : (att.delaiMinimumSecondes ?? null);
     echeance = secondes === null ? null : new Date(now + secondes * 1000).toISOString();
+    if (transition.conserverEcheance && courant.echeance) echeance = courant.echeance;
   }
 
   // La liste des joueurs se lit pendant la sauvegarde (et n'est donc plus un aller-retour de plus).

@@ -32,7 +32,7 @@ export interface ModeDef {
 export type OptionDef =
   | { code: string; type: 'booleen'; libelle: string; defaut: boolean; reserveAdulte?: boolean }
   | { code: string; type: 'nombre'; libelle: string; defaut: number; min: number; max: number; preselections?: { valeur: number; libelle: string }[]; reserveAdulte?: boolean }
-  | { code: string; type: 'choix'; libelle: string; defaut: string; choix: { valeur: string; libelle: string; /** Vignette et choix grisé (menu déroulant illustré). */ image?: string; desactive?: boolean }[]; reserveAdulte?: boolean };
+  | { code: string; type: 'choix'; libelle: string; defaut: string; choix: { valeur: string; libelle: string; /** Vignette et choix grisé (menu déroulant illustré). */ image?: string; desactive?: boolean; categories?: { nom: string; couleur: string }[] }[]; reserveAdulte?: boolean };
 
 /** Famille de jeux regroupés sous une seule entrée du menu console (ex. « La Tour des As » : UNO, Poker…). */
 export interface FamilleJeux { code: string; nom: string; description: string }
@@ -103,6 +103,8 @@ export interface Evenement {
 export interface Transition<Etat> {
   etat: Etat;
   evenements: Evenement[];
+  /** Vrai pour un réglage fait en cours de partie : le minuteur en cours ne repart pas de zéro. */
+  conserverEcheance?: boolean;
 }
 
 // ---------------------------------------------------------------- Interactions téléphone

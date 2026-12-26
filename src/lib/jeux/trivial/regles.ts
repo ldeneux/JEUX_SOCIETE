@@ -33,7 +33,7 @@ const rang = (t: Tranche) => TRANCHES.indexOf(t);
 
 /** Tranches visées pour ce joueur. */
 export function cibles(d: EtatTr, j: JoueurTr): Tranche[] {
-  if (d.mode === 'adapte') return [j.tranche ?? 'ADU'];
+  if (d.mode === 'adapte') return j.tranches?.length ? j.tranches : [j.tranche ?? 'ADU'];
   const a = TRANCHES.filter((t) => ageActif(d.config, t));
   return a.length ? a : [...TRANCHES];
 }
@@ -131,6 +131,13 @@ export function validerTr(d: EtatTr, joueurId: JoueurId, action: ActionJoueur): 
   const j = joueurDe(d, joueurId);
   if (!j) return ko('Joueur inconnu');
   const v = action.valeur;
+  // Badges de tranches : modifiables à tout moment, même hors de son tour
+  if (action.id === 'tranches') {
+    if (d.mode !== 'adapte' || !j.tranche) return ko('Choisis d’abord ta tranche d’âge');
+    if (typeof v !== 'string' || !(TRANCHES as readonly string[]).includes(v)) return ko('Tranche d’âge inconnue');
+    const actives = cibles(d, j);
+    return actives.length === 1 && actives[0] === v ? ko('Garde au moins une tranche') : { ok: true };
+  }
   if (d.phase === 'age') {
     if (action.id !== 'age') return ko('Choisis ta tranche d’âge');
     return typeof v === 'string' && (TRANCHES as readonly string[]).includes(v) ? { ok: true } : ko('Tranche d’âge inconnue');
@@ -204,8 +211,13 @@ function suivant(c: Ctx) {
 
 export function appliquerTr(c: Ctx, j: JoueurTr, action: ActionJoueur) {
   const v = action.valeur as string;
-  if (action.id === 'age') {
+  if (action.id === 'tranches') {
+    const actives = cibles(c.d, j);
+    const t = v as Tranche;
+    j.tranches = actives.includes(t) ? actives.filter((x) => x !== t) : [...actives, t];
+  } else if (action.id === 'age') {
     j.tranche = v as Tranche;
+    j.tranches = undefined;
     if (c.d.joueurs.every((x) => x.ia || x.tranche)) demarrer(c);
   } else if (action.id === 'theme') tirerQuestion(c, v);
   else if (action.id === 'repondre') repondre(c, j, LETTRES.indexOf(v as (typeof LETTRES)[number]));

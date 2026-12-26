@@ -43,3 +43,8 @@ button.choixCase:disabled { opacity: .55; cursor: default; }
 .attendus { display: flex; gap: .4rem; flex-wrap: wrap; justify-content: center; }
 .attendus span { padding: .2rem .7rem; border-radius: 99px; background: rgba(0, 0, 0, .5); font-size: .9rem; }
 .attendus span.pret { background: #1d4b3b; }
+
+.badges, .categories { display: flex; flex-wrap: wrap; justify-content: center; gap: .35rem; margin: .4rem 0; }
+.badges button { min-height: 36px; padding: .3rem .7rem; border-radius: 999px; border: 2px solid #2c4a7a; background: #14294f; color: #fff; font: 700 .8rem system-ui, sans-serif; cursor: pointer; }
+.badges button[aria-pressed='true'] { background: #d4af5a; border-color: #d4af5a; color: #0b1b3a; }
+.categories span { padding: .1rem .55rem; border-radius: 999px; color: #0b1b3a; font: 700 .7rem system-ui, sans-serif; }

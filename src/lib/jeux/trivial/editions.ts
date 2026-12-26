@@ -1,15 +1,25 @@
-/** Liste des éditions proposées dans le menu déroulant de la console (les grisées n'ont pas encore de questions). */
-export const EDITIONS_TR: { code: string; nom: string }[] = [
-  { code: 'classique', nom: 'Classique' },
-  { code: 'junior', nom: 'Junior' },
-  { code: 'familiale', nom: 'Familiale' },
-  { code: 'culture-generale', nom: 'Culture générale' },
-  { code: 'cinema-series', nom: 'Cinéma & séries' },
-  { code: 'musique', nom: 'Musique' },
-  { code: 'histoire', nom: 'Histoire' },
-  { code: 'sciences-nature', nom: 'Sciences & nature' },
-  { code: 'sport-jo', nom: 'Sport & JO' },
-  { code: 'gastronomie', nom: 'Gastronomie' },
-  { code: 'voyages', nom: 'Voyages' },
-  { code: 'regions', nom: 'Régions' },
+/** Éditions du menu déroulant de la console (grisées tant qu'elles n'ont pas de questions) et leurs 6 catégories. */
+// Les 6 couleurs du camembert, toujours dans le même ordre
+export const COULEURS_TR = ['#3b82f6', '#ec4899', '#facc15', '#a855f7', '#22c55e', '#f97316'];
+export const EDITIONS_TR: { code: string; nom: string; categories: string[] }[] = [
+  { code: 'classique', nom: 'Classique', categories: ['Géographie', 'Histoire', 'Sciences & nature', 'Sport', 'Arts & littérature', 'Divertissement'] },
+  { code: 'junior', nom: 'Junior', categories: ['Animaux', 'Dessins animés', 'Contes & histoires', 'Le corps humain', 'Jeux & sports', 'Le monde autour de moi'] },
+  { code: 'familiale', nom: 'Familiale', categories: ['Vie quotidienne', 'Animaux', 'Cinéma en famille', 'Chansons connues', 'Jeux & jouets', 'Fêtes & traditions'] },
+  { code: 'culture-generale', nom: 'Culture générale', categories: ['Langue française', 'Inventions', 'Monuments', 'Grands personnages', 'Mythologie', 'Économie & société'] },
+  { code: 'cinema-series', nom: 'Cinéma & séries', categories: ['Films français', 'Films américains', 'Séries TV', 'Animation', 'Acteurs & réalisateurs', 'Répliques cultes'] },
+  { code: 'musique', nom: 'Musique', categories: ['Chanson française', 'Pop & rock', 'Rap & musiques urbaines', 'Musique classique', 'Instruments', 'Musiques de films'] },
+  { code: 'histoire', nom: 'Histoire', categories: ['Préhistoire & Antiquité', 'Moyen Âge', 'Rois & Révolution', 'Guerres mondiales', 'Depuis 1945', 'Grandes découvertes'] },
+  { code: 'sciences-nature', nom: 'Sciences & nature', categories: ['Animaux', 'Plantes & environnement', 'Corps humain & santé', 'Espace', 'Physique & chimie', 'Technologies'] },
+  { code: 'sport-jo', nom: 'Sport & JO', categories: ['Football', 'Sports collectifs', 'Athlétisme & natation', 'Sports d’hiver', 'Histoire des JO', 'Champions'] },
+  { code: 'gastronomie', nom: 'Gastronomie', categories: ['Cuisine française', 'Cuisines du monde', 'Fromages & terroir', 'Desserts & pâtisserie', 'Fruits & légumes', 'Techniques de cuisine'] },
+  { code: 'voyages', nom: 'Voyages', categories: ['Capitales', 'Drapeaux & pays', 'Merveilles du monde', 'Mers, fleuves & montagnes', 'Coutumes & langues', 'Transports'] },
+  { code: 'regions', nom: 'Régions', categories: ['Auvergne-Rhône-Alpes', 'Bretagne & Normandie', 'Hauts-de-France & Grand Est', 'Sud & Corse', 'Paris & Centre', 'Outre-mer'] },
+  { code: 'disney-pixar', nom: 'Disney / Pixar', categories: ['Grands classiques', 'Princesses & héros', 'Films Pixar', 'Méchants', 'Compagnons & animaux', 'Chansons & musiques'] },
+  { code: 'harry-potter', nom: 'Harry Potter', categories: ['Personnages', 'Poudlard & ses maisons', 'Sorts & potions', 'Créatures magiques', 'Objets magiques', 'Livres & films'] },
+  { code: 'noel', nom: 'Noël', categories: ['Traditions', 'Noël dans le monde', 'Repas de fête', 'Chants de Noël', 'Films de Noël', 'Contes & légendes'] },
+  { code: 'rhone-alpes', nom: 'Rhône-Alpes', categories: ['Villes & villages', 'Montagnes, lacs & rivières', 'Histoire locale', 'Gastronomie', 'Personnalités', 'Sports & loisirs'] },
+  { code: 'sciences-et-vie', nom: 'Sciences & Vie', categories: ['Corps humain & santé', 'Espace', 'Animaux & plantes', 'Physique & chimie', 'Inventions & technologies', 'Planète & climat'] },
 ];
+/** Les 6 catégories (nom + couleur) d'une édition. */
+export const categoriesDe = (code?: string): { nom: string; couleur: string }[] =>
+  (EDITIONS_TR.find((e) => e.code === (code ?? 'classique')) ?? EDITIONS_TR[0]).categories.map((nom, i) => ({ nom, couleur: COULEURS_TR[i] }));

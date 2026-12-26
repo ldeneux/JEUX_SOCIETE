@@ -4,6 +4,7 @@ import type { VueJoueur } from '@/lib/jeux/contract';
 import { appeler } from '@/lib/client/api';
 import { LIBELLE_TRANCHE, TRANCHES } from '@/lib/jeux/trivial/config';
 import type { DonneesTrivialJoueur } from '@/lib/jeux/trivial/vues';
+import { categoriesDe } from '@/lib/jeux/trivial/editions';
 import css from './cartes.module.css';
 import { useDecompte } from './decompte';
 import tr from './trivial.module.css';
@@ -14,7 +15,7 @@ export function TrivialJoueur({ code, vue, version }: { code: string; vue: VueJo
   const m = u.moi;
   const [finFerme, setFinFerme] = useState(false);
   useEffect(() => { if (!u.fin) setFinFerme(false); }, [u.fin]);
-  const reste = useDecompte(version, u.restant);
+  const reste = useDecompte(`${u.phase}-${u.tour}-${u.courantId}-${u.journal[0]?.n}`, u.restant);
   const [envoi, setEnvoi] = useState(false);
   const [erreur, setErreur] = useState('');
   useEffect(() => { if (!erreur) return; const t = setTimeout(() => setErreur(''), 3500); return () => clearTimeout(t); }, [erreur]);
@@ -45,6 +46,19 @@ export function TrivialJoueur({ code, vue, version }: { code: string; vue: VueJo
           <span>{moiJ.bonnes} ✓ · {moiJ.valides}/{u.partsRequises} thème{u.partsRequises > 1 ? 's' : ''}</span>
           {!fin && u.phase !== 'age' && <span className={`${css.timer}${m.monTour && reste < 10 && u.phase === 'question' ? ` ${css.urgent}` : ''}`}>⏱ {Math.ceil(reste)} s</span>}
         </div>
+
+        {/* Badges : les tranches de questions que je veux recevoir (mode « adapté ») */}
+        {u.mode === 'adapte' && m.tranche && !fin && (
+          <div className={tr.badges}>
+            {TRANCHES.map((t) => (
+              <button key={t} type="button" aria-pressed={m.tranches.includes(t)} title={LIBELLE_TRANCHE[t]} disabled={envoi} onClick={() => void envoyer('tranches', t)}>
+                {m.tranches.includes(t) ? '✓ ' : '+ '}{LIBELLE_TRANCHE[t].split(' · ')[0]}
+              </button>
+            ))}
+          </div>
+        )}
+        {/* Les 6 catégories de l'édition, avec leurs couleurs */}
+        <div className={tr.categories}>{categoriesDe(u.edition).map((c) => <span key={c.nom} style={{ background: c.couleur }}>{c.nom}</span>)}</div>
 
         <div className={css.message} role="status">{message}</div>
         {erreur && <div className={css.erreur} role="alert">{erreur}</div>}

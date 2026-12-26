@@ -3,7 +3,7 @@ import type { VueConsole, VueJoueur } from '../contract';
 import { banqueDe, type ThemeTr } from './banque';
 import type { Tranche } from './config';
 import type { EtatTr } from './etat';
-import { courant, joueurDe } from './regles';
+import { cibles, courant, joueurDe } from './regles';
 
 export interface JoueurTrVue { id: string; pseudo: string; ia: boolean; courant: boolean; tranche: Tranche | null; bonnes: number; posees: number; valides: number; parTheme: Record<string, number>; attendu: boolean }
 export interface ThemeVue { id: string; nom: string; emoji?: string; couleur?: string; image?: string }
@@ -11,7 +11,7 @@ export interface RevelationVue {
   bonne: number; reponse: number | null; correct: boolean; orale: string; detail: string; expl: string[]; image?: string;
 }
 export interface InfosTr {
-  phase: string; mode: string; tour: number; objectif: number; partsRequises: number; nbThemes: number;
+  edition: string; phase: string; mode: string; tour: number; objectif: number; partsRequises: number; nbThemes: number;
   courantId: string | null; restant: number;
   joueurs: JoueurTrVue[];
   theme: ThemeVue | null;
@@ -22,7 +22,7 @@ export interface InfosTr {
   journal: { n: number; texte: string }[];
   fin: { titre: string; resume: string; vainqueurs: string[]; scores: { id: string; pseudo: string; bonnes: number; posees: number; valides: number }[] } | null;
 }
-export interface DonneesTrivialJoueur extends InfosTr { moi: { id: string; tranche: Tranche | null; monTour: boolean; attendu: boolean } }
+export interface DonneesTrivialJoueur extends InfosTr { moi: { id: string; tranche: Tranche | null; tranches: Tranche[]; monTour: boolean; attendu: boolean } }
 
 const themeVue = (t: ThemeTr): ThemeVue => ({ id: t.id, nom: t.nom, emoji: t.emoji, couleur: t.couleur, image: t.image });
 
@@ -36,7 +36,7 @@ export function infos(d: EtatTr): InfosTr {
   const themeCourant = q ? b.themes.find((t) => t.id === q.theme) : undefined;
   const restants: Record<string, number> = { age: 60, theme: 20, question: d.config.tempsTour, revelation: d.config.tempsRevelation };
   return {
-    phase: d.phase, mode: d.mode, tour: d.tour, objectif: d.config.objectif, partsRequises: d.partsRequises, nbThemes: d.nbThemes,
+    edition: d.config.edition ?? 'classique', phase: d.phase, mode: d.mode, tour: d.tour, objectif: d.config.objectif, partsRequises: d.partsRequises, nbThemes: d.nbThemes,
     courantId: cour, restant: restants[d.phase] ?? 0,
     joueurs: d.joueurs.map((j) => ({
       id: j.id, pseudo: j.pseudo, ia: j.ia, courant: j.id === cour, tranche: j.tranche, bonnes: j.bonnes, posees: j.posees,
@@ -68,7 +68,7 @@ const TITRE = 'TRIVIAL POURSUIT';
 export function vueJoueurTr(d: EtatTr, joueurId: string): VueJoueur {
   const j = joueurDe(d, joueurId)!;
   const cour = !d.fin && d.phase !== 'age' && courant(d).id === joueurId;
-  const donnees: DonneesTrivialJoueur = { ...infos(d), moi: { id: j.id, tranche: j.tranche, monTour: cour, attendu: attendusAge(d).includes(j.id) } };
+  const donnees: DonneesTrivialJoueur = { ...infos(d), moi: { id: j.id, tranche: j.tranche, tranches: j.tranche ? cibles(d, j) : [], monTour: cour, attendu: attendusAge(d).includes(j.id) } };
   const gagnant = !!d.fin?.vainqueurs.includes(joueurId);
   return {
     ecran: d.fin ? 'fin' : d.phase, titre: d.fin ? d.fin.titre : TITRE,

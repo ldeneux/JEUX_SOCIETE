@@ -7,6 +7,8 @@ export interface JoueurTr {
   id: JoueurId; pseudo: string; place: number; ia: boolean;
   /** Tranche d'âge choisie sur le téléphone (mode « adapté ») ; null tant qu'elle n'est pas choisie. */
   tranche: Tranche | null;
+  /** Tranches de questions demandées avec les badges (absent = seulement son âge). */
+  tranches?: Tranche[];
   bonnes: number; posees: number;
   /** Bonnes réponses par thème, et thèmes validés. */
   parTheme: Record<string, number>;
