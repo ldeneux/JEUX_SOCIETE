@@ -23806,6 +23806,2646 @@ export const BANQUE_CLASSIQUE: Banque = {
    "detail": ""
   },
   {
+   "id": "CLA-ART-121",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Quelle couleur obtient-on en mélangeant rouge et jaune ?",
+   "bonne": "L’orange",
+   "faux": [
+    "Le vert",
+    "Le violet",
+    "Le rose"
+   ],
+   "explFaux": [
+    "Il faut du bleu et du jaune.",
+    "Il faut du rouge et du bleu.",
+    "Il faut du rouge et du blanc."
+   ],
+   "orale": "Rouge et jaune donnent de l’orange.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-122",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Avec quoi découpe-t-on le papier pour un collage ?",
+   "bonne": "Des ciseaux",
+   "faux": [
+    "Une gomme",
+    "Une règle",
+    "Un taille-crayon"
+   ],
+   "explFaux": [
+    "Elle efface.",
+    "Elle sert à tracer.",
+    "Il taille les crayons."
+   ],
+   "orale": "On découpe avec des ciseaux à bouts ronds.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-123",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Que met-on pour faire tenir des images dans un collage ?",
+   "bonne": "De la colle",
+   "faux": [
+    "De l’eau",
+    "Du sel",
+    "Du sable"
+   ],
+   "explFaux": [
+    "Elle ne colle pas le papier durablement.",
+    "Il ne colle pas.",
+    "Il ne colle pas seul."
+   ],
+   "orale": "La colle fixe les morceaux.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-124",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Quel personnage a une lampe avec un génie ?",
+   "bonne": "Aladin",
+   "faux": [
+    "Pinocchio",
+    "Peter Pan",
+    "Hansel"
+   ],
+   "explFaux": [
+    "C’est un pantin de bois.",
+    "Il vole au Pays imaginaire.",
+    "Il est perdu dans la forêt."
+   ],
+   "orale": "Le génie exauce des vœux.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-125",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Qui découvre une maison en pain d’épices ?",
+   "bonne": "Hansel et Gretel",
+   "faux": [
+    "Les trois petits cochons",
+    "Les sept nains",
+    "Boucle d’or"
+   ],
+   "explFaux": [
+    "Ils construisent leurs maisons.",
+    "Ils ont une maison dans les bois.",
+    "Elle trouve la maison des ours."
+   ],
+   "orale": "La maison appartient à une sorcière.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-126",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Combien de nains accompagnent Blanche-Neige ?",
+   "bonne": "Sept",
+   "faux": [
+    "Trois",
+    "Cinq",
+    "Dix"
+   ],
+   "explFaux": [
+    "Ce sont les petits cochons.",
+    "Il en manque deux.",
+    "C’est trop."
+   ],
+   "orale": "Il y a sept nains.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-127",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Quel personnage vilain souffle sur les maisons des cochons ?",
+   "bonne": "Le loup",
+   "faux": [
+    "Le dragon",
+    "La sorcière",
+    "L’ogre"
+   ],
+   "explFaux": [
+    "Il crache plutôt du feu.",
+    "Elle est dans d’autres contes.",
+    "Il est dans d’autres contes."
+   ],
+   "orale": "Le loup souffle très fort.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-128",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Qu’est-ce qui réveille la Belle au bois dormant ?",
+   "bonne": "Le baiser d’un prince",
+   "faux": [
+    "Un réveil",
+    "Un coq",
+    "Une trompette"
+   ],
+   "explFaux": [
+    "Ce n’est pas le conte.",
+    "Ce n’est pas le conte.",
+    "Ce n’est pas le conte."
+   ],
+   "orale": "Elle dormait depuis cent ans.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-129",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Qu’est-ce que le Petit Poucet sème pour retrouver son chemin la première fois ?",
+   "bonne": "Des cailloux",
+   "faux": [
+    "Des bonbons",
+    "Des plumes",
+    "Des boutons"
+   ],
+   "explFaux": [
+    "Ce n’est pas le conte.",
+    "Ce n’est pas le conte.",
+    "Ce n’est pas le conte."
+   ],
+   "orale": "La seconde fois, le pain est mangé par les oiseaux.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-130",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Quel est l’objet où l’on écrit des histoires et tourne les pages ?",
+   "bonne": "Un livre",
+   "faux": [
+    "Une assiette",
+    "Un coussin",
+    "Une chaussure"
+   ],
+   "explFaux": [
+    "On y mange.",
+    "On s’y appuie.",
+    "On la porte."
+   ],
+   "orale": "Un livre a des pages.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-131",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Qui dessine les images d’un album ?",
+   "bonne": "L’illustrateur",
+   "faux": [
+    "Le boulanger",
+    "Le facteur",
+    "Le dentiste"
+   ],
+   "explFaux": [
+    "Il fait le pain.",
+    "Il porte le courrier.",
+    "Il soigne les dents."
+   ],
+   "orale": "L’illustrateur crée les images.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-132",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Où emprunte-t-on des livres ?",
+   "bonne": "À la bibliothèque",
+   "faux": [
+    "À la boucherie",
+    "À la piscine",
+    "Au garage"
+   ],
+   "explFaux": [
+    "On y achète de la viande.",
+    "On y nage.",
+    "On y répare les voitures."
+   ],
+   "orale": "On rapporte les livres après les avoir lus.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-133",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Avec quoi fait-on de la pâte à modeler ?",
+   "bonne": "Avec les mains",
+   "faux": [
+    "Avec les pieds d’une chaise",
+    "Avec un ballon",
+    "Avec une télécommande"
+   ],
+   "explFaux": [
+    "Ce n’est pas un outil.",
+    "Il ne sert pas à modeler.",
+    "Elle ne modèle pas."
+   ],
+   "orale": "On roule et on écrase avec les mains.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-134",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Quelle forme a une roue dessinée ?",
+   "bonne": "Un rond",
+   "faux": [
+    "Un carré",
+    "Un triangle",
+    "Une étoile"
+   ],
+   "explFaux": [
+    "Il a quatre côtés.",
+    "Il a trois côtés.",
+    "Elle a des pointes."
+   ],
+   "orale": "Une roue est ronde.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-135",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Quel instrument a la forme d’un triangle et fait « ting » ?",
+   "bonne": "Le triangle",
+   "faux": [
+    "Le tambourin",
+    "La trompette",
+    "La guitare"
+   ],
+   "explFaux": [
+    "Il est rond.",
+    "On souffle dedans.",
+    "Elle a des cordes."
+   ],
+   "orale": "On le frappe avec une petite tige.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-136",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 2,
+   "question": "Quelle héroïne enfermée dans une tour a de très longs cheveux ?",
+   "bonne": "Raiponce",
+   "faux": [
+    "Cendrillon",
+    "Boucle d’or",
+    "Poucette"
+   ],
+   "explFaux": [
+    "Elle va au bal.",
+    "Elle entre chez les ours.",
+    "Elle est toute petite."
+   ],
+   "orale": "Raiponce laisse pendre sa tresse.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-137",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 2,
+   "question": "Quel petit ours aime le miel dans les histoires ?",
+   "bonne": "Winnie l’ourson",
+   "faux": [
+    "Petit Ours Brun",
+    "Baloo",
+    "Paddington"
+   ],
+   "explFaux": [
+    "Il est connu sans cette passion principale.",
+    "Il vit dans la jungle.",
+    "Il aime la marmelade."
+   ],
+   "orale": "Winnie adore le miel.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-138",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Qui est le garçon élevé par des loups dans « Le Livre de la jungle » ?",
+   "bonne": "Mowgli",
+   "faux": [
+    "Tarzan",
+    "Rémi",
+    "Oliver"
+   ],
+   "explFaux": [
+    "Il est élevé par des grands singes.",
+    "Il est dans « Sans famille ».",
+    "Il vit à Londres."
+   ],
+   "orale": "Baloo et Bagheera l’aident.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-139",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Quel musicien de conte attire les rats avec sa flûte ?",
+   "bonne": "Le joueur de flûte de Hamelin",
+   "faux": [
+    "Le Chat botté",
+    "Le Petit Poucet",
+    "Barbe bleue"
+   ],
+   "explFaux": [
+    "Il ne joue pas de flûte.",
+    "Il ne joue pas de flûte.",
+    "Il ne joue pas de flûte."
+   ],
+   "orale": "Il conduit les rats hors de la ville.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-140",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Quel animal fait la course avec la tortue dans la fable ?",
+   "bonne": "Le lièvre",
+   "faux": [
+    "Le lion",
+    "Le renard",
+    "La grenouille"
+   ],
+   "explFaux": [
+    "Il est dans d’autres fables.",
+    "Il est dans d’autres fables.",
+    "Elle veut se faire grosse ailleurs."
+   ],
+   "orale": "Le lièvre part trop tard.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-141",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « Le Tour du monde en quatre-vingts jours » ?",
+   "bonne": "Jules Verne",
+   "faux": [
+    "Alexandre Dumas",
+    "Jack London",
+    "Mark Twain"
+   ],
+   "explFaux": [
+    "Il a écrit « Le Comte de Monte-Cristo ».",
+    "Il a écrit « L’Appel de la forêt ».",
+    "Il a écrit « Huckleberry Finn »."
+   ],
+   "orale": "Phileas Fogg fait le pari.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-142",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « Alice au pays des merveilles » ?",
+   "bonne": "Lewis Carroll",
+   "faux": [
+    "J. M. Barrie",
+    "Roald Dahl",
+    "Rudyard Kipling"
+   ],
+   "explFaux": [
+    "Il a créé Peter Pan.",
+    "Il a écrit « Le Bon Gros Géant ».",
+    "Il a écrit « Le Livre de la jungle »."
+   ],
+   "orale": "Le livre date de 1865.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-143",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Qui a créé Peter Pan ?",
+   "bonne": "J. M. Barrie",
+   "faux": [
+    "Lewis Carroll",
+    "A. A. Milne",
+    "Andersen"
+   ],
+   "explFaux": [
+    "Il a créé Alice.",
+    "Il a créé Winnie.",
+    "Il a écrit « La Petite Sirène »."
+   ],
+   "orale": "Barrie était écossais.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-144",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel auteur danois a écrit « Le Vilain Petit Canard » ?",
+   "bonne": "Andersen",
+   "faux": [
+    "Les frères Grimm",
+    "Perrault",
+    "La Fontaine"
+   ],
+   "explFaux": [
+    "Ils étaient allemands.",
+    "Il était français.",
+    "Il était français."
+   ],
+   "orale": "Andersen a écrit de nombreux contes.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-145",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quels frères allemands ont recueilli de célèbres contes ?",
+   "bonne": "Les frères Grimm",
+   "faux": [
+    "Les frères Lumière",
+    "Les frères Goncourt",
+    "Les frères Montgolfier"
+   ],
+   "explFaux": [
+    "Ils ont inventé un appareil de cinéma.",
+    "Ils étaient français.",
+    "Ils sont liés aux ballons."
+   ],
+   "orale": "Jacob et Wilhelm Grimm.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-146",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel héros de BD a une mèche blonde en houppe et un pull bleu ?",
+   "bonne": "Tintin",
+   "faux": [
+    "Spirou",
+    "Titeuf",
+    "Lucky Luke"
+   ],
+   "explFaux": [
+    "Il porte un costume de groom.",
+    "Il a une grande mèche, mais le pull bleu n’est pas son signe.",
+    "C’est un cow-boy."
+   ],
+   "orale": "Tintin est reporter.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-147",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel personnage de BD tire plus vite que son ombre ?",
+   "bonne": "Lucky Luke",
+   "faux": [
+    "Blueberry",
+    "Obélix",
+    "Gaston"
+   ],
+   "explFaux": [
+    "Il n’a pas cette devise.",
+    "Il porte des menhirs.",
+    "C’est un employé de bureau."
+   ],
+   "orale": "Son cheval s’appelle Jolly Jumper.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-148",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Qui a créé Titeuf ?",
+   "bonne": "Zep",
+   "faux": [
+    "Peyo",
+    "Franquin",
+    "Uderzo"
+   ],
+   "explFaux": [
+    "Il a créé les Schtroumpfs.",
+    "Il a créé Gaston.",
+    "Il a dessiné Astérix."
+   ],
+   "orale": "Zep est suisse.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-149",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel auteur a écrit « Le Lion » avec la petite Patricia ?",
+   "bonne": "Joseph Kessel",
+   "faux": [
+    "Marcel Pagnol",
+    "Michel Tournier",
+    "Saint-Exupéry"
+   ],
+   "explFaux": [
+    "Il a écrit « Le Château de ma mère ».",
+    "Il a écrit « Vendredi ».",
+    "Il a écrit « Le Petit Prince »."
+   ],
+   "orale": "L’histoire se passe au Kenya.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-150",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « Vendredi ou la Vie sauvage » ?",
+   "bonne": "Michel Tournier",
+   "faux": [
+    "Daniel Defoe",
+    "Jules Verne",
+    "Le Clézio"
+   ],
+   "explFaux": [
+    "Il a écrit « Robinson Crusoé ».",
+    "Il a écrit « L’Île mystérieuse ».",
+    "Il a écrit d’autres récits."
+   ],
+   "orale": "C’est une nouvelle vision de Robinson.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-151",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « Robinson Crusoé » ?",
+   "bonne": "Daniel Defoe",
+   "faux": [
+    "Jonathan Swift",
+    "Stevenson",
+    "Walter Scott"
+   ],
+   "explFaux": [
+    "Il a écrit « Les Voyages de Gulliver ».",
+    "Il a écrit « L’Île au trésor ».",
+    "Il a écrit « Ivanhoé »."
+   ],
+   "orale": "Robinson échoue sur une île.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-152",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « L’Île au trésor » ?",
+   "bonne": "Robert Louis Stevenson",
+   "faux": [
+    "Daniel Defoe",
+    "Herman Melville",
+    "Jules Verne"
+   ],
+   "explFaux": [
+    "Il a écrit « Robinson Crusoé ».",
+    "Il a écrit « Moby Dick ».",
+    "Il a écrit « Les Enfants du capitaine Grant »."
+   ],
+   "orale": "Long John Silver y est célèbre.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-153",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Avant la période rose, Picasso a connu une période de quelle couleur ?",
+   "bonne": "Le bleu",
+   "faux": [
+    "Le vert",
+    "Le jaune",
+    "Le noir"
+   ],
+   "explFaux": [
+    "Il n’y a pas de période verte célèbre.",
+    "Ce n’est pas le nom de la période.",
+    "Ce n’est pas le nom de la période."
+   ],
+   "orale": "La période bleue précède la période rose.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-154",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Comment s’appelle un tableau représentant des fruits ou des objets ?",
+   "bonne": "Une nature morte",
+   "faux": [
+    "Un portrait",
+    "Une marine",
+    "Une caricature"
+   ],
+   "explFaux": [
+    "Il représente une personne.",
+    "Elle représente la mer.",
+    "Elle exagère des traits."
+   ],
+   "orale": "Les fruits posés sont un sujet classique.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-155",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel artiste a sculpté la statue de la Liberté ?",
+   "bonne": "Bartholdi",
+   "faux": [
+    "Rodin",
+    "Eiffel",
+    "Maillol"
+   ],
+   "explFaux": [
+    "Il a sculpté « Le Baiser ».",
+    "Il a conçu la structure intérieure.",
+    "Il n’a pas sculpté cette statue."
+   ],
+   "orale": "La statue fut inaugurée en 1886.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-156",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le nom de la célèbre statue grecque sans bras au Louvre ?",
+   "bonne": "La Vénus de Milo",
+   "faux": [
+    "La Victoire de Samothrace",
+    "Le David",
+    "Le Discobole"
+   ],
+   "explFaux": [
+    "Elle n’a surtout plus de tête et a des ailes.",
+    "Il est à Florence.",
+    "C’est un lanceur de disque."
+   ],
+   "orale": "Elle fut découverte sur l’île de Milos.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-157",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Combien de lignes compte la portée en musique ?",
+   "bonne": "Cinq",
+   "faux": [
+    "Quatre",
+    "Sept",
+    "Six"
+   ],
+   "explFaux": [
+    "C’est le plain-chant ancien.",
+    "C’est le nombre de notes.",
+    "C’est la tablature de guitare."
+   ],
+   "orale": "Les notes s’écrivent sur cinq lignes.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-158",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle note vient après « do » dans la gamme ?",
+   "bonne": "Ré",
+   "faux": [
+    "Mi",
+    "Si",
+    "Fa"
+   ],
+   "explFaux": [
+    "Il vient après ré.",
+    "Il vient avant do.",
+    "Il vient après mi."
+   ],
+   "orale": "Do, ré, mi, fa, sol, la, si.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-159",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Dans quelle famille d’instruments classe-t-on la flûte ?",
+   "bonne": "Les vents",
+   "faux": [
+    "Les cordes",
+    "Les percussions",
+    "Les claviers"
+   ],
+   "explFaux": [
+    "Le violon en fait partie.",
+    "Le tambour en fait partie.",
+    "Le piano en fait partie."
+   ],
+   "orale": "On souffle pour produire le son.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-160",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Qui dirige un orchestre ?",
+   "bonne": "Le chef d’orchestre",
+   "faux": [
+    "Le soliste",
+    "Le compositeur toujours",
+    "Le luthier"
+   ],
+   "explFaux": [
+    "Il joue une partie principale.",
+    "Il n’est pas forcément présent.",
+    "Il fabrique des instruments."
+   ],
+   "orale": "Il donne le tempo.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-161",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « Le Comte de Monte-Cristo » ?",
+   "bonne": "Alexandre Dumas",
+   "faux": [
+    "Victor Hugo",
+    "Eugène Sue",
+    "Jules Verne"
+   ],
+   "explFaux": [
+    "Il a écrit « Les Travailleurs de la mer ».",
+    "Il a écrit « Les Mystères de Paris ».",
+    "Il a écrit « Mathias Sandorf », inspiré de ce roman."
+   ],
+   "orale": "Edmond Dantès prépare sa vengeance.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-162",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « Notre-Dame de Paris » ?",
+   "bonne": "Victor Hugo",
+   "faux": [
+    "Alexandre Dumas",
+    "Balzac",
+    "Zola"
+   ],
+   "explFaux": [
+    "Ce n’est pas son roman.",
+    "Ce n’est pas son roman.",
+    "Ce n’est pas son roman."
+   ],
+   "orale": "Le roman parut en 1831.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-163",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel auteur a écrit « Candide » ?",
+   "bonne": "Voltaire",
+   "faux": [
+    "Rousseau",
+    "Diderot",
+    "Montesquieu"
+   ],
+   "explFaux": [
+    "Il a écrit « Émile ».",
+    "Il a écrit « Jacques le Fataliste ».",
+    "Il a écrit « Lettres persanes »."
+   ],
+   "orale": "Candide conclut qu’il faut cultiver son jardin.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-164",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « Le Horla » ?",
+   "bonne": "Maupassant",
+   "faux": [
+    "Mérimée",
+    "Gautier",
+    "Nerval"
+   ],
+   "explFaux": [
+    "Il a écrit « La Vénus d’Ille ».",
+    "Il a écrit « La Morte amoureuse ».",
+    "Il a écrit « Aurélia »."
+   ],
+   "orale": "C’est un récit fantastique.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-165",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « La Vénus d’Ille » ?",
+   "bonne": "Prosper Mérimée",
+   "faux": [
+    "Maupassant",
+    "Théophile Gautier",
+    "Balzac"
+   ],
+   "explFaux": [
+    "Il a écrit « La Parure ».",
+    "Il a écrit « Arria Marcella ».",
+    "Il a écrit « La Peau de chagrin »."
+   ],
+   "orale": "La statue inquiète tout le village.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-166",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel dramaturge a écrit « Antigone » au 20e siècle en France ?",
+   "bonne": "Jean Anouilh",
+   "faux": [
+    "Jean Giraudoux",
+    "Jean Cocteau",
+    "Sartre"
+   ],
+   "explFaux": [
+    "Il a écrit « La guerre de Troie n’aura pas lieu ».",
+    "Il a écrit « La Machine infernale ».",
+    "Il a écrit « Les Mouches »."
+   ],
+   "orale": "La pièce fut créée en 1944.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-167",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « Des souris et des hommes » ?",
+   "bonne": "John Steinbeck",
+   "faux": [
+    "Hemingway",
+    "Faulkner",
+    "Salinger"
+   ],
+   "explFaux": [
+    "Il a écrit « L’Adieu aux armes ».",
+    "Il a écrit « Sanctuaire ».",
+    "Il a écrit « L’Attrape-cœurs »."
+   ],
+   "orale": "George et Lennie sont les héros.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-168",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « Fahrenheit 451 » ?",
+   "bonne": "Ray Bradbury",
+   "faux": [
+    "Orwell",
+    "Asimov",
+    "Huxley"
+   ],
+   "explFaux": [
+    "Il a écrit « La Ferme des animaux ».",
+    "Il a écrit « Fondation ».",
+    "Il a écrit « Le Meilleur des mondes »."
+   ],
+   "orale": "Les livres y sont brûlés.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-169",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qui a peint « Le Cri » ?",
+   "bonne": "Edvard Munch",
+   "faux": [
+    "Van Gogh",
+    "Klimt",
+    "Schiele"
+   ],
+   "explFaux": [
+    "Il a peint « La Nuit étoilée ».",
+    "Il a peint « Le Baiser ».",
+    "Il est autrichien, sans avoir peint Le Cri."
+   ],
+   "orale": "Munch était norvégien.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-170",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qui a peint « La Nuit étoilée » ?",
+   "bonne": "Vincent van Gogh",
+   "faux": [
+    "Munch",
+    "Monet",
+    "Gauguin"
+   ],
+   "explFaux": [
+    "Il a peint « Le Cri ».",
+    "Il a peint « La Gare Saint-Lazare ».",
+    "Il a peint à Tahiti."
+   ],
+   "orale": "La toile date de 1889.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-171",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel peintre autrichien a réalisé « Le Baiser » aux dorures célèbres ?",
+   "bonne": "Gustav Klimt",
+   "faux": [
+    "Egon Schiele",
+    "Oskar Kokoschka",
+    "Rodin"
+   ],
+   "explFaux": [
+    "Son style est plus anguleux.",
+    "Son style est expressionniste.",
+    "Son « Baiser » est une sculpture."
+   ],
+   "orale": "L’œuvre est à Vienne.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-172",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel artiste espagnol a peint des montres molles ?",
+   "bonne": "Salvador Dalí",
+   "faux": [
+    "Picasso",
+    "Miró",
+    "Juan Gris"
+   ],
+   "explFaux": [
+    "Il est lié au cubisme.",
+    "Il n’a pas peint ce tableau.",
+    "Il est lié au cubisme."
+   ],
+   "orale": "Le tableau s’appelle « La Persistance de la mémoire ».",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-173",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel compositeur polonais est célèbre pour ses nocturnes au piano ?",
+   "bonne": "Chopin",
+   "faux": [
+    "Liszt",
+    "Schubert",
+    "Debussy"
+   ],
+   "explFaux": [
+    "Il était hongrois.",
+    "Il était autrichien.",
+    "Il était français."
+   ],
+   "orale": "Chopin vécut longtemps à Paris.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-174",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qui a composé le « Boléro » ?",
+   "bonne": "Maurice Ravel",
+   "faux": [
+    "Claude Debussy",
+    "Erik Satie",
+    "Georges Bizet"
+   ],
+   "explFaux": [
+    "Il a composé « La Mer ».",
+    "Il a composé les « Gymnopédies ».",
+    "Il a composé « Carmen »."
+   ],
+   "orale": "Le thème se répète en grandissant.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-175",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qui a composé l’opéra « Carmen » ?",
+   "bonne": "Georges Bizet",
+   "faux": [
+    "Jacques Offenbach",
+    "Charles Gounod",
+    "Jules Massenet"
+   ],
+   "explFaux": [
+    "Il a composé « Les Contes d’Hoffmann ».",
+    "Il a composé « Faust ».",
+    "Il a composé « Manon »."
+   ],
+   "orale": "L’opéra date de 1875.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-176",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel compositeur allemand a écrit les « Concertos brandebourgeois » ?",
+   "bonne": "Bach",
+   "faux": [
+    "Haendel",
+    "Brahms",
+    "Wagner"
+   ],
+   "explFaux": [
+    "Il a écrit « Le Messie ».",
+    "Il a écrit des danses hongroises.",
+    "Il a écrit des opéras."
+   ],
+   "orale": "Ils sont au nombre de six.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-177",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel art consiste à plier du papier au Japon ?",
+   "bonne": "L’origami",
+   "faux": [
+    "L’ikebana",
+    "Le bonsaï",
+    "La calligraphie"
+   ],
+   "explFaux": [
+    "C’est l’art floral.",
+    "C’est l’art des arbres miniatures.",
+    "C’est l’art de l’écriture."
+   ],
+   "orale": "Ori signifie plier et kami papier.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-178",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Comment appelle-t-on les bandes dessinées japonaises ?",
+   "bonne": "Les mangas",
+   "faux": [
+    "Les comics",
+    "Les manhwas",
+    "Les fumetti"
+   ],
+   "explFaux": [
+    "Ils sont surtout américains.",
+    "Ils sont coréens.",
+    "Ils sont italiens."
+   ],
+   "orale": "Ils se lisent souvent de droite à gauche.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-179",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la figure de style qui compare sans « comme » ?",
+   "bonne": "La métaphore",
+   "faux": [
+    "La comparaison",
+    "L’hyperbole",
+    "La litote"
+   ],
+   "explFaux": [
+    "Elle utilise un mot comparatif.",
+    "Elle exagère.",
+    "Elle dit moins pour suggérer plus."
+   ],
+   "orale": "« Cet homme est un lion » est une métaphore.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-180",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Combien de syllabes compte un alexandrin ?",
+   "bonne": "Douze",
+   "faux": [
+    "Huit",
+    "Dix",
+    "Quatorze"
+   ],
+   "explFaux": [
+    "C’est l’octosyllabe.",
+    "C’est le décasyllabe.",
+    "Un sonnet a quatorze vers."
+   ],
+   "orale": "L’alexandrin est le grand vers classique.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-181",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « La Peste » ?",
+   "bonne": "Albert Camus",
+   "faux": [
+    "Sartre",
+    "Malraux",
+    "Gide"
+   ],
+   "explFaux": [
+    "Il a écrit « Les Mots ».",
+    "Il a écrit « L’Espoir ».",
+    "Il a écrit « L’Immoraliste »."
+   ],
+   "orale": "La ville d’Oran est isolée.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-182",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit la trilogie « À la croisée des mondes » ?",
+   "bonne": "Philip Pullman",
+   "faux": [
+    "C. S. Lewis",
+    "Terry Pratchett",
+    "Neil Gaiman"
+   ],
+   "explFaux": [
+    "Il a écrit « Narnia ».",
+    "Il a écrit le « Disque-monde ».",
+    "Il a écrit « Coraline »."
+   ],
+   "orale": "Lyra en est l’héroïne.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-183",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « Dune » ?",
+   "bonne": "Frank Herbert",
+   "faux": [
+    "Isaac Asimov",
+    "Arthur C. Clarke",
+    "Philip K. Dick"
+   ],
+   "explFaux": [
+    "Il a écrit « Fondation ».",
+    "Il a écrit « 2001 ».",
+    "Il a écrit « Ubik »."
+   ],
+   "orale": "L’épice est au cœur du roman.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-184",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quelle autrice a créé « Les Hauts de Hurlevent » ?",
+   "bonne": "Emily Brontë",
+   "faux": [
+    "Charlotte Brontë",
+    "Anne Brontë",
+    "Mary Shelley"
+   ],
+   "explFaux": [
+    "Elle a écrit « Jane Eyre ».",
+    "Elle a écrit « Agnes Grey ».",
+    "Elle a écrit « Frankenstein »."
+   ],
+   "orale": "C’est son unique roman.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-185",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quel auteur est à l’origine du « Portrait de Dorian Gray » ?",
+   "bonne": "Oscar Wilde",
+   "faux": [
+    "Henry James",
+    "Stevenson",
+    "Bram Stoker"
+   ],
+   "explFaux": [
+    "Il a écrit « Le Tour d’écrou ».",
+    "Il a écrit « Dr Jekyll ».",
+    "Il a écrit « Dracula »."
+   ],
+   "orale": "Le portrait vieillit à sa place.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-186",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « Crime et Châtiment » ?",
+   "bonne": "Dostoïevski",
+   "faux": [
+    "Tolstoï",
+    "Gogol",
+    "Pouchkine"
+   ],
+   "explFaux": [
+    "Il a écrit « Anna Karénine ».",
+    "Il a écrit « Les Âmes mortes ».",
+    "Il a écrit « Eugène Onéguine »."
+   ],
+   "orale": "Raskolnikov en est le héros.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-187",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « L’Alchimiste » ?",
+   "bonne": "Paulo Coelho",
+   "faux": [
+    "Jorge Amado",
+    "Borges",
+    "Vargas Llosa"
+   ],
+   "explFaux": [
+    "Il est brésilien, mais n’en est pas l’auteur.",
+    "Il est argentin et a écrit « Fictions ».",
+    "Il a écrit « La Ville et les Chiens »."
+   ],
+   "orale": "Santiago suit sa légende personnelle.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-188",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quel écrivain japonais de mangas a créé « Astro Boy » ?",
+   "bonne": "Osamu Tezuka",
+   "faux": [
+    "Akira Toriyama",
+    "Hayao Miyazaki",
+    "Rumiko Takahashi"
+   ],
+   "explFaux": [
+    "Il a créé « Dr Slump ».",
+    "Il est surtout cinéaste d’animation.",
+    "Elle a créé « Ranma ½ »."
+   ],
+   "orale": "Tezuka est très influent dans le manga.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-189",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « Persepolis » ?",
+   "bonne": "Marjane Satrapi",
+   "faux": [
+    "Riad Sattouf",
+    "Pénélope Bagieu",
+    "Claire Bretécher"
+   ],
+   "explFaux": [
+    "Il a écrit « L’Arabe du futur ».",
+    "Elle a écrit « Culottées ».",
+    "Elle a créé « Agrippine »."
+   ],
+   "orale": "La BD raconte une enfance en Iran.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-190",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Qui a créé « L’Arabe du futur » ?",
+   "bonne": "Riad Sattouf",
+   "faux": [
+    "Joann Sfar",
+    "Manu Larcenet",
+    "Lewis Trondheim"
+   ],
+   "explFaux": [
+    "Il a créé « Le Chat du rabbin ».",
+    "Il a créé « Blast ».",
+    "Il a créé « Lapinot »."
+   ],
+   "orale": "C’est un récit autobiographique.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-191",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Qui a créé « Le Chat du rabbin » ?",
+   "bonne": "Joann Sfar",
+   "faux": [
+    "Philippe Geluck",
+    "Riad Sattouf",
+    "Christophe Blain"
+   ],
+   "explFaux": [
+    "Il a créé « Le Chat », personnage différent.",
+    "Il a créé « Les Cahiers d’Esther ».",
+    "Il a créé « Gus »."
+   ],
+   "orale": "Le chat se met à parler.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-192",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quel dessinateur belge a créé « Le Chat » ?",
+   "bonne": "Philippe Geluck",
+   "faux": [
+    "Joann Sfar",
+    "Kroll",
+    "Franquin"
+   ],
+   "explFaux": [
+    "Il est français.",
+    "Il est connu pour le dessin de presse.",
+    "Il a créé Gaston."
+   ],
+   "orale": "Geluck aime l’absurde.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-193",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « Au revoir là-haut » ?",
+   "bonne": "Pierre Lemaitre",
+   "faux": [
+    "Michel Houellebecq",
+    "Laurent Gaudé",
+    "Éric Vuillard"
+   ],
+   "explFaux": [
+    "Il a écrit « La Carte et le Territoire ».",
+    "Il a écrit « Le Soleil des Scorta ».",
+    "Il a écrit « L’Ordre du jour »."
+   ],
+   "orale": "Le roman a eu le Goncourt 2013.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-194",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « La Carte et le Territoire » ?",
+   "bonne": "Michel Houellebecq",
+   "faux": [
+    "Emmanuel Carrère",
+    "Frédéric Beigbeder",
+    "Virginie Despentes"
+   ],
+   "explFaux": [
+    "Il a écrit « L’Adversaire ».",
+    "Il a écrit « 99 francs ».",
+    "Elle a écrit « Vernon Subutex »."
+   ],
+   "orale": "Prix Goncourt 2010.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-195",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « Stupeur et Tremblements » ?",
+   "bonne": "Amélie Nothomb",
+   "faux": [
+    "Muriel Barbery",
+    "Anna Gavalda",
+    "Delphine de Vigan"
+   ],
+   "explFaux": [
+    "Elle a écrit « L’Élégance du hérisson ».",
+    "Elle a écrit « Ensemble, c’est tout ».",
+    "Elle a écrit « No et moi »."
+   ],
+   "orale": "Le récit se passe dans une entreprise japonaise.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-196",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « L’Élégance du hérisson » ?",
+   "bonne": "Muriel Barbery",
+   "faux": [
+    "Amélie Nothomb",
+    "Katherine Pancol",
+    "Fred Vargas"
+   ],
+   "explFaux": [
+    "Elle a écrit « Hygiène de l’assassin ».",
+    "Elle a écrit « Les Yeux jaunes des crocodiles ».",
+    "Elle écrit des romans policiers."
+   ],
+   "orale": "Renée, concierge, y cache sa culture.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-197",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Qui écrit les enquêtes du commissaire Adamsberg ?",
+   "bonne": "Fred Vargas",
+   "faux": [
+    "Franck Thilliez",
+    "Michel Bussi",
+    "Jean-Christophe Grangé"
+   ],
+   "explFaux": [
+    "Ses héros sont différents.",
+    "Il a écrit « Nymphéas noirs ».",
+    "Il a écrit « Les Rivières pourpres »."
+   ],
+   "orale": "Vargas est aussi archéozoologue.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-198",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quel artiste a emballé le Pont-Neuf en 1985 ?",
+   "bonne": "Christo",
+   "faux": [
+    "César",
+    "Arman",
+    "Buren"
+   ],
+   "explFaux": [
+    "Il est connu pour ses compressions.",
+    "Il est connu pour ses accumulations.",
+    "Il est connu pour ses colonnes."
+   ],
+   "orale": "Christo travaillait avec Jeanne-Claude.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-199",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quel artiste a installé des colonnes rayées au Palais-Royal ?",
+   "bonne": "Daniel Buren",
+   "faux": [
+    "Christo",
+    "Soulages",
+    "Yves Klein"
+   ],
+   "explFaux": [
+    "Il emballait des monuments.",
+    "Il est le peintre du noir.",
+    "Il est lié au bleu."
+   ],
+   "orale": "L’installation date de 1986.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-200",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quel peintre français est célèbre pour son « outrenoir » ?",
+   "bonne": "Pierre Soulages",
+   "faux": [
+    "Yves Klein",
+    "Nicolas de Staël",
+    "Jean Dubuffet"
+   ],
+   "explFaux": [
+    "Il est célèbre pour un bleu.",
+    "Il a d’autres recherches de couleur.",
+    "Il est lié à l’art brut."
+   ],
+   "orale": "Son musée est à Rodez.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-201",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « Les Liaisons dangereuses » ?",
+   "bonne": "Choderlos de Laclos",
+   "faux": [
+    "Marivaux",
+    "L’abbé Prévost",
+    "Sade"
+   ],
+   "explFaux": [
+    "Il a écrit « La Vie de Marianne ».",
+    "Il a écrit « Manon Lescaut ».",
+    "Il a écrit « Justine »."
+   ],
+   "orale": "C’est un roman par lettres.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-202",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « La Princesse de Clèves » ?",
+   "bonne": "Madame de La Fayette",
+   "faux": [
+    "Madame de Sévigné",
+    "Madame de Staël",
+    "George Sand"
+   ],
+   "explFaux": [
+    "Elle est connue pour ses lettres.",
+    "Elle a écrit « Delphine ».",
+    "Elle vécut au 19e siècle."
+   ],
+   "orale": "Le roman date de 1678.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-203",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « Gargantua » ?",
+   "bonne": "Rabelais",
+   "faux": [
+    "Montaigne",
+    "Ronsard",
+    "Du Bellay"
+   ],
+   "explFaux": [
+    "Il a écrit les « Essais ».",
+    "C’est un poète de la Pléiade.",
+    "C’est un poète de la Pléiade."
+   ],
+   "orale": "Rabelais était aussi médecin.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-204",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit les « Essais » ?",
+   "bonne": "Montaigne",
+   "faux": [
+    "La Boétie",
+    "Pascal",
+    "Descartes"
+   ],
+   "explFaux": [
+    "C’était son ami.",
+    "Il a laissé les « Pensées ».",
+    "Il a écrit le « Discours de la méthode »."
+   ],
+   "orale": "« Que sais-je ? » était sa devise.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-205",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quel poète a écrit « Le Bateau ivre » ?",
+   "bonne": "Arthur Rimbaud",
+   "faux": [
+    "Paul Verlaine",
+    "Mallarmé",
+    "Baudelaire"
+   ],
+   "explFaux": [
+    "Il a écrit « Sagesse ».",
+    "Il a écrit « L’Après-midi d’un faune ».",
+    "Il a écrit « L’Albatros »."
+   ],
+   "orale": "Rimbaud était très jeune.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-206",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « Alcools » ?",
+   "bonne": "Apollinaire",
+   "faux": [
+    "Cendrars",
+    "Breton",
+    "Max Jacob"
+   ],
+   "explFaux": [
+    "Il a écrit « La Prose du Transsibérien ».",
+    "Il a écrit « Nadja ».",
+    "Il a écrit « Le Cornet à dés »."
+   ],
+   "orale": "Le recueil parut en 1913.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-207",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Qui a rédigé le « Manifeste du surréalisme » de 1924 ?",
+   "bonne": "André Breton",
+   "faux": [
+    "Tristan Tzara",
+    "Louis Aragon",
+    "Philippe Soupault"
+   ],
+   "explFaux": [
+    "Il est lié à Dada.",
+    "Il fut membre du groupe.",
+    "Il coécrivit « Les Champs magnétiques »."
+   ],
+   "orale": "Breton devint le chef de file.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-208",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quel peintre a créé « Les Demoiselles d’Avignon » ?",
+   "bonne": "Picasso",
+   "faux": [
+    "Braque",
+    "Matisse",
+    "Cézanne"
+   ],
+   "explFaux": [
+    "Il fut son compagnon cubiste.",
+    "Il est associé au fauvisme.",
+    "Il est mort avant."
+   ],
+   "orale": "La toile date de 1907.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-209",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quel mouvement associe-t-on à Matisse et Derain ?",
+   "bonne": "Le fauvisme",
+   "faux": [
+    "Le futurisme",
+    "Le dadaïsme",
+    "Le pointillisme"
+   ],
+   "explFaux": [
+    "Il est né en Italie.",
+    "Il est né à Zurich.",
+    "Il est associé à Seurat."
+   ],
+   "orale": "Les couleurs sont très vives.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-210",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quel peintre est le maître du pointillisme ?",
+   "bonne": "Georges Seurat",
+   "faux": [
+    "Degas",
+    "Manet",
+    "Courbet"
+   ],
+   "explFaux": [
+    "Il peignait des danseuses.",
+    "Il n’utilisait pas ce procédé.",
+    "Il est réaliste."
+   ],
+   "orale": "« Un dimanche à la Grande Jatte » en est célèbre.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-211",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quel peintre italien est célèbre pour son usage dramatique du clair-obscur ?",
+   "bonne": "Le Caravage",
+   "faux": [
+    "Botticelli",
+    "Canaletto",
+    "Giotto"
+   ],
+   "explFaux": [
+    "Son style est clair et linéaire.",
+    "Il peignait Venise.",
+    "Il précède de loin cette manière."
+   ],
+   "orale": "Il a influencé toute l’Europe.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-212",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Qui a peint « La Naissance de Vénus » ?",
+   "bonne": "Botticelli",
+   "faux": [
+    "Raphaël",
+    "Titien",
+    "Vinci"
+   ],
+   "explFaux": [
+    "Il a peint « L’École d’Athènes ».",
+    "Il a peint « La Vénus d’Urbin ».",
+    "Il a peint « La Cène »."
+   ],
+   "orale": "La déesse se tient sur un coquillage.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-213",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quel peintre britannique est connu pour ses brumes et tempêtes marines ?",
+   "bonne": "Turner",
+   "faux": [
+    "Constable",
+    "Gainsborough",
+    "Hogarth"
+   ],
+   "explFaux": [
+    "Il est connu pour la campagne.",
+    "Il est connu pour les portraits.",
+    "Il est connu pour la satire."
+   ],
+   "orale": "Turner annonce l’impressionnisme.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-214",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Qui a conçu la « Cité radieuse » de Marseille ?",
+   "bonne": "Le Corbusier",
+   "faux": [
+    "Jean Nouvel",
+    "Auguste Perret",
+    "Oscar Niemeyer"
+   ],
+   "explFaux": [
+    "Il a conçu la Philharmonie de Paris.",
+    "Il a reconstruit Le Havre.",
+    "Il a bâti à Brasilia."
+   ],
+   "orale": "C’est une unité d’habitation de 1952.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-215",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Qui a signé la reconstruction en béton du centre du Havre ?",
+   "bonne": "Auguste Perret",
+   "faux": [
+    "Le Corbusier",
+    "Mallet-Stevens",
+    "Portzamparc"
+   ],
+   "explFaux": [
+    "Il n’a pas signé ce plan.",
+    "Il est mort en 1945.",
+    "Il est bien plus tardif."
+   ],
+   "orale": "Le centre est inscrit à l’Unesco.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-216",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quel opéra de Verdi met en scène une princesse éthiopienne captive en Égypte ?",
+   "bonne": "Aïda",
+   "faux": [
+    "Nabucco",
+    "Rigoletto",
+    "Otello"
+   ],
+   "explFaux": [
+    "Il se déroule à Babylone.",
+    "Il se déroule à Mantoue.",
+    "Il se déroule à Chypre."
+   ],
+   "orale": "La marche triomphale est célèbre.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-217",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Qui a composé « La Bohème » créée en 1896 ?",
+   "bonne": "Puccini",
+   "faux": [
+    "Verdi",
+    "Leoncavallo",
+    "Mascagni"
+   ],
+   "explFaux": [
+    "Il composait alors ses dernières œuvres.",
+    "Il a écrit une autre « Bohème », moins célèbre, en 1897.",
+    "Il a composé « Cavalleria rusticana »."
+   ],
+   "orale": "Mimi en est l’héroïne.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-218",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Qui a composé la tétralogie de « L’Anneau du Nibelung » ?",
+   "bonne": "Wagner",
+   "faux": [
+    "Richard Strauss",
+    "Weber",
+    "Mahler"
+   ],
+   "explFaux": [
+    "Il a composé « Salomé ».",
+    "Il a composé « Le Freischütz ».",
+    "Il a surtout écrit des symphonies."
+   ],
+   "orale": "Elle compte quatre opéras.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-219",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quel chorégraphe franco-russe créa les ballets du « Lac des cygnes » avec Lev Ivanov en 1895 ?",
+   "bonne": "Marius Petipa",
+   "faux": [
+    "Serge Diaghilev",
+    "Vaslav Nijinski",
+    "Serge Lifar"
+   ],
+   "explFaux": [
+    "Il était directeur des Ballets russes.",
+    "Il était danseur et chorégraphe plus tard.",
+    "Il dirigea le ballet de l’Opéra de Paris."
+   ],
+   "orale": "Petipa a marqué le ballet classique.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-220",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quelle œuvre de Stravinsky provoqua un scandale à Paris en 1913 ?",
+   "bonne": "Le Sacre du printemps",
+   "faux": [
+    "L’Oiseau de feu",
+    "Petrouchka",
+    "Pulcinella"
+   ],
+   "explFaux": [
+    "Il fut bien accueilli en 1910.",
+    "Il fut créé en 1911.",
+    "Il date de 1920."
+   ],
+   "orale": "La chorégraphie était de Nijinski.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-221",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « La Guerre des boutons » ?",
+   "bonne": "Louis Pergaud",
+   "faux": [
+    "Jules Renard",
+    "Marcel Aymé",
+    "Alain-Fournier"
+   ],
+   "explFaux": [
+    "Il a écrit « Histoires naturelles ».",
+    "Il a écrit « Les Contes du chat perché ».",
+    "Il a écrit « Le Grand Meaulnes »."
+   ],
+   "orale": "Le film d’Yves Robert est célèbre.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-222",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « Les Contes du chat perché » ?",
+   "bonne": "Marcel Aymé",
+   "faux": [
+    "Louis Pergaud",
+    "Pierre Gripari",
+    "Maurice Carême"
+   ],
+   "explFaux": [
+    "Il a écrit « De Goupil à Margot ».",
+    "Il a écrit les « Contes de la rue Broca ».",
+    "C’est un poète."
+   ],
+   "orale": "Delphine et Marinette parlent aux animaux.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-223",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « Regain » ?",
+   "bonne": "Jean Giono",
+   "faux": [
+    "Marcel Pagnol",
+    "Henri Bosco",
+    "Ramuz"
+   ],
+   "explFaux": [
+    "Il l’a adapté au cinéma.",
+    "Il a écrit « Malicroix ».",
+    "Il a écrit « La Grande Peur dans la montagne »."
+   ],
+   "orale": "Giono chante la Haute-Provence.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-224",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « Maria Chapdelaine » ?",
+   "bonne": "Louis Hémon",
+   "faux": [
+    "Roger Frison-Roche",
+    "Bernard Clavel",
+    "Maurice Genevoix"
+   ],
+   "explFaux": [
+    "Il a écrit « Premier de cordée ».",
+    "Il a écrit « Harricana ».",
+    "Il a écrit « Raboliot »."
+   ],
+   "orale": "L’histoire se passe au Québec.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-225",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « Premier de cordée » ?",
+   "bonne": "Roger Frison-Roche",
+   "faux": [
+    "Louis Hémon",
+    "Joseph Peyré",
+    "Maurice Herzog"
+   ],
+   "explFaux": [
+    "Il a écrit « Maria Chapdelaine ».",
+    "Il a écrit « Matterhorn ».",
+    "Il a écrit « Annapurna, premier 8000 »."
+   ],
+   "orale": "Frison-Roche était guide de montagne.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-226",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « Raboliot » ?",
+   "bonne": "Maurice Genevoix",
+   "faux": [
+    "Louis Pergaud",
+    "Henri Vincenot",
+    "Ernest Pérochon"
+   ],
+   "explFaux": [
+    "Il mourut en 1915.",
+    "Il a écrit « La Billebaude ».",
+    "Il a écrit « Nêne »."
+   ],
+   "orale": "Raboliot est un braconnier de Sologne.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-227",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « Le Silence de la mer » ?",
+   "bonne": "Vercors",
+   "faux": [
+    "Kessel",
+    "Aragon",
+    "Éluard"
+   ],
+   "explFaux": [
+    "Il a écrit « L’Armée des ombres ».",
+    "Il a écrit « Aurélien ».",
+    "Il a écrit « Liberté »."
+   ],
+   "orale": "Le texte parut clandestinement en 1942.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-228",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit le poème « Liberté » pendant la guerre ?",
+   "bonne": "Paul Éluard",
+   "faux": [
+    "René Char",
+    "Robert Desnos",
+    "Louis Aragon"
+   ],
+   "explFaux": [
+    "Il a écrit « Feuillets d’Hypnos ».",
+    "Il a écrit « Chantefables ».",
+    "Il a écrit « La Rose et le Réséda »."
+   ],
+   "orale": "« J’écris ton nom » y revient.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-229",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit les paroles françaises du « Chant des partisans » ?",
+   "bonne": "Joseph Kessel et Maurice Druon",
+   "faux": [
+    "Aragon et Éluard",
+    "Prévert et Kosma",
+    "Trenet et Chevalier"
+   ],
+   "explFaux": [
+    "Ils n’en sont pas les auteurs.",
+    "Ils sont liés aux « Feuilles mortes ».",
+    "Ils n’en sont pas les auteurs."
+   ],
+   "orale": "La musique est d’Anna Marly.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-230",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Qui a peint le plafond de l’Opéra Garnier dévoilé en 1964 ?",
+   "bonne": "Marc Chagall",
+   "faux": [
+    "Picasso",
+    "Fernand Léger",
+    "Jean Cocteau"
+   ],
+   "explFaux": [
+    "Il n’a pas peint ce plafond.",
+    "Il était mort.",
+    "Il a décoré d’autres lieux."
+   ],
+   "orale": "La commande venait d’André Malraux.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-231",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quel peintre aimait peindre la place du Tertre et les rues de Montmartre aux murs blancs ?",
+   "bonne": "Maurice Utrillo",
+   "faux": [
+    "Bernard Buffet",
+    "Marie Laurencin",
+    "Raoul Dufy"
+   ],
+   "explFaux": [
+    "Son style est fait de traits noirs.",
+    "Elle peignait des figures pastel.",
+    "Il peignait surtout des scènes lumineuses."
+   ],
+   "orale": "Utrillo était le fils de Suzanne Valadon.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-232",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quel dessinateur est célèbre pour ses petits amoureux ?",
+   "bonne": "Raymond Peynet",
+   "faux": [
+    "Albert Dubout",
+    "Sempé",
+    "Jacques Faizant"
+   ],
+   "explFaux": [
+    "Il dessinait des foules et des chats.",
+    "Il a illustré « Le Petit Nicolas ».",
+    "Il dessinait des vieilles dames."
+   ],
+   "orale": "Ses amoureux sont célèbres.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-233",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Qui illustrait « Le Petit Nicolas » ?",
+   "bonne": "Sempé",
+   "faux": [
+    "Peynet",
+    "Cabu",
+    "Wolinski"
+   ],
+   "explFaux": [
+    "Il dessinait des amoureux.",
+    "Il a créé le Grand Duduche.",
+    "Il faisait du dessin de presse."
+   ],
+   "orale": "Les textes sont de Goscinny.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-234",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quel journal de BD s’adressait aux « jeunes de 7 à 77 ans » ?",
+   "bonne": "Tintin",
+   "faux": [
+    "Spirou",
+    "Pilote",
+    "Vaillant"
+   ],
+   "explFaux": [
+    "Ce n’était pas sa devise.",
+    "Ce n’était pas sa devise.",
+    "Ce n’était pas sa devise."
+   ],
+   "orale": "La formule est restée célèbre.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-235",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quelle bande dessinée ancienne a pour héroïne une jeune Bretonne en coiffe verte ?",
+   "bonne": "Bécassine",
+   "faux": [
+    "Les Pieds nickelés",
+    "Bibi Fricotin",
+    "Zig et Puce"
+   ],
+   "explFaux": [
+    "Ce sont trois escrocs.",
+    "C’est un garçon.",
+    "Ce sont deux garçons."
+   ],
+   "orale": "Elle est née en 1905.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-236",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Qui sont Croquignol, Filochard et Ribouldingue ?",
+   "bonne": "Les Pieds nickelés",
+   "faux": [
+    "Les Mousquetaires",
+    "Les Dalton",
+    "Les Rapetou"
+   ],
+   "explFaux": [
+    "Ils sont chez Dumas.",
+    "Ils sont dans Lucky Luke.",
+    "Ils sont chez Disney."
+   ],
+   "orale": "Créés par Forton en 1908.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-237",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quel sculpteur a réalisé « Les Bourgeois de Calais » ?",
+   "bonne": "Auguste Rodin",
+   "faux": [
+    "Bartholdi",
+    "Bourdelle",
+    "Carpeaux"
+   ],
+   "explFaux": [
+    "Il a sculpté le Lion de Belfort.",
+    "Il a sculpté « Héraklès archer ».",
+    "Il a sculpté « La Danse »."
+   ],
+   "orale": "Le monument est devant l’hôtel de ville.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-238",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quel sculpteur a créé le Lion de Belfort ?",
+   "bonne": "Bartholdi",
+   "faux": [
+    "Rodin",
+    "Pompon",
+    "Barye"
+   ],
+   "explFaux": [
+    "Il a créé « Le Penseur ».",
+    "Il a créé « L’Ours blanc ».",
+    "Il est un sculpteur animalier antérieur."
+   ],
+   "orale": "Il célèbre la résistance de la ville.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-239",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « Gigi » ?",
+   "bonne": "Colette",
+   "faux": [
+    "Françoise Sagan",
+    "Louise de Vilmorin",
+    "Elsa Triolet"
+   ],
+   "explFaux": [
+    "Elle a écrit « Aimez-vous Brahms ».",
+    "Elle a écrit « Madame de… ».",
+    "Elle a écrit « Roses à crédit »."
+   ],
+   "orale": "Colette a aussi écrit les « Claudine ».",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-240",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « Topaze » ?",
+   "bonne": "Marcel Pagnol",
+   "faux": [
+    "Sacha Guitry",
+    "Jules Romains",
+    "Jean Anouilh"
+   ],
+   "explFaux": [
+    "Il a écrit « Désiré ».",
+    "Il a écrit « Knock ».",
+    "Il a écrit « Le Voyageur sans bagage »."
+   ],
+   "orale": "La pièce date de 1928.",
+   "detail": ""
+  },
+  {
    "id": "CLA-DA-001",
    "theme": "TH_CLA_DA",
    "ages": [
@@ -27219,6 +29859,2646 @@ export const BANQUE_CLASSIQUE: Banque = {
     "Elle était des Carpentier."
    ],
    "orale": "Elle mettait à l’honneur la chanson française.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-221",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Au jeu de l’oie, qu’est-ce qui fait avancer le pion ?",
+   "bonne": "Les dés",
+   "faux": [
+    "Un sifflet",
+    "Une raquette",
+    "Une toupie musicale"
+   ],
+   "explFaux": [
+    "Il ne fait pas avancer.",
+    "Ce n’est pas ce jeu.",
+    "Ce n’est pas la règle classique."
+   ],
+   "orale": "On avance du nombre de cases indiqué.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-222",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Que doit-on reconstituer au jeu de « memory » ?",
+   "bonne": "Des paires d’images",
+   "faux": [
+    "Des tours de cubes",
+    "Des mots croisés",
+    "Des colliers"
+   ],
+   "explFaux": [
+    "Ce n’est pas le but.",
+    "Ce n’est pas le but.",
+    "Ce n’est pas le but."
+   ],
+   "orale": "On retourne deux cartes pour trouver les mêmes.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-223",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Comment appelle-t-on les petites pièces rectangulaires avec des points ?",
+   "bonne": "Les dominos",
+   "faux": [
+    "Les billes",
+    "Les jetons de loto",
+    "Les quilles"
+   ],
+   "explFaux": [
+    "Elles sont rondes.",
+    "Ils portent des numéros.",
+    "On les renverse."
+   ],
+   "orale": "On assemble les côtés qui ont le même nombre.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-224",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Au jeu de la marelle, comment avance-t-on ?",
+   "bonne": "En sautant sur des cases",
+   "faux": [
+    "En nageant",
+    "En pédalant",
+    "En rampant"
+   ],
+   "explFaux": [
+    "La marelle se trace au sol.",
+    "Il n’y a pas de vélo.",
+    "Ce n’est pas la règle."
+   ],
+   "orale": "On saute souvent à cloche-pied.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-225",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Qui fait apparaître un lapin dans un chapeau ?",
+   "bonne": "Le magicien",
+   "faux": [
+    "Le boulanger",
+    "Le maçon",
+    "Le pompier"
+   ],
+   "explFaux": [
+    "Il fait du pain.",
+    "Il construit des murs.",
+    "Il éteint les feux."
+   ],
+   "orale": "C’est un tour de magie classique.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-226",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Que tient souvent le magicien pour faire ses tours ?",
+   "bonne": "Une baguette",
+   "faux": [
+    "Une louche",
+    "Un râteau",
+    "Un marteau"
+   ],
+   "explFaux": [
+    "Elle sert à la soupe.",
+    "Il sert au jardin.",
+    "Il sert à bricoler."
+   ],
+   "orale": "La baguette magique accompagne le tour.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-227",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Comment s’appelle le grand toit de toile du cirque ?",
+   "bonne": "Le chapiteau",
+   "faux": [
+    "La tente de camping",
+    "Le préau",
+    "La véranda"
+   ],
+   "explFaux": [
+    "Elle est petite.",
+    "Il est à l’école.",
+    "Elle est contre une maison."
+   ],
+   "orale": "Le spectacle a lieu sous le chapiteau.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-228",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Que fait-on avec des craies de couleur dans la cour ?",
+   "bonne": "Des dessins au sol",
+   "faux": [
+    "De la soupe",
+    "Des avions réels",
+    "De la musique"
+   ],
+   "explFaux": [
+    "Les craies ne se mangent pas.",
+    "C’est impossible.",
+    "La craie n’est pas un instrument."
+   ],
+   "orale": "La pluie efface les dessins.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-229",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Comment appelle-t-on la fête où l’on cherche des œufs en chocolat ?",
+   "bonne": "Pâques",
+   "faux": [
+    "Noël",
+    "Halloween",
+    "La Chandeleur"
+   ],
+   "explFaux": [
+    "On y reçoit des cadeaux au sapin.",
+    "On y cherche des bonbons.",
+    "On y fait des crêpes."
+   ],
+   "orale": "La chasse aux œufs est à Pâques.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-230",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Que mange-t-on traditionnellement à la Chandeleur ?",
+   "bonne": "Des crêpes",
+   "faux": [
+    "Une bûche",
+    "Des œufs en chocolat",
+    "Une galette des Rois"
+   ],
+   "explFaux": [
+    "C’est à Noël.",
+    "C’est à Pâques.",
+    "C’est à l’Épiphanie."
+   ],
+   "orale": "On fait sauter les crêpes.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-231",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Que cherche-t-on dans la galette des Rois ?",
+   "bonne": "La fève",
+   "faux": [
+    "Une bille",
+    "Un bouton",
+    "Une clé"
+   ],
+   "explFaux": [
+    "Ce n’est pas la tradition.",
+    "Ce n’est pas la tradition.",
+    "Ce n’est pas la tradition."
+   ],
+   "orale": "Celui qui trouve la fève est roi ou reine.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-232",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "À quelle fête met-on un sapin décoré ?",
+   "bonne": "Noël",
+   "faux": [
+    "Pâques",
+    "La fête des Mères",
+    "Le 14 juillet"
+   ],
+   "explFaux": [
+    "On cherche des œufs.",
+    "On offre des cadeaux aux mamans.",
+    "On regarde des feux d’artifice."
+   ],
+   "orale": "Le sapin brille à Noël.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-233",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "À quelle fête creuse-t-on des citrouilles ?",
+   "bonne": "Halloween",
+   "faux": [
+    "Pâques",
+    "Noël",
+    "La Chandeleur"
+   ],
+   "explFaux": [
+    "On y voit des œufs.",
+    "On y voit des sapins.",
+    "On y voit des crêpes."
+   ],
+   "orale": "Halloween se fête le 31 octobre.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-234",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Que souffle-t-on sur un gâteau d’anniversaire ?",
+   "bonne": "Des bougies",
+   "faux": [
+    "Des ballons",
+    "Des fleurs",
+    "Des cuillères"
+   ],
+   "explFaux": [
+    "On les gonfle.",
+    "On les sent.",
+    "Elles servent à manger."
+   ],
+   "orale": "On fait un vœu en soufflant.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-235",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Quel jouet fait voler le vent au bout d’une ficelle ?",
+   "bonne": "Un cerf-volant",
+   "faux": [
+    "Un yo-yo",
+    "Une toupie",
+    "Un hochet"
+   ],
+   "explFaux": [
+    "Il monte et descend à la main.",
+    "Elle tourne au sol.",
+    "C’est un jouet de bébé."
+   ],
+   "orale": "Il faut du vent pour le faire voler.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-236",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Comment appelle-t-on les jouets avec des briques qui s’emboîtent d’une célèbre marque danoise ?",
+   "bonne": "Lego",
+   "faux": [
+    "Playmobil",
+    "Barbie",
+    "Puzzle"
+   ],
+   "explFaux": [
+    "Ce sont surtout des figurines, d’une marque allemande.",
+    "C’est une poupée.",
+    "Ce sont des pièces plates."
+   ],
+   "orale": "Avec les briques, on construit ce qu’on veut.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-237",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Que fait-on avec une corde à sauter ?",
+   "bonne": "On saute par-dessus",
+   "faux": [
+    "On pêche",
+    "On coud",
+    "On dessine"
+   ],
+   "explFaux": [
+    "Ce n’est pas un fil de pêche.",
+    "Elle est trop grosse.",
+    "Elle n’écrit pas."
+   ],
+   "orale": "On peut sauter seul ou à plusieurs.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-238",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Dans « Un, deux, trois, soleil », que faut-il faire quand le meneur se retourne ?",
+   "bonne": "Ne plus bouger",
+   "faux": [
+    "Courir",
+    "Chanter",
+    "S’asseoir toujours"
+   ],
+   "explFaux": [
+    "On serait vu.",
+    "Ce n’est pas la règle.",
+    "Il suffit de rester immobile."
+   ],
+   "orale": "Celui qui bouge recommence.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-239",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 2,
+   "question": "Quelle poupée célèbre a été lancée aux États-Unis en 1959 ?",
+   "bonne": "Barbie",
+   "faux": [
+    "Corolle",
+    "Poupette",
+    "Matriochka"
+   ],
+   "explFaux": [
+    "C’est une marque française.",
+    "Ce n’est pas elle.",
+    "C’est une poupée russe traditionnelle."
+   ],
+   "orale": "Barbie est fabriquée par Mattel.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-240",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Comment appelle-t-on les spectacles avec des poupées que l’on anime ?",
+   "bonne": "Des marionnettes",
+   "faux": [
+    "Des feux d’artifice",
+    "Des défilés",
+    "Des concerts"
+   ],
+   "explFaux": [
+    "Ce sont des fusées lumineuses.",
+    "On y marche.",
+    "On y écoute de la musique."
+   ],
+   "orale": "Le marionnettiste se cache souvent.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-241",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Au Scrabble, avec quoi forme-t-on des mots ?",
+   "bonne": "Des lettres sur des jetons",
+   "faux": [
+    "Des cartes à jouer",
+    "Des dés à points",
+    "Des figurines"
+   ],
+   "explFaux": [
+    "Elles ne portent pas les lettres du jeu.",
+    "Ils ne forment pas de mots.",
+    "Ce n’est pas ce jeu."
+   ],
+   "orale": "Chaque lettre a une valeur.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-242",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Aux échecs, quelle pièce se déplace en « L » ?",
+   "bonne": "Le cavalier",
+   "faux": [
+    "Le fou",
+    "La tour",
+    "Le pion"
+   ],
+   "explFaux": [
+    "Il va en diagonale.",
+    "Elle va en ligne droite.",
+    "Il avance tout droit."
+   ],
+   "orale": "Le cavalier peut sauter par-dessus les pièces.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-243",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Combien de cases compte un échiquier ?",
+   "bonne": "64",
+   "faux": [
+    "32",
+    "100",
+    "81"
+   ],
+   "explFaux": [
+    "C’est le nombre de pièces au départ.",
+    "C’est le damier des dames à la française.",
+    "C’est une grille de sudoku."
+   ],
+   "orale": "Huit rangées de huit cases.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-244",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Comment appelle-t-on la grille de chiffres de 1 à 9 à compléter ?",
+   "bonne": "Un sudoku",
+   "faux": [
+    "Un mot mêlé",
+    "Un rébus",
+    "Un labyrinthe"
+   ],
+   "explFaux": [
+    "Il contient des lettres.",
+    "C’est une devinette en images.",
+    "On y cherche un chemin."
+   ],
+   "orale": "Chaque chiffre apparaît une fois par ligne.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-245",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Dans quel jeu vidéo fait-on des courses avec des carapaces à lancer ?",
+   "bonne": "Mario Kart",
+   "faux": [
+    "Gran Turismo",
+    "Need for Speed",
+    "Forza"
+   ],
+   "explFaux": [
+    "Il n’a pas de carapaces.",
+    "Il n’a pas de carapaces.",
+    "Il n’a pas de carapaces."
+   ],
+   "orale": "Les carapaces ralentissent les adversaires.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-246",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel hérisson bleu court très vite dans les jeux vidéo ?",
+   "bonne": "Sonic",
+   "faux": [
+    "Mario",
+    "Kirby",
+    "Crash"
+   ],
+   "explFaux": [
+    "C’est un plombier.",
+    "C’est une boule rose.",
+    "C’est un bandicoot."
+   ],
+   "orale": "Sonic ramasse des anneaux.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-247",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Dans Tetris, que fait-on disparaître ?",
+   "bonne": "Des lignes complètes",
+   "faux": [
+    "Des ennemis",
+    "Des cartes",
+    "Des pièces d’or"
+   ],
+   "explFaux": [
+    "Il n’y en a pas.",
+    "Ce n’est pas ce jeu.",
+    "Ce n’est pas le but."
+   ],
+   "orale": "On emboîte les formes qui tombent.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-248",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle créature verte de Minecraft explose près du joueur ?",
+   "bonne": "Le creeper",
+   "faux": [
+    "Le zombie",
+    "L’enderman",
+    "Le squelette"
+   ],
+   "explFaux": [
+    "Il attaque sans exploser.",
+    "Il se téléporte.",
+    "Il tire des flèches."
+   ],
+   "orale": "Son sifflement annonce le danger.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-249",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Avec quel partenaire McFly fait-il ses vidéos de défis ?",
+   "bonne": "Carlito",
+   "faux": [
+    "Cyprien",
+    "Squeezie",
+    "Norman"
+   ],
+   "explFaux": [
+    "Il fait ses propres vidéos.",
+    "Il fait ses propres vidéos.",
+    "Il fait ses propres vidéos."
+   ],
+   "orale": "McFly et Carlito sont connus pour leurs défis.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-250",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Dans quelle émission des coachs se retournent-ils dans leur fauteuil ?",
+   "bonne": "The Voice",
+   "faux": [
+    "Koh-Lanta",
+    "Top Chef",
+    "Danse avec les stars"
+   ],
+   "explFaux": [
+    "C’est une émission d’aventure.",
+    "C’est un concours de cuisine.",
+    "C’est un concours de danse."
+   ],
+   "orale": "Les auditions se font à l’aveugle.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-251",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle émission française met en compétition des chefs cuisiniers ?",
+   "bonne": "Top Chef",
+   "faux": [
+    "The Voice",
+    "Fort Boyard",
+    "Ninja Warrior"
+   ],
+   "explFaux": [
+    "C’est du chant.",
+    "Ce sont des épreuves dans un fort.",
+    "C’est un parcours sportif."
+   ],
+   "orale": "Les candidats passent des épreuves culinaires.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-252",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Comment s’appelle le monstre vert grincheux héros d’un film de DreamWorks ?",
+   "bonne": "Shrek",
+   "faux": [
+    "Hulk",
+    "Yoda",
+    "Le Grinch"
+   ],
+   "explFaux": [
+    "C’est un héros Marvel.",
+    "C’est un maître Jedi.",
+    "Il vient d’une autre histoire."
+   ],
+   "orale": "Shrek vit dans un marais.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-253",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Dans les films Harry Potter, quel sport joue-t-on sur des balais ?",
+   "bonne": "Le Quidditch",
+   "faux": [
+    "Le polo",
+    "Le hockey",
+    "Le Blitzball"
+   ],
+   "explFaux": [
+    "Il se joue à cheval.",
+    "Il se joue avec des crosses sur sol ou glace.",
+    "Il vient d’un jeu vidéo."
+   ],
+   "orale": "L’attrapeur cherche le Vif d’or.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-254",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle saga de films met en scène Katniss Everdeen ?",
+   "bonne": "Hunger Games",
+   "faux": [
+    "Divergente",
+    "Le Labyrinthe",
+    "Twilight"
+   ],
+   "explFaux": [
+    "Son héroïne s’appelle Tris.",
+    "Son héros s’appelle Thomas.",
+    "Son héroïne s’appelle Bella."
+   ],
+   "orale": "Katniss est archère.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-255",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel acteur joue Harry Potter au cinéma ?",
+   "bonne": "Daniel Radcliffe",
+   "faux": [
+    "Rupert Grint",
+    "Tom Felton",
+    "Elijah Wood"
+   ],
+   "explFaux": [
+    "Il joue Ron.",
+    "Il joue Drago.",
+    "Il joue Frodon."
+   ],
+   "orale": "Il avait onze ans au premier film.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-256",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Dans « Star Wars », qui est le père de Luke Skywalker ?",
+   "bonne": "Dark Vador",
+   "faux": [
+    "Obi-Wan Kenobi",
+    "Han Solo",
+    "Yoda"
+   ],
+   "explFaux": [
+    "C’est son maître.",
+    "C’est son ami.",
+    "C’est un maître Jedi."
+   ],
+   "orale": "La révélation est célèbre.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-257",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel robot doré accompagne R2-D2 ?",
+   "bonne": "C-3PO",
+   "faux": [
+    "Wall-E",
+    "BB-8",
+    "K-2SO"
+   ],
+   "explFaux": [
+    "Il vient d’un autre film.",
+    "Il est rond et blanc et orange.",
+    "Il est sombre."
+   ],
+   "orale": "C-3PO parle de très nombreuses langues.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-258",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel super-héros est mordu par une araignée ?",
+   "bonne": "Spider-Man",
+   "faux": [
+    "Batman",
+    "Superman",
+    "Flash"
+   ],
+   "explFaux": [
+    "Il n’a pas de pouvoir venant d’une morsure.",
+    "Il vient de Krypton.",
+    "Il est frappé par la foudre."
+   ],
+   "orale": "Peter Parker devient Spider-Man.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-259",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel héros masqué vit à Gotham City ?",
+   "bonne": "Batman",
+   "faux": [
+    "Superman",
+    "Iron Man",
+    "Aquaman"
+   ],
+   "explFaux": [
+    "Il vit à Metropolis.",
+    "Il est chez Marvel.",
+    "Il vit dans les mers."
+   ],
+   "orale": "Bruce Wayne est Batman.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-260",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Dans Pokémon, comment appelle-t-on la boule qui sert à capturer ?",
+   "bonne": "Une Poké Ball",
+   "faux": [
+    "Un cristal",
+    "Une lampe",
+    "Un filet magique"
+   ],
+   "explFaux": [
+    "Ce n’est pas l’objet.",
+    "Ce n’est pas l’objet.",
+    "Ce n’est pas l’objet habituel."
+   ],
+   "orale": "On la lance vers le Pokémon.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-261",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel groupe britannique a chanté « Bohemian Rhapsody » ?",
+   "bonne": "Queen",
+   "faux": [
+    "The Who",
+    "Pink Floyd",
+    "The Police"
+   ],
+   "explFaux": [
+    "Ils ont chanté « My Generation ».",
+    "Ils ont chanté « Money ».",
+    "Ils ont chanté « Roxanne »."
+   ],
+   "orale": "Freddie Mercury en est l’auteur.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-262",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel chanteur a interprété « Formidable » ?",
+   "bonne": "Stromae",
+   "faux": [
+    "Orelsan",
+    "Soprano",
+    "Vianney"
+   ],
+   "explFaux": [
+    "Ce n’est pas son titre.",
+    "Ce n’est pas son titre.",
+    "Ce n’est pas son titre."
+   ],
+   "orale": "Le clip fut tourné dans la rue à Bruxelles.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-263",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel rappeur normand a sorti « Basique » ?",
+   "bonne": "Orelsan",
+   "faux": [
+    "Nekfeu",
+    "Bigflo",
+    "Lomepal"
+   ],
+   "explFaux": [
+    "Ce n’est pas son titre.",
+    "Il forme un duo avec Oli.",
+    "Ce n’est pas son titre."
+   ],
+   "orale": "Orelsan vient de Caen.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-264",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel duo de rappeurs toulousains est formé de deux frères ?",
+   "bonne": "Bigflo et Oli",
+   "faux": [
+    "PNL",
+    "IAM",
+    "NTM"
+   ],
+   "explFaux": [
+    "Ce sont deux frères de l’Essonne.",
+    "C’est un groupe marseillais.",
+    "C’est un duo de Seine-Saint-Denis."
+   ],
+   "orale": "Ils viennent de Toulouse.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-265",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel groupe de rap marseillais a chanté « Je danse le Mia » ?",
+   "bonne": "IAM",
+   "faux": [
+    "NTM",
+    "La Fonky Family",
+    "Sniper"
+   ],
+   "explFaux": [
+    "Il vient de Seine-Saint-Denis.",
+    "Ce n’est pas son titre.",
+    "Ce n’est pas son titre."
+   ],
+   "orale": "Le titre évoque les années 1980.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-266",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle chanteuse belge a interprété « Balance ton quoi » ?",
+   "bonne": "Angèle",
+   "faux": [
+    "Lous and the Yakuza",
+    "Selah Sue",
+    "Maurane"
+   ],
+   "explFaux": [
+    "Ce n’est pas son titre.",
+    "Ce n’est pas son titre.",
+    "Elle est d’une autre génération."
+   ],
+   "orale": "Angèle est la sœur de Roméo Elvis.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-267",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel chanteur canadien a sorti « Blinding Lights » ?",
+   "bonne": "The Weeknd",
+   "faux": [
+    "Justin Bieber",
+    "Drake",
+    "Shawn Mendes"
+   ],
+   "explFaux": [
+    "Il est canadien, mais ce n’est pas son titre.",
+    "Ce n’est pas son titre.",
+    "Ce n’est pas son titre."
+   ],
+   "orale": "La chanson date de 2019.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-268",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle série d’animation pour adultes suit la famille Simpson ?",
+   "bonne": "Les Simpson",
+   "faux": [
+    "South Park",
+    "Les Griffin",
+    "American Dad"
+   ],
+   "explFaux": [
+    "Elle suit des enfants du Colorado.",
+    "Elle suit une autre famille.",
+    "Elle suit la famille Smith."
+   ],
+   "orale": "Homer travaille à la centrale nucléaire.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-269",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Dans quelle série le lycéen Otis a-t-il une mère sexologue ?",
+   "bonne": "Sex Education",
+   "faux": [
+    "Skins",
+    "Heartstopper",
+    "Élite"
+   ],
+   "explFaux": [
+    "Elle n’a pas ce héros.",
+    "Elle suit Nick et Charlie.",
+    "Elle est espagnole."
+   ],
+   "orale": "La série est diffusée sur Netflix.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-270",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Dans la série « Mercredi », de quelle famille vient l’héroïne ?",
+   "bonne": "La famille Addams",
+   "faux": [
+    "La famille Munster",
+    "La famille Cullen",
+    "La famille Weasley"
+   ],
+   "explFaux": [
+    "C’est « Les Monstres ».",
+    "Elle vient de Twilight.",
+    "Elle vient de Harry Potter."
+   ],
+   "orale": "Jenna Ortega joue Mercredi.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-271",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle série coréenne met en scène des jeux d’enfants mortels ?",
+   "bonne": "Squid Game",
+   "faux": [
+    "Alice in Borderland",
+    "All of Us Are Dead",
+    "Kingdom"
+   ],
+   "explFaux": [
+    "Elle est japonaise.",
+    "Elle parle de zombies.",
+    "C’est une série historique de zombies."
+   ],
+   "orale": "Le survivant gagne une somme énorme.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-272",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel réalisateur a signé « Edward aux mains d’argent » ?",
+   "bonne": "Tim Burton",
+   "faux": [
+    "Guillermo del Toro",
+    "Wes Anderson",
+    "Terry Gilliam"
+   ],
+   "explFaux": [
+    "Il a réalisé « Le Labyrinthe de Pan ».",
+    "Il a réalisé « The Grand Budapest Hotel ».",
+    "Il a réalisé « Brazil »."
+   ],
+   "orale": "Johnny Depp y joue Edward.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-273",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel film montre Marty McFly voyager en DeLorean ?",
+   "bonne": "Retour vers le futur",
+   "faux": [
+    "Terminator",
+    "L’Armée des douze singes",
+    "Les Visiteurs"
+   ],
+   "explFaux": [
+    "Son voyageur est un robot.",
+    "Le voyage n’est pas en DeLorean.",
+    "Les héros viennent du Moyen Âge."
+   ],
+   "orale": "La voiture doit atteindre 88 miles à l’heure.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-274",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Dans quel film un petit extraterrestre veut « téléphoner maison » ?",
+   "bonne": "E.T.",
+   "faux": [
+    "Alien",
+    "Men in Black",
+    "Rencontres du troisième type"
+   ],
+   "explFaux": [
+    "La créature y est dangereuse.",
+    "Il suit des agents.",
+    "Le personnage célèbre n’y est pas."
+   ],
+   "orale": "Spielberg l’a réalisé en 1982.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-275",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel film d’horreur met en scène un clown nommé Grippe-Sou ?",
+   "bonne": "Ça",
+   "faux": [
+    "Scream",
+    "Halloween",
+    "Joker"
+   ],
+   "explFaux": [
+    "Son tueur porte un masque blanc.",
+    "Son tueur est Michael Myers.",
+    "C’est un autre clown."
+   ],
+   "orale": "Le film adapte Stephen King.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-276",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel jeu de société demande de dessiner pour faire deviner ?",
+   "bonne": "Pictionary",
+   "faux": [
+    "Trivial Pursuit",
+    "Monopoly",
+    "Cluedo"
+   ],
+   "explFaux": [
+    "On y répond à des questions.",
+    "On y achète des rues.",
+    "On y enquête."
+   ],
+   "orale": "Il est interdit d’écrire des lettres.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-277",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Dans quel jeu faut-il mimer et faire deviner des personnalités en trois manches ?",
+   "bonne": "Time’s Up",
+   "faux": [
+    "Uno",
+    "Dobble",
+    "Azul"
+   ],
+   "explFaux": [
+    "C’est un jeu de cartes de couleurs.",
+    "On repère des symboles.",
+    "On pose des carreaux."
+   ],
+   "orale": "Chaque manche est plus restrictive.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-278",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel jeu consiste à retirer des blocs d’une tour sans la faire tomber ?",
+   "bonne": "Jenga",
+   "faux": [
+    "Mikado",
+    "Puissance 4",
+    "Rummikub"
+   ],
+   "explFaux": [
+    "On retire des baguettes.",
+    "On aligne des jetons.",
+    "On pose des tuiles numérotées."
+   ],
+   "orale": "La tour devient de plus en plus fragile.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-279",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Au Puissance 4, combien de jetons faut-il aligner ?",
+   "bonne": "Quatre",
+   "faux": [
+    "Trois",
+    "Cinq",
+    "Six"
+   ],
+   "explFaux": [
+    "C’est le morpion.",
+    "Il n’en faut pas cinq.",
+    "C’est trop."
+   ],
+   "orale": "L’alignement peut être en diagonale.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-280",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Dans Catane, quelle ressource n’est pas une carte du jeu de base ?",
+   "bonne": "L’or",
+   "faux": [
+    "Le bois",
+    "Le blé",
+    "L’argile"
+   ],
+   "explFaux": [
+    "Il en fait partie.",
+    "Il en fait partie.",
+    "Elle en fait partie."
+   ],
+   "orale": "Les ressources sont bois, argile, laine, blé et minerai.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-281",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quel réalisateur a signé les films « Dune » sortis depuis 2021 ?",
+   "bonne": "Denis Villeneuve",
+   "faux": [
+    "Christopher Nolan",
+    "Ridley Scott",
+    "David Lynch"
+   ],
+   "explFaux": [
+    "Il n’a pas réalisé ces films.",
+    "Il a réalisé « Seul sur Mars ».",
+    "Il a réalisé l’adaptation de 1984."
+   ],
+   "orale": "Timothée Chalamet joue Paul Atréides.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-282",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quelle réalisatrice a signé le film « Barbie » ?",
+   "bonne": "Greta Gerwig",
+   "faux": [
+    "Sofia Coppola",
+    "Chloé Zhao",
+    "Olivia Wilde"
+   ],
+   "explFaux": [
+    "Elle a réalisé « Lost in Translation ».",
+    "Elle a réalisé « Nomadland ».",
+    "Elle a réalisé « Booksmart »."
+   ],
+   "orale": "Margot Robbie joue Barbie.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-283",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quel film français a remporté la Palme d’or en 2021 ?",
+   "bonne": "Titane",
+   "faux": [
+    "Annette",
+    "Les Olympiades",
+    "BAC Nord"
+   ],
+   "explFaux": [
+    "Il n’a pas eu la Palme.",
+    "Il n’a pas eu la Palme.",
+    "Il n’était pas en compétition."
+   ],
+   "orale": "Julia Ducournau l’a réalisé.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-284",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quel film de Justine Triet a eu la Palme d’or en 2023 ?",
+   "bonne": "Anatomie d’une chute",
+   "faux": [
+    "Sibyl",
+    "Victoria",
+    "La Zone d’intérêt"
+   ],
+   "explFaux": [
+    "Il date de 2019.",
+    "Il date de 2016.",
+    "Il est de Jonathan Glazer."
+   ],
+   "orale": "Le film a aussi obtenu un Oscar du scénario.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-285",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quelle série raconte les luttes d’une famille propriétaire d’un empire des médias ?",
+   "bonne": "Succession",
+   "faux": [
+    "Mad Men",
+    "The Crown",
+    "Billions"
+   ],
+   "explFaux": [
+    "Elle suit des publicitaires.",
+    "Elle suit la famille royale.",
+    "Elle oppose un procureur et un financier."
+   ],
+   "orale": "Les enfants Roy veulent prendre la suite.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-286",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quelle série britannique suit la vie d’Élisabeth II ?",
+   "bonne": "The Crown",
+   "faux": [
+    "Downton Abbey",
+    "Victoria",
+    "Bridgerton"
+   ],
+   "explFaux": [
+    "Elle suit une famille aristocratique fictive.",
+    "Elle suit la reine du 19e siècle.",
+    "C’est une romance historique fictive."
+   ],
+   "orale": "Plusieurs actrices jouent la reine.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-287",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quelle série post-apocalyptique est tirée d’un jeu vidéo avec Joel et Ellie ?",
+   "bonne": "The Last of Us",
+   "faux": [
+    "The Walking Dead",
+    "Fallout",
+    "Arcane"
+   ],
+   "explFaux": [
+    "Elle vient d’une bande dessinée.",
+    "Elle a d’autres héros.",
+    "C’est une série animée."
+   ],
+   "orale": "Pedro Pascal joue Joel.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-288",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quel jeu a été élu jeu de l’année aux Game Awards 2023 ?",
+   "bonne": "Baldur’s Gate 3",
+   "faux": [
+    "Elden Ring",
+    "Hogwarts Legacy",
+    "Starfield"
+   ],
+   "explFaux": [
+    "Il fut élu en 2022.",
+    "Il ne l’a pas emporté.",
+    "Il ne l’a pas emporté."
+   ],
+   "orale": "Larian en est le studio.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-289",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quel studio a créé « The Witcher 3 » ?",
+   "bonne": "CD Projekt Red",
+   "faux": [
+    "Ubisoft",
+    "Bethesda",
+    "BioWare"
+   ],
+   "explFaux": [
+    "Il édite « Assassin’s Creed ».",
+    "Il édite « Skyrim ».",
+    "Il a créé « Mass Effect »."
+   ],
+   "orale": "Le studio est polonais.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-290",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quelle entreprise française édite « Assassin’s Creed » ?",
+   "bonne": "Ubisoft",
+   "faux": [
+    "Ankama",
+    "Quantic Dream",
+    "Focus"
+   ],
+   "explFaux": [
+    "Elle a créé « Dofus ».",
+    "Elle a créé « Detroit ».",
+    "Ce n’est pas son titre."
+   ],
+   "orale": "La saga traverse l’Histoire.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-291",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "De quelle région vient le rappeur SCH ?",
+   "bonne": "La région de Marseille",
+   "faux": [
+    "La région de Lille",
+    "La Bretagne",
+    "L’Alsace"
+   ],
+   "explFaux": [
+    "Il n’en vient pas.",
+    "Il n’en vient pas.",
+    "Il n’en vient pas."
+   ],
+   "orale": "SCH est d’Aubagne.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-292",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quelle chanteuse a sorti « Dernière danse » ?",
+   "bonne": "Indila",
+   "faux": [
+    "Zaz",
+    "Louane",
+    "Tal"
+   ],
+   "explFaux": [
+    "Elle chante « Je veux ».",
+    "Elle chante « Avenir ».",
+    "Ce n’est pas son titre."
+   ],
+   "orale": "La chanson date de 2013.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-293",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quelle chanteuse a popularisé « Je veux » en 2010 ?",
+   "bonne": "Zaz",
+   "faux": [
+    "Camille",
+    "Olivia Ruiz",
+    "Christine and the Queens"
+   ],
+   "explFaux": [
+    "Ce n’est pas son titre.",
+    "Elle chante « La Femme chocolat ».",
+    "C’est un autre univers."
+   ],
+   "orale": "Sa voix éraillée l’a fait connaître.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-294",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quel album a révélé Christine and the Queens en 2014 ?",
+   "bonne": "Chaleur humaine",
+   "faux": [
+    "Racine carrée",
+    "Brol",
+    "Civilisation"
+   ],
+   "explFaux": [
+    "C’est un album de Stromae.",
+    "C’est un album d’Angèle.",
+    "C’est un album d’Orelsan."
+   ],
+   "orale": "La chanson « Christine » en est tirée.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-295",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quelle humoriste a joué le spectacle « Madame Foresti » ?",
+   "bonne": "Florence Foresti",
+   "faux": [
+    "Blanche Gardin",
+    "Muriel Robin",
+    "Camille Lellouche"
+   ],
+   "explFaux": [
+    "Ses spectacles portent d’autres titres.",
+    "C’est une autre génération.",
+    "Ce n’est pas son spectacle."
+   ],
+   "orale": "Foresti a aussi présenté les César.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-296",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quel humoriste a joué le spectacle « L’autre c’est moi » ?",
+   "bonne": "Gad Elmaleh",
+   "faux": [
+    "Jamel Debbouze",
+    "Dany Boon",
+    "Franck Dubosc"
+   ],
+   "explFaux": [
+    "Ses spectacles ont d’autres titres.",
+    "Il a joué « À s’baraque et en ch’ti ».",
+    "Il a joué « Romantique »."
+   ],
+   "orale": "Chouchou est un de ses personnages.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-297",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Qui a lancé le Jamel Comedy Club ?",
+   "bonne": "Jamel Debbouze",
+   "faux": [
+    "Gad Elmaleh",
+    "Dany Boon",
+    "Franck Dubosc"
+   ],
+   "explFaux": [
+    "Ce n’est pas son club.",
+    "Ce n’est pas son club.",
+    "Ce n’est pas son club."
+   ],
+   "orale": "Le club a révélé de nombreux talents.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-298",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quel film d’Éric Toledano et Olivier Nakache se passe pendant un mariage ?",
+   "bonne": "Le Sens de la fête",
+   "faux": [
+    "Hors normes",
+    "Samba",
+    "Nos jours heureux"
+   ],
+   "explFaux": [
+    "Il parle d’accompagnement de jeunes autistes.",
+    "Il suit un sans-papiers.",
+    "Il se passe en colonie."
+   ],
+   "orale": "Jean-Pierre Bacri y est traiteur.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-299",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Qui a réalisé « Astérix et Obélix : Mission Cléopâtre » ?",
+   "bonne": "Alain Chabat",
+   "faux": [
+    "Claude Zidi",
+    "Thomas Langmann",
+    "Guillaume Canet"
+   ],
+   "explFaux": [
+    "Il a réalisé le premier film.",
+    "Il a coréalisé le troisième.",
+    "Il a réalisé « L’Empire du Milieu »."
+   ],
+   "orale": "Le film est sorti en 2002.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-300",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quelle comédie de 2014 traite des mariages mixtes dans la famille Verneuil ?",
+   "bonne": "Qu’est-ce qu’on a fait au Bon Dieu ?",
+   "faux": [
+    "La Famille Bélier",
+    "Papa ou maman",
+    "Les Tuche"
+   ],
+   "explFaux": [
+    "Elle parle d’une famille sourde.",
+    "Elle parle d’un divorce.",
+    "Ils parlent d’une famille de gagnants au loto."
+   ],
+   "orale": "Christian Clavier y joue le père.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-301",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quel film de 1993 envoie un chevalier et son serviteur dans le présent ?",
+   "bonne": "Les Visiteurs",
+   "faux": [
+    "Hibernatus",
+    "La Folie des grandeurs",
+    "Le Bossu"
+   ],
+   "explFaux": [
+    "Le héros y est congelé.",
+    "L’intrigue est en Espagne.",
+    "C’est un film de cape et d’épée."
+   ],
+   "orale": "Jean Reno et Christian Clavier en sont les héros.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-302",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Dans quel film un groupe de vacanciers part au ski après le Club Med ?",
+   "bonne": "Les Bronzés font du ski",
+   "faux": [
+    "Les Bronzés",
+    "Papy fait de la résistance",
+    "Viens chez moi, j’habite chez une copine"
+   ],
+   "explFaux": [
+    "Le premier se passe en Côte d’Ivoire.",
+    "Il se passe pendant l’Occupation.",
+    "Il se passe en ville."
+   ],
+   "orale": "C’est la troupe du Splendid.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-303",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Qui a réalisé « Le Père Noël est une ordure » au cinéma ?",
+   "bonne": "Jean-Marie Poiré",
+   "faux": [
+    "Patrice Leconte",
+    "Claude Zidi",
+    "Gérard Oury"
+   ],
+   "explFaux": [
+    "Il a réalisé « Les Bronzés ».",
+    "Il a réalisé « Les Ripoux ».",
+    "Il a réalisé « Rabbi Jacob »."
+   ],
+   "orale": "La pièce fut créée par le Splendid.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-304",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Qui a réalisé « Les Aventures de Rabbi Jacob » ?",
+   "bonne": "Gérard Oury",
+   "faux": [
+    "Jean Girault",
+    "Édouard Molinaro",
+    "Philippe de Broca"
+   ],
+   "explFaux": [
+    "Il a réalisé la série des Gendarmes.",
+    "Il a réalisé « Oscar ».",
+    "Il a réalisé « L’Homme de Rio »."
+   ],
+   "orale": "Louis de Funès y est Victor Pivert.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-305",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quel film de 1962 avec Belmondo et Gabin se passe à Tigreville ?",
+   "bonne": "Un singe en hiver",
+   "faux": [
+    "Le Président",
+    "Mélodie en sous-sol",
+    "Cent mille dollars au soleil"
+   ],
+   "explFaux": [
+    "Belmondo n’y joue pas.",
+    "Gabin y joue avec Delon.",
+    "Gabin n’y est pas."
+   ],
+   "orale": "Le film adapte Antoine Blondin.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-306",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Dans quel film Belmondo joue-t-il Michel Poiccard ?",
+   "bonne": "À bout de souffle",
+   "faux": [
+    "Pierrot le fou",
+    "L’Homme de Rio",
+    "Le Doulos"
+   ],
+   "explFaux": [
+    "Son personnage s’appelle Ferdinand.",
+    "Son personnage s’appelle Adrien.",
+    "Son personnage s’appelle Silien."
+   ],
+   "orale": "Godard l’a réalisé en 1960.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-307",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Qui a réalisé « Les 400 Coups » ?",
+   "bonne": "François Truffaut",
+   "faux": [
+    "Jean-Luc Godard",
+    "Claude Chabrol",
+    "Louis Malle"
+   ],
+   "explFaux": [
+    "Il a réalisé « Le Mépris ».",
+    "Il a réalisé « Le Beau Serge ».",
+    "Il a réalisé « Zazie dans le métro »."
+   ],
+   "orale": "Antoine Doinel en est le héros.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-308",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quel film de 1986 adapté de Pagnol réunit Montand et Depardieu ?",
+   "bonne": "Jean de Florette",
+   "faux": [
+    "La Gloire de mon père",
+    "La Femme du boulanger",
+    "Regain"
+   ],
+   "explFaux": [
+    "Il date de 1990.",
+    "Elle date de 1938.",
+    "Il date de 1937."
+   ],
+   "orale": "Claude Berri l’a réalisé.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-309",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quelle émission de débats littéraires Bernard Pivot animait-il ?",
+   "bonne": "Apostrophes",
+   "faux": [
+    "Le Grand Échiquier",
+    "Cinq colonnes à la une",
+    "La Grande Librairie"
+   ],
+   "explFaux": [
+    "Elle était de Jacques Chancel.",
+    "C’est un magazine d’information.",
+    "Elle fut animée par François Busnel."
+   ],
+   "orale": "Elle passait le vendredi soir.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-310",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quel présentateur animait « Le Grand Échiquier » ?",
+   "bonne": "Jacques Chancel",
+   "faux": [
+    "Bernard Pivot",
+    "Michel Polac",
+    "Frédéric Mitterrand"
+   ],
+   "explFaux": [
+    "Il animait « Apostrophes ».",
+    "Il animait « Droit de réponse ».",
+    "Il animait d’autres émissions."
+   ],
+   "orale": "Chancel animait aussi « Radioscopie ».",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-311",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quelle série française des années 1990 suit un commissaire joué par Roger Hanin ?",
+   "bonne": "Navarro",
+   "faux": [
+    "Julie Lescaut",
+    "Maigret",
+    "Une femme d’honneur"
+   ],
+   "explFaux": [
+    "Son héroïne est jouée par Véronique Genest.",
+    "Il est joué par Bruno Cremer dans ces années.",
+    "Son héroïne est Corinne Touzet."
+   ],
+   "orale": "Les « mulets » entourent Navarro.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-312",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quel feuilleton marseillais débute en 2004 sur France 3 ?",
+   "bonne": "Plus belle la vie",
+   "faux": [
+    "Sous le soleil",
+    "Demain nous appartient",
+    "Un si grand soleil"
+   ],
+   "explFaux": [
+    "Il se passe à Saint-Tropez.",
+    "Il se passe à Sète.",
+    "Il se passe à Montpellier."
+   ],
+   "orale": "Le quartier du Mistral est fictif.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-313",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quel chanteur a sorti « Aline » en 1965 ?",
+   "bonne": "Christophe",
+   "faux": [
+    "Hervé Vilard",
+    "Claude François",
+    "Adamo"
+   ],
+   "explFaux": [
+    "Il chante « Capri, c’est fini ».",
+    "Il chante « Belles ! Belles ! Belles ! ».",
+    "Il chante « Inch’Allah »."
+   ],
+   "orale": "C’est un slow très célèbre.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-314",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Qui chantait « Capri, c’est fini » ?",
+   "bonne": "Hervé Vilard",
+   "faux": [
+    "Christophe",
+    "Frank Alamo",
+    "Michel Delpech"
+   ],
+   "explFaux": [
+    "Il chante « Aline ».",
+    "Ce n’est pas son titre.",
+    "Il chante « Pour un flirt »."
+   ],
+   "orale": "La chanson date de 1965.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-315",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Qui chantait « Comme d’habitude » avant sa version anglaise « My Way » ?",
+   "bonne": "Claude François",
+   "faux": [
+    "Sardou",
+    "Johnny Hallyday",
+    "Bécaud"
+   ],
+   "explFaux": [
+    "Ce n’est pas son titre original.",
+    "Il ne l’a pas créée.",
+    "Il chantait « Nathalie »."
+   ],
+   "orale": "Paul Anka écrivit le texte anglais.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-316",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quelle chanteuse a interprété « Göttingen » ?",
+   "bonne": "Barbara",
+   "faux": [
+    "Juliette Gréco",
+    "Mireille Mathieu",
+    "Françoise Hardy"
+   ],
+   "explFaux": [
+    "Elle ne l’a pas créée.",
+    "Ce n’est pas son titre.",
+    "Elle chante « Tous les garçons et les filles »."
+   ],
+   "orale": "La chanson célèbre la réconciliation.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-317",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Qui chantait « Tous les garçons et les filles » ?",
+   "bonne": "Françoise Hardy",
+   "faux": [
+    "Sylvie Vartan",
+    "Sheila",
+    "France Gall"
+   ],
+   "explFaux": [
+    "Elle chante « La plus belle pour aller danser ».",
+    "Elle chante « L’école est finie ».",
+    "Elle chante « Poupée de cire »."
+   ],
+   "orale": "Ce titre de 1962 l’a révélée.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-318",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Qui a remporté l’Eurovision en 1965 avec « Poupée de cire, poupée de son » ?",
+   "bonne": "France Gall",
+   "faux": [
+    "Marie Myriam",
+    "Isabelle Aubret",
+    "Frida Boccara"
+   ],
+   "explFaux": [
+    "Elle gagna en 1977.",
+    "Elle gagna en 1962.",
+    "Elle gagna en 1969."
+   ],
+   "orale": "Elle chantait pour le Luxembourg.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-319",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quelle chanteuse a offert à la France l’Eurovision en 1977 ?",
+   "bonne": "Marie Myriam",
+   "faux": [
+    "France Gall",
+    "Amina",
+    "Joëlle Ursull"
+   ],
+   "explFaux": [
+    "Elle gagna en 1965 pour le Luxembourg.",
+    "Elle termina deuxième en 1991.",
+    "Elle termina deuxième en 1990."
+   ],
+   "orale": "Sa chanson était « L’Oiseau et l’Enfant ».",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-320",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Au bridge, combien de cartes reçoit chaque joueur ?",
+   "bonne": "Treize",
+   "faux": [
+    "Huit",
+    "Cinq",
+    "Dix-huit"
+   ],
+   "explFaux": [
+    "C’est la belote.",
+    "C’est une main de poker.",
+    "C’est au tarot à quatre."
+   ],
+   "orale": "Les 52 cartes sont partagées en quatre.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-321",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Sur quelle station Zappy Max animait-il « Quitte ou double » ?",
+   "bonne": "Radio Luxembourg",
+   "faux": [
+    "France Culture",
+    "FIP",
+    "Radio Nova"
+   ],
+   "explFaux": [
+    "Ce n’est pas la station du jeu.",
+    "Elle est plus tardive.",
+    "Elle est plus tardive."
+   ],
+   "orale": "Radio Luxembourg est l’ancêtre de RTL.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-322",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quel comique a rendu célèbre le sketch du « Schmilblick » ?",
+   "bonne": "Coluche",
+   "faux": [
+    "Fernand Raynaud",
+    "Raymond Devos",
+    "Thierry Le Luron"
+   ],
+   "explFaux": [
+    "Il a créé « Le 22 à Asnières ».",
+    "Il est connu pour les jeux de mots.",
+    "Il était surtout imitateur."
+   ],
+   "orale": "Le mot venait de Pierre Dac.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-323",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Qui est l’auteur du sketch « Le 22 à Asnières » ?",
+   "bonne": "Fernand Raynaud",
+   "faux": [
+    "Coluche",
+    "Raymond Devos",
+    "Robert Lamoureux"
+   ],
+   "explFaux": [
+    "Il est plus tardif.",
+    "Il a créé « Sens interdit ».",
+    "Il a créé « La chasse au canard »."
+   ],
+   "orale": "On essaie d’obtenir un numéro au téléphone.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-324",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quel humoriste était célèbre pour « La mer démontée » ?",
+   "bonne": "Raymond Devos",
+   "faux": [
+    "Fernand Raynaud",
+    "Bourvil",
+    "Francis Blanche"
+   ],
+   "explFaux": [
+    "Ses sketchs sont d’un autre style.",
+    "Il est connu pour ses chansons comiques.",
+    "Il est connu pour ses canulars."
+   ],
+   "orale": "Devos jonglait avec les mots.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-325",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quel duo comique a créé le sketch du « Sâr Rabindranath Duval » ?",
+   "bonne": "Pierre Dac et Francis Blanche",
+   "faux": [
+    "Poiret et Serrault",
+    "Grosso et Modo",
+    "Roger Pierre et Jean-Marc Thibault"
+   ],
+   "explFaux": [
+    "Ils sont connus pour « La Cage aux folles ».",
+    "Ce sont des seconds rôles.",
+    "Ils ont d’autres sketchs."
+   ],
+   "orale": "« Il peut le dire ! » est resté célèbre.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-326",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quelle pièce puis film avec Michel Serrault se passe dans un cabaret de Saint-Tropez ?",
+   "bonne": "La Cage aux folles",
+   "faux": [
+    "Oscar",
+    "Boeing Boeing",
+    "Le Dîner de cons"
+   ],
+   "explFaux": [
+    "L’action se passe chez un industriel.",
+    "L’action concerne des hôtesses.",
+    "L’action se passe à Paris."
+   ],
+   "orale": "Serrault y joue Zaza Napoli.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-327",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Qui jouait le père colérique dans « Oscar » ?",
+   "bonne": "Louis de Funès",
+   "faux": [
+    "Bourvil",
+    "Fernandel",
+    "Bernard Blier"
+   ],
+   "explFaux": [
+    "Il n’y joue pas.",
+    "Il n’y joue pas.",
+    "Il n’y tient pas ce rôle."
+   ],
+   "orale": "La pièce fut un grand succès.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-328",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quel chanteur interprétait « Les Feuilles mortes » au cinéma et sur scène ?",
+   "bonne": "Yves Montand",
+   "faux": [
+    "Charles Trenet",
+    "Tino Rossi",
+    "Léo Ferré"
+   ],
+   "explFaux": [
+    "Il est connu pour « La Mer ».",
+    "Il est connu pour « Marinella ».",
+    "Il est connu pour « Paris canaille »."
+   ],
+   "orale": "Paroles de Prévert, musique de Kosma.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-329",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quel chanteur était surnommé « Monsieur 100 000 volts » ?",
+   "bonne": "Gilbert Bécaud",
+   "faux": [
+    "Claude François",
+    "Johnny Hallyday",
+    "Charles Aznavour"
+   ],
+   "explFaux": [
+    "Il n’avait pas ce surnom.",
+    "On l’appelle l’idole des jeunes.",
+    "Il n’avait pas ce surnom."
+   ],
+   "orale": "Il enflammait l’Olympia.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-330",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quelle salle parisienne est célèbre pour ses lettres rouges et ses chanteurs ?",
+   "bonne": "L’Olympia",
+   "faux": [
+    "L’Opéra Garnier",
+    "La Comédie-Française",
+    "Le Lido"
+   ],
+   "explFaux": [
+    "Il accueille surtout l’opéra et la danse.",
+    "C’est un théâtre.",
+    "C’est un cabaret de revues."
+   ],
+   "orale": "Bruno Coquatrix l’a relancée.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-331",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quel cabaret de Montmartre est connu pour son moulin ?",
+   "bonne": "Le Moulin-Rouge",
+   "faux": [
+    "Le Lido",
+    "Le Crazy Horse",
+    "Le Lapin agile"
+   ],
+   "explFaux": [
+    "Il était aux Champs-Élysées.",
+    "Il n’a pas de moulin.",
+    "C’est un petit cabaret sans moulin."
+   ],
+   "orale": "Le French cancan y est célèbre.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-332",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quel spectacle a fait connaître Joséphine Baker à Paris en 1925 ?",
+   "bonne": "La Revue nègre",
+   "faux": [
+    "Holiday on Ice",
+    "Les Ballets russes",
+    "Starmania"
+   ],
+   "explFaux": [
+    "C’est un spectacle sur glace.",
+    "Ils sont antérieurs et différents.",
+    "C’est un opéra-rock des années 1970."
+   ],
+   "orale": "Baker fit sensation à Paris.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-333",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quel opéra-rock de Berger et Plamondon se passe à Monopolis ?",
+   "bonne": "Starmania",
+   "faux": [
+    "Notre-Dame de Paris",
+    "La Révolution française",
+    "Les Dix Commandements"
+   ],
+   "explFaux": [
+    "Il est de Plamondon et Cocciante.",
+    "Il raconte 1789.",
+    "Ils sont d’Obispo."
+   ],
+   "orale": "« Le Blues du businessman » en fait partie.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-334",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quel groupe a chanté « Les Trois Cloches » avec Édith Piaf ?",
+   "bonne": "Les Compagnons de la chanson",
+   "faux": [
+    "Les Frères Jacques",
+    "Les Quatre Barbus",
+    "Les Surfs"
+   ],
+   "explFaux": [
+    "Ils ne l’ont pas créée avec Piaf.",
+    "Ce n’est pas eux.",
+    "Ils sont des années 1960."
+   ],
+   "orale": "Le groupe comptait neuf chanteurs.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-335",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quelle actrice était Angélique, marquise des anges ?",
+   "bonne": "Michèle Mercier",
+   "faux": [
+    "Martine Carol",
+    "Mylène Demongeot",
+    "Claudine Auger"
+   ],
+   "explFaux": [
+    "Elle jouait « Caroline chérie ».",
+    "Elle jouait Milady.",
+    "Elle fut une James Bond girl."
+   ],
+   "orale": "Robert Hossein y jouait Joffrey.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-336",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quel acteur jouait à la fois Fantômas et le journaliste Fandor ?",
+   "bonne": "Jean Marais",
+   "faux": [
+    "Louis de Funès",
+    "Raymond Pellegrin",
+    "Gérard Philipe"
+   ],
+   "explFaux": [
+    "Il jouait le commissaire Juve.",
+    "Il prêtait sa voix à Fantômas.",
+    "Il mourut en 1959."
+   ],
+   "orale": "Jean Marais tenait les deux rôles.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-337",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Qui incarnait « Fanfan la Tulipe » en 1952 ?",
+   "bonne": "Gérard Philipe",
+   "faux": [
+    "Jean Marais",
+    "Georges Marchal",
+    "Daniel Gélin"
+   ],
+   "explFaux": [
+    "Il jouait « Le Capitan ».",
+    "Il jouait d’autres héros.",
+    "Ce n’est pas lui."
+   ],
+   "orale": "Gina Lollobrigida était sa partenaire.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-338",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quelle émission pour enfants des années 1960 montrait Nounours ?",
+   "bonne": "Bonne nuit les petits",
+   "faux": [
+    "Le Manège enchanté",
+    "La Piste aux étoiles",
+    "L’Île aux enfants"
+   ],
+   "explFaux": [
+    "Son héros est Pollux.",
+    "C’est du cirque.",
+    "Son héros est Casimir."
+   ],
+   "orale": "Nicolas et Pimprenelle écoutaient Nounours.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-339",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quelle émission montrait le chien Pollux ?",
+   "bonne": "Le Manège enchanté",
+   "faux": [
+    "Bonne nuit les petits",
+    "Les Shadoks",
+    "Kiri le clown"
+   ],
+   "explFaux": [
+    "On y voit Nounours.",
+    "Ce sont d’étranges oiseaux.",
+    "Ce n’est pas Pollux."
+   ],
+   "orale": "Zébulon sautait sur son ressort.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-340",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Dans quelle série de 1968 d’étranges oiseaux pompaient-ils sans cesse ?",
+   "bonne": "Les Shadoks",
+   "faux": [
+    "Les Barbapapa",
+    "Colargol",
+    "Chapi Chapo"
+   ],
+   "explFaux": [
+    "Ce sont des formes changeantes.",
+    "C’est un ours chanteur.",
+    "Ce sont deux petits personnages."
+   ],
+   "orale": "Claude Piéplu en était la voix.",
    "detail": ""
   }
  ]
