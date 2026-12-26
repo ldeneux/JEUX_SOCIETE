@@ -19,7 +19,7 @@ const agir = (d: ReturnType<typeof creerEtatTr>['etat'], id: string, action: { i
 
 // Test d'écran : une banque à un seul thème, pour arriver directement à la question
 const b = banqueParDefaut();
-utiliserBanque({ ...b, themes: b.themes.filter((t) => t.id === 'TH_CLA_DA'), questions: b.questions.filter((q) => q.theme === 'TH_CLA_DA') });
+utiliserBanque({ ...b, themes: b.themes.filter((t) => t.id === 'TH_CLA_DA'), questions: b.questions.filter((q) => q.id.startsWith('CLA-DA-0')) });
 
 describe('rendu des écrans du Trivial Poursuit avec de vraies données', () => {
   it('âge, question et révélation sur la console et le téléphone', () => {
@@ -30,7 +30,7 @@ describe('rendu des écrans du Trivial Poursuit avec de vraies données', () => 
     d = agir(d, 'j1', { id: 'age', valeur: 'ADU' });
     const q = d.courante!;
     const cons = renderToString(<TrivialConsole vue={trivial.vueConsole(d)} />);
-    expect(cons).toContain('Dessins animés');
+    expect(cons).toContain('Divertissement');
     for (const c of q.choix) expect(cons.replace(/&#x27;/g, '’').replace(/&amp;/g, '&')).toContain(c.replace(/'/g, '’'));
     expect(cons).not.toContain(q.orale.slice(0, 25).replace(/'/g, '&#x27;'));
     const tel = renderToString(<TrivialJoueur code="ABCD" vue={trivial.vueJoueur(d, 'j0')} version={2} />);

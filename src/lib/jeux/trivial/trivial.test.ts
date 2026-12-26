@@ -8,7 +8,7 @@ import { simulerTr } from './simulation';
 import type { DonneesTrivialJoueur } from './vues';
 
 // Ces tests portent sur les règles : ils utilisent une banque à un seul thème, quel que soit le contenu réel
-const unTheme = (): Banque => { const b = banqueParDefaut(); return { ...b, themes: b.themes.filter((t) => t.id === 'TH_CLA_DA'), questions: b.questions.filter((q) => q.theme === 'TH_CLA_DA') }; };
+const unTheme = (): Banque => { const b = banqueParDefaut(); return { ...b, themes: b.themes.filter((t) => t.id === 'TH_CLA_DA'), questions: b.questions.filter((q) => q.id.startsWith('CLA-DA-0')) }; };
 beforeEach(() => utiliserBanque(unTheme()));
 afterEach(() => utiliserBanque(banqueParDefaut()));
 
