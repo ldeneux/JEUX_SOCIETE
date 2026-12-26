@@ -21,7 +21,10 @@ async function main() {
   if (!fichiers.length) throw new Error('Usage : tsx scripts/importer-trivial.ts <lot.xlsx> [...] [--valides] > src/lib/jeux/trivial/data/classique.ts');
   const themes = new Map<string, ThemeTr>();
   const questions: QuestionTr[] = [];
+  // Nom de l'édition et nom de la constante générée, d'après le début des identifiants (BAS-NBA-001 -> BAS)
+  const EDITIONS: Record<string, [string, string]> = { CLA: ['Classique', 'CLASSIQUE'], BAS: ['Basketball', 'BASKET'], ECO: ['Éco Planète', 'ECO_PLANETE'] };
   let edition = { id: 'ED_CLA', nom: 'Classique' };
+  let constante = 'CLASSIQUE';
 
   for (const f of fichiers) {
     const feuilles = (await readXlsxFile(f)) as unknown as { sheet: string; data: Ligne[] }[];
@@ -40,7 +43,8 @@ async function main() {
         const t = th.get(code);
         themes.set(themeId, { id: themeId, nom: t?.nom || code, emoji: t?.emoji || '🎲', couleur: t?.couleur || '#d4af5a' });
       }
-      if (r.edition_id) edition = { id: r.edition_id, nom: edition.nom };
+      if (r.edition_id) edition = { id: r.edition_id, nom: EDITIONS[ed]?.[0] ?? ed };
+      constante = EDITIONS[ed]?.[1] ?? ed;
       const ch: Record<string, string> = { A: r.choix_a, B: r.choix_b, C: r.choix_c, D: r.choix_d };
       const ex: Record<string, string> = { A: r.expl_a, B: r.expl_b, C: r.expl_c, D: r.expl_d };
       const autres = ['A', 'B', 'C', 'D'].filter((l) => l !== r.reponse_code);
@@ -57,7 +61,7 @@ async function main() {
   const banque: Banque = { edition, themes: [...themes.values()], questions };
   const err = validerBanque(banque);
   if (err.length) { console.error(`${err.length} anomalie(s) :\n- ${err.join('\n- ')}`); process.exit(1); }
-  process.stdout.write(`/** Banque de questions de l’édition ${edition.nom} (générée par scripts/importer-trivial.ts depuis les classeurs Excel : ne pas modifier à la main). */\nimport type { Banque } from '../banque';\n\nexport const BANQUE_CLASSIQUE: Banque = ${JSON.stringify(banque, null, 1)};\n`);
+  process.stdout.write(`/** Banque de questions de l’édition ${edition.nom} (générée par scripts/importer-trivial.ts depuis les classeurs Excel : ne pas modifier à la main). */\nimport type { Banque } from '../banque';\n\nexport const BANQUE_${constante}: Banque = ${JSON.stringify(banque, null, 1)};\n`);
   console.error(`${questions.length} questions, ${themes.size} thème(s).`);
 }
 main().catch((e) => { console.error(e); process.exit(1); });

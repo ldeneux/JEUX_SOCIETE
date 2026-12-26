@@ -1,7 +1,7 @@
 /** Éditions du menu déroulant de la console (grisées tant qu'elles n'ont pas de questions) et leurs 6 catégories. */
 // Les 6 couleurs du camembert, toujours dans le même ordre
 export const COULEURS_TR = ['#3b82f6', '#ec4899', '#facc15', '#a855f7', '#22c55e', '#f97316'];
-export const EDITIONS_TR: { code: string; nom: string; categories: string[] }[] = [
+export const EDITIONS_TR: { code: string; nom: string; categories: string[]; couleurs?: string[] }[] = [
   { code: 'classique', nom: 'Classique', categories: ['Géographie', 'Histoire', 'Sciences & nature', 'Sport', 'Arts & littérature', 'Divertissement'] },
   { code: 'junior', nom: 'Junior', categories: ['Animaux', 'Dessins animés', 'Contes & histoires', 'Le corps humain', 'Jeux & sports', 'Le monde autour de moi'] },
   { code: 'familiale', nom: 'Familiale', categories: ['Vie quotidienne', 'Animaux', 'Cinéma en famille', 'Chansons connues', 'Jeux & jouets', 'Fêtes & traditions'] },
@@ -19,7 +19,12 @@ export const EDITIONS_TR: { code: string; nom: string; categories: string[] }[] 
   { code: 'noel', nom: 'Noël', categories: ['Traditions', 'Noël dans le monde', 'Repas de fête', 'Chants de Noël', 'Films de Noël', 'Contes & légendes'] },
   { code: 'rhone-alpes', nom: 'Rhône-Alpes', categories: ['Villes & villages', 'Montagnes, lacs & rivières', 'Histoire locale', 'Gastronomie', 'Personnalités', 'Sports & loisirs'] },
   { code: 'sciences-et-vie', nom: 'Sciences & Vie', categories: ['Corps humain & santé', 'Espace', 'Animaux & plantes', 'Physique & chimie', 'Inventions & technologies', 'Planète & climat'] },
+  { code: 'basket', nom: 'Basketball', categories: ['NBA et WNBA', 'Clubs français et européens'], couleurs: ['#ec4899', '#facc15'] },
+  { code: 'natation', nom: 'Natation', categories: [] },
+  { code: 'eco-planete', nom: 'Éco Planète', categories: ['Océans et eau douce', 'Faune menacée', 'Flore et forêts', 'Climat et énergies', 'Éco-gestes et recyclage', 'Acteurs et dates de l’écologie'], couleurs: ['#3b82f6', '#ec4899', '#facc15', '#b45309', '#22c55e', '#f97316'] },
 ];
 /** Les 6 catégories (nom + couleur) d'une édition. */
-export const categoriesDe = (code?: string): { nom: string; couleur: string }[] =>
-  (EDITIONS_TR.find((e) => e.code === (code ?? 'classique')) ?? EDITIONS_TR[0]).categories.map((nom, i) => ({ nom, couleur: COULEURS_TR[i] }));
+export const categoriesDe = (code?: string): { nom: string; couleur: string }[] => {
+  const e = EDITIONS_TR.find((x) => x.code === (code ?? 'classique')) ?? EDITIONS_TR[0];
+  return e.categories.map((nom, i) => ({ nom, couleur: e.couleurs?.[i] ?? COULEURS_TR[i] }));
+}
