@@ -1,5 +1,7 @@
 'use client';
 import type { VueConsole } from '@/lib/jeux/contract';
+import { BlackjackConsole } from './BlackjackConsole';
+import { CinqRoisConsole } from './CinqRoisConsole';
 import { Flip7Console } from './Flip7Console';
 import { PokerConsole } from './PokerConsole';
 import { ScopaConsole } from './ScopaConsole';
@@ -19,6 +21,8 @@ export function CartesConsole({ jeu, vue, secondes }: { jeu: string; vue: VueCon
     case 'tarot': return <TarotConsole vue={vue} secondes={secondes} />;
     case 'trivial': return <TrivialConsole vue={vue} secondes={secondes} />;
     case 'flip7': return <Flip7Console vue={vue} secondes={secondes} />;
+    case 'cinqrois': return <CinqRoisConsole vue={vue} secondes={secondes} />;
+    case 'blackjack': return <BlackjackConsole vue={vue} secondes={secondes} />;
     case 'poker': return <PokerConsole vue={vue} secondes={secondes} />;
     default: return null;
   }

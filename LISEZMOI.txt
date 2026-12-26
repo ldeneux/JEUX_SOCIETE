@@ -1,16 +1,37 @@
-6 QUI PREND ! + FLIP 7 : 7e et 8e jeux de La Tour des As (sous-menu : UNO, Poker, Skyjo, Tarot, Scopa, 6 qui prend !, Flip 7, Trivial Poursuit)
+LES 5 ROIS + BLACKJACK + 6 QUI PREND ! + FLIP 7 : jeux 7 a 10 de La Tour des As
+(sous-menu : UNO, Poker, Skyjo, Tarot, Scopa, 6 qui prend !, Flip 7, Trivial Poursuit, Les 5 Rois, Blackjack)
 
 PREREQUIS : lots precedents installes (jusqu'a regle-unique-trivial.zip).
+Ce zip ne contient QUE des fichiers nouveaux ou modifies (pas de patch) : on le dezippe et on remplace.
 
 INSTALLATION (a la racine du projet) :
-  1. Dezipper DIRECTEMENT a la racine (src\, supabase\, docs\ existent deja) et accepter de remplacer.
+  1. Dezipper DIRECTEMENT a la racine (src\, supabase\, docs\, scripts\ existent deja) et accepter de remplacer.
   2. Supabase > SQL editor, dans l'ordre :
        supabase\migrations\20260116000000_sixquiprend.sql
        supabase\migrations\20260117000000_flip7.sql
+       supabase\migrations\20260118000000_cinqrois_blackjack.sql
      (sans cela, la creation d'une table de ces jeux echoue : cle etrangere sur le catalogue).
-  3. npx tsc --noEmit   puis   git push   (aucune dependance a ajouter)
+  3. npx tsc --noEmit   puis   git push   (aucune dependance a ajouter, package.json n'est pas modifie)
 
-REGLE UNIQUE : deux nouveaux chapitres (6 qui prend !, Flip 7) ajoutes a la regle de La Tour des As (decks\tourdesas.ts).
-Les fichiers decks\sixquiprend.ts et decks\flip7.ts sont les SOURCES de ces chapitres (comme uno.ts, poker.ts…).
-GAGES : comme les autres jeux de cartes (mode adulte cache : carte du jeu de couple, changer, valider, meme apres la fin).
+FICHIERS PARTAGES REMPLACES (ils contiennent deja les lignes du Trivial et des lots precedents) :
+  src\lib\jeux\cartes\registre.ts                  (+ flip7, sixquiprend, cinqrois, blackjack)
+  src\components\cartes\CartesConsole.tsx          (+ 4 cas)
+  src\components\cartes\CartesJoueur.tsx           (+ 4 cas)
+  src\app\page.tsx                                 (accueil : 10 boutons, texte mis a jour)
+  src\components\regles\decks\tourdesas.ts         (regle unique : 4 chapitres de plus)
+  docs\cartes\README.md                            (sections 6 qui prend, Flip 7, 5 Rois, Blackjack)
+Si l'un de ces fichiers a ete modifie depuis votre dernier lot, reportez seulement les lignes des 4 jeux
+(imports + une ligne par jeu) au lieu de remplacer le fichier.
+
+LES 5 ROIS (cinqrois, 2 a 7 joueurs) : rami a 5 couleurs, 116 cartes, 11 manches (ou 6), valeur sauvage de la manche
+et jokers, rangement des cartes automatique, le plus petit total gagne. Regles : docs\cartes\CINQROIS_BLACKJACK.md
+BLACKJACK (blackjack, 1 a 7 joueurs) : chacun contre le croupier (la console), jetons virtuels, Blackjack paye 3 contre 2,
+le croupier reste sur 17, doublement possible (pas de split ni d'assurance).
+GAGES : comme les autres jeux de cartes (mode adulte cache : le perdant de chaque manche / main recoit un gage,
+carte du jeu de couple, changer, valider, meme apres la fin).
+REGLE UNIQUE : decks\cinqrois.ts et decks\blackjack.ts sont les sources des deux nouveaux chapitres (comme flip7.ts, sixquiprend.ts).
+SIMULATIONS (facultatif) : npx tsx scripts\simuler-cinqrois.ts   et   npx tsx scripts\simuler-blackjack.ts
+TESTS : npx vitest run src/lib/jeux/cinqrois src/lib/jeux/blackjack src/lib/jeux/flip7 src/lib/jeux/sixquiprend src/components/cartes
+
 ATTENTION : src\app\page.tsx est REMPLACE (accueil) ; si votre autre version l'a modifie, reportez seulement la liste des boutons de La Tour des As.
+NOTE : "Les 5 Rois" est le nom d'un jeu du commerce : sans souci en famille, a renommer si l'application devient publique.

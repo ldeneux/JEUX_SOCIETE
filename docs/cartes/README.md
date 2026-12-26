@@ -1,4 +1,4 @@
-# La Tour des As : jeux de cartes (UNO, Poker, Skyjo, Tarot, Scopa, 6 qui prend !, Flip 7) et Trivial Poursuit
+# La Tour des As : jeux de cartes (UNO, Poker, Skyjo, Tarot, Scopa, 6 qui prend !, Flip 7, Les 5 Rois, Blackjack) et Trivial Poursuit
 
 Principe : **chaque joueur voit la table et sa main sur son téléphone ; la console voit la table, jamais une main.** Les cartes sont dessinées en SVG (créations originales, aucune image officielle). Usage familial.
 
@@ -52,6 +52,15 @@ Principe : **chaque joueur voit la table et sa main sur son téléphone ; la con
 - **Téléphone** : jauge « risque de brûler à la prochaine carte », calculée avec les seules cartes visibles. Invariant testé : 94 cartes en permanence (pioche, défausse, devant les joueurs, cartes action en attente de cible).
 - **Gages** : le plus petit score de la manche reçoit un gage (mode adulte).
 
+## LES 5 ROIS (code `cinqrois`) et BLACKJACK (code `blackjack`)
+
+Construits sur la même base que le **Skyjo** : manches (ou mains), pause récapitulative entre les manches, **option « adulte » cachée** (le perdant de chaque manche reçoit un gage, texte ou carte du jeu de couple) et minuteurs avec coup automatique. Détails : `docs/cartes/CINQROIS_BLACKJACK.md`.
+
+- **Les 5 Rois** (2 à 7 joueurs) : rami à 5 couleurs, 116 cartes, 11 manches de 3 à 13 cartes (mode « Partie courte » : 6 manches). La valeur de la manche et les jokers sont sauvages. Rangement des cartes **automatique** (meilleur rangement possible) : on pioche, on défausse, et on se couche quand toute la main est rangée ; les autres jouent un dernier tour. Le plus petit total gagne. Perdant d'une manche = le plus de points.
+- **Blackjack** (1 à 7 joueurs) : chacun contre le croupier (la console), jetons virtuels, sabot de 6 jeux, Blackjack payé 3 contre 2, le croupier reste sur tous les 17, doublement possible (pas de split ni d'assurance). Perdant d'une main = celui qui perd le plus de jetons.
+- **IA** pour les deux jeux ; `npm run sim:cinqrois` et `npm run sim:blackjack` vérifient qu'aucune partie ne reste bloquée.
+- **Sécurité** : main des autres joueurs, pioche et sabot jamais envoyés aux écrans ; la carte cachée du croupier n'apparaît qu'à la révélation (testé).
+
 ## TRIVIAL POURSUIT (code `trivial`)
 
 - **2 à 8 joueurs.** Quiz de culture générale en famille : la console **lit la question et les quatre choix à voix haute**, chacun répond à son tour sur son téléphone, puis la console révèle la bonne réponse avec une courte explication (lue aussi) et une ligne par mauvaise réponse.
@@ -61,7 +70,7 @@ Principe : **chaque joueur voit la table et sa main sur son téléphone ; la con
 
 ## Règle du jeu (diaporama)
 
-Une **seule règle pour toute La Tour des As** : `src/components/regles/decks/tourdesas.ts` assemble une introduction puis un chapitre par jeu (à partir de `uno.ts`, `poker.ts`, `skyjo.ts`, `tarot.ts`, `scopa.ts`, `trivial.ts`, qui sont les sources). Un nouveau jeu : créer son `decks/<jeu>.ts`, l'ajouter à `JEUX` dans `tourdesas.ts`. Dans la console, le bouton ouvre la règle au chapitre du jeu choisi.
+Une **seule règle pour toute La Tour des As** : `src/components/regles/decks/tourdesas.ts` assemble une introduction puis un chapitre par jeu (à partir de `uno.ts`, `poker.ts`, `skyjo.ts`, `tarot.ts`, `scopa.ts`, `trivial.ts`, `sixquiprend.ts`, `flip7.ts`, `cinqrois.ts`, `blackjack.ts`, qui sont les sources). Un nouveau jeu : créer son `decks/<jeu>.ts`, l'ajouter à `JEUX` dans `tourdesas.ts`. Dans la console, le bouton ouvre la règle au chapitre du jeu choisi.
 
 ## Mode « Adulte » (couples, gages) — caché
 

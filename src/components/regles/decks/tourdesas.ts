@@ -1,4 +1,6 @@
 import type { Diaporama, Diapo } from '../types';
+import { blackjack } from './blackjack';
+import { cinqrois } from './cinqrois';
 import { poker } from './poker';
 import { flip7 } from './flip7';
 import { scopa } from './scopa';
@@ -22,6 +24,8 @@ const JEUX: { deck: Diaporama; icone: string }[] = [
   { deck: sixquiprend, icone: '🐂' },
   { deck: flip7, icone: '🔄' },
   { deck: trivial, icone: '❓' },
+  { deck: cinqrois, icone: '👑' },
+  { deck: blackjack, icone: '♣️' },
 ];
 
 const chapitreDe = ({ deck, icone }: { deck: Diaporama; icone: string }) => ({
@@ -46,7 +50,7 @@ export const tourdesas: Diaporama = {
         {
           id: 'couverture', type: 'couverture', titre: 'La Tour des As', image: '/cartes/fond.webp',
           accroche: 'Tous les classiques réunis pour toute la famille : la table de casino à la maison.',
-          puces: ['UNO', 'Poker Texas Hold’em', 'Skyjo', 'Tarot', 'Scopa', '6 qui prend !', 'Flip 7', 'Trivial Poursuit'],
+          puces: ['UNO', 'Poker Texas Hold’em', 'Skyjo', 'Tarot', 'Scopa', '6 qui prend !', 'Flip 7', 'Trivial Poursuit', 'Les 5 Rois', 'Blackjack'],
         },
         {
           id: 'table', type: 'etapes', titre: 'Comment on joue',
@@ -68,6 +72,8 @@ export const tourdesas: Diaporama = {
             { icone: '🐂', titre: '6 qui prend !', texte: 'Choix secrets, évitez la sixième carte.' },
             { icone: '🔄', titre: 'Flip 7', texte: 'Piochez ou arrêtez-vous : gare au doublon.' },
             { icone: '❓', titre: 'Trivial Poursuit', texte: 'Quiz familial lu à voix haute.' },
+            { icone: '👑', titre: 'Les 5 Rois', texte: 'Rami à cinq couleurs : rangez toute votre main.' },
+            { icone: '♣️', titre: 'Blackjack', texte: 'Approchez 21 et battez le croupier.' },
           ],
         },
       ],
