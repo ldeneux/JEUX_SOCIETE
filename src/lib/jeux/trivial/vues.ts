@@ -1,6 +1,6 @@
 /** VUES du Quiz. La question et les choix sont publics (lus à voix haute) ; la bonne réponse et les explications n'apparaissent qu'à la révélation. */
 import type { VueConsole, VueJoueur } from '../contract';
-import { banqueActive, type ThemeTr } from './banque';
+import { banqueDe, type ThemeTr } from './banque';
 import type { Tranche } from './config';
 import type { EtatTr } from './etat';
 import { courant, joueurDe } from './regles';
@@ -29,7 +29,7 @@ const themeVue = (t: ThemeTr): ThemeVue => ({ id: t.id, nom: t.nom, emoji: t.emo
 export function attendusAge(d: EtatTr): string[] { return d.phase === 'age' ? d.joueurs.filter((j) => !j.ia && !j.tranche).map((j) => j.id) : []; }
 
 export function infos(d: EtatTr): InfosTr {
-  const b = banqueActive();
+  const b = banqueDe(d.config.edition);
   const q = d.courante;
   const cour = d.fin || d.phase === 'age' ? null : courant(d).id;
   const attendusA = attendusAge(d);

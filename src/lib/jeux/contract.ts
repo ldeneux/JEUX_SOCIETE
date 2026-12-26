@@ -32,7 +32,7 @@ export interface ModeDef {
 export type OptionDef =
   | { code: string; type: 'booleen'; libelle: string; defaut: boolean; reserveAdulte?: boolean }
   | { code: string; type: 'nombre'; libelle: string; defaut: number; min: number; max: number; preselections?: { valeur: number; libelle: string }[]; reserveAdulte?: boolean }
-  | { code: string; type: 'choix'; libelle: string; defaut: string; choix: { valeur: string; libelle: string }[]; reserveAdulte?: boolean };
+  | { code: string; type: 'choix'; libelle: string; defaut: string; choix: { valeur: string; libelle: string; /** Vignette et choix grisé (menu déroulant illustré). */ image?: string; desactive?: boolean }[]; reserveAdulte?: boolean };
 
 /** Famille de jeux regroupés sous une seule entrée du menu console (ex. « La Tour des As » : UNO, Poker…). */
 export interface FamilleJeux { code: string; nom: string; description: string }

@@ -7,7 +7,7 @@
  * Mode « table commune » : les tranches actives de la console servent à tout le monde.
  */
 import type { ActionJoueur, Attente, Evenement, Joueur, JoueurId, Rng, Transition, Validation } from '../contract';
-import { banqueActive, themesJouables, type QuestionTr } from './banque';
+import { banqueDe, themesJouables, type QuestionTr } from './banque';
 import { ageActif, TRANCHES, type Config, type Tranche } from './config';
 import type { EtatTr, JoueurTr } from './etat';
 
@@ -45,7 +45,7 @@ export function ecart(q: QuestionTr, visees: Tranche[]): number {
 }
 
 function themesPour(d: EtatTr, j: JoueurTr): string[] {
-  const tous = themesJouables().map((t) => t.id);
+  const tous = themesJouables(banqueDe(d.config.edition)).map((t) => t.id);
   const restants = tous.filter((t) => !j.valides.includes(t));
   return restants.length ? restants : tous;
 }
@@ -53,7 +53,7 @@ function themesPour(d: EtatTr, j: JoueurTr): string[] {
 function tirerQuestion(c: Ctx, theme: string) {
   const d = c.d;
   const j = courant(d);
-  const banque = banqueActive();
+  const banque = banqueDe(d.config.edition);
   const duTheme = banque.questions.filter((q) => q.theme === theme);
   let pool = duTheme.filter((q) => !d.vus.includes(q.id));
   if (!pool.length) { // toutes posées : on recommence ce thème
@@ -96,7 +96,7 @@ function demarrer(c: Ctx) {
 
 export function creerEtatTr(joueurs: Joueur[], mode: string, config: Config, rng: Rng): Transition<EtatTr> {
   const parPlace = [...joueurs].sort((a, b) => a.place - b.place);
-  const nbThemes = themesJouables().length;
+  const nbThemes = themesJouables(banqueDe(config.edition)).length;
   const d: EtatTr = {
     config, mode: mode === 'commun' ? 'commun' : 'adapte',
     joueurs: parPlace.map((j): JoueurTr => ({
@@ -154,7 +154,7 @@ function repondre(c: Ctx, j: JoueurTr, idx: number | null) {
   q.reponse = idx;
   q.correct = idx !== null && idx === q.bonne;
   j.posees++;
-  const nomTheme = banqueActive().themes.find((t) => t.id === q.theme)?.nom ?? q.theme;
+  const nomTheme = banqueDe(c.d.config.edition).themes.find((t) => t.id === q.theme)?.nom ?? q.theme;
   if (q.correct) {
     j.bonnes++;
     j.parTheme[q.theme] = (j.parTheme[q.theme] ?? 0) + 1;

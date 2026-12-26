@@ -14,6 +14,8 @@ export const LIBELLE_TRANCHE: Record<Tranche, string> = {
 };
 
 export const configSchema = z.object({
+  /** Édition choisie dans le menu déroulant de la console. */
+  edition: z.string().optional(),
   /** Bonnes réponses dans un thème pour le valider (aucun point négatif : une erreur ne retire rien). */
   objectif: z.number().int().min(1).max(15).default(5),
   /** Nombre de thèmes à valider pour gagner (réduit automatiquement au nombre de thèmes disponibles). */

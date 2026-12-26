@@ -32,6 +32,13 @@ export const banqueActive = (): Banque => active;
 export const utiliserBanque = (b: Banque): void => { active = b; };
 export const banqueParDefaut = (): Banque => BANQUE_CLASSIQUE;
 
+/** Une ligne par édition disponible. Pour en activer une : importer sa banque et l'ajouter ici. */
+export const BANQUES: Record<string, Banque> = { classique: BANQUE_CLASSIQUE };
+/** Une édition n'est jouable que si sa banque contient au moins une question. */
+export const editionJouable = (code: string): boolean => !!BANQUES[code]?.questions.length;
+/** Banque de l'édition choisie ; la classique (ou celle imposée par les tests) sinon. */
+export const banqueDe = (edition?: string): Banque => (edition && edition !== 'classique' && BANQUES[edition]) || active;
+
 /** Thèmes qui possèdent au moins une question. */
 export const themesJouables = (b: Banque = active): ThemeTr[] => b.themes.filter((t) => b.questions.some((q) => q.theme === t.id));
 

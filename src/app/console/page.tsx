@@ -5,6 +5,7 @@ import { Nav } from '@/components/Nav';
 import { appeler, session } from '@/lib/client/api';
 import { sb } from '@/lib/client/supabase';
 import { CompteurIA } from '@/components/CompteurIA';
+import { MenuEditions } from '@/components/MenuEditions';
 import { BoutonRegles } from '@/components/regles';
 import { jeuxAvecRegles, type CodeJeu } from '@/components/regles/decks';
 import { useAdulteSecret } from '@/lib/client/adulte';
@@ -13,7 +14,7 @@ interface Manifeste {
   code: string; nom: string; description: string; statut: string;
   joueurs: { min: number; max: number };
   modes: { code: string; nom: string; description: string }[];
-  options: { code: string; type: 'booleen' | 'nombre' | 'choix'; libelle: string; defaut: any; min?: number; max?: number; preselections?: { valeur: number; libelle: string }[]; choix?: { valeur: string; libelle: string }[]; reserveAdulte?: boolean }[];
+  options: { code: string; type: 'booleen' | 'nombre' | 'choix'; libelle: string; defaut: any; min?: number; max?: number; preselections?: { valeur: number; libelle: string }[]; choix?: { valeur: string; libelle: string; image?: string; desactive?: boolean }[]; reserveAdulte?: boolean }[];
   /** Sous-jeu d'une famille (ex. La Tour des As : UNO, Poker…). */
   famille?: { code: string; nom: string; description: string };
 }
@@ -137,23 +138,32 @@ export default function Console() {
           <div className="panneau">
             {entrees.length > 1 && (
               <div className="choix-modes">
-                <button type="button" className="mode actif" onClick={suivant} aria-label={`Jeu : ${entree?.nom}. Toucher pour passer au jeu suivant.`}>
+                <button type="button" className="mode actif" onClick={suivant} style={{ display: 'flex', alignItems: 'center', gap: '.9rem' }} aria-label={`Jeu : ${entree?.nom}. Toucher pour passer au jeu suivant.`}>
+                  <img src={`/jeux/${entree?.cle}.webp`} alt="" width={84} height={84} style={{ objectFit: 'contain', flex: 'none' }} />
+                  <span>
                   <strong>{entree?.nom}</strong>
                   <small>{entree?.description}</small>
                   <small style={{ opacity: .7 }}>🔄 Jeu {iEntree + 1} sur {entrees.length} · toucher pour changer de jeu</small>
+                  </span>
                 </button>
               </div>
             )}
             {entree && entree.jeux.length > 1 && (
               <div className="choix-modes">
-                <button type="button" className="mode actif" onClick={suivantSousJeu} aria-label={`Jeu de cartes : ${jeu.nom}. Toucher pour passer au suivant.`}>
-                  <strong>🃏 {jeu.nom}</strong>
+                <button type="button" className="mode actif" onClick={suivantSousJeu} style={{ display: 'flex', alignItems: 'center', gap: '.9rem' }} aria-label={`Jeu de cartes : ${jeu.nom}. Toucher pour passer au suivant.`}>
+                  <img src={`/jeux/${jeu.code}.webp`} alt="" width={84} height={84} style={{ objectFit: 'contain', flex: 'none' }} />
+                  <span>
+                  <strong>{jeu.nom}</strong>
                   <small>{jeu.description}</small>
                   <small style={{ opacity: .7 }}>🔄 {entree.jeux.findIndex((j) => j.code === jeu.code) + 1} sur {entree.jeux.length} · toucher pour changer de jeu de cartes</small>
+                  </span>
                 </button>
               </div>
             )}
             <h3 style={{ fontSize: '1.1rem' }}>{jeu.nom} · {jeu.joueurs.min} à {jeu.joueurs.max} joueurs{codeRegles && <> <BoutonRegles jeu={codeRegles} diapoInitiale={diapoRegles} className="btn" /></>}</h3>
+            {jeu.options.filter((o) => o.code === 'edition').map((o) => (
+              <MenuEditions key={o.code} choix={o.choix ?? []} valeur={opts[o.code] ?? o.defaut} onChange={(v) => setOpts({ ...opts, [o.code]: v })} />
+            ))}
             <div className="choix-modes">
               {jeu.modes.map((m) => (
                 <button key={m.code} className={`mode${mode === m.code ? ' actif' : ''}`} onClick={() => setMode(m.code)}>
@@ -182,7 +192,7 @@ export default function Console() {
             ))}
             <details>
               <summary style={{ cursor: 'pointer', color: 'var(--or-clair)', marginBottom: '.6rem' }}>Options de la partie</summary>
-              {jeu.options.filter((o) => !o.preselections && (!o.reserveAdulte || adulteVisible)).map((o) => (
+              {jeu.options.filter((o) => !o.preselections && o.code !== 'edition' && (!o.reserveAdulte || adulteVisible)).map((o) => (
                 <div key={o.code} className="interrupteur">
                   <span>{o.libelle}</span>
                   {o.type === 'booleen' ? (
