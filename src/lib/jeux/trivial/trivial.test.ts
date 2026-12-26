@@ -1,4 +1,4 @@
-import { afterEach, describe, expect, it } from 'vitest';
+import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 import { creerRng } from '../contract';
 import { banqueActive, banqueParDefaut, utiliserBanque, validerBanque, type Banque, type QuestionTr } from './banque';
 import { configSchema } from './config';
@@ -7,6 +7,9 @@ import { appliquerTr, avancerTr, courant, creerEtatTr, validerTr, type Ctx } fro
 import { simulerTr } from './simulation';
 import type { DonneesTrivialJoueur } from './vues';
 
+// Ces tests portent sur les règles : ils utilisent une banque à un seul thème, quel que soit le contenu réel
+const unTheme = (): Banque => { const b = banqueParDefaut(); return { ...b, themes: b.themes.filter((t) => t.id === 'TH_CLA_DA'), questions: b.questions.filter((q) => q.theme === 'TH_CLA_DA') }; };
+beforeEach(() => utiliserBanque(unTheme()));
 afterEach(() => utiliserBanque(banqueParDefaut()));
 
 const joueurs = (n: number, ia = false) => Array.from({ length: n }, (_, i) => ({ id: `j${i}`, pseudo: `J${i}`, place: i, ia }));
@@ -155,7 +158,7 @@ describe('fin de partie', () => {
 
 describe('questions', () => {
   it('aucune répétition tant qu’il reste des questions dans le thème, puis on recommence', () => {
-    const n = banqueParDefaut().questions.length;
+    const n = unTheme().questions.length;
     let d = partie(2, 'commun', { objectif: 15 });
     const vues: string[] = [];
     for (let i = 0; i < n; i++) {
@@ -168,7 +171,7 @@ describe('questions', () => {
     expect(d.courante).not.toBeNull(); // la banque est épuisée : le thème recommence sans bloquer
   });
   it('élargit aux tranches voisines quand la tranche du joueur est épuisée', () => {
-    const b = banqueParDefaut();
+    const b = unTheme();
     const q: QuestionTr[] = b.questions.map((x, i) => ({ ...x, id: `Q${i}`, ages: i === 0 ? ['SEN'] : ['ENF'] }));
     utiliserBanque({ ...b, questions: q });
     let d = partie(2);
@@ -185,7 +188,7 @@ describe('questions', () => {
 
 describe('plusieurs thèmes', () => {
   const deuxThemes = (): Banque => {
-    const b = banqueParDefaut();
+    const b = unTheme();
     const moitie = Math.floor(b.questions.length / 2);
     return {
       ...b,

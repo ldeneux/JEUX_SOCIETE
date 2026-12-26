@@ -1,3 +1,4 @@
+import { banqueParDefaut, utiliserBanque } from '@/lib/jeux/trivial/banque';
 import { describe, expect, it } from 'vitest';
 import { renderToString } from 'react-dom/server';
 import { creerRng } from '@/lib/jeux/contract';
@@ -15,6 +16,10 @@ const agir = (d: ReturnType<typeof creerEtatTr>['etat'], id: string, action: { i
   appliquerTr(c, c.d.joueurs.find((j) => j.id === id)!, action);
   return c.d;
 };
+
+// Test d'écran : une banque à un seul thème, pour arriver directement à la question
+const b = banqueParDefaut();
+utiliserBanque({ ...b, themes: b.themes.filter((t) => t.id === 'TH_CLA_DA'), questions: b.questions.filter((q) => q.theme === 'TH_CLA_DA') });
 
 describe('rendu des écrans du Trivial Poursuit avec de vraies données', () => {
   it('âge, question et révélation sur la console et le téléphone', () => {
