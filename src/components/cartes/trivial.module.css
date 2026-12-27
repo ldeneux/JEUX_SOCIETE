@@ -1,6 +1,8 @@
 /* Trivial Poursuit : module CSS, aucune collision avec le reste de l'application. S'appuie sur cartes.module.css pour le fond, les boutons et les fenêtres. */
 .carteQ { display: grid; gap: .9rem; padding: 1.1rem 1.3rem; border-radius: 20px; background: #0f2447; border: 1px solid #6fa88a; box-shadow: 0 12px 40px rgba(0, 0, 0, .55); }
 .theme { display: inline-flex; align-items: center; gap: .4rem; justify-self: start; padding: .25rem .8rem; border-radius: 99px; color: #0b1b3a; font-weight: 800; font-size: .85rem; }
+.enTete { display: flex; justify-content: space-between; align-items: flex-start; gap: .6rem; }
+.niveau { margin-left: auto; flex: none; padding: .25rem .8rem; border-radius: 99px; background: #d4af5a; color: #0b1b3a; font-weight: 900; font-size: .85rem; }
 .question { margin: 0; font: 700 clamp(1.25rem, 2.6vw, 2.3rem)/1.25 Georgia, 'Times New Roman', serif; color: #f2f4f8; }
 .choix { display: grid; grid-template-columns: 1fr 1fr; gap: .7rem; }
 .choix.mobile { grid-template-columns: 1fr; }

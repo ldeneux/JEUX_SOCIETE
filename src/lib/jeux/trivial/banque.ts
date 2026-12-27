@@ -16,6 +16,8 @@ export interface QuestionTr {
   /** Première tranche = principale ; les suivantes sont des passerelles. */
   ages: Tranche[];
   difficulte: 1 | 2 | 3;
+  /** Classe scolaire (éditions Collège et Lycée), affichée en badge à la place de la tranche d'âge. */
+  niveau?: string;
   question: string;
   bonne: string;
   faux: [string, string, string];

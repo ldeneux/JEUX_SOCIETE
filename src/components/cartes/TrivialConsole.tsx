@@ -54,7 +54,10 @@ export function TrivialConsole({ vue }: { vue: VueConsole; secondes?: number | n
 
           {u.question && (
             <div className={tr.carteQ}>
-              {th && <span className={tr.theme} style={{ background: th.couleur ?? '#d4af5a' }}>{th.emoji} {th.nom}</span>}
+              <div className={tr.enTete}>
+                {th && <span className={tr.theme} style={{ background: th.couleur ?? '#d4af5a' }}>{th.emoji} {th.nom}</span>}
+                {u.question.niveau && <span className={tr.niveau} title="Niveau de la question">{u.question.niveau}</span>}
+              </div>
               <h2 className={tr.question}>{u.question.texte}</h2>
               <div className={tr.choix}>
                 {u.question.choix.map((c, i) => {

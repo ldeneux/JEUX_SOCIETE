@@ -8,7 +8,7 @@
  */
 import type { ActionJoueur, Attente, Evenement, Joueur, JoueurId, Rng, Transition, Validation } from '../contract';
 import { banqueDe, themesJouables, type QuestionTr } from './banque';
-import { ageActif, TRANCHES, type Config, type Tranche } from './config';
+import { ageActif, TRANCHES, type Config, type Tranche, LIBELLE_TRANCHE } from './config';
 import type { EtatTr, JoueurTr } from './etat';
 
 export interface Ctx { d: EtatTr; ev: Evenement[]; rng: Rng }
@@ -70,7 +70,7 @@ function tirerQuestion(c: Ctx, theme: string) {
   const ordre = c.rng.melanger([0, 1, 2, 3]);
   d.courante = {
     id: q.id, theme, texte: q.question, choix: ordre.map((i) => base[i]), bonne: ordre.indexOf(0), expl: ordre.map((i) => expl[i]),
-    orale: q.orale, detail: q.detail, image: q.image, difficulte: q.difficulte, ecart: mini, reponse: null, correct: null,
+    orale: q.orale, detail: q.detail, image: q.image, difficulte: q.difficulte, niveau: q.niveau ?? LIBELLE_TRANCHE[q.ages[0]].split(' · ')[0], ecart: mini, reponse: null, correct: null,
   };
   d.propositions = [];
   d.phase = 'question';

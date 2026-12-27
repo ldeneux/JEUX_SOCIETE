@@ -20,6 +20,8 @@ export interface QCourante {
   id: string; theme: string; texte: string;
   choix: string[]; bonne: number; expl: string[];
   orale: string; detail: string; image?: string; difficulte: number;
+  /** Niveau de la question, affiché en badge (« 6ème », « Ado »…). */
+  niveau?: string;
   /** Écart (en tranches) entre la question et le joueur : 0 = pile pour son âge. */
   ecart: number;
   /** Index du choix du joueur (null = pas de réponse dans le temps). Renseigné à la révélation. */

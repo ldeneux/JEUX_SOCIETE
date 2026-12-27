@@ -16,7 +16,7 @@ export interface InfosTr {
   joueurs: JoueurTrVue[];
   theme: ThemeVue | null;
   propositions: ThemeVue[];
-  question: { texte: string; choix: string[]; difficulte: number } | null;
+  question: { texte: string; choix: string[]; difficulte: number; niveau?: string } | null;
   revelation: RevelationVue | null;
   themes: ThemeVue[];
   journal: { n: number; texte: string }[];
@@ -44,7 +44,7 @@ export function infos(d: EtatTr): InfosTr {
     })),
     theme: themeCourant ? themeVue(themeCourant) : null,
     propositions: d.propositions.map((id) => b.themes.find((t) => t.id === id)).filter((t): t is ThemeTr => !!t).map(themeVue),
-    question: q && (d.phase === 'question' || d.phase === 'revelation') ? { texte: q.texte, choix: q.choix, difficulte: q.difficulte } : null,
+    question: q && (d.phase === 'question' || d.phase === 'revelation') ? { texte: q.texte, choix: q.choix, difficulte: q.difficulte, niveau: q.niveau } : null,
     // La bonne réponse et les explications ne sortent QU'à la révélation.
     revelation: q && d.phase === 'revelation' ? { bonne: q.bonne, reponse: q.reponse, correct: !!q.correct, orale: q.orale, detail: q.detail, expl: q.expl, image: q.image } : null,
     themes: b.themes.map(themeVue),

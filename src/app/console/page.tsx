@@ -117,7 +117,7 @@ export default function Console() {
     <>
       <div className="fond vote" />
       <Nav />
-      <main className="conteneur section" style={{ maxWidth: 720 }}>
+      <main className="conteneur section" style={{ maxWidth: jeu?.options.some((o) => o.code === 'edition') ? 900 : 720 }}>
         <div className="etiquette">Console</div>
         <h2>Créer une partie</h2>
 

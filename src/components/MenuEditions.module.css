@@ -1,11 +1,14 @@
 .menu { margin-bottom: 1rem; }
-.menu button { display: flex; align-items: center; gap: .7rem; width: 100%; padding: .45rem .8rem; font: inherit; text-align: left; color: var(--texte); background: rgba(0,0,0,.25); border: 1px solid var(--bord); border-radius: 12px; cursor: pointer; }
-.menu img { width: 52px; height: 52px; object-fit: contain; flex: none; }
-.menu span > small { display: block; color: var(--doux); }
-.bouton > span:nth-of-type(1) { flex: 1; }
-.liste { list-style: none; margin: .4rem 0 0; padding: 0; display: grid; gap: .4rem; max-height: 340px; overflow-y: auto; }
-.liste button[aria-pressed='true'] { border-color: var(--or); background: rgba(224,177,74,.14); }
-.liste button:disabled { opacity: .6; cursor: not-allowed; }
-.liste button:disabled img { filter: grayscale(1); }
-.categories { display: flex; flex-wrap: wrap; gap: .3rem; margin-top: .35rem; }
+.titre { margin-bottom: .5rem; font-weight: 700; }
+.titre small { color: var(--doux); font-weight: 400; margin-right: .3rem; }
+.galerie { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: .5rem; }
+.tuile { display: flex; flex-direction: column; align-items: center; gap: .25rem; padding: .4rem .25rem; font: inherit; color: var(--texte); background: rgba(0,0,0,.25); border: 2px solid var(--bord); border-radius: 12px; cursor: pointer; }
+.tuile img, .vide { width: 100%; aspect-ratio: 256 / 201; object-fit: contain; }
+.vide { display: grid; place-items: center; font-size: 2rem; }
+.nom { font-size: .7rem; line-height: 1.15; text-align: center; overflow-wrap: anywhere; }
+.tuile[aria-pressed='true'] { border-color: var(--or); background: rgba(224,177,74,.18); box-shadow: 0 0 12px rgba(224,177,74,.5); }
+.tuile:disabled { opacity: .5; cursor: not-allowed; }
+.tuile:disabled img, .tuile:disabled .vide { filter: grayscale(1); }
+.categories { display: flex; flex-wrap: wrap; gap: .3rem; margin-top: .6rem; }
 .categories > span { padding: .1rem .55rem; border-radius: 999px; color: #0b1b3a; font-size: .75rem; font-weight: 700; }
+@media (max-width: 640px) { .galerie { grid-template-columns: repeat(4, minmax(0, 1fr)); } .nom { font-size: .62rem; } }

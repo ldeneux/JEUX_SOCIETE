@@ -47,7 +47,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Graphie inexistante."
    ],
    "orale": "Les noms en -al font souvent leur pluriel en -aux.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-002",
@@ -69,7 +70,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Il n'indique pas d'action."
    ],
    "orale": "Les mots en -ment sont très souvent des adverbes invariables.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-003",
@@ -91,7 +93,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Le sujet est bien présent."
    ],
    "orale": "On pose la question : qui est-ce qui écoute ?",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-004",
@@ -113,7 +116,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Temps du passé."
    ],
    "orale": "Le présent situe l'action au moment où l'on parle.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-005",
@@ -135,7 +139,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Élément placé devant un mot."
    ],
    "orale": "Exemple : grand et petit sont des antonymes.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-006",
@@ -157,7 +162,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Exprime une action."
    ],
    "orale": "Exemple : joyeux et heureux sont des synonymes.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-007",
@@ -179,7 +185,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Incorrect."
    ],
    "orale": "Les noms en -teur font généralement -trice au féminin.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-008",
@@ -201,7 +208,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Incorrect."
    ],
    "orale": "Les 7 exceptions en -ou prennent un x : bijou, caillou, chou, genou, hibou, joujou, pou.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-009",
@@ -223,7 +231,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Pas de verbe d'état."
    ],
    "orale": "Je mange quoi ? Une pomme.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-010",
@@ -245,7 +254,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Introduit une liste."
    ],
    "orale": "On place « ? » à la fin d'une phrase interrogative.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-011",
@@ -267,7 +277,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Autre verbe."
    ],
    "orale": "« Irons » est le futur du verbe aller.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-012",
@@ -289,7 +300,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Pas un article."
    ],
    "orale": "Il qualifie le nom « maison ».",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-013",
@@ -311,7 +323,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Sens différent."
    ],
    "orale": "Celui qui manque de courage est peureux.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-014",
@@ -333,7 +346,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Trop élevé."
    ],
    "orale": "A, E, I, O, U et Y.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-015",
@@ -355,7 +369,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Genre fixe."
    ],
    "orale": "On dit « un arbre ».",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-016",
@@ -377,7 +392,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Incorrect."
    ],
    "orale": "Pluriel en -aux pour les noms en -al.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-017",
@@ -399,7 +415,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Son identique en fin de vers."
    ],
    "orale": "La comparaison utilise un mot-outil.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-018",
@@ -421,7 +438,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Temps simple du passé."
    ],
    "orale": "Auxiliaire au présent + participe passé.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-019",
@@ -443,7 +461,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Nom."
    ],
    "orale": "« Courir » est un verbe, les autres sont des noms.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-020",
@@ -465,7 +484,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Trop."
    ],
    "orale": "Cho-co-lat : 3 syllabes.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-021",
@@ -487,7 +507,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Incorrect."
    ],
    "orale": "On double le n devant le e.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-022",
@@ -509,7 +530,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Déterminant."
    ],
    "orale": "« Dormir » est l'action.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-023",
@@ -531,7 +553,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Inclut le locuteur."
    ],
    "orale": "Le masculin l'emporte au pluriel.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-024",
@@ -553,7 +576,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Incorrect."
    ],
    "orale": "Fait partie des 7 exceptions en -ou.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-025",
@@ -575,7 +599,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Autre action."
    ],
    "orale": "Sens inverse.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-026",
@@ -597,7 +622,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Tous les verbes en -er sauf aller.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-027",
@@ -619,7 +645,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Incorrect."
    ],
    "orale": "Accent grave sur le e.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-028",
@@ -641,7 +668,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Nom commun."
    ],
    "orale": "Il commence toujours par une majuscule.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-029",
@@ -663,7 +691,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Incorrect."
    ],
    "orale": "Exception en -ou prenant un x.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-030",
@@ -685,7 +714,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Dernière."
    ],
    "orale": "L'alphabet tire son nom d'alpha et bêta.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-031",
@@ -707,7 +737,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Sans rapport."
    ],
    "orale": "De très petite taille.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-032",
@@ -729,7 +760,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Pronom personnel sujet.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-033",
@@ -751,7 +783,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Incorrect."
    ],
    "orale": "Exception en -ou prenant un x.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-034",
@@ -773,7 +806,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Contes."
    ],
    "orale": "Il a écrit Le Corbeau et le Renard.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-035",
@@ -795,7 +829,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Incorrect."
    ],
    "orale": "Les adjectifs en -if font -ive.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-036",
@@ -817,7 +852,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Erreur."
    ],
    "orale": "f-r-a-n-ç-a-i-s.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-037",
@@ -839,7 +875,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Proche."
    ],
    "orale": "Absence de silence.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-038",
@@ -861,7 +898,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Préposition."
    ],
    "orale": "Mais, ou, et, donc, or, ni, car.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-039",
@@ -883,7 +921,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Incorrect."
    ],
    "orale": "Les noms en -eau prennent un x au pluriel.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-040",
@@ -905,7 +944,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Déterminant possessif.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-041",
@@ -927,7 +967,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Sens distincts."
    ],
    "orale": "On peut remplacer « a » par « avait ».",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-042",
@@ -949,7 +990,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "On peut remplacer « sont » par « étaient ».",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-043",
@@ -971,7 +1013,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Souhait/doute."
    ],
    "orale": "L'impératif donne un ordre ou un conseil.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-044",
@@ -993,7 +1036,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Il reprend « le chat ».",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-045",
@@ -1015,7 +1059,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Vie réelle."
    ],
    "orale": "La Fontaine a popularisé ce genre.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-046",
@@ -1037,7 +1082,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Participe présent."
    ],
    "orale": "Féminin : écrite.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-047",
@@ -1059,7 +1105,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Pas de verbe d'état."
    ],
    "orale": "Répond à la question « où ? ».",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-048",
@@ -1081,7 +1128,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Nom abstrait."
    ],
    "orale": "Avec un tréma sur le i.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-049",
@@ -1103,7 +1151,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Sans lien."
    ],
    "orale": "Même son, sens différent.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-050",
@@ -1125,7 +1174,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Pas de COD antéposé ici.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-051",
@@ -1147,7 +1197,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Autre sens."
    ],
    "orale": "Supporte les chocs.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-052",
@@ -1169,7 +1220,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Fait scientifique permanent.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-053",
@@ -1191,7 +1243,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Indique la répétition.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-054",
@@ -1213,7 +1266,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Incorrect."
    ],
    "orale": "Pluriel irrégulier.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-055",
@@ -1235,7 +1289,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Le sujet est Marie."
    ],
    "orale": "Après le verbe d'état « être ».",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-056",
@@ -1257,7 +1312,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Très familier."
    ],
    "orale": "Vocabulaire recherché et syntaxe complexe.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-057",
@@ -1279,7 +1335,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Prose."
    ],
    "orale": "Ex. : un quatrain a 4 vers.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-058",
@@ -1301,7 +1358,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Condition avec « si + imparfait ».",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-059",
@@ -1323,7 +1381,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Supprimer."
    ],
    "orale": "Même sens.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-060",
@@ -1345,7 +1404,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Devant un verbe, invariable.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-061",
@@ -1367,7 +1427,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Arts/soleil."
    ],
    "orale": "Son attribut est le trident.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-062",
@@ -1389,7 +1450,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Sans schéma."
    ],
    "orale": "Alternance d'un vers sur deux.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-063",
@@ -1411,7 +1473,8 @@ export const BANQUE_COLLEGE: Banque = {
     "2e personne."
    ],
    "orale": "Attention à l'orthographe « ai ».",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-064",
@@ -1433,7 +1496,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Le sujet fait l'action.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-065",
@@ -1455,7 +1519,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Fin."
    ],
    "orale": "Souvent « Il était une fois... ».",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-066",
@@ -1477,7 +1542,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Nombre."
    ],
    "orale": "Terminaison irrégulière -ce.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-067",
@@ -1499,7 +1565,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Je vainquis."
    ],
    "orale": "Passé simple de venir.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-068",
@@ -1521,7 +1588,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Remplace un nom."
    ],
    "orale": "Organisé autour du nom noyau « roi ».",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-069",
@@ -1543,7 +1611,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Inexistant."
    ],
    "orale": "Un des noms en -ail faisant -aux.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-070",
@@ -1565,7 +1634,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Avec -rais."
    ],
    "orale": "Auxiliaire au futur + participe passé.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-071",
@@ -1587,7 +1657,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Féminin pluriel."
    ],
    "orale": "Accord au masculin pluriel (COD « se »).",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-072",
@@ -1609,7 +1680,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Résultat."
    ],
    "orale": "Le suffixe -eur désigne celui qui fait l'action.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-073",
@@ -1631,7 +1703,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Pas le temps."
    ],
    "orale": "Elle donne à qui ? À lui.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-074",
@@ -1653,7 +1726,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Guerre de Troie."
    ],
    "orale": "Épisode célèbre de l'Odyssée.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-075",
@@ -1675,7 +1749,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Prose."
    ],
    "orale": "2 quatrains + 2 tercets.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-076",
@@ -1697,7 +1772,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Singulier."
    ],
    "orale": "Les noms en -eu prennent -s pour bleu et pneu.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-077",
@@ -1719,7 +1795,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Sans rapport."
    ],
    "orale": "Avoir peur de.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-078",
@@ -1741,7 +1818,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Ordre."
    ],
    "orale": "Exprime une émotion avec « ! ».",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-079",
@@ -1763,7 +1841,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Proche."
    ],
    "orale": "Qui manque ou existe peu.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-080",
@@ -1785,7 +1864,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Désigne."
    ],
    "orale": "Introduit un groupe nominal.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-081",
@@ -1807,7 +1887,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Opposition."
    ],
    "orale": "Ex. : « mourir de rire ».",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-082",
@@ -1829,7 +1910,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Répétition."
    ],
    "orale": "Ex. : « partir » pour mourir.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-083",
@@ -1851,7 +1933,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Le COD « que » (= les pommes) précède le verbe.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-084",
@@ -1873,7 +1956,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Introduite par qui, que, dont, où.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-085",
@@ -1895,7 +1979,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Ordre."
    ],
    "orale": "Il fait progresser les actions clés.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-086",
@@ -1917,7 +2002,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Ex. : « Cet homme est un lion. »",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-087",
@@ -1939,7 +2025,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Enfin."
    ],
    "orale": "Équivalent de « pourtant ».",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-088",
@@ -1961,7 +2048,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Exigé par « il faut que ».",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-089",
@@ -1983,7 +2071,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Peut mélanger noms, verbes, adjectifs.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-090",
@@ -2005,7 +2094,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Astuce : remplacer par « bien que ».",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-091",
@@ -2027,7 +2117,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Synonyme."
    ],
    "orale": "Qui dure longtemps.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-092",
@@ -2049,7 +2140,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Prête une action humaine à un élément naturel.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-093",
@@ -2071,7 +2163,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Imparfait."
    ],
    "orale": "Forme irrégulière à connaître.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-094",
@@ -2093,7 +2186,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Les deux éléments prennent la marque du pluriel.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-095",
@@ -2115,7 +2209,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Précise le nom « livre ».",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-096",
@@ -2137,7 +2232,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Question rhétorique."
    ],
    "orale": "Ex. : « une obscure clarté ».",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-097",
@@ -2159,7 +2255,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Image."
    ],
    "orale": "Ex. : « Pour qui sont ces serpents qui sifflent... »",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-098",
@@ -2181,7 +2278,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Image."
    ],
    "orale": "Ex. : « Les sanglots longs des violons ».",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-099",
@@ -2203,7 +2301,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Monorime."
    ],
    "orale": "Les deux rimes extrêmes entourent les deux centrales.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-100",
@@ -2225,7 +2324,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Pour."
    ],
    "orale": "Équivalent de « bien que ».",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-101",
@@ -2247,7 +2347,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Bios."
    ],
    "orale": "Racine grecque très utile en français.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-102",
@@ -2269,7 +2370,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Tachy."
    ],
    "orale": "Télévision, téléphone, téléscope.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-103",
@@ -2291,7 +2393,8 @@ export const BANQUE_COLLEGE: Banque = {
     "6 syllabes."
    ],
    "orale": "Le grand vers classique français.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-104",
@@ -2313,7 +2416,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Fabuliste."
    ],
    "orale": "Poète grec de l'Iliade et l'Odyssée.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-105",
@@ -2335,7 +2439,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Dépendante."
    ],
    "orale": "Elle complète le verbe « pense » (COD).",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-106",
@@ -2357,7 +2462,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Actuel."
    ],
    "orale": "Temps de l'arrière-plan.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-107",
@@ -2379,7 +2485,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Ex. : « La Ville Lumière » pour Paris.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-108",
@@ -2401,7 +2508,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Celui qui garde (nom) + le malade (nom).",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-109",
@@ -2423,7 +2531,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Masculin pluriel."
    ],
    "orale": "Devant le verbe être, en deux mots.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-110",
@@ -2445,7 +2554,8 @@ export const BANQUE_COLLEGE: Banque = {
     "-mètre."
    ],
    "orale": "De caedere : tuer.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-111",
@@ -2467,7 +2577,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Prête à confusion.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-112",
@@ -2489,7 +2600,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Question."
    ],
    "orale": "Ex. : « Entrée interdite ! »",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-113",
@@ -2511,7 +2623,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Des bâtiments qui grattent le ciel (singulier).",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-114",
@@ -2533,7 +2646,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Symbole."
    ],
    "orale": "Ex. : « Ce n'est pas mal ! »",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-115",
@@ -2555,7 +2669,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Sons proches."
    ],
    "orale": "Ex. : « kayak », « radar ».",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-116",
@@ -2577,7 +2692,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Synonymes."
    ],
    "orale": "Ex. : « collision » et « collusion ».",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-117",
@@ -2599,7 +2715,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Point de vue zéro.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-118",
@@ -2621,7 +2738,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Féminin : crainte.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-119",
@@ -2643,7 +2761,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Tenue impeccable.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-120",
@@ -2665,7 +2784,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Double n devant le e.",
-   "detail": "Édition Collège (6E) — Français (6e)"
+   "detail": "Édition Collège (6E) — Français (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-001",
@@ -2687,7 +2807,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Erreur d'unité."
    ],
    "orale": "25 + 30 = 55, puis + 7 = 62.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-002",
@@ -2709,7 +2830,8 @@ export const BANQUE_COLLEGE: Banque = {
     "6 × 8."
    ],
    "orale": "Table de 7 ou 8 : 56.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-003",
@@ -2731,7 +2853,8 @@ export const BANQUE_COLLEGE: Banque = {
     "3 × 5."
    ],
    "orale": "Périmètre = 4 × côté = 20 cm.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-004",
@@ -2753,7 +2876,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Trois quarts."
    ],
    "orale": "1 part sur 2 parts égales.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-005",
@@ -2775,7 +2899,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Erreur d'unité."
    ],
    "orale": "100 - 30 = 70, puis - 8 = 62.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-006",
@@ -2797,7 +2922,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Base 100 fausse."
    ],
    "orale": "2 × 60 = 120 minutes.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-007",
@@ -2819,7 +2945,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Erreur."
    ],
    "orale": "2 × 35 = 70.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-008",
@@ -2841,7 +2968,8 @@ export const BANQUE_COLLEGE: Banque = {
     "40 ÷ 10."
    ],
    "orale": "40 ÷ 4 = 10.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-009",
@@ -2863,7 +2991,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Absent."
    ],
    "orale": "Premier chiffre après la virgule.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-010",
@@ -2885,7 +3014,8 @@ export const BANQUE_COLLEGE: Banque = {
     "7 × 8."
    ],
    "orale": "Table de 9 : 54.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-011",
@@ -2907,7 +3037,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Moitié."
    ],
    "orale": "Longueur × largeur = 24 cm².",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-012",
@@ -2929,7 +3060,8 @@ export const BANQUE_COLLEGE: Banque = {
     "× 10."
    ],
    "orale": "Multiplier par 0,1 divise par 10.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-013",
@@ -2951,7 +3083,8 @@ export const BANQUE_COLLEGE: Banque = {
     "180°."
    ],
    "orale": "Correspond à l'équerre.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-014",
@@ -2973,7 +3106,8 @@ export const BANQUE_COLLEGE: Banque = {
     "10 × 12 = 120."
    ],
    "orale": "12 × 12 = 144.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-015",
@@ -2995,7 +3129,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Impair."
    ],
    "orale": "On ajoute 2 à chaque étape.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-016",
@@ -3017,7 +3152,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Erreur."
    ],
    "orale": "3 × 15 = 45.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-017",
@@ -3039,7 +3175,8 @@ export const BANQUE_COLLEGE: Banque = {
     "4 × 7."
    ],
    "orale": "3 × 7 = 21 cm.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-018",
@@ -3061,7 +3198,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Trop grand."
    ],
    "orale": "3 + 2 = 5 et 0,5 + 0,5 = 1.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-019",
@@ -3083,7 +3221,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Unités."
    ],
    "orale": "3 milliers, 8 centaines, 4 dizaines, 2 unités.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-020",
@@ -3105,7 +3244,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Erreur."
    ],
    "orale": "50 % = la moitié.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-021",
@@ -3127,7 +3267,8 @@ export const BANQUE_COLLEGE: Banque = {
     "6 × 9."
    ],
    "orale": "Table de 7 ou 9 : 63.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-022",
@@ -3149,7 +3290,8 @@ export const BANQUE_COLLEGE: Banque = {
     "2 minutes."
    ],
    "orale": "1 min = 60 s.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-023",
@@ -3171,7 +3313,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Quadruple."
    ],
    "orale": "3 × 12 = 36.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-024",
@@ -3193,7 +3336,8 @@ export const BANQUE_COLLEGE: Banque = {
     "200 ÷ 2."
    ],
    "orale": "La moitié de 100 est 50.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-025",
@@ -3215,7 +3359,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Absent."
    ],
    "orale": "Deuxième chiffre après la virgule.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-026",
@@ -3237,7 +3382,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Erreur."
    ],
    "orale": "40 + 50 + 10 = 100.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-027",
@@ -3259,7 +3405,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Octogone."
    ],
    "orale": "Hexa = 6.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-028",
@@ -3281,7 +3428,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Octogone."
    ],
    "orale": "Penta = 5.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-029",
@@ -3303,7 +3451,8 @@ export const BANQUE_COLLEGE: Banque = {
     "6 × 9."
    ],
    "orale": "Table de 6 ou 8 : 48.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-030",
@@ -3325,7 +3474,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Erreur."
    ],
    "orale": "90 ÷ 2 = 45.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-031",
@@ -3347,7 +3497,8 @@ export const BANQUE_COLLEGE: Banque = {
     "÷ 10."
    ],
    "orale": "On décale la virgule d'un rang à droite.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-032",
@@ -3369,7 +3520,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Demi-cm."
    ],
    "orale": "1 cm = 10 mm.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-033",
@@ -3391,7 +3543,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Longueurs."
    ],
    "orale": "Gradué en degrés.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-034",
@@ -3413,7 +3566,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Segments."
    ],
    "orale": "Permet de garder un rayon constant.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-035",
@@ -3435,7 +3589,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Erreur."
    ],
    "orale": "12 + 20 - 1 = 31.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-036",
@@ -3457,7 +3612,8 @@ export const BANQUE_COLLEGE: Banque = {
     "4 ans."
    ],
    "orale": "3 × 12 = 36 mois.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-037",
@@ -3479,7 +3635,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Erreur."
    ],
    "orale": "Tout nombre multiplié par 0 vaut 0.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-038",
@@ -3501,7 +3658,8 @@ export const BANQUE_COLLEGE: Banque = {
     "54 ÷ 9."
    ],
    "orale": "9 × 9 = 81.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-039",
@@ -3523,7 +3681,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Puissance."
    ],
    "orale": "Elle annule une addition.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-040",
@@ -3545,7 +3704,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Demi-kg."
    ],
    "orale": "Kilo signifie mille.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-041",
@@ -3567,7 +3727,8 @@ export const BANQUE_COLLEGE: Banque = {
     "0,8."
    ],
    "orale": "0,75 = 75/100 = 3/4.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-042",
@@ -3589,7 +3750,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Gauche."
    ],
    "orale": "Décalage de 2 rangs à droite.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-043",
@@ -3611,7 +3773,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Erreur."
    ],
    "orale": "(10+14+18) ÷ 3 = 14.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-044",
@@ -3633,7 +3796,8 @@ export const BANQUE_COLLEGE: Banque = {
     "4 × 3."
    ],
    "orale": "3 × 3 × 3 = 27 cm³.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-045",
@@ -3655,7 +3819,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Incorrect."
    ],
    "orale": "On additionne les numérateurs.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-046",
@@ -3677,7 +3842,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Erreur."
    ],
    "orale": "40 - 10 = 30 €.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-047",
@@ -3699,7 +3865,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Tétraèdre."
    ],
    "orale": "6 faces carrées.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-048",
@@ -3721,7 +3888,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Erreur."
    ],
    "orale": "19 - 7 = 12.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-049",
@@ -3743,7 +3911,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Erreur."
    ],
    "orale": "Un quart × 4 = 1.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-050",
@@ -3765,7 +3934,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Ne divise pas 18."
    ],
    "orale": "6 divise 12 et 18.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-051",
@@ -3787,7 +3957,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Erreur."
    ],
    "orale": "Revient à 36 ÷ 6 = 6.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-052",
@@ -3809,7 +3980,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Erreur."
    ],
    "orale": "(8 × 5) ÷ 2 = 20 cm².",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-053",
@@ -3831,7 +4003,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Erreur."
    ],
    "orale": "Soustraire -3 revient à ajouter +3.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-054",
@@ -3853,7 +4026,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Trop petit."
    ],
    "orale": "1 km = 1 000 m.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-055",
@@ -3875,7 +4049,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Somme = 11."
    ],
    "orale": "7+2+9 = 18 (multiple de 9).",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-056",
@@ -3897,7 +4072,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Erreur."
    ],
    "orale": "(20 ÷ 4) × 3 = 15.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-057",
@@ -3919,7 +4095,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Carré."
    ],
    "orale": "Formule de la circonférence.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-058",
@@ -3941,7 +4118,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Erreur."
    ],
    "orale": "18 × 10 ÷ 2 = 90.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-059",
@@ -3963,7 +4141,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Trop haut."
    ],
    "orale": "7 ≥ 5 donc on arrondit à 7.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-060",
@@ -3985,7 +4164,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Trop."
    ],
    "orale": "2 diagonales et 2 médiatrices.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-061",
@@ -4007,7 +4187,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Tétraèdre."
    ],
    "orale": "4 en haut et 4 en bas.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-062",
@@ -4029,7 +4210,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Erreur."
    ],
    "orale": "4 en haut, 4 en bas, 4 verticales.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-063",
@@ -4051,7 +4233,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Somme."
    ],
    "orale": "La moitié de 0,2 est 0,1.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-064",
@@ -4073,7 +4256,8 @@ export const BANQUE_COLLEGE: Banque = {
     "3/4."
    ],
    "orale": "1 ÷ 4 = 0,25.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-065",
@@ -4095,7 +4279,8 @@ export const BANQUE_COLLEGE: Banque = {
     "3 côtés différents."
    ],
    "orale": "Définition du triangle isocèle.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-066",
@@ -4117,7 +4302,8 @@ export const BANQUE_COLLEGE: Banque = {
     "180°."
    ],
    "orale": "Plus ouvert qu'un angle droit.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-067",
@@ -4139,7 +4325,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Erreur."
    ],
    "orale": "Reviens à 400 ÷ 4.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-068",
@@ -4161,7 +4348,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Inchangé."
    ],
    "orale": "1 L = 100 cL.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-069",
@@ -4183,7 +4371,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Somme = 8."
    ],
    "orale": "1+2+3 = 6 (multiple de 3).",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-070",
@@ -4205,7 +4394,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Trop grand."
    ],
    "orale": "Trois dixièmes.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-071",
@@ -4227,7 +4417,8 @@ export const BANQUE_COLLEGE: Banque = {
     "20 %."
    ],
    "orale": "15 × 2 = 30.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-072",
@@ -4249,7 +4440,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Soustraction."
    ],
    "orale": "Dividende ÷ diviseur = quotient.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-073",
@@ -4271,7 +4463,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Soustraction."
    ],
    "orale": "Facteur × facteur = produit.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-074",
@@ -4293,7 +4486,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Elles forment un angle de 90°.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-075",
@@ -4315,7 +4509,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Inclinées."
    ],
    "orale": "Écart constant.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-076",
@@ -4337,7 +4532,8 @@ export const BANQUE_COLLEGE: Banque = {
     "10 + 2."
    ],
    "orale": "10 × 10 = 100.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-077",
@@ -4359,7 +4555,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Erreur."
    ],
    "orale": "2/4 + 1/4 = 3/4.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-078",
@@ -4381,7 +4578,8 @@ export const BANQUE_COLLEGE: Banque = {
     "2 × 7."
    ],
    "orale": "2 × (7 + 3) = 20 cm.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-079",
@@ -4403,7 +4601,8 @@ export const BANQUE_COLLEGE: Banque = {
     "10 %."
    ],
    "orale": "20/100 = 1/5.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-080",
@@ -4425,7 +4624,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Erreur."
    ],
    "orale": "Diviser par 0,5 revient à multiplier par 2.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-081",
@@ -4447,7 +4647,8 @@ export const BANQUE_COLLEGE: Banque = {
     "2⁴."
    ],
    "orale": "2 × 2 × 2 = 8.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-082",
@@ -4469,7 +4670,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Erreur."
    ],
    "orale": "21 ÷ 3 = 7.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-083",
@@ -4491,7 +4693,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Erreur."
    ],
    "orale": "15/60 = 1/4 = 25 %.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-084",
@@ -4513,7 +4716,8 @@ export const BANQUE_COLLEGE: Banque = {
     "8π."
    ],
    "orale": "π × 2² ≈ 12,56.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-085",
@@ -4535,7 +4739,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Erreur."
    ],
    "orale": "Négatif × négatif = positif.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-086",
@@ -4557,7 +4762,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Un angle équilatéral."
    ],
    "orale": "Règle universelle.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-087",
@@ -4579,7 +4785,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Réductible."
    ],
    "orale": "Diviser par 12.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-088",
@@ -4601,7 +4808,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Erreur."
    ],
    "orale": "2 € l'unité × 5 = 10 €.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-089",
@@ -4623,7 +4831,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Moyenne."
    ],
    "orale": "Valeur du milieu.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-090",
@@ -4645,7 +4854,8 @@ export const BANQUE_COLLEGE: Banque = {
     "10²."
    ],
    "orale": "1 / 100 = 0,01.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-091",
@@ -4667,7 +4877,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Carré."
    ],
    "orale": "Somme des 4 côtés.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-092",
@@ -4689,7 +4900,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Certain."
    ],
    "orale": "1 chance sur 2.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-093",
@@ -4711,7 +4923,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Erreur."
    ],
    "orale": "4 + 2 - 1 = 5.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-094",
@@ -4733,7 +4946,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Trop grand."
    ],
    "orale": "1 m³ = 1 000 dm³ = 1 000 L.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-095",
@@ -4755,7 +4969,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Erreur."
    ],
    "orale": "8 × 2 - 4 = 12.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-096",
@@ -4777,7 +4992,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Polygone."
    ],
    "orale": "Cône de révolution.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-097",
@@ -4799,7 +5015,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Puissance fausse."
    ],
    "orale": "Chiffre entre 1 et 9 avant virgule.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-098",
@@ -4821,7 +5038,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Erreur."
    ],
    "orale": "5/6 - 2/6 = 3/6 = 1/2.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-099",
@@ -4843,7 +5061,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Erreur."
    ],
    "orale": "30 ÷ 5 = 6 cm.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-100",
@@ -4865,7 +5084,8 @@ export const BANQUE_COLLEGE: Banque = {
     "3×9."
    ],
    "orale": "Divisible seulement par 1 et 17.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-101",
@@ -4887,7 +5107,8 @@ export const BANQUE_COLLEGE: Banque = {
     "4³."
    ],
    "orale": "3 × 3 × 3 × 3 = 81.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-102",
@@ -4909,7 +5130,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Moitié."
    ],
    "orale": "8 × 8 = 64.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-103",
@@ -4931,7 +5153,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Erreur."
    ],
    "orale": "2x = 12 donc x = 6.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-104",
@@ -4953,7 +5176,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Trois quarts."
    ],
    "orale": "Cercle entier.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-105",
@@ -4975,7 +5199,8 @@ export const BANQUE_COLLEGE: Banque = {
     "1 m."
    ],
    "orale": "1 km = 100 000 cm.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-106",
@@ -4997,7 +5222,8 @@ export const BANQUE_COLLEGE: Banque = {
     "2 dés."
    ],
    "orale": "1 issue favorable sur 6.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-107",
@@ -5019,7 +5245,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Pentagone."
    ],
    "orale": "Deux triangles : 2 × 180°.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-108",
@@ -5041,7 +5268,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "6/12 = 1/2.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-109",
@@ -5063,7 +5291,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Double."
    ],
    "orale": "L × l × h = 24 cm³.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-110",
@@ -5085,7 +5314,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Erreur."
    ],
    "orale": "On remonte de 3 à partir de -8.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-111",
@@ -5107,7 +5337,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "π × d ÷ 2 = 5π.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-112",
@@ -5129,7 +5360,8 @@ export const BANQUE_COLLEGE: Banque = {
     "2×3+1."
    ],
    "orale": "2 × 9 + 1 = 19.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-113",
@@ -5151,7 +5383,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Pas 25."
    ],
    "orale": "5 divise 15 et 25.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-114",
@@ -5173,7 +5406,8 @@ export const BANQUE_COLLEGE: Banque = {
     "30 min."
    ],
    "orale": "60 × 60 = 3 600 s.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-115",
@@ -5195,7 +5429,8 @@ export const BANQUE_COLLEGE: Banque = {
     "12²."
    ],
    "orale": "11 × 11 = 121.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-116",
@@ -5217,7 +5452,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Erreur."
    ],
    "orale": "1,25 × 4 = 5 ; × 2 = 10.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-117",
@@ -5239,7 +5475,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "9/15 vs 10/15.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-118",
@@ -5261,7 +5498,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Erreur."
    ],
    "orale": "v = d ÷ t = 120 ÷ 2.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-119",
@@ -5283,7 +5521,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Moyenne."
    ],
    "orale": "Max - Min = 19 - 4 = 15.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-MAT-120",
@@ -5305,7 +5544,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Erreur."
    ],
    "orale": "50 × 4 ÷ 100 = 2.",
-   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+   "detail": "Édition Collège (6E) — Mathématiques (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-001",
@@ -5327,7 +5567,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Grande ville du sud-ouest."
    ],
    "orale": "Paris est la capitale de la France.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-002",
@@ -5349,7 +5590,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Autre continent."
    ],
    "orale": "L'Égypte est au nord-est de l'Afrique.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-003",
@@ -5371,7 +5613,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Fleuve du sud-ouest."
    ],
    "orale": "La Seine passe au cœur de Paris.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-004",
@@ -5393,7 +5636,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Bataille de Marignan."
    ],
    "orale": "Prise de la Bastille le 14 juillet 1789.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-005",
@@ -5415,7 +5659,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Trop au nord."
    ],
    "orale": "La façade atlantique est à l'ouest.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-006",
@@ -5437,7 +5682,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Au nord-est de l'Europe."
    ],
    "orale": "La Côte d'Azur borde la Méditerranée.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-007",
@@ -5459,7 +5705,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Au Japon."
    ],
    "orale": "Il culmine à environ 4 805 m dans les Alpes.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-008",
@@ -5481,7 +5728,8 @@ export const BANQUE_COLLEGE: Banque = {
     "À l'est."
    ],
    "orale": "Frontière naturelle des Pyrénées.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-009",
@@ -5503,7 +5751,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Alphabet slave."
    ],
    "orale": "Signes figuratifs gravés ou peints.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-010",
@@ -5525,7 +5774,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Haute latitude."
    ],
    "orale": "Il sépare l'hémisphère nord et l'hémisphère sud.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-011",
@@ -5547,7 +5797,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Révolution française."
    ],
    "orale": "Il a régné au XVIIe siècle.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-012",
@@ -5569,7 +5820,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Ville sur la lagune."
    ],
    "orale": "Rome est la capitale italienne.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-013",
@@ -5591,7 +5843,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Cathédrale médiévale."
    ],
    "orale": "Érigée par Gustave Eiffel pour l'Exposition universelle.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-014",
@@ -5613,7 +5866,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Direction intermédiaire."
    ],
    "orale": "Nord ↔ Sud, Est ↔ Ouest.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-015",
@@ -5635,7 +5889,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Portugal."
    ],
    "orale": "Symbole majeur de la Grèce antique.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-016",
@@ -5657,7 +5912,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Afrique australe."
    ],
    "orale": "Situé en Afrique du Nord.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-017",
@@ -5679,7 +5935,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Temps."
    ],
    "orale": "Son aiguille aimantée pointe vers le nord.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-018",
@@ -5701,7 +5958,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Asie."
    ],
    "orale": "Figure majeure de la Rome antique.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-019",
@@ -5723,7 +5981,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Côte est."
    ],
    "orale": "Située au centre du pays.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-020",
@@ -5745,7 +6004,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Continent glacé."
    ],
    "orale": "Par opposition au Nouveau Monde.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-021",
@@ -5767,7 +6027,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Plus grosse planète."
    ],
    "orale": "Troisième planète du système solaire.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-022",
@@ -5789,7 +6050,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Courbe du fleuve."
    ],
    "orale": "Peut être un estuaire ou un delta.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-023",
@@ -5811,7 +6073,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Environ 600 km."
    ],
    "orale": "Environ 1 006 km.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-024",
@@ -5833,7 +6096,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Matériau inadapté."
    ],
    "orale": "Des millions de blocs de calcaire.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-025",
@@ -5855,7 +6119,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Bangkok."
    ],
    "orale": "Mégapole japonaise.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-026",
@@ -5877,7 +6142,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Zénith au nord."
    ],
    "orale": "Le soleil se lève à l'est et se couche à l'ouest.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-027",
@@ -5899,7 +6165,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Déserts/cultures."
    ],
    "orale": "Convention cartographique universelle.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-028",
@@ -5921,7 +6188,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Demi-siècle."
    ],
    "orale": "Exemple : le XXIe siècle va de 2001 à 2100.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-029",
@@ -5943,7 +6211,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Cinq siècles."
    ],
    "orale": "Mille années.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-030",
@@ -5965,7 +6234,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Après 1492."
    ],
    "orale": "Étudiée grâce à l'archéologie.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-031",
@@ -5987,7 +6257,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Illinois."
    ],
    "orale": "Washington D.C. est la capitale fédérale.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-032",
@@ -6009,7 +6280,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Le plus petit."
    ],
    "orale": "Couvre près d'un tiers de la Terre.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-033",
@@ -6031,7 +6303,8 @@ export const BANQUE_COLLEGE: Banque = {
     "New Delhi."
    ],
    "orale": "Beijing en transcription internationale.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-034",
@@ -6053,7 +6326,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Île volcanique du nord."
    ],
    "orale": "À la fois un pays et un continent.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-035",
@@ -6075,7 +6349,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Varié."
    ],
    "orale": "Autour du pôle Sud.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-036",
@@ -6097,7 +6372,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Roi d'Égypte."
    ],
    "orale": "Il y a environ 400 000 ans.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-037",
@@ -6119,7 +6395,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Australie."
    ],
    "orale": "Art pariétal du Paléolithique.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-038",
@@ -6141,7 +6418,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Flandre."
    ],
    "orale": "Aussi siège de nombreuses institutions européennes.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-039",
@@ -6163,7 +6441,8 @@ export const BANQUE_COLLEGE: Banque = {
     "France/Suisse."
    ],
    "orale": "Entre la Méditerranée et l'Atlantique.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-040",
@@ -6185,7 +6464,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Ville moderne."
    ],
    "orale": "Considéré comme un dieu vivant.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-041",
@@ -6207,7 +6487,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Situé entre le Nil, le Tigre et l'Euphrate.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-042",
@@ -6229,7 +6510,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Histoire."
    ],
    "orale": "Paléo = ancien, lithos = pierre.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-043",
@@ -6251,7 +6533,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Après 1789."
    ],
    "orale": "Vers -10 000 av. J.-C., les humains se sédentarisent.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-044",
@@ -6273,7 +6556,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Le climat se mesure sur au moins 30 ans.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-045",
@@ -6295,7 +6579,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Autre cité."
    ],
    "orale": "Rivalité célèbre avec Athènes.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-046",
@@ -6317,7 +6602,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Europe."
    ],
    "orale": "Les crues déposaient un limon fertile.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-047",
@@ -6339,7 +6625,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Centre financier."
    ],
    "orale": "Capitale fédérale allemande.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-048",
@@ -6361,7 +6648,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Mer Noire."
    ],
    "orale": "Relie l'Atlantique à la Méditerranée.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-049",
@@ -6383,7 +6671,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Transports."
    ],
    "orale": "Utilise des courbes de niveau.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-050",
@@ -6405,7 +6694,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Mésoamérique."
    ],
    "orale": "Peuple d'Italie centrale.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-051",
@@ -6427,7 +6717,8 @@ export const BANQUE_COLLEGE: Banque = {
     "1789."
    ],
    "orale": "Vers -3300 av. J.-C. en Mésopotamie.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-052",
@@ -6449,7 +6740,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Suisse."
    ],
    "orale": "Massif le plus haut d'Europe occidentale.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-053",
@@ -6471,7 +6763,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Pôle majeur d'un territoire.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-054",
@@ -6493,7 +6786,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Pérou."
    ],
    "orale": "Ils appelaient la Méditerranée « Mare Nostrum ».",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-055",
@@ -6515,7 +6809,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Îles éoliennes."
    ],
    "orale": "Situé près de Naples.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-056",
@@ -6537,7 +6832,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Scandinavie."
    ],
    "orale": "À l'ouest de la péninsule.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-057",
@@ -6559,7 +6855,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Relief."
    ],
    "orale": "Unité : hab./km².",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-058",
@@ -6581,7 +6878,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Sépulture."
    ],
    "orale": "Déchiffrée par Champollion en 1822.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-059",
@@ -6603,7 +6901,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Espagne."
    ],
    "orale": "En Alsace.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-060",
@@ -6625,7 +6924,8 @@ export const BANQUE_COLLEGE: Banque = {
     "IIe siècle."
    ],
    "orale": "Il fonde le Principat en 27 av. J.-C.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-061",
@@ -6647,7 +6947,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Souverain."
    ],
    "orale": "Mode de vie dominant au Paléolithique.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-062",
@@ -6669,7 +6970,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Lié à l'apparition des premiers villages.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-063",
@@ -6691,7 +6993,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Guerre."
    ],
    "orale": "Dieu du ciel et de la foudre.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-064",
@@ -6713,7 +7016,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Aujourd'hui principalement en Irak.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-065",
@@ -6735,7 +7039,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Grèce."
    ],
    "orale": "Signes en forme de coins dans l'argile.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-066",
@@ -6757,7 +7062,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Héros mythique."
    ],
    "orale": "Ve siècle av. J.-C.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-067",
@@ -6779,7 +7085,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Lieu de réunion et de marché.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-068",
@@ -6801,7 +7108,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Empereur."
    ],
    "orale": "Démos = peuple, kratos = pouvoir.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-069",
@@ -6823,7 +7131,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Europe."
    ],
    "orale": "Environ 6 650 km.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-070",
@@ -6845,7 +7154,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Petit."
    ],
    "orale": "Environ 44 millions de km².",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-071",
@@ -6867,7 +7177,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Lié à l'altitude."
    ],
    "orale": "Forte amplitude thermique jour/nuit.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-072",
@@ -6889,7 +7200,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Ex. : la BosWash aux États-Unis.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-073",
@@ -6911,7 +7223,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Lac Léman."
    ],
    "orale": "Ville fédérale suisse.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-074",
@@ -6933,7 +7246,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Grèce."
    ],
    "orale": "En Égypte.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-075",
@@ -6955,7 +7269,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Rome."
    ],
    "orale": "Passe par Vienne, Budapest, Belgrade.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-076",
@@ -6977,7 +7292,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Égypte."
    ],
    "orale": "En actuelle Tunisie.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-077",
@@ -6999,7 +7315,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Point de départ de notre ère.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-078",
@@ -7021,7 +7338,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Froid."
    ],
    "orale": "Permet l'agriculture et l'habitat.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-079",
@@ -7043,7 +7361,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Manche."
    ],
    "orale": "Fondée par les Grecs sous le nom de Massalia.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-080",
@@ -7065,7 +7384,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Révolution."
    ],
    "orale": "Vers 1750 av. J.-C.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-081",
@@ -7087,7 +7407,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Tendance mondiale majeure.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-082",
@@ -7109,7 +7430,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Taxe."
    ],
    "orale": "Chaque polis a ses lois et ses dieux.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-083",
@@ -7131,7 +7453,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Carte locale."
    ],
    "orale": "Projection cartographique mondiale.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-084",
@@ -7153,7 +7476,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Italie."
    ],
    "orale": "Dans les Andes péruviennes.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-085",
@@ -7175,7 +7499,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Intérieur."
    ],
    "orale": "Espace très attractif et fragile.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-086",
@@ -7197,7 +7522,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Macédoine."
    ],
    "orale": "Guerre des Gaules.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-087",
@@ -7219,7 +7545,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Urbain."
    ],
    "orale": "S'oppose aux aires urbaines denses.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-088",
@@ -7241,7 +7568,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Ibérie."
    ],
    "orale": "Fleuve historique de la cité.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-089",
@@ -7263,7 +7591,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Fin XVe."
    ],
    "orale": "De 476 à 1492 environ.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-090",
@@ -7285,7 +7614,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Diplomatique."
    ],
    "orale": "Ex. : désert, haute montagne, froid extrême.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-091",
@@ -7307,7 +7637,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Gaule."
    ],
    "orale": "Cités comme Ur et Uruk.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-092",
@@ -7329,7 +7660,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Océan Indien."
    ],
    "orale": "Situé à Istanbul.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-093",
@@ -7351,7 +7683,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Ciel grec."
    ],
    "orale": "Divinité majeure du panthéon égyptien.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-094",
@@ -7373,7 +7706,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Mesurée par rapport au niveau de la mer.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-095",
@@ -7395,7 +7729,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Pays de Galles."
    ],
    "orale": "Traversée par la Tamise.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-096",
@@ -7417,7 +7752,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Consomme des terres agricoles et naturelles.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-097",
@@ -7439,7 +7775,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Portugal."
    ],
    "orale": "Peuplée de peuples celtes (Gaulois).",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-098",
@@ -7461,7 +7798,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Empereur tardif."
    ],
    "orale": "Victoire décisive romaine en Gaule.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-099",
@@ -7483,7 +7821,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Langue latine, routes, thermes, amphithéâtres.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-100",
@@ -7505,7 +7844,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Nécropole."
    ],
    "orale": "Ex. : le pont du Gard.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-101",
@@ -7527,7 +7867,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Aux Ier et IIe siècles apr. J.-C.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-102",
@@ -7549,7 +7890,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Cirque."
    ],
    "orale": "Équivalent de l'agora grecque.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-103",
@@ -7571,7 +7913,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Grèce."
    ],
    "orale": "Amphithéâtre flavien à Rome.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-104",
@@ -7593,7 +7936,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Mesurée en degrés nord ou sud.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-105",
@@ -7615,7 +7959,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Parallèle."
    ],
    "orale": "Référence : méridien de Greenwich (0°).",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-106",
@@ -7637,7 +7982,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faible."
    ],
    "orale": "Sous l'influence de la métropole parisienne.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-107",
@@ -7659,7 +8005,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "S'étend jusqu'à 200 milles marins des côtes.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-108",
@@ -7681,7 +8028,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Modèle d'évolution de la population.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-109",
@@ -7703,7 +8051,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Hémisphère sud."
    ],
    "orale": "Ainsi que l'Indonésie et le Kenya.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-110",
@@ -7725,7 +8074,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Loisirs."
    ],
    "orale": "Activités de haute technologie.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-111",
@@ -7747,7 +8097,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Est de l'Europe."
    ],
    "orale": "À l'est de la botte italienne.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-112",
@@ -7769,7 +8120,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Accélérée par les porte-conteneurs et internet.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-113",
@@ -7791,7 +8143,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Favorable."
    ],
    "orale": "Faibles densités de population.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-114",
@@ -7813,7 +8166,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Grèce."
    ],
    "orale": "Premiers livres de la Bible hébraïque.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-115",
@@ -7835,7 +8189,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Dans l'Empire romain oriental.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-116",
@@ -7857,7 +8212,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Antérieur."
    ],
    "orale": "En 313 apr. J.-C.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-117",
@@ -7879,7 +8235,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Centre."
    ],
    "orale": "Vaste région sédimentaire.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-118",
@@ -7901,7 +8258,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Utilise machines, engrais et sélection.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-119",
@@ -7923,7 +8281,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Interface clé du commerce mondial.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-HGO-120",
@@ -7945,7 +8304,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Édit de Milan."
    ],
    "orale": "Marque souvent le début du Moyen Âge.",
-   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)",
+   "niveau": "6ème"
   },
   {
    "id": "COL-FRA-5E-001",
@@ -7967,7 +8327,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Roman de Jules Verne."
    ],
    "orale": "Lancelot est l'un des chevaliers du roi Arthur.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-002",
@@ -7989,7 +8350,8 @@ export const BANQUE_COLLEGE: Banque = {
     "XVIIe siècle."
    ],
    "orale": "Dans le sud de la France, on les appelait troubadours (trouvères au nord).",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-003",
@@ -8011,7 +8373,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Autre verbe."
    ],
    "orale": "« Prendrons » est le futur simple de prendre.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-004",
@@ -8033,7 +8396,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Incorrect."
    ],
    "orale": "On ajoute simplement un s.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-005",
@@ -8055,7 +8419,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Le COD est bien présent."
    ],
    "orale": "Le dragon crache quoi ? Du feu.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-006",
@@ -8077,7 +8442,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Texte argumentatif."
    ],
    "orale": "Molière est le maître de la comédie française.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-007",
@@ -8099,7 +8465,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Auteur de fables."
    ],
    "orale": "C'est une comédie célèbre de Molière.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-008",
@@ -8121,7 +8488,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Épouse du roi."
    ],
    "orale": "Au Moyen Âge, l'épouse du seigneur est la dame.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-009",
@@ -8143,7 +8511,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Marcha."
    ],
    "orale": "Terminaison -ait caractéristique de l'imparfait.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-010",
@@ -8165,7 +8534,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Encourager."
    ],
    "orale": "Il est invariable et précise le verbe.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-011",
@@ -8187,7 +8557,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Sans rapport."
    ],
    "orale": "Qui inspire la crainte.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-012",
@@ -8209,7 +8580,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Proche."
    ],
    "orale": "Qui manque à sa parole ou à son devoir.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-013",
@@ -8231,7 +8603,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Sizain."
    ],
    "orale": "Quatrain vient de « quatre ».",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-014",
@@ -8253,7 +8626,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Distique."
    ],
    "orale": "Tercet vient de « trois ».",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-015",
@@ -8275,7 +8649,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Celui qui lit."
    ],
    "orale": "Il s'oppose à la quête du héros.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-016",
@@ -8297,7 +8672,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Participe présent."
    ],
    "orale": "Verbe du 2e groupe en -ir.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-017",
@@ -8319,7 +8695,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Conjonction."
    ],
    "orale": "« Avec » introduit un groupe nominal.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-018",
@@ -8341,7 +8718,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Nom."
    ],
    "orale": "Ce, cet, cette, ces sont démonstratifs.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-019",
@@ -8363,7 +8741,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Singulier."
    ],
    "orale": "Les noms en -eu prennent presque tous un x.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-020",
@@ -8385,7 +8764,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Incorrect."
    ],
    "orale": "Suffixe féminin -esse.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-021",
@@ -8407,7 +8787,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Robinson Crusoé."
    ],
    "orale": "Roman d'aventure célèbre avec Long John Silver.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-022",
@@ -8429,7 +8810,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Germinal."
    ],
    "orale": "Publié en 1719.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-023",
@@ -8451,7 +8833,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Passé."
    ],
    "orale": "Exprime une action à venir.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-024",
@@ -8473,7 +8856,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Incorrect."
    ],
    "orale": "Auxiliaire être au présent.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-025",
@@ -8495,7 +8879,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Il précise directement le nom « roi ».",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-026",
@@ -8517,7 +8902,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Lexique."
    ],
    "orale": "Thème classique du programme de 5e.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-027",
@@ -8539,7 +8925,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Singulier."
    ],
    "orale": "Les noms en -eau prennent un x.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-028",
@@ -8561,7 +8948,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Autre sens."
    ],
    "orale": "Qui refuse de partager ou de donner.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-029",
@@ -8583,7 +8971,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Le Hobbit."
    ],
    "orale": "Offerte selon la légende par la Dame du Lac.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-030",
@@ -8605,7 +8994,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Mot invariable modifiant un verbe.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-031",
@@ -8627,7 +9017,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Tu sors."
    ],
    "orale": "Verbe du 3e groupe.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-032",
@@ -8649,7 +9040,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Sans rapport."
    ],
    "orale": "Un grand péril est un grand danger.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-033",
@@ -8671,7 +9063,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Le verbe et son complément.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-034",
@@ -8693,7 +9086,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Singulier."
    ],
    "orale": "Une des 7 exceptions en -ou.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-035",
@@ -8715,7 +9109,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Fixe."
    ],
    "orale": "On dit « une aventure ».",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-036",
@@ -8737,7 +9132,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Citations."
    ],
    "orale": "Exemple : « J'ai acheté : du pain, du lait... »",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-037",
@@ -8759,7 +9155,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Incorrect."
    ],
    "orale": "Forme féminine particulière.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-038",
@@ -8781,7 +9178,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Il fait « nous choisissons ».",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-039",
@@ -8803,7 +9201,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Transport."
    ],
    "orale": "Monture noble du chevalier.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-040",
@@ -8825,7 +9224,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Autre vertu."
    ],
    "orale": "Contraire direct.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-041",
@@ -8847,7 +9247,8 @@ export const BANQUE_COLLEGE: Banque = {
     "XIXe."
    ],
    "orale": "Œuvre majeure de la Renaissance.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-042",
@@ -8869,7 +9270,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Il veut montrer sa belle voix et lâche son fromage.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-043",
@@ -8891,7 +9293,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Ex. : « un grand château ».",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-044",
@@ -8913,7 +9316,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "« Se » est toujours devant un verbe (se laver).",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-045",
@@ -8935,7 +9339,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Roman."
    ],
    "orale": "Souvent écrites en italique.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-046",
@@ -8957,7 +9362,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Permet d'exprimer les pensées intérieures.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-047",
@@ -8979,7 +9385,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Ordre."
    ],
    "orale": "Ex. : « Il avait déjà mangé quand je suis arrivé. »",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-048",
@@ -9001,7 +9408,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Un œuf (f prononcé), des œufs (f muet).",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-049",
@@ -9023,7 +9431,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Inde (1498)."
    ],
    "orale": "Auteur du « Devisement du monde ».",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-050",
@@ -9045,7 +9454,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Il a donné à qui ? À sa sœur.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-051",
@@ -9067,7 +9477,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Singulier."
    ],
    "orale": "Accord féminin pluriel avec le COD « se ».",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-052",
@@ -9089,7 +9500,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Tachy-."
    ],
    "orale": "In- signifie « qui n'est pas ».",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-053",
@@ -9111,7 +9523,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Masculin."
    ],
    "orale": "Accent circonflexe conservé.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-054",
@@ -9133,7 +9546,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Nous voulûmes."
    ],
    "orale": "Passé simple du verbe voir.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-055",
@@ -9155,7 +9569,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Mot seul."
    ],
    "orale": "Autant de propositions que de verbes conjugués.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-056",
@@ -9177,7 +9592,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Remplace « du livre ».",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-057",
@@ -9199,7 +9615,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Thème central de la littérature médiévale.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-058",
@@ -9221,7 +9638,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Absent."
    ],
    "orale": "« La raison du plus fort est toujours la meilleure. »",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-059",
@@ -9243,7 +9661,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Incorrect."
    ],
    "orale": "Un des noms en -ail qui font -aux.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-060",
@@ -9265,7 +9684,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Impératif."
    ],
    "orale": "Action qui se répète dans le passé.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-061",
@@ -9287,7 +9707,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Conjonctions de coordination.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-062",
@@ -9309,7 +9730,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Sans mot de liaison.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-063",
@@ -9331,7 +9753,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Inexistant."
    ],
    "orale": "Forme irrégulière à retenir.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-064",
@@ -9353,7 +9776,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Sans rapport."
    ],
    "orale": "Soustraire aux regards.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-065",
@@ -9375,7 +9799,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Proche."
    ],
    "orale": "Qui a trop bonne opinion de lui-même.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-066",
@@ -9397,7 +9822,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Répond à la question « comment ? ».",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-067",
@@ -9419,7 +9845,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Autre auteur."
    ],
    "orale": "Héros : Phileas Fogg.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-068",
@@ -9441,7 +9868,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Non conjugué."
    ],
    "orale": "Ex. : « Je viendrais si j'avais le temps. »",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-069",
@@ -9463,7 +9891,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Ne se trompe pas."
    ],
    "orale": "Du latin mors (la mort).",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-070",
@@ -9485,7 +9914,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Masculin pluriel."
    ],
    "orale": "En deux mots devant le verbe être.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-071",
@@ -9507,7 +9937,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Fixe."
    ],
    "orale": "On dit « un pétale ».",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-072",
@@ -9529,7 +9960,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Fixe."
    ],
    "orale": "On dit « un tentacule ».",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-073",
@@ -9551,7 +9983,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Prose."
    ],
    "orale": "Très populaire au Moyen Âge (ex. La Farce de Maître Pathelin).",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-074",
@@ -9573,7 +10006,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Proche."
    ],
    "orale": "Qui ne perçoit pas clairement la réalité.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-075",
@@ -9595,7 +10029,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Cette histoire plaît à qui ? À moi (me).",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-076",
@@ -9617,7 +10052,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Invariable (objet qui porte la monnaie).",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-077",
@@ -9639,7 +10075,8 @@ export const BANQUE_COLLEGE: Banque = {
     "-graphe."
    ],
    "orale": "Du grec phobos (crainte).",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-078",
@@ -9661,7 +10098,8 @@ export const BANQUE_COLLEGE: Banque = {
     "-phage."
    ],
    "orale": "Du grec philos (ami).",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-079",
@@ -9683,7 +10121,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Présent."
    ],
    "orale": "Forme irrégulière à retenir.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-080",
@@ -9705,7 +10144,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Inexistant."
    ],
    "orale": "Féminin : résolue.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-081",
@@ -9727,7 +10167,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Adoucissement."
    ],
    "orale": "Ex. : « Je vis, je meurs. »",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-082",
@@ -9749,7 +10190,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Description."
    ],
    "orale": "Ex. : « Bravo, c'est du propre ! »",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-083",
@@ -9771,7 +10213,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Précise comment il est parti.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-084",
@@ -9793,7 +10236,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Inexistant."
    ],
    "orale": "Le sujet « le château » subit l'action.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-085",
@@ -9815,7 +10259,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Présent."
    ],
    "orale": "Introduit par « par » ou « de » à la voix passive.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-086",
@@ -9837,7 +10282,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Relative."
    ],
    "orale": "Introduite par parce que, puisque, car...",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-087",
@@ -9859,7 +10305,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Ne pas confondre les deux homophones.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-088",
@@ -9881,7 +10328,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Futur antérieur."
    ],
    "orale": "Auxiliaire au passé simple + participe passé.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-089",
@@ -9903,7 +10351,8 @@ export const BANQUE_COLLEGE: Banque = {
     "6."
    ],
    "orale": "Octo = huit.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-090",
@@ -9925,7 +10374,8 @@ export const BANQUE_COLLEGE: Banque = {
     "7."
    ],
    "orale": "Déca = dix.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-091",
@@ -9947,7 +10397,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Hyperbole."
    ],
    "orale": "Crée un effet d'insistance et de rythme.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-092",
@@ -9969,7 +10420,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Gradation."
    ],
    "orale": "Ex. : « Il faut manger pour vivre et non pas vivre pour manger. »",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-093",
@@ -9991,7 +10443,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Ex. : « Va, cours, vole et nous venge. »",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-094",
@@ -10013,7 +10466,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Voyelle."
    ],
    "orale": "Un nom propre devient nom commun (ou vice versa).",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-095",
@@ -10035,7 +10489,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Presse."
    ],
    "orale": "Ex. : La Chanson de Roland, L'Iliade.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-096",
@@ -10057,7 +10512,8 @@ export const BANQUE_COLLEGE: Banque = {
     "XIXe."
    ],
    "orale": "Écrite vers la fin du XIe siècle.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-097",
@@ -10079,7 +10535,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Seul « chef » prend le pluriel.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-098",
@@ -10101,7 +10558,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Règle d'accord particulière de l'adverbe « tout ».",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-099",
@@ -10123,7 +10581,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Exprime le souhait.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-100",
@@ -10145,7 +10604,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Coquille."
    ],
    "orale": "Ex. : « cliquer », « podcast ».",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-101",
@@ -10167,7 +10627,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Souvent présent dans les textes anciens.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-102",
@@ -10189,7 +10650,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Macro."
    ],
    "orale": "Orthographe = écriture correcte.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-103",
@@ -10211,7 +10673,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Télé."
    ],
    "orale": "Polyglotte = qui parle plusieurs langues.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-104",
@@ -10233,7 +10696,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Souvent utilisé pour une phrase ambiguë.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-105",
@@ -10255,7 +10719,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Répétition."
    ],
    "orale": "Ex. : « Dix ans plus tard... »",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-106",
@@ -10277,7 +10742,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Image."
    ],
    "orale": "Évoque un événement antérieur.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-107",
@@ -10299,7 +10765,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Image."
    ],
    "orale": "Annonce un événement à venir.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-108",
@@ -10321,7 +10788,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Masculin."
    ],
    "orale": "Forme irrégulière en -gne.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-109",
@@ -10343,7 +10811,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Masculin."
    ],
    "orale": "Même formation que malin/maligne.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-110",
@@ -10365,7 +10834,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Plusieurs arcs dans un seul ciel.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-111",
@@ -10387,7 +10857,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Astuce : remplacer « plus tôt » par « plus tard ».",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-112",
@@ -10409,7 +10880,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Ex. : « La nuit tombée, nous partîmes. »",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-113",
@@ -10431,7 +10903,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Autre auteur."
    ],
    "orale": "Roman de cape et d'épée (1844).",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-114",
@@ -10453,7 +10926,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Les Misérables."
    ],
    "orale": "Jeune Gascon intrépide.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-115",
@@ -10475,7 +10949,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Comique."
    ],
    "orale": "S'oppose à mélioratif.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-116",
@@ -10497,7 +10972,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Qui valorise ou donne une image positive.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-117",
@@ -10519,7 +10995,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Ressort comique fréquent chez Molière.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-118",
@@ -10541,7 +11018,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Permet la complicité avec les spectateurs.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-119",
@@ -10563,7 +11041,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Passé simple."
    ],
    "orale": "Forme irrégulière courante.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-5E-120",
@@ -10585,7 +11064,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Inexistant."
    ],
    "orale": "Forme particulière à ne pas confondre avec dissolu.",
-   "detail": "Édition Collège (5E) — Français (5e)"
+   "detail": "Édition Collège (5E) — Français (5e)",
+   "niveau": "5ème"
   },
   {
    "id": "COL-FRA-4E-001",
@@ -10608,7 +11088,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Auteur de Madame Bovary."
    ],
    "orale": "Roman social majeur publié en 1862.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-002",
@@ -10631,7 +11112,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Inspecteur de police."
    ],
    "orale": "Ancien forçat qui cherche à se racheter.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-003",
@@ -10654,7 +11136,8 @@ export const BANQUE_COLLEGE: Banque = {
     "XXe siècle, rêve et inconscient."
    ],
    "orale": "Ex. : Victor Hugo, Lamartine, Musset.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-004",
@@ -10677,7 +11160,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Récit de vie."
    ],
    "orale": "Ex. : Maupassant, Poe.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-005",
@@ -10700,7 +11184,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Science-fiction."
    ],
    "orale": "Nouvelle fantastique célèbre (1887).",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-006",
@@ -10723,7 +11208,8 @@ export const BANQUE_COLLEGE: Banque = {
     "XVIIe siècle."
    ],
    "orale": "Pièce en vers créée en 1897.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-007",
@@ -10746,7 +11232,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Il en fait l'objet de sa célèbre tirade.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-008",
@@ -10769,7 +11256,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Poème."
    ],
    "orale": "Récit bref où une statue semble prendre vie.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-009",
@@ -10792,7 +11280,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Contes de fées."
    ],
    "orale": "Ex. : Balzac, Flaubert, Maupassant.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-010",
@@ -10815,7 +11304,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Sentiment très présent chez les romantiques.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-011",
@@ -10838,7 +11328,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Incorrect."
    ],
    "orale": "Nom et adjectif prennent un s.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-012",
@@ -10861,7 +11352,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Il exprime l'opposition.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-013",
@@ -10884,7 +11376,8 @@ export const BANQUE_COLLEGE: Banque = {
     "À venir."
    ],
    "orale": "Temps des actions soudaines au passé.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-014",
@@ -10907,7 +11400,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Bloc de texte."
    ],
    "orale": "Il doit capter l'attention du lecteur.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-015",
@@ -10930,7 +11424,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Gros titre."
    ],
    "orale": "Décrit ou contextualise l'image.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-016",
@@ -10953,7 +11448,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Ruy Blas."
    ],
    "orale": "Tragi-comédie célèbre du XVIIe siècle.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-017",
@@ -10976,7 +11472,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Homère."
    ],
    "orale": "Il doit venger son père contre le père de Chimène.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-018",
@@ -10999,7 +11496,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Incorrect."
    ],
    "orale": "Les adjectifs en -eur font souvent -euse.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-019",
@@ -11022,7 +11520,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Synonyme."
    ],
    "orale": "Qui s'éloigne de la réalité observable.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-020",
@@ -11045,7 +11544,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Précise le moment / la manière.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-021",
@@ -11068,7 +11568,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Incorrect."
    ],
    "orale": "Les mots en -al font souvent -aux.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-022",
@@ -11091,7 +11592,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Le Rouge et le Noir."
    ],
    "orale": "Roman naturaliste sur les mineurs du Nord.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-023",
@@ -11114,7 +11616,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Autre sens."
    ],
    "orale": "Droit fondamental en démocratie.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-024",
@@ -11137,7 +11640,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Information brève."
    ],
    "orale": "Terme officiel français : infox.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-025",
@@ -11160,7 +11664,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Ils dormirent."
    ],
    "orale": "Passé simple du verbe devoir.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-026",
@@ -11183,7 +11688,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Autre valeur."
    ],
    "orale": "Privation de liberté.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-027",
@@ -11206,7 +11712,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Hésitation."
    ],
    "orale": "Ex. : « Je pense, donc je suis. »",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-028",
@@ -11229,7 +11736,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Présent."
    ],
    "orale": "Le pronom relatif reprend « la ville ».",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-029",
@@ -11252,7 +11760,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Incorrect."
    ],
    "orale": "Les noms en -teur font souvent -trice.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-030",
@@ -11275,7 +11784,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Dire plusieurs fois la même chose.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-031",
@@ -11298,7 +11808,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Dictionnaire."
    ],
    "orale": "Elle résume les grands sujets du jour.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-032",
@@ -11321,7 +11832,8 @@ export const BANQUE_COLLEGE: Banque = {
     "J'aurai aimé."
    ],
    "orale": "Auxiliaire au conditionnel présent + participe passé.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-033",
@@ -11344,7 +11856,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Germinal."
    ],
    "orale": "Héros : Julien Sorel.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-034",
@@ -11367,7 +11880,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Les deux mots s'accordent.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-035",
@@ -11390,7 +11904,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Synonyme."
    ],
    "orale": "Préfixe privatif in-.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-036",
@@ -11413,7 +11928,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Magistrat."
    ],
    "orale": "Respect de la déontologie journalistique.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-037",
@@ -11436,7 +11952,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Théâtre."
    ],
    "orale": "Récit bref, souvent avec une chute.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-038",
@@ -11459,7 +11976,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Incorrect."
    ],
    "orale": "Les adjectifs en -eux font -euse.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-039",
@@ -11482,7 +12000,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Verbe."
    ],
    "orale": "Écrit quoi ? Une lettre.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-040",
@@ -11505,7 +12024,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Nous prenons."
    ],
    "orale": "Verbe du 3e groupe en -eindre.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-041",
@@ -11528,7 +12048,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Épouse de Charles Bovary, roman de Flaubert (1857).",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-042",
@@ -11551,7 +12072,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Zola s'inspire des sciences de son époque.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-043",
@@ -11574,7 +12096,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Effet caractéristique des nouvelles de Maupassant.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-044",
@@ -11597,7 +12120,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Longue réplique."
    ],
    "orale": "Présente les personnages, le lieu, le temps.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-045",
@@ -11620,7 +12144,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Introduction."
    ],
    "orale": "S'oppose à l'incipit.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-046",
@@ -11643,7 +12168,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Pub."
    ],
    "orale": "Accroche le lecteur et donne l'essentiel.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-047",
@@ -11666,7 +12192,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Toujours vérifier et croiser ses sources.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-048",
@@ -11689,7 +12216,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Autre auteur."
    ],
    "orale": "Nouvelle réaliste célèbre avec une chute ironique.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-049",
@@ -11712,7 +12240,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Indication scénique."
    ],
    "orale": "Ex. : la tirade du nez de Cyrano.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-050",
@@ -11735,7 +12264,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Distinction clé en éducation aux médias.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-051",
@@ -11758,7 +12288,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Fait court."
    ],
    "orale": "Souvent écrit par le rédacteur en chef.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-052",
@@ -11781,7 +12312,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Présent."
    ],
    "orale": "Forme irrégulière à connaître.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-053",
@@ -11804,7 +12336,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Le subjonctif marque le doute, le souhait, la nécessité.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-054",
@@ -11827,7 +12360,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Invariable seul."
    ],
    "orale": "Introduit une proposition de cause connue.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-055",
@@ -11850,7 +12384,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Autre mot."
    ],
    "orale": "Terminaison en -sse.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-056",
@@ -11873,7 +12408,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Quand."
    ],
    "orale": "« Bien que » est toujours suivi du subjonctif.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-057",
@@ -11896,7 +12432,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Les Contemplations."
    ],
    "orale": "Recueil majeur de la poésie moderne.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-058",
@@ -11919,7 +12456,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Après le verbe d'état « sembler ».",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-059",
@@ -11942,7 +12480,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "La véracité d'un témoignage.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-060",
@@ -11965,7 +12504,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Proche."
    ],
    "orale": "Qui reflète un avis ou des sentiments personnels.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-061",
@@ -11988,7 +12528,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Caricature."
    ],
    "orale": "Ex. : dépêche AFP.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-062",
@@ -12011,7 +12552,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Le Chat noir."
    ],
    "orale": "Publiée en 1837.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-063",
@@ -12034,7 +12576,8 @@ export const BANQUE_COLLEGE: Banque = {
     "12."
    ],
    "orale": "Hexa = six.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-064",
@@ -12057,7 +12600,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Généralement invariable (qui porte la parole).",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-065",
@@ -12080,7 +12624,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Il s'accorde avec « livre ».",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-066",
@@ -12103,7 +12648,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Participe présent."
    ],
    "orale": "Féminin : convaincue.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-067",
@@ -12126,7 +12672,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Attention au tréma sur le i.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-068",
@@ -12149,7 +12696,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Essais."
    ],
    "orale": "Pièce satirique contre les privilèges de la noblesse.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-069",
@@ -12172,7 +12720,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Fréquente au théâtre et dans la presse.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-070",
@@ -12195,7 +12744,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "On dit « un espace » (féminin seulement en typographie).",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-071",
@@ -12218,7 +12768,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Proche."
    ],
    "orale": "Qui utilise trop de mots.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-072",
@@ -12241,7 +12792,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Proche de convaincre mais joue souvent sur le sentiment.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-073",
@@ -12264,7 +12816,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "« Qui » a la personne de son antécédent.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-074",
@@ -12287,7 +12840,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Neutre."
    ],
    "orale": "Très fréquent en poésie romantique.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-075",
@@ -12310,7 +12864,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Documentaire."
    ],
    "orale": "Définition classique de Tzvetan Todorov.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-076",
@@ -12333,7 +12888,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Liée à la liberté d'expression.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-077",
@@ -12356,7 +12912,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Essentiel face aux infox.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-078",
@@ -12379,7 +12936,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "« Ciels » s'emploie en peinture/météo ; « cieux » est le pluriel courant.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-079",
@@ -12402,7 +12960,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Terminaison soutenue en -eresse.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-080",
@@ -12425,7 +12984,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Passé simple."
    ],
    "orale": "Pas d'accord avec « avoir » sans COD antéposé.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-081",
@@ -12448,7 +13008,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Consonne."
    ],
    "orale": "Ex. : La Justice aux yeux bandés, la Faucheuse pour la mort.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-082",
@@ -12471,7 +13032,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Anaphore."
    ],
    "orale": "Ex. : « Boire un verre » (le contenant pour le contenu).",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-083",
@@ -12494,7 +13056,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Analepse."
    ],
    "orale": "Ex. : « Une voile » pour désigner un bateau.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-084",
@@ -12517,7 +13080,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Construction « trop + adjectif + pour + infinitif ».",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-085",
@@ -12540,7 +13104,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Passé simple."
    ],
    "orale": "Forme irrégulière indispensable.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-086",
@@ -12563,7 +13128,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Futur."
    ],
    "orale": "Pluriel : ils naquirent.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-087",
@@ -12586,7 +13152,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Futur."
    ],
    "orale": "Pluriel : ils moururent.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-088",
@@ -12609,7 +13176,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Ex. : « Ne sommes-nous pas tous humains ? »",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-089",
@@ -12632,7 +13200,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Indique la préférence.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-090",
@@ -12655,7 +13224,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Séparée du nom « le cheval » par une virgule.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-091",
@@ -12678,7 +13248,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Pensées seules."
    ],
    "orale": "Procédé favori de Flaubert et Zola.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-092",
@@ -12701,7 +13272,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Avant-hier."
    ],
    "orale": "Concordance des indicateurs temporels.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-093",
@@ -12724,7 +13296,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Présent."
    ],
    "orale": "Transformation classique à maîtriser.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-094",
@@ -12747,7 +13320,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "S'oppose à théorique ou utopique.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-095",
@@ -12770,7 +13344,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Haïku."
    ],
    "orale": "Du grec ou-topos : « lieu qui n'existe pas ».",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-096",
@@ -12793,7 +13368,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Société imaginaire oppressive (ex. 1984).",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-097",
@@ -12816,7 +13392,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Seul le participe passé « laissé » s'accorde.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-098",
@@ -12839,7 +13416,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Ex. : « Nul n'est censé ignorer la loi. »",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-099",
@@ -12862,7 +13440,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Astuce : remplacer « davantage » par « plus ».",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-100",
@@ -12885,7 +13464,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Fondateur de L'Humanité."
    ],
    "orale": "Article paru dans L'Aurore en 1898 (affaire Dreyfus).",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-101",
@@ -12908,7 +13488,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Texte engagé et polémique.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-102",
@@ -12931,7 +13512,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Ex. : « avocat » (fruit ou métier).",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-103",
@@ -12954,7 +13536,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Subjonctif de souhait avec inversion du sujet.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-104",
@@ -12977,7 +13560,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Avons compris."
    ],
    "orale": "Auxiliaire avoir au passé simple + participe passé.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-105",
@@ -13000,7 +13584,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Vient de Laconie (région de Sparte).",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-106",
@@ -13023,7 +13608,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Contraire de laconique ou concis.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-107",
@@ -13046,7 +13632,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Comparaison."
    ],
    "orale": "Ex. : « Je ne rappellerai pas ses nombreuses erreurs... »",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-108",
@@ -13069,7 +13656,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Image."
    ],
    "orale": "Sépare le vers en deux hémistiches de 6 syllabes.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-109",
@@ -13092,7 +13680,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Invariable devant le nom (ci-joint les pièces), variable après.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-110",
@@ -13115,7 +13704,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Syntaxe."
    ],
    "orale": "Ex. : « monter en haut », « descendre en bas ».",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-111",
@@ -13138,7 +13728,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Timbre pour la poste (singulier).",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-112",
@@ -13161,7 +13752,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Où."
    ],
    "orale": "Suivi du subjonctif.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-113",
@@ -13184,7 +13776,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Forme irrégulière en -ite.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-114",
@@ -13207,7 +13800,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Ex. : « rester coite » (silencieuse).",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-115",
@@ -13230,7 +13824,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Locution figurée classique.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-116",
@@ -13253,7 +13848,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Fait partie de « La Comédie humaine » (1835).",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-117",
@@ -13276,7 +13872,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Rabelais."
    ],
    "orale": "À la fin du « Père Goriot ».",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-118",
@@ -13299,7 +13896,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "À ne pas confondre avec le champ lexical.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-119",
@@ -13322,7 +13920,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Inexistant."
    ],
    "orale": "Rare mais classique en orthographe.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-4E-120",
@@ -13345,7 +13944,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Micro."
    ],
    "orale": "Néologisme, néoclassique.",
-   "detail": "Édition Collège (4E) — Français (4e)"
+   "detail": "Édition Collège (4E) — Français (4e)",
+   "niveau": "4ème"
   },
   {
    "id": "COL-FRA-3E-001",
@@ -13367,7 +13967,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Récit court moral."
    ],
    "orale": "Auto = soi-même, bio = vie, graphie = écriture.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-002",
@@ -13389,7 +13990,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "C'est le pacte autobiographique défini par Philippe Lejeune.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-003",
@@ -13411,7 +14013,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Auteur de L'Étranger."
    ],
    "orale": "Publié en 1957, il raconte son enfance en Provence.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-004",
@@ -13433,7 +14036,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Théâtre."
    ],
    "orale": "C'est une fable politique et dystopique publiée en 1945.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-005",
@@ -13455,7 +14059,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Cyrano."
    ],
    "orale": "Pièce de théâtre emblématique du programme de 3e.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-006",
@@ -13477,7 +14082,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Écrit en 1942 pendant l'Occupation.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-007",
@@ -13499,7 +14105,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Remplace un nom."
    ],
    "orale": "Les mots en -ment sont invariables et précisent un verbe.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-008",
@@ -13521,7 +14128,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Hypothèse."
    ],
    "orale": "Après « il faut que », on utilise le subjonctif.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-009",
@@ -13543,7 +14151,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Travail fait travaux au pluriel.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-010",
@@ -13565,7 +14174,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Répétition."
    ],
    "orale": "La présence de l'outil de comparaison la distingue de la métaphore.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-011",
@@ -13587,7 +14197,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Deux mots contraires collés."
    ],
    "orale": "Ex. : « Sur mes cahiers d'écolier / Sur mon pupitre... »",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-012",
@@ -13609,7 +14220,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Questions sur le texte."
    ],
    "orale": "Elle évalue l'orthographe grammaticale et lexicale.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-013",
@@ -13631,7 +14243,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Règle d'or de la dictée au Brevet.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-014",
@@ -13653,7 +14266,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Nous plûmes."
    ],
    "orale": "Passé simple du verbe peindre.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-015",
@@ -13675,7 +14289,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Qualité."
    ],
    "orale": "Un écrivain engagé défend des causes.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-016",
@@ -13697,7 +14312,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Écrit au jour le jour pendant la Seconde Guerre mondiale.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-017",
@@ -13719,7 +14335,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Hypothèse."
    ],
    "orale": "Ex. : « Il ouvrit la porte. »",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-018",
@@ -13741,7 +14358,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Incorrect."
    ],
    "orale": "Nom en -teur → -trice, et accord de l'adjectif.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-019",
@@ -13763,7 +14381,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Poésie."
    ],
    "orale": "La thèse est soutenue par des arguments illustrés d'exemples.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-020",
@@ -13785,7 +14404,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Opposition."
    ],
    "orale": "« Donc », « ainsi », « par conséquent » introduisent une conséquence.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-021",
@@ -13807,7 +14427,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Opposition."
    ],
    "orale": "« Car », « puisque », « parce que » expliquent la raison.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-022",
@@ -13829,7 +14450,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "« Se » est COI (serrer la main à quelqu'un), pas d'accord.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-023",
@@ -13851,7 +14473,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Placé directement à côté du nom « roman ».",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-024",
@@ -13873,7 +14496,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Poème des « Contemplations » dédié à sa fille Léopoldine.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-025",
@@ -13895,7 +14519,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Comédie légère."
    ],
    "orale": "Ex. : Antigone, Phèdre, Le Cid.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-026",
@@ -13917,7 +14542,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "« Porte » reste invariable, « manteau » prend un x.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-027",
@@ -13939,7 +14565,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Il introduit une proposition subordonnée relative.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-028",
@@ -13961,7 +14588,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Imparfait."
    ],
    "orale": "Auxiliaire au futur + participe passé.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-029",
@@ -13983,7 +14611,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Les écrivains engagés dénoncent les injustices.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-030",
@@ -14005,7 +14634,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Proche."
    ],
    "orale": "Qui dure longtemps.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-031",
@@ -14027,7 +14657,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Adjectif."
    ],
    "orale": "Verbe d'état « être » au présent.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-032",
@@ -14049,7 +14680,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Explication."
    ],
    "orale": "Toujours trois points (...).",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-033",
@@ -14071,7 +14703,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Doublement du n devant le e.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-034",
@@ -14093,7 +14726,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Émile Zola."
    ],
    "orale": "Température à laquelle le papier s'enflamme selon le roman.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-035",
@@ -14115,7 +14749,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Il connaît les pensées, le passé et l'avenir de tous.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-036",
@@ -14137,7 +14772,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Féminin : écrite.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-037",
@@ -14159,7 +14795,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Proche."
    ],
    "orale": "Qui aime ou favorise la guerre.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-038",
@@ -14181,7 +14818,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Cheval → chevaux ; fou → fous.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-039",
@@ -14203,7 +14841,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Envoyé à qui ? À lui/elle.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-040",
@@ -14225,7 +14864,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Masculin pluriel."
    ],
    "orale": "Devant le verbe être au subjonctif : deux mots.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-041",
@@ -14247,7 +14887,8 @@ export const BANQUE_COLLEGE: Banque = {
     "W ou le souvenir d'enfance."
    ],
    "orale": "Œuvre majeure du devoir de mémoire au programme de 3e.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-042",
@@ -14269,7 +14910,8 @@ export const BANQUE_COLLEGE: Banque = {
     "La Ferme des animaux."
    ],
    "orale": "« Big Brother is watching you. »",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-043",
@@ -14291,7 +14933,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Outil totalitaire de contrôle des esprits.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-044",
@@ -14313,7 +14956,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Les Yeux d'Elsa."
    ],
    "orale": "Prix Nobel de littérature en 1957.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-045",
@@ -14335,7 +14979,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Elle dépend d'une proposition principale.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-046",
@@ -14357,7 +15002,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Bien que."
    ],
    "orale": "« Afin que » + subjonctif exprime le but.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-047",
@@ -14379,7 +15025,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Astuce : remplacer « a » par « avait ».",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-048",
@@ -14401,7 +15048,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Parler de quoi ? Du livre (COI).",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-049",
@@ -14423,7 +15071,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Comparaison sans outil."
    ],
    "orale": "Alliance paradoxale de deux mots contraires.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-050",
@@ -14445,7 +15094,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Avec comme."
    ],
    "orale": "Ex. : « Quel génie ! » devant une erreur grossière.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-051",
@@ -14467,7 +15117,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Moquerie."
    ],
    "orale": "Pathos = souffrance en grec.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-052",
@@ -14489,7 +15140,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Enseignement."
    ],
    "orale": "Ex. : les récits de bataille chez Victor Hugo.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-053",
@@ -14511,7 +15163,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Anouilh actualise le mythe d'Antigone en 1944.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-054",
@@ -14533,7 +15186,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Le narrateur."
    ],
    "orale": "Elle veut enterrer son frère Polynice malgré l'interdit.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-055",
@@ -14555,7 +15209,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Concept théorisé par Philippe Lejeune.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-056",
@@ -14577,7 +15232,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Feuillets d'Hypnos."
    ],
    "orale": "Hommage au groupe Manouchian.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-057",
@@ -14599,7 +15255,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Singulier."
    ],
    "orale": "Rencontrer quelqu'un : « se » est COD antéposé.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-058",
@@ -14621,7 +15278,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Terminaison -ions avec radical du futur.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-059",
@@ -14643,7 +15301,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Indispensable pour un plan clair et une langue soignée.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-060",
@@ -14665,7 +15324,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Ex. : « Certes…, mais… »",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-061",
@@ -14687,7 +15347,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Aura parlé."
    ],
    "orale": "Exprime l'antériorité immédiate avant un passé simple.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-062",
@@ -14709,7 +15370,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Ancien."
    ],
    "orale": "Féminin : résolue.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-063",
@@ -14731,7 +15393,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Source fréquente de malentendus.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-064",
@@ -14753,7 +15416,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Publié en 1964.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-065",
@@ -14775,7 +15439,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Indication scénique."
    ],
    "orale": "Se distingue du monologue où le personnage est seul.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-066",
@@ -14797,7 +15462,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Crée une forte tension dramatique.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-067",
@@ -14819,7 +15485,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Les deux mots restent invariables (ou ciel au singulier).",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-068",
@@ -14841,7 +15508,8 @@ export const BANQUE_COLLEGE: Banque = {
     "COD."
    ],
    "orale": "Répond à la question « pourquoi ? ».",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-069",
@@ -14863,7 +15531,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Remplacer « plus tôt » par « plus tard » pour vérifier.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-070",
@@ -14885,7 +15554,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Synonyme : esquiver.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-071",
@@ -14907,7 +15577,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Proche."
    ],
    "orale": "Qui ne voit pas clairement la réalité.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-072",
@@ -14929,7 +15600,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "On double le n devant le e.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-073",
@@ -14951,7 +15623,8 @@ export const BANQUE_COLLEGE: Banque = {
     "-graphe."
    ],
    "orale": "Liberticide = qui détruit la liberté.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-074",
@@ -14973,7 +15646,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Re-."
    ],
    "orale": "S'oppose à eu- (bien).",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-075",
@@ -14995,7 +15669,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Croisement."
    ],
    "orale": "Évoque un silence absolu et pesant.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-076",
@@ -15017,7 +15692,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Fixe."
    ],
    "orale": "On dit « une équivoque ».",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-077",
@@ -15039,7 +15715,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Après le nom, « ci-joint » s'accorde toujours.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-078",
@@ -15061,7 +15738,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Je craignis."
    ],
    "orale": "Croître fait « je crûs » (avec circonflexe).",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-079",
@@ -15083,7 +15761,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Participe présent."
    ],
    "orale": "Attention au « s » final muet au masculin.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-080",
@@ -15105,7 +15784,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Bas de page."
    ],
    "orale": "Copie non autorisée d'un texte.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-081",
@@ -15127,7 +15807,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Atténuation."
    ],
    "orale": "Évite la répétition et enrichit l'image.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-082",
@@ -15149,7 +15830,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Opposition."
    ],
    "orale": "Procédé célèbre chez Corneille dans « Le Cid ».",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-083",
@@ -15171,7 +15853,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Répétition."
    ],
    "orale": "Évite de heurter la sensibilité.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-084",
@@ -15193,7 +15876,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Ellipse."
    ],
    "orale": "Ex. : « Qui se ressemble s'assemble. »",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-085",
@@ -15215,7 +15899,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Moitié d'alexandrin."
    ],
    "orale": "Crée un effet de continuité ou de surprise.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-086",
@@ -15237,7 +15922,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Imparfait."
    ],
    "orale": "Attention à l'accent circonflexe qui le distingue du passé simple.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-087",
@@ -15259,7 +15945,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Imparfait."
    ],
    "orale": "Accent circonflexe indispensable.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-088",
@@ -15281,7 +15968,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Forme la négation avec « pas ».",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-089",
@@ -15303,7 +15991,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Fréquent après les verbes de crainte ou avant « que ».",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-090",
@@ -15325,7 +16014,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Seul « ayant » prend la marque du pluriel.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-091",
@@ -15347,7 +16037,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Le verbe impersonnel « falloir » a un participe passé toujours invariable.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-092",
@@ -15369,7 +16060,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Les verbes de mesure (coûter, peser, valoir) restent invariables au sens propre.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-093",
@@ -15391,7 +16083,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Son."
    ],
    "orale": "Ex. : « Il avançait dans l'ombre solitaire. »",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-094",
@@ -15413,7 +16106,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Équivaut à « honnête, vertueux ».",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-095",
@@ -15435,7 +16129,8 @@ export const BANQUE_COLLEGE: Banque = {
     "XIXe."
    ],
    "orale": "Remise en cause de l'intrigue et du personnage classique.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-096",
@@ -15457,7 +16152,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Critique fréquente des récits sans nuance.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-097",
@@ -15479,7 +16175,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Concept défini par Aristote dans « La Poétique ».",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-098",
@@ -15501,7 +16198,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Concept clé de la tragédie antique.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-099",
@@ -15523,7 +16221,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Présent."
    ],
    "orale": "Les fables de La Fontaine.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-100",
@@ -15545,7 +16244,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Inexistant."
    ],
    "orale": "Féminin : moulue (ex. café moulu).",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-101",
@@ -15567,7 +16267,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Inexistant."
    ],
    "orale": "Féminin : cousue.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-102",
@@ -15589,7 +16290,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Invariable (objets qui portent bonheur).",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-103",
@@ -15611,7 +16313,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Paronymes classiques.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-104",
@@ -15633,7 +16336,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Noms."
    ],
    "orale": "Paronymes fréquents au Brevet.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-105",
@@ -15655,7 +16359,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Mot déformé ou inexistant.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-106",
@@ -15677,7 +16382,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Erreur de grammaire dans la phrase.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-107",
@@ -15699,7 +16405,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Vient des oracles de la Sibylle.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-108",
@@ -15721,7 +16428,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Ex. : « un ton péremptoire ».",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-109",
@@ -15743,7 +16451,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Comme malin → maligne.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-110",
@@ -15765,7 +16474,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Comme dissous → dissoute.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-111",
@@ -15787,7 +16497,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Le futur peut atténuer ou remplacer l'impératif.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-112",
@@ -15809,7 +16520,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Très courant dans la presse.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-113",
@@ -15831,7 +16543,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Les deux noms s'accordent.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-114",
@@ -15853,7 +16566,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Anti-."
    ],
    "orale": "Épilogue = discours final après le récit.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-115",
@@ -15875,7 +16589,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Tachy-."
    ],
    "orale": "Hypothèse = ce qui est posé en dessous comme base.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-116",
@@ -15897,7 +16612,8 @@ export const BANQUE_COLLEGE: Banque = {
     "1957."
    ],
    "orale": "Connue pour « La Place » et « Les Années ».",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-117",
@@ -15919,7 +16635,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Comparaison."
    ],
    "orale": "Procédé oratoire fréquent dans les textes engagés.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-118",
@@ -15941,7 +16658,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Ex. : « Il prit son chapeau et la porte. »",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-119",
@@ -15963,7 +16681,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Tordre quelqu'un : « se » est COD masculin pluriel.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   },
   {
    "id": "COL-FRA-3E-120",
@@ -15985,7 +16704,8 @@ export const BANQUE_COLLEGE: Banque = {
     "Faux."
    ],
    "orale": "Souvent dans un registre polémique.",
-   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)",
+   "niveau": "3ème"
   }
  ]
 };
