@@ -1,0 +1,27 @@
+FIN DE PARTIE DES JEUX DE CARTES : REJOUER / NOUVEAU JEU / QUITTER
+
+Sur la CONSOLE, quand une partie d'un jeu de cartes de La Tour des As est terminee, une fenetre apparait 10 secondes apres la fin :
+  REJOUER      meme jeu, memes joueurs (IA comprises), meme salon (route /rejouer existante)
+  NOUVEAU JEU  un autre jeu de cartes avec les memes joueurs : on choisit le jeu (grise s'il ne se joue pas a ce nombre de joueurs),
+               puis le mode s'il y en a plusieurs. Les telephones restent connectes, le nombre d'IA et le mode adulte sont conserves.
+  QUITTER      retour a la console generale (/console)
+(Archives et Eldoria gardent leur ecran de fin habituel.)
+
+Ce zip ne contient QUE des fichiers nouveaux ou modifies (pas de patch) : on le dezippe a la racine du projet en acceptant de remplacer.
+  NOUVEAUX
+    src\components\cartes\FinPartieCartes.tsx                       la fenetre (+ fin-partie-cartes.test.tsx)
+    src\lib\jeux\cartes\suite.ts                                    validation du jeu suivant (+ suite.test.ts)
+    src\app\api\salons\[code]\nouveau-jeu\route.ts                  route serveur (+ nouveau-jeu.route.test.ts)
+  MODIFIES (a partir de votre derniere version)
+    src\app\console\[code]\page.tsx                                 3 lignes : import, fenetre pour les jeux de cartes, ancien bouton "Nouvelle partie" reserve aux autres jeux
+    docs\cartes\README.md                                           une section de plus
+Aucune migration SQL, aucune dependance a ajouter, package.json inchange.
+
+NOUVEAU JEU : la route POST /api/salons/[code]/nouveau-jeu { jeu, mode? } est reservee a l'hote et a une partie terminee.
+Elle verifie que c'est un jeu de cartes de La Tour des As et que le nombre de joueurs convient, change le jeu du salon, relance une partie
+avec les memes joueurs, et en cas d'echec remet la partie terminee et son jeu d'origine. Un jeu de cartes ajoute plus tard dans
+src\lib\jeux\cartes\registre.ts est propose automatiquement.
+
+VERIFICATIONS : npx tsc --noEmit    puis    npx vitest run src/lib/jeux/cartes src/components/cartes
+(la route se teste avec : npx vitest run -t "nouveau-jeu")
+Si page.tsx a ete modifie depuis votre derniere version, reportez seulement ces 3 modifications au lieu de remplacer le fichier.

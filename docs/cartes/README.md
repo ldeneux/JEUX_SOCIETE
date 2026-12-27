@@ -68,6 +68,15 @@ Construits sur la même base que le **Skyjo** : manches (ou mains), pause récap
 - **Modes** : *Adapté à chaque joueur* (défaut : chacun choisit sa tranche d'âge sur son téléphone) ; *Table commune* (tranches d'âge réglables dans les options). Pas de répétition de question tant qu'il en reste dans le thème.
 - **Questions** : voir `docs/cartes/TRIVIAL.md` (classeurs Excel → `npm run import:trivial`). `npm run sim:trivial` vérifie qu'aucune partie ne reste bloquée. La bonne réponse n'est envoyée aux écrans qu'à la révélation.
 
+## Fin de partie : REJOUER / NOUVEAU JEU / QUITTER (jeux de cartes)
+
+Sur la **console**, 10 secondes après la fin d'une partie de cartes (écran `fin`), une fenêtre propose :
+- **REJOUER** : même jeu, mêmes joueurs (IA comprises), même salon. Utilise la route existante `POST /api/salons/[code]/rejouer`.
+- **NOUVEAU JEU** : un autre jeu de cartes de La Tour des As avec les mêmes joueurs. On choisit le jeu (grisé s'il ne se joue pas à ce nombre de joueurs), puis le mode s'il y en a plusieurs. Utilise `POST /api/salons/[code]/nouveau-jeu` (`{ jeu, mode? }`) : hôte uniquement, partie terminée uniquement, même salon, les téléphones restent connectés. Le nombre d'IA et le mode adulte (`adulte`, `gagesIntensiteMax`) sont conservés, les autres réglages reviennent aux valeurs par défaut du nouveau jeu. Si le démarrage échoue, la partie terminée et son jeu d'origine sont restaurés.
+- **QUITTER** : retour à la console générale (`/console`).
+
+Fichiers : `src/components/cartes/FinPartieCartes.tsx` (fenêtre), `src/lib/jeux/cartes/suite.ts` (validation pure, testée), `src/app/api/salons/[code]/nouveau-jeu/route.ts`, branchement dans `src/app/console/[code]/page.tsx`. Pour qu'un nouveau jeu de cartes soit proposé, il suffit qu'il soit dans `cartes/registre.ts` : la liste vient du catalogue.
+
 ## Règle du jeu (diaporama)
 
 Une **seule règle pour toute La Tour des As** : `src/components/regles/decks/tourdesas.ts` assemble une introduction puis un chapitre par jeu (à partir de `uno.ts`, `poker.ts`, `skyjo.ts`, `tarot.ts`, `scopa.ts`, `trivial.ts`, `sixquiprend.ts`, `flip7.ts`, `cinqrois.ts`, `blackjack.ts`, qui sont les sources). Un nouveau jeu : créer son `decks/<jeu>.ts`, l'ajouter à `JEUX` dans `tourdesas.ts`. Dans la console, le bouton ouvre la règle au chapitre du jeu choisi.

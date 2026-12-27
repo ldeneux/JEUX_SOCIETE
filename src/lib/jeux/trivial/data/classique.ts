@@ -29086,6 +29086,2646 @@ export const BANQUE_CLASSIQUE: Banque = {
    "detail": ""
   },
   {
+   "id": "CLA-SPO-241",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Dans quel sport frappe-t-on un ballon avec les mains par-dessus un filet ?",
+   "bonne": "Le volley-ball",
+   "faux": [
+    "Le football",
+    "Le golf",
+    "La natation"
+   ],
+   "explFaux": [
+    "On joue avec les pieds.",
+    "On utilise des clubs.",
+    "Elle se pratique dans l’eau."
+   ],
+   "orale": "Au volley, le ballon ne doit pas toucher le sol.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-242",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Que porte-t-on aux pieds pour patiner ?",
+   "bonne": "Des patins",
+   "faux": [
+    "Des chaussons de danse",
+    "Des bottes de neige",
+    "Des palmes"
+   ],
+   "explFaux": [
+    "Ils ne glissent pas sur la glace.",
+    "Elles servent à marcher.",
+    "Elles servent à nager."
+   ],
+   "orale": "Les patins à glace ont une lame.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-243",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Avec quoi se protège-t-on les genoux en roller ?",
+   "bonne": "Des genouillères",
+   "faux": [
+    "Des gants de boxe",
+    "Un bonnet",
+    "Des lunettes"
+   ],
+   "explFaux": [
+    "Ils ne vont pas aux genoux.",
+    "Il va sur la tête.",
+    "Elles vont aux yeux."
+   ],
+   "orale": "Les protections évitent les blessures.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-244",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Qu’est-ce qui remonte les skieurs en haut de la piste ?",
+   "bonne": "Le télésiège",
+   "faux": [
+    "L’ascenseur d’immeuble",
+    "Le métro",
+    "Le bateau"
+   ],
+   "explFaux": [
+    "Il n’est pas sur les pistes.",
+    "Il est en ville.",
+    "Il va sur l’eau."
+   ],
+   "orale": "Le télésiège ou le téléski remonte les skieurs.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-245",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Que faut-il mettre à un enfant qui ne sait pas nager dans l’eau ?",
+   "bonne": "Des brassards",
+   "faux": [
+    "Des bottes",
+    "Un manteau",
+    "Des skis"
+   ],
+   "explFaux": [
+    "Elles l’alourdissent.",
+    "Il l’entraîne au fond.",
+    "Ils sont pour la neige."
+   ],
+   "orale": "Il faut aussi toujours un adulte qui surveille.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-246",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Quel sport pratique-t-on sur un terrain avec des trous et des petites balles ?",
+   "bonne": "Le golf",
+   "faux": [
+    "Le basket",
+    "Le judo",
+    "La boxe"
+   ],
+   "explFaux": [
+    "Il se joue avec un panier.",
+    "Il se joue sur un tatami.",
+    "Elle se joue sur un ring."
+   ],
+   "orale": "On met la balle dans le trou.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-247",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Comment appelle-t-on la personne qui fait respecter les règles du match ?",
+   "bonne": "L’arbitre",
+   "faux": [
+    "Le supporter",
+    "Le remplaçant",
+    "Le photographe"
+   ],
+   "explFaux": [
+    "Il encourage.",
+    "Il attend d’entrer.",
+    "Il prend des images."
+   ],
+   "orale": "L’arbitre prend les décisions.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-248",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Comment appelle-t-on les gens qui encouragent leur équipe ?",
+   "bonne": "Les supporters",
+   "faux": [
+    "Les arbitres",
+    "Les adversaires",
+    "Les gardiens"
+   ],
+   "explFaux": [
+    "Ils sont neutres.",
+    "Ils jouent contre.",
+    "Ils jouent au but."
+   ],
+   "orale": "Les supporters chantent dans le stade.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-249",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Quand un match finit sur zéro à zéro, comment appelle-t-on ce résultat ?",
+   "bonne": "Un match nul",
+   "faux": [
+    "Une victoire",
+    "Une double défaite",
+    "Un forfait"
+   ],
+   "explFaux": [
+    "Il n’y a pas de vainqueur.",
+    "Ce n’est pas cela.",
+    "C’est une absence."
+   ],
+   "orale": "Match nul signifie égalité.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-250",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Avec quoi avance-t-on à vélo ?",
+   "bonne": "Avec les pédales",
+   "faux": [
+    "Avec des rames",
+    "Avec des patins",
+    "Avec une voile"
+   ],
+   "explFaux": [
+    "Elles servent sur l’eau.",
+    "Ce n’est pas un vélo.",
+    "C’est le bateau."
+   ],
+   "orale": "Les jambes appuient sur les pédales.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-251",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Avec quoi avance-t-on dans une barque ?",
+   "bonne": "Avec des rames",
+   "faux": [
+    "Avec des pédales de vélo",
+    "Avec des skis",
+    "Avec des crampons"
+   ],
+   "explFaux": [
+    "Une barque n’en a pas.",
+    "Ils sont pour la neige.",
+    "Ils sont pour les chaussures."
+   ],
+   "orale": "On tire les rames dans l’eau.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-252",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Quelle balle utilise-t-on au ping-pong ?",
+   "bonne": "Une petite balle très légère",
+   "faux": [
+    "Un ballon de basket",
+    "Une boule de pétanque",
+    "Un volant"
+   ],
+   "explFaux": [
+    "Il est bien trop gros.",
+    "Elle est trop lourde.",
+    "Il sert au badminton."
+   ],
+   "orale": "La balle de ping-pong est creuse.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-253",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Quel sport consiste à sauter sur une toile élastique ?",
+   "bonne": "Le trampoline",
+   "faux": [
+    "La lutte",
+    "La voile",
+    "Le tir"
+   ],
+   "explFaux": [
+    "C’est un sport de combat.",
+    "Elle se pratique sur l’eau.",
+    "Il vise une cible."
+   ],
+   "orale": "Le trampoline fait rebondir haut.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-254",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Comment appelle-t-on le bassin où l’on apprend à nager ?",
+   "bonne": "La piscine",
+   "faux": [
+    "La patinoire",
+    "Le gymnase sec",
+    "Le stade de football"
+   ],
+   "explFaux": [
+    "On y patine.",
+    "On n’y nage pas.",
+    "On y joue au ballon."
+   ],
+   "orale": "La piscine est surveillée.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-255",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Où patine-t-on sur de la glace à l’intérieur ?",
+   "bonne": "À la patinoire",
+   "faux": [
+    "Au vélodrome",
+    "À l’hippodrome",
+    "Au bowling"
+   ],
+   "explFaux": [
+    "On y fait du vélo.",
+    "On y voit des courses de chevaux.",
+    "On y lance des boules."
+   ],
+   "orale": "La patinoire est très froide.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-256",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Quel saut se termine dans un bac de sable ?",
+   "bonne": "Le saut en longueur",
+   "faux": [
+    "Le saut en hauteur",
+    "Le saut à la perche",
+    "Le plongeon"
+   ],
+   "explFaux": [
+    "On retombe sur un matelas.",
+    "On retombe sur un matelas.",
+    "On finit dans l’eau."
+   ],
+   "orale": "On court puis on saute le plus loin possible.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-257",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Que doit franchir le sauteur en hauteur ?",
+   "bonne": "Une barre",
+   "faux": [
+    "Un fossé d’eau",
+    "Un filet de tennis",
+    "Une haie de jardin"
+   ],
+   "explFaux": [
+    "C’est le steeple.",
+    "Ce n’est pas cette épreuve.",
+    "Ce n’est pas le matériel."
+   ],
+   "orale": "La barre tombe si on la touche trop.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-258",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Quel sport utilise des clubs ?",
+   "bonne": "Le golf",
+   "faux": [
+    "Le tennis",
+    "Le hockey sur glace",
+    "Le baseball"
+   ],
+   "explFaux": [
+    "Il utilise des raquettes.",
+    "Il utilise des crosses.",
+    "Il utilise une batte."
+   ],
+   "orale": "Les clubs de golf ont des formes différentes.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-259",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 2,
+   "question": "Quel jeu oppose deux équipes qui tirent sur une grosse corde ?",
+   "bonne": "Le tir à la corde",
+   "faux": [
+    "La marelle",
+    "Le saut à l’élastique",
+    "La course en sac"
+   ],
+   "explFaux": [
+    "On y saute.",
+    "Il n’y a pas d’équipes qui tirent.",
+    "On saute dans un sac."
+   ],
+   "orale": "L’équipe qui entraîne l’autre gagne.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-260",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 2,
+   "question": "Comment s’appelle la course où l’on saute les jambes dans un sac ?",
+   "bonne": "La course en sac",
+   "faux": [
+    "La course de relais",
+    "La course de haies",
+    "Le marathon"
+   ],
+   "explFaux": [
+    "On se passe un témoin.",
+    "On saute des haies.",
+    "C’est une longue course."
+   ],
+   "orale": "C’est un jeu de kermesse.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-261",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Au baseball, comment appelle-t-on le joueur qui lance la balle au batteur ?",
+   "bonne": "Le lanceur",
+   "faux": [
+    "Le quarterback",
+    "Le libéro",
+    "Le pilier"
+   ],
+   "explFaux": [
+    "C’est au football américain.",
+    "C’est au volley.",
+    "C’est au rugby."
+   ],
+   "orale": "Son adversaire tente de frapper la balle.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-262",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Au rugby, comment marque-t-on un essai ?",
+   "bonne": "En aplatissant le ballon dans l’en-but",
+   "faux": [
+    "En tirant dans un panier",
+    "En frappant dans des buts avec la main",
+    "En sortant le ballon du terrain"
+   ],
+   "explFaux": [
+    "C’est le basket.",
+    "Ce n’est pas le rugby.",
+    "Cela donne une touche."
+   ],
+   "orale": "Il faut poser le ballon au sol avec contrôle.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-263",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Comment s’appelle la mise en jeu après que le ballon sort sur le côté au rugby ?",
+   "bonne": "La touche",
+   "faux": [
+    "Le corner",
+    "L’entre-deux",
+    "Le service"
+   ],
+   "explFaux": [
+    "C’est au football.",
+    "C’est au basket.",
+    "C’est au tennis et au volley."
+   ],
+   "orale": "Les avants sautent pour l’attraper.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-264",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel coup de pied au football part du coin du terrain ?",
+   "bonne": "Le corner",
+   "faux": [
+    "Le penalty",
+    "La touche",
+    "Le coup d’envoi"
+   ],
+   "explFaux": [
+    "Il est tiré à 11 mètres.",
+    "Elle se fait à la main.",
+    "Il part du centre."
+   ],
+   "orale": "Il est accordé quand la défense sort le ballon.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-265",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Comment appelle-t-on la faute où un attaquant est trop avancé au moment de la passe ?",
+   "bonne": "Le hors-jeu",
+   "faux": [
+    "Le marcher",
+    "L’en-avant",
+    "La double faute"
+   ],
+   "explFaux": [
+    "C’est au basket.",
+    "C’est au rugby.",
+    "C’est au tennis."
+   ],
+   "orale": "L’arbitre assistant lève son drapeau.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-266",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Au basket, comment appelle-t-on le fait de marcher avec le ballon sans dribbler ?",
+   "bonne": "Le marcher",
+   "faux": [
+    "Le hors-jeu",
+    "La mêlée",
+    "Le let"
+   ],
+   "explFaux": [
+    "C’est au football ou au rugby.",
+    "C’est au rugby.",
+    "C’est au tennis."
+   ],
+   "orale": "Le ballon revient à l’adversaire.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-267",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Au tennis, comment appelle-t-on deux fautes de service de suite ?",
+   "bonne": "Une double faute",
+   "faux": [
+    "Un ace",
+    "Un break",
+    "Un tie-break"
+   ],
+   "explFaux": [
+    "C’est un service gagnant.",
+    "C’est prendre le service adverse.",
+    "C’est le jeu décisif."
+   ],
+   "orale": "Le point va au relanceur.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-268",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Comment appelle-t-on le jeu décisif au tennis ?",
+   "bonne": "Le tie-break",
+   "faux": [
+    "Le break",
+    "Le smash",
+    "Le let"
+   ],
+   "explFaux": [
+    "C’est gagner le service adverse.",
+    "C’est un coup.",
+    "C’est une balle à rejouer."
+   ],
+   "orale": "Il départage souvent à six jeux partout.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-269",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle arme d’escrime ne touche qu’avec la pointe et vise tout le corps ?",
+   "bonne": "L’épée",
+   "faux": [
+    "Le fleuret",
+    "Le sabre",
+    "Le bâton"
+   ],
+   "explFaux": [
+    "Sa cible est le tronc.",
+    "Il touche aussi du tranchant.",
+    "Ce n’est pas une arme d’escrime olympique."
+   ],
+   "orale": "À l’épée, tout le corps est valable.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-270",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Au judo, quelle ceinture précède la ceinture noire ?",
+   "bonne": "La ceinture marron",
+   "faux": [
+    "La ceinture orange",
+    "La ceinture verte",
+    "La ceinture blanche"
+   ],
+   "explFaux": [
+    "Elle vient plus tôt.",
+    "Elle vient avant la bleue.",
+    "C’est la première."
+   ],
+   "orale": "Après la marron vient la ceinture noire.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-271",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle nage est généralement la plus rapide ?",
+   "bonne": "Le crawl",
+   "faux": [
+    "La brasse",
+    "Le dos",
+    "La nage du chien"
+   ],
+   "explFaux": [
+    "C’est la plus lente en compétition.",
+    "Il est moins rapide.",
+    "Ce n’est pas une nage de compétition."
+   ],
+   "orale": "On l’utilise en nage libre.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-272",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle nage se fait sur le dos en compétition ?",
+   "bonne": "Le dos crawlé",
+   "faux": [
+    "La brasse",
+    "Le papillon",
+    "La nage libre classique"
+   ],
+   "explFaux": [
+    "Elle se nage sur le ventre.",
+    "Il se nage sur le ventre.",
+    "C’est le plus souvent le crawl."
+   ],
+   "orale": "Le départ se fait dans l’eau.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-273",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Comment s’appelle la course relais de quatre nageurs avec quatre styles différents ?",
+   "bonne": "Le relais quatre nages",
+   "faux": [
+    "Le relais nage libre",
+    "Le triathlon",
+    "Le marathon en eau libre"
+   ],
+   "explFaux": [
+    "Il n’utilise qu’un style.",
+    "Il mêle trois disciplines.",
+    "C’est une longue course."
+   ],
+   "orale": "Dos, brasse, papillon puis crawl.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-274",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Dans quel sport trouve-t-on un « peloton » ?",
+   "bonne": "Le cyclisme",
+   "faux": [
+    "La natation",
+    "Le judo",
+    "Le tennis"
+   ],
+   "explFaux": [
+    "Les nageurs ont chacun leur ligne.",
+    "On combat à deux.",
+    "On joue à deux ou quatre."
+   ],
+   "orale": "Le peloton est le gros groupe des coureurs.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-275",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Comment appelle-t-on la course cycliste où chacun part seul, chronométré ?",
+   "bonne": "Le contre-la-montre",
+   "faux": [
+    "La course en ligne",
+    "Le critérium",
+    "L’échappée"
+   ],
+   "explFaux": [
+    "Tous partent ensemble.",
+    "C’est une course en circuit groupée.",
+    "C’est un groupe qui s’isole."
+   ],
+   "orale": "Le meilleur temps gagne.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-276",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle course d’athlétisme comporte des haies fixes et une rivière ?",
+   "bonne": "Le 3 000 m steeple",
+   "faux": [
+    "Le 110 m haies",
+    "Le 400 m haies",
+    "Le marathon"
+   ],
+   "explFaux": [
+    "Il n’a pas de rivière.",
+    "Il n’a pas de rivière.",
+    "Il se court sur route."
+   ],
+   "orale": "La fosse d’eau fatigue les coureurs.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-277",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle discipline de gymnastique se pratique avec ruban et cerceau ?",
+   "bonne": "La gymnastique rythmique",
+   "faux": [
+    "La gymnastique artistique",
+    "Le trampoline",
+    "L’haltérophilie"
+   ],
+   "explFaux": [
+    "Elle utilise des agrès.",
+    "On y saute.",
+    "On y soulève des barres."
+   ],
+   "orale": "La grâce et le rythme sont notés.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-278",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Dans quel sport soulève-t-on des barres très lourdes ?",
+   "bonne": "L’haltérophilie",
+   "faux": [
+    "L’escrime",
+    "Le badminton",
+    "La voile"
+   ],
+   "explFaux": [
+    "On y utilise des armes légères.",
+    "On y frappe un volant.",
+    "On y manœuvre un bateau."
+   ],
+   "orale": "Les épreuves sont l’arraché et l’épaulé-jeté.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-279",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Comment appelle-t-on la descente en ski entre des piquets rapprochés ?",
+   "bonne": "Le slalom",
+   "faux": [
+    "La descente",
+    "Le saut à ski",
+    "Le ski de fond"
+   ],
+   "explFaux": [
+    "Elle privilégie la vitesse.",
+    "On saute d’un tremplin.",
+    "C’est une course d’endurance."
+   ],
+   "orale": "Il faut passer chaque porte.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-280",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel sport de glisse sur neige utilise une seule planche ?",
+   "bonne": "Le snowboard",
+   "faux": [
+    "Le ski alpin",
+    "La luge à deux",
+    "Le biathlon"
+   ],
+   "explFaux": [
+    "Il utilise deux skis.",
+    "Ce n’est pas une planche.",
+    "Il utilise des skis."
+   ],
+   "orale": "On l’appelle aussi surf des neiges.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-281",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel pays a accueilli la Coupe du monde de football 2026 avec les États-Unis et le Canada ?",
+   "bonne": "Le Mexique",
+   "faux": [
+    "Le Brésil",
+    "L’Argentine",
+    "Cuba"
+   ],
+   "explFaux": [
+    "Il a accueilli en 2014.",
+    "Elle n’était pas hôte.",
+    "Elle n’était pas hôte."
+   ],
+   "orale": "C’était la première édition à 48 équipes.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-282",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Combien d’équipes participaient à la Coupe du monde 2026 ?",
+   "bonne": "48",
+   "faux": [
+    "32",
+    "24",
+    "64"
+   ],
+   "explFaux": [
+    "C’était le format précédent.",
+    "C’était avant 1998.",
+    "Ce n’est pas le format."
+   ],
+   "orale": "Le format a été élargi.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-283",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel entraîneur français a gagné trois Ligues des champions de suite avec le Real Madrid ?",
+   "bonne": "Zinédine Zidane",
+   "faux": [
+    "Didier Deschamps",
+    "Arsène Wenger",
+    "Rudi Garcia"
+   ],
+   "explFaux": [
+    "Il entraîne surtout l’équipe de France.",
+    "Il n’a pas gagné la Ligue des champions.",
+    "Il ne l’a pas gagnée."
+   ],
+   "orale": "C’était de 2016 à 2018.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-284",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel entraîneur français a dirigé Arsenal pendant plus de vingt ans ?",
+   "bonne": "Arsène Wenger",
+   "faux": [
+    "Gérard Houllier",
+    "Claude Puel",
+    "Rémi Garde"
+   ],
+   "explFaux": [
+    "Il dirigea Liverpool.",
+    "Il entraîna d’autres clubs anglais.",
+    "Il passa par Aston Villa."
+   ],
+   "orale": "Arsenal fut invaincu en championnat en 2003-2004.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-285",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel joueur français est le meilleur buteur de l’histoire d’Arsenal ?",
+   "bonne": "Thierry Henry",
+   "faux": [
+    "Robert Pirès",
+    "Olivier Giroud",
+    "Nicolas Anelka"
+   ],
+   "explFaux": [
+    "Il a marqué moins.",
+    "Il a marqué moins pour Arsenal.",
+    "Il y resta peu."
+   ],
+   "orale": "Henry a une statue devant le stade.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-286",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel joueur de basket est devenu le meilleur marqueur de l’histoire de la NBA en 2023 ?",
+   "bonne": "LeBron James",
+   "faux": [
+    "Kareem Abdul-Jabbar",
+    "Kobe Bryant",
+    "Michael Jordan"
+   ],
+   "explFaux": [
+    "Il détenait l’ancien record.",
+    "Il a marqué moins.",
+    "Il a marqué moins."
+   ],
+   "orale": "LeBron James a dépassé les 40 000 points ensuite.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-287",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel meneur des Golden State Warriors est célèbre pour ses tirs à trois points ?",
+   "bonne": "Stephen Curry",
+   "faux": [
+    "Klay Thompson",
+    "Draymond Green",
+    "Damian Lillard"
+   ],
+   "explFaux": [
+    "C’est un arrière, pas le meneur.",
+    "Il est surtout défenseur et passeur.",
+    "Il n’a pas joué aux Warriors."
+   ],
+   "orale": "Curry détient le record de paniers à trois points.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-288",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel pays a remporté le tournoi olympique de basket masculin en 2024 ?",
+   "bonne": "Les États-Unis",
+   "faux": [
+    "La France",
+    "La Serbie",
+    "L’Allemagne"
+   ],
+   "explFaux": [
+    "Elle a eu l’argent.",
+    "Elle a eu le bronze.",
+    "Elle a fini quatrième."
+   ],
+   "orale": "La finale fut très serrée à Paris.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-289",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel nom porte le trophée du champion de France de rugby du Top 14 ?",
+   "bonne": "Le bouclier de Brennus",
+   "faux": [
+    "La coupe Gambardella",
+    "Le trophée des Champions",
+    "La coupe Davis"
+   ],
+   "explFaux": [
+    "C’est du football des jeunes.",
+    "Ce n’est pas ce titre.",
+    "C’est du tennis."
+   ],
+   "orale": "Charles Brennus l’a dessiné.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-290",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel club a le plus de titres de champion de France de rugby ?",
+   "bonne": "Le Stade toulousain",
+   "faux": [
+    "Le Stade français",
+    "L’AS Béziers",
+    "Le Racing 92"
+   ],
+   "explFaux": [
+    "Il en a moins.",
+    "Elle en a moins.",
+    "Il en a moins."
+   ],
+   "orale": "Toulouse dépasse les vingt titres.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-291",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle équipe de rugby est surnommée le XV de la Rose ?",
+   "bonne": "L’Angleterre",
+   "faux": [
+    "L’Écosse",
+    "L’Irlande",
+    "Le pays de Galles"
+   ],
+   "explFaux": [
+    "On parle du XV du Chardon.",
+    "On parle du XV du Trèfle.",
+    "On parle du XV du Poireau."
+   ],
+   "orale": "La rose figure sur le maillot.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-292",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est l’emblème du maillot du XV de France ?",
+   "bonne": "Le coq",
+   "faux": [
+    "L’aigle",
+    "La fougère",
+    "Le kangourou"
+   ],
+   "explFaux": [
+    "Ce n’est pas l’emblème.",
+    "C’est celui des All Blacks.",
+    "C’est l’Australie."
+   ],
+   "orale": "Le coq est un symbole national.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-293",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel coureur danois a gagné le Tour de France en 2022 et 2023 ?",
+   "bonne": "Jonas Vingegaard",
+   "faux": [
+    "Bjarne Riis",
+    "Mads Pedersen",
+    "Tadej Pogacar"
+   ],
+   "explFaux": [
+    "Son succès date de 1996.",
+    "C’est un sprinteur-classicman.",
+    "Il est slovène."
+   ],
+   "orale": "Vingegaard a battu Pogacar.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-294",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel coureur français populaire a porté le maillot jaune en 2019 pendant deux semaines ?",
+   "bonne": "Julian Alaphilippe",
+   "faux": [
+    "Thibaut Pinot",
+    "Romain Bardet",
+    "Warren Barguil"
+   ],
+   "explFaux": [
+    "Il a abandonné sur blessure sans ce long maillot jaune.",
+    "Il n’a pas porté ce maillot ainsi.",
+    "Il a gagné le maillot à pois en 2017."
+   ],
+   "orale": "La France a rêvé de la victoire finale.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-295",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel sport pratiquait Zidane pour lequel on parle de « roulette » ?",
+   "bonne": "Le football",
+   "faux": [
+    "Le handball",
+    "Le basket",
+    "Le tennis"
+   ],
+   "explFaux": [
+    "La roulette y a un autre sens.",
+    "Ce n’est pas son sport.",
+    "Ce n’est pas son sport."
+   ],
+   "orale": "La roulette consiste à pivoter avec le ballon.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-296",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel athlète français a été champion olympique de saut à la perche en 2012 ?",
+   "bonne": "Renaud Lavillenie",
+   "faux": [
+    "Jean Galfione",
+    "Thiago Braz",
+    "Kevin Mayer"
+   ],
+   "explFaux": [
+    "Il gagna en 1996.",
+    "Il est brésilien.",
+    "Il est décathlonien."
+   ],
+   "orale": "Il a battu le record olympique.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-297",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel Français a établi un record du monde du décathlon en 2018 ?",
+   "bonne": "Kevin Mayer",
+   "faux": [
+    "Romain Barras",
+    "Christian Plaziat",
+    "Teddy Tamgho"
+   ],
+   "explFaux": [
+    "Il fut champion d’Europe sans ce record.",
+    "Sa carrière date des années 1990.",
+    "Il est triple sauteur."
+   ],
+   "orale": "Il dépassa 9 100 points à Talence.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-298",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "De quel pays est Anita Włodarczyk, grande championne du lancer de marteau ?",
+   "bonne": "La Pologne",
+   "faux": [
+    "La France",
+    "La Russie",
+    "L’Allemagne"
+   ],
+   "explFaux": [
+    "Elle n’est pas française.",
+    "Elle n’est pas russe.",
+    "Elle n’est pas allemande."
+   ],
+   "orale": "Elle a gagné trois titres olympiques.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-299",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Dans quel sport brille Cassandre Beaugrand, championne olympique 2024 ?",
+   "bonne": "Le triathlon",
+   "faux": [
+    "La natation seule",
+    "Le cyclisme",
+    "L’athlétisme"
+   ],
+   "explFaux": [
+    "Son or est en triathlon.",
+    "Ce n’est pas sa discipline.",
+    "Ce n’est pas sa discipline."
+   ],
+   "orale": "Elle a gagné à Paris.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-300",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel sport pratique l’Allemand Florian Wellbrock ?",
+   "bonne": "La natation",
+   "faux": [
+    "L’athlétisme",
+    "L’aviron",
+    "Le biathlon"
+   ],
+   "explFaux": [
+    "Ce n’est pas son sport.",
+    "Ce n’est pas son sport.",
+    "Ce n’est pas son sport."
+   ],
+   "orale": "Il nage en bassin et en eau libre.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-301",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quelle pilote a gagné des manches de rallye mondial dans les années 1980 ?",
+   "bonne": "Michèle Mouton",
+   "faux": [
+    "Danica Patrick",
+    "Susie Wolff",
+    "Sophia Flörsch"
+   ],
+   "explFaux": [
+    "Elle courait en IndyCar.",
+    "Elle fut pilote essayeuse en F1.",
+    "Elle est bien plus jeune."
+   ],
+   "orale": "Elle fut vice-championne du monde en 1982.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-302",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quel pilote brésilien triple champion du monde mourut à Imola en 1994 ?",
+   "bonne": "Ayrton Senna",
+   "faux": [
+    "Nelson Piquet",
+    "Emerson Fittipaldi",
+    "Felipe Massa"
+   ],
+   "explFaux": [
+    "Il est toujours vivant.",
+    "Il est double champion.",
+    "Il n’a pas été champion."
+   ],
+   "orale": "Senna reste une légende.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-303",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quel circuit célèbre passe par le virage de l’Eau Rouge ?",
+   "bonne": "Spa-Francorchamps",
+   "faux": [
+    "Monza",
+    "Silverstone",
+    "Suzuka"
+   ],
+   "explFaux": [
+    "Il est en Italie.",
+    "Il est en Angleterre.",
+    "Il est au Japon."
+   ],
+   "orale": "Il est situé en Belgique.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-304",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quel Grand Prix de F1 se court dans les rues d’une principauté ?",
+   "bonne": "Monaco",
+   "faux": [
+    "Bahreïn",
+    "Autriche",
+    "Japon"
+   ],
+   "explFaux": [
+    "C’est un circuit dans le désert.",
+    "C’est un circuit permanent.",
+    "C’est le circuit de Suzuka."
+   ],
+   "orale": "Le tracé est étroit et sinueux.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-305",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quel pilote français a gagné le Grand Prix d’Italie 2020 en F1 ?",
+   "bonne": "Pierre Gasly",
+   "faux": [
+    "Esteban Ocon",
+    "Charles Leclerc",
+    "Romain Grosjean"
+   ],
+   "explFaux": [
+    "Il a gagné en Hongrie en 2021.",
+    "Il est monégasque.",
+    "Il n’a pas gagné en F1."
+   ],
+   "orale": "Ce fut une grande surprise à Monza.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-306",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quel pays organise les Jeux d’hiver de 2026 ?",
+   "bonne": "L’Italie",
+   "faux": [
+    "La Suisse",
+    "La Suède",
+    "La Chine"
+   ],
+   "explFaux": [
+    "Elle n’organise pas ces Jeux.",
+    "Elle était candidate.",
+    "Elle a organisé ceux de 2022."
+   ],
+   "orale": "Milan et Cortina les ont accueillis.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-307",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quelle région française doit accueillir les Jeux d’hiver de 2030 ?",
+   "bonne": "Les Alpes françaises",
+   "faux": [
+    "Les Pyrénées",
+    "Le Jura seul",
+    "Les Vosges"
+   ],
+   "explFaux": [
+    "Elles n’ont pas été retenues.",
+    "Il n’est pas le site principal.",
+    "Elles n’ont pas été retenues."
+   ],
+   "orale": "Le projet réunit les deux régions alpines.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-308",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quel biathlète français fut double champion olympique en 2022 ?",
+   "bonne": "Quentin Fillon Maillet",
+   "faux": [
+    "Émilien Jacquelin",
+    "Simon Desthieux",
+    "Fabien Claude"
+   ],
+   "explFaux": [
+    "Il n’a pas eu ces deux titres.",
+    "Il n’a pas eu ces deux titres.",
+    "Il n’a pas eu ces titres."
+   ],
+   "orale": "Il gagna à Pékin l’individuel et la poursuite.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-309",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quelle biathlète française prénommée Julia est multiple championne du monde ?",
+   "bonne": "Julia Simon",
+   "faux": [
+    "Julia Bescond",
+    "Julia Chevalier",
+    "Julia Braisaz"
+   ],
+   "explFaux": [
+    "Anaïs Bescond a un autre prénom.",
+    "La Française s’appelle Anaïs Chevalier.",
+    "La Française s’appelle Justine Braisaz."
+   ],
+   "orale": "Julia Simon vient des Saisies.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-310",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quelle skieuse américaine détient le record de victoires en Coupe du monde de ski alpin ?",
+   "bonne": "Mikaela Shiffrin",
+   "faux": [
+    "Lindsey Vonn",
+    "Marlies Schild",
+    "Petra Vlhova"
+   ],
+   "explFaux": [
+    "Elle a été dépassée.",
+    "Elle est autrichienne avec moins.",
+    "Elle est slovaque avec moins."
+   ],
+   "orale": "Shiffrin a passé les 100 victoires.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-311",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quel skieur français fut champion olympique de slalom en 2022 ?",
+   "bonne": "Clément Noël",
+   "faux": [
+    "Alexis Pinturault",
+    "Johan Clarey",
+    "Mathieu Faivre"
+   ],
+   "explFaux": [
+    "Il a eu d’autres médailles.",
+    "Il eut l’argent en descente.",
+    "Il fut champion du monde en géant."
+   ],
+   "orale": "Noël gagna à Pékin.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-312",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quel Français gagna le skicross aux Jeux de 2014 ?",
+   "bonne": "Jean-Frédéric Chapuis",
+   "faux": [
+    "Perrine Laffont",
+    "Pierre Vaultier",
+    "Kevin Rolland"
+   ],
+   "explFaux": [
+    "C’est une skieuse de bosses.",
+    "Il est snowboardeur.",
+    "Il fait du half-pipe."
+   ],
+   "orale": "La France réalisa un triplé à Sotchi.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-313",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quel Français a remporté deux fois l’or olympique en snowboardcross ?",
+   "bonne": "Pierre Vaultier",
+   "faux": [
+    "Xavier de Le Rue",
+    "Paul-Henri de Le Rue",
+    "Tony Ramoin"
+   ],
+   "explFaux": [
+    "Il n’a pas ces titres olympiques.",
+    "Il eut le bronze.",
+    "Il eut le bronze."
+   ],
+   "orale": "Vaultier gagna en 2014 et 2018.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-314",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quel patineur français fut champion du monde en 2007 ?",
+   "bonne": "Brian Joubert",
+   "faux": [
+    "Philippe Candeloro",
+    "Alban Préaubert",
+    "Kevin Aymoz"
+   ],
+   "explFaux": [
+    "Il eut des médailles olympiques sans ce titre mondial.",
+    "Il n’a pas été champion du monde.",
+    "Il est plus jeune."
+   ],
+   "orale": "Joubert est de Poitiers.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-315",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quel duo français de danse sur glace a gagné l’or aux Jeux de 2022 ?",
+   "bonne": "Papadakis et Cizeron",
+   "faux": [
+    "Anissina et Peizerat",
+    "James et Ciprès",
+    "Delobel et Schoenfelder"
+   ],
+   "explFaux": [
+    "Leur or date de 2002.",
+    "Ils patinaient en couple.",
+    "Ils n’ont pas eu ce titre."
+   ],
+   "orale": "Gabriella Papadakis et Guillaume Cizeron.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-316",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quel maillot porte le leader du Tour d’Italie ?",
+   "bonne": "Le maillot rose",
+   "faux": [
+    "Le maillot jaune",
+    "Le maillot rouge",
+    "Le maillot arc-en-ciel"
+   ],
+   "explFaux": [
+    "C’est le Tour de France.",
+    "C’est la Vuelta.",
+    "C’est le champion du monde."
+   ],
+   "orale": "La Gazzetta dello Sport est sur papier rose.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-317",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quel maillot porte le champion du monde de cyclisme ?",
+   "bonne": "Le maillot arc-en-ciel",
+   "faux": [
+    "Le maillot jaune",
+    "Le maillot vert",
+    "Le maillot tricolore"
+   ],
+   "explFaux": [
+    "C’est le Tour.",
+    "C’est le classement par points.",
+    "C’est le champion national en France."
+   ],
+   "orale": "Il le porte pendant un an.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-318",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quelle course est appelée la « Doyenne » des classiques cyclistes ?",
+   "bonne": "Liège-Bastogne-Liège",
+   "faux": [
+    "Paris-Roubaix",
+    "Milan-San Remo",
+    "Le Tour des Flandres"
+   ],
+   "explFaux": [
+    "C’est l’Enfer du Nord.",
+    "C’est la Primavera.",
+    "C’est le Ronde."
+   ],
+   "orale": "Elle date de 1892.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-319",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quel Néerlandais a gagné Paris-Roubaix plusieurs années de suite depuis 2023 ?",
+   "bonne": "Mathieu van der Poel",
+   "faux": [
+    "Wout van Aert",
+    "Dylan Groenewegen",
+    "Tom Dumoulin"
+   ],
+   "explFaux": [
+    "Il est belge.",
+    "C’est un sprinteur.",
+    "Il est spécialiste des grands tours."
+   ],
+   "orale": "C’est le petit-fils de Raymond Poulidor.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-320",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quel Belge fut champion olympique du contre-la-montre et de la course en ligne en 2024 ?",
+   "bonne": "Remco Evenepoel",
+   "faux": [
+    "Wout van Aert",
+    "Greg Van Avermaet",
+    "Tom Boonen"
+   ],
+   "explFaux": [
+    "Il a eu le bronze du chrono.",
+    "Il gagna la course en ligne en 2016.",
+    "Il avait pris sa retraite."
+   ],
+   "orale": "Un doublé inédit chez les hommes.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-321",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quel tennisman français gagna la coupe Davis et fut capitaine victorieux, chanteur aussi ?",
+   "bonne": "Yannick Noah",
+   "faux": [
+    "Guy Forget",
+    "Henri Leconte",
+    "Arnaud Clément"
+   ],
+   "explFaux": [
+    "Il fut capitaine sans carrière de chanteur.",
+    "Il n’a pas été capitaine victorieux.",
+    "Il fut capitaine sans ce palmarès."
+   ],
+   "orale": "Noah a chanté « Saga Africa ».",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-322",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quelle joueuse française a gagné l’Open d’Australie et Wimbledon en 2006 ?",
+   "bonne": "Amélie Mauresmo",
+   "faux": [
+    "Mary Pierce",
+    "Marion Bartoli",
+    "Nathalie Tauziat"
+   ],
+   "explFaux": [
+    "Elle gagna en 2000 à Paris.",
+    "Elle gagna en 2013.",
+    "Elle fut finaliste à Wimbledon."
+   ],
+   "orale": "Mauresmo fut numéro un mondiale.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-323",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quelle joueuse française a remporté Roland-Garros en 2000 ?",
+   "bonne": "Mary Pierce",
+   "faux": [
+    "Amélie Mauresmo",
+    "Françoise Dürr",
+    "Caroline Garcia"
+   ],
+   "explFaux": [
+    "Elle n’a pas gagné à Paris.",
+    "Elle gagna en 1967.",
+    "Elle n’a pas gagné."
+   ],
+   "orale": "Elle gagna aussi le double.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-324",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quel Suédois a gagné Roland-Garros six fois ?",
+   "bonne": "Björn Borg",
+   "faux": [
+    "Mats Wilander",
+    "Stefan Edberg",
+    "Robin Söderling"
+   ],
+   "explFaux": [
+    "Il l’a gagné trois fois.",
+    "Il n’a pas gagné à Paris.",
+    "Il fut finaliste."
+   ],
+   "orale": "Borg prit sa retraite très jeune.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-325",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quel Américain colérique fut un grand rival de Borg ?",
+   "bonne": "John McEnroe",
+   "faux": [
+    "Pete Sampras",
+    "Andre Agassi",
+    "Arthur Ashe"
+   ],
+   "explFaux": [
+    "Il est plus tardif.",
+    "Il est plus tardif.",
+    "Il était très calme."
+   ],
+   "orale": "La finale de Wimbledon 1980 est célèbre.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-326",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quel golfeur américain a remporté 15 tournois majeurs ?",
+   "bonne": "Tiger Woods",
+   "faux": [
+    "Jack Nicklaus",
+    "Phil Mickelson",
+    "Arnold Palmer"
+   ],
+   "explFaux": [
+    "Il en a 18.",
+    "Il en a moins.",
+    "Il en a moins."
+   ],
+   "orale": "Il a marqué le golf moderne.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-327",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quel Français perdit le British Open 1999 au dernier trou ?",
+   "bonne": "Jean Van de Velde",
+   "faux": [
+    "Thomas Levet",
+    "Victor Dubuisson",
+    "Grégory Havret"
+   ],
+   "explFaux": [
+    "Il fut en barrage en 2002.",
+    "Sa carrière est plus récente.",
+    "Il brilla en 2010."
+   ],
+   "orale": "Il joua pieds nus dans un ruisseau pour examiner sa balle.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-328",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Dans quel sport Jeannie Longo a-t-elle collectionné les titres ?",
+   "bonne": "Le cyclisme",
+   "faux": [
+    "Le ski alpin",
+    "La natation",
+    "L’escrime"
+   ],
+   "explFaux": [
+    "Ce n’est pas sa discipline principale.",
+    "Ce n’est pas sa discipline.",
+    "Ce n’est pas sa discipline."
+   ],
+   "orale": "Longo a eu une très longue carrière.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-329",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quelle escrimeuse française porta le drapeau et fut ministre des Sports ?",
+   "bonne": "Laura Flessel",
+   "faux": [
+    "Roxana Maracineanu",
+    "Amélie Oudéa-Castéra",
+    "Chantal Jouanno"
+   ],
+   "explFaux": [
+    "Elle était nageuse.",
+    "Elle était joueuse de tennis.",
+    "Elle pratiquait le karaté."
+   ],
+   "orale": "Flessel fut surnommée la Guêpe.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-330",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quelle nageuse fut la première femme française championne du monde de natation avant de devenir ministre ?",
+   "bonne": "Roxana Maracineanu",
+   "faux": [
+    "Laure Manaudou",
+    "Catherine Plewinski",
+    "Camille Muffat"
+   ],
+   "explFaux": [
+    "Elle n’a pas été ministre.",
+    "Elle n’a pas été championne du monde.",
+    "Elle n’a pas été ministre."
+   ],
+   "orale": "Elle gagna en 1998 sur 200 m dos.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-331",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quel sprinteur français est passé sous les 10 secondes au 100 m en 2010 ?",
+   "bonne": "Christophe Lemaitre",
+   "faux": [
+    "Stéphane Caristan",
+    "Daniel Sangouma",
+    "Leslie Djhone"
+   ],
+   "explFaux": [
+    "Il courait les haies.",
+    "Sa carrière était finie.",
+    "Il courait le 400 m."
+   ],
+   "orale": "Il réussit 9 s 98.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-332",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quelle Française fut championne du monde du saut en longueur en 2003 ?",
+   "bonne": "Eunice Barber",
+   "faux": [
+    "Marie-José Pérec",
+    "Christine Arron",
+    "Muriel Hurtis"
+   ],
+   "explFaux": [
+    "Elle courait le 200 et le 400 m.",
+    "Elle courait le sprint.",
+    "Elle courait le 200 m."
+   ],
+   "orale": "Barber fut aussi championne du monde d’heptathlon en 1999.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-333",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quel relais féminin français fut champion du monde en 2003 ?",
+   "bonne": "Le 4 × 100 m",
+   "faux": [
+    "Le 4 × 1 500 m",
+    "Le relais de marathon",
+    "Le relais de marche"
+   ],
+   "explFaux": [
+    "Ce n’est pas une épreuve des Mondiaux d’athlétisme.",
+    "La France n’a pas gagné cela.",
+    "La France n’a pas gagné cela."
+   ],
+   "orale": "Christine Arron finit très vite.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-334",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Dans quel sport collectif les Françaises ont-elles gagné l’or aux Jeux de Tokyo ?",
+   "bonne": "Le handball",
+   "faux": [
+    "Le volley",
+    "Le basket",
+    "Le football"
+   ],
+   "explFaux": [
+    "Elles n’ont pas eu cet or.",
+    "Elles ont eu le bronze.",
+    "Elles n’ont pas eu l’or."
+   ],
+   "orale": "Elles battirent l’équipe russe en finale.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-335",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quel sélectionneur conduisit les handballeuses à l’or en 2021 ?",
+   "bonne": "Olivier Krumbholz",
+   "faux": [
+    "Claude Onesta",
+    "Guillaume Gille",
+    "Daniel Costantini"
+   ],
+   "explFaux": [
+    "Il dirigea les hommes.",
+    "Il dirige les hommes.",
+    "Il dirigea les hommes."
+   ],
+   "orale": "Il a construit l’équipe sur la durée.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-336",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quel sélectionneur fit gagner les Experts aux Jeux de 2008 et 2012 ?",
+   "bonne": "Claude Onesta",
+   "faux": [
+    "Daniel Costantini",
+    "Olivier Krumbholz",
+    "Didier Dinart"
+   ],
+   "explFaux": [
+    "Il partit avant.",
+    "Il dirigeait les femmes.",
+    "Il devint sélectionneur plus tard."
+   ],
+   "orale": "Onesta a marqué le handball.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-337",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Qui dirigeait les volleyeurs français champions olympiques à Tokyo ?",
+   "bonne": "Laurent Tillie",
+   "faux": [
+    "Andrea Giani",
+    "Claude Onesta",
+    "Vincent Collet"
+   ],
+   "explFaux": [
+    "Il les dirigea à Paris en 2024.",
+    "C’est un entraîneur de handball.",
+    "C’est un entraîneur de basket."
+   ],
+   "orale": "La finale fut gagnée contre la Russie.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-338",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quel basketteur français fut meneur des Bleus champions d’Europe 2013 ?",
+   "bonne": "Tony Parker",
+   "faux": [
+    "Boris Diaw",
+    "Nicolas Batum",
+    "Evan Fournier"
+   ],
+   "explFaux": [
+    "Il était intérieur-ailier.",
+    "Il était ailier.",
+    "Il n’était pas le meneur."
+   ],
+   "orale": "Ce fut le premier titre européen des Bleus.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-339",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quelle ligue professionnelle féminine américaine de basket accueille des Françaises ?",
+   "bonne": "La WNBA",
+   "faux": [
+    "La NCAA",
+    "L’Euroligue",
+    "La NBA"
+   ],
+   "explFaux": [
+    "C’est le sport universitaire.",
+    "C’est en Europe.",
+    "Elle est masculine."
+   ],
+   "orale": "La WNBA existe depuis 1997.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-340",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quelle Française prénommée Gabby a brillé au basket aux Jeux de Paris 2024 ?",
+   "bonne": "Gabby Williams",
+   "faux": [
+    "Gabby Miyem",
+    "Gabby Gruda",
+    "Gabby Johannès"
+   ],
+   "explFaux": [
+    "Endy Miyem a un autre prénom.",
+    "La joueuse s’appelle Sandrine Gruda.",
+    "La joueuse s’appelle Marine Johannès."
+   ],
+   "orale": "Elle joue aussi en WNBA.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-341",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quel Français battit Merckx et gagna le Tour 1975 ?",
+   "bonne": "Bernard Thévenet",
+   "faux": [
+    "Bernard Hinault",
+    "Raymond Poulidor",
+    "Lucien Aimar"
+   ],
+   "explFaux": [
+    "Son premier Tour date de 1978.",
+    "Il n’a jamais gagné.",
+    "Il gagna en 1966."
+   ],
+   "orale": "Thévenet gagna aussi en 1977.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-342",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quel Français gagna le Tour 1966 ?",
+   "bonne": "Lucien Aimar",
+   "faux": [
+    "Raymond Poulidor",
+    "Jacques Anquetil",
+    "Roger Pingeon"
+   ],
+   "explFaux": [
+    "Il termina sur le podium.",
+    "Il abandonna cette année-là.",
+    "Il gagna en 1967."
+   ],
+   "orale": "Aimar courait pour l’équipe d’Anquetil.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-343",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quel Français gagna le Tour 1967 ?",
+   "bonne": "Roger Pingeon",
+   "faux": [
+    "Lucien Aimar",
+    "Tom Simpson",
+    "Jan Janssen"
+   ],
+   "explFaux": [
+    "Il gagna en 1966.",
+    "Il était britannique et mourut ce Tour-là.",
+    "Il gagna en 1968."
+   ],
+   "orale": "Ce Tour se courait par équipes nationales.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-344",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quel coureur portait des lunettes et gagna deux Tours en 1983 et 1984 ?",
+   "bonne": "Laurent Fignon",
+   "faux": [
+    "Joop Zoetemelk",
+    "Lucien Van Impe",
+    "Charly Mottet"
+   ],
+   "explFaux": [
+    "Il gagna en 1980.",
+    "Il gagna en 1976.",
+    "Il n’a pas gagné le Tour."
+   ],
+   "orale": "On le surnommait le Professeur.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-345",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quel ancien coureur devenu commentateur prénommé Robert racontait le Tour à la télévision ?",
+   "bonne": "Robert Chapatte",
+   "faux": [
+    "Roger Couderc",
+    "Thierry Roland",
+    "Léon Zitrone"
+   ],
+   "explFaux": [
+    "Il commentait le rugby.",
+    "Il parlait football.",
+    "Il commentait d’autres événements."
+   ],
+   "orale": "Chapatte avait une voix reconnaissable.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-346",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quel commentateur de football lança « Après avoir vu ça, on peut mourir tranquille » en 1998 ?",
+   "bonne": "Thierry Roland",
+   "faux": [
+    "Jean-Michel Larqué",
+    "Thierry Gilardi",
+    "Pierre Cangioni"
+   ],
+   "explFaux": [
+    "Il était à ses côtés sans dire la phrase.",
+    "Il commenta en 2006.",
+    "Ce n’est pas lui."
+   ],
+   "orale": "La phrase est restée célèbre.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-347",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quel joueur marqua le but en or de la finale de l’Euro 2000 ?",
+   "bonne": "David Trezeguet",
+   "faux": [
+    "Sylvain Wiltord",
+    "Zinédine Zidane",
+    "Robert Pirès"
+   ],
+   "explFaux": [
+    "Il égalisa.",
+    "Il n’a pas marqué ce but.",
+    "Il fit la passe."
+   ],
+   "orale": "La France battit l’Italie.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-348",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Qui marqua le but français de la victoire à l’Euro 1984 sur coup franc ?",
+   "bonne": "Michel Platini",
+   "faux": [
+    "Alain Giresse",
+    "Jean Tigana",
+    "Luis Fernandez"
+   ],
+   "explFaux": [
+    "Il n’a pas marqué sur coup franc.",
+    "Il n’a pas marqué ce but.",
+    "Il n’a pas marqué ce but."
+   ],
+   "orale": "Le gardien espagnol laissa filer le ballon.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-349",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quelle équipe de France perdit aux tirs au but à Séville en 1982 ?",
+   "bonne": "Celle de football",
+   "faux": [
+    "Celle de rugby",
+    "Celle de handball",
+    "Celle de basket"
+   ],
+   "explFaux": [
+    "Ce n’est pas ce match.",
+    "Ce n’est pas ce match.",
+    "Ce n’est pas ce match."
+   ],
+   "orale": "La demi-finale contre l’Allemagne reste douloureuse.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-350",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quel sélectionneur dirigeait les Bleus en 1984 ?",
+   "bonne": "Michel Hidalgo",
+   "faux": [
+    "Aimé Jacquet",
+    "Henri Michel",
+    "Stefan Kovacs"
+   ],
+   "explFaux": [
+    "Il dirigea en 1998.",
+    "Il lui succéda.",
+    "Il le précéda."
+   ],
+   "orale": "Hidalgo avait le « carré magique ».",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-351",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quel joueur formait le carré magique avec Platini, Giresse et Tigana ?",
+   "bonne": "Luis Fernandez",
+   "faux": [
+    "Marius Trésor",
+    "Dominique Rocheteau",
+    "Maxime Bossis"
+   ],
+   "explFaux": [
+    "Il était défenseur.",
+    "Il était attaquant.",
+    "Il était défenseur."
+   ],
+   "orale": "Fernandez remplaça Genghini au milieu.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-352",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quel club de football est surnommé les « Canaris » ?",
+   "bonne": "Nantes",
+   "faux": [
+    "Metz",
+    "Lens",
+    "Sochaux"
+   ],
+   "explFaux": [
+    "On parle des Grenats.",
+    "On parle des Sang et Or.",
+    "On parle des Lionceaux."
+   ],
+   "orale": "Le jaune est la couleur nantaise.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-353",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quel club est surnommé les « Sang et Or » ?",
+   "bonne": "Lens",
+   "faux": [
+    "Nantes",
+    "Nice",
+    "Bordeaux"
+   ],
+   "explFaux": [
+    "Ce sont les Canaris.",
+    "Ce sont les Aiglons.",
+    "Ce sont les Girondins."
+   ],
+   "orale": "Le stade Bollaert est célèbre pour son ambiance.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-354",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quel club est surnommé les « Girondins » ?",
+   "bonne": "Bordeaux",
+   "faux": [
+    "Toulouse",
+    "Auxerre",
+    "Rennes"
+   ],
+   "explFaux": [
+    "On parle du Téfécé ou des Violets.",
+    "On parle de l’AJA.",
+    "On parle des Rouge et Noir."
+   ],
+   "orale": "Ils portent le scapulaire.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-355",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quel entraîneur dirigea Auxerre pendant des décennies ?",
+   "bonne": "Guy Roux",
+   "faux": [
+    "Jean-Claude Suaudeau",
+    "Robert Herbin",
+    "Raynald Denoueix"
+   ],
+   "explFaux": [
+    "Il entraîna Nantes.",
+    "Il entraîna Saint-Étienne.",
+    "Il entraîna Nantes."
+   ],
+   "orale": "Son bonnet est célèbre.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-356",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "En quelle année le perchiste Jean Galfione fut-il champion olympique ?",
+   "bonne": "1996",
+   "faux": [
+    "1984",
+    "2012",
+    "2000"
+   ],
+   "explFaux": [
+    "C’est le titre de Pierre Quinon.",
+    "C’est le titre de Lavillenie.",
+    "Galfione n’a pas gagné cette année-là."
+   ],
+   "orale": "Il gagna à Atlanta.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-357",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quel perchiste français fut champion olympique en 1984 ?",
+   "bonne": "Pierre Quinon",
+   "faux": [
+    "Thierry Vigneron",
+    "Jean Galfione",
+    "Philippe Houvion"
+   ],
+   "explFaux": [
+    "Il eut le bronze.",
+    "Il gagna en 1996.",
+    "Il eut un record du monde sans ce titre."
+   ],
+   "orale": "Quinon gagna à Los Angeles.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-358",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "En quelle année Marie-José Pérec gagna-t-elle son premier or olympique ?",
+   "bonne": "1992",
+   "faux": [
+    "1988",
+    "1996",
+    "2000"
+   ],
+   "explFaux": [
+    "Elle n’était pas encore championne.",
+    "C’est son doublé ensuite.",
+    "Elle quitta Sydney avant les courses."
+   ],
+   "orale": "Elle gagna le 400 m à Barcelone.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-359",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 1,
+   "question": "Quel jeu d’adresse de bistrot et de jardin consiste à lancer des fléchettes ?",
+   "bonne": "Les fléchettes",
+   "faux": [
+    "La pétanque",
+    "Le palet",
+    "Le molkky"
+   ],
+   "explFaux": [
+    "On lance des boules.",
+    "On lance des disques.",
+    "On lance une quille de bois."
+   ],
+   "orale": "On vise le centre de la cible.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SPO-360",
+   "theme": "TH_CLA_SPO",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quel jeu finlandais de quilles en bois est devenu populaire dans les jardins ?",
+   "bonne": "Le Mölkky",
+   "faux": [
+    "Le cricket",
+    "La pétanque",
+    "Le croquet"
+   ],
+   "explFaux": [
+    "Il est britannique.",
+    "Elle est provençale.",
+    "Il utilise maillets et arceaux."
+   ],
+   "orale": "Il faut atteindre exactement 50 points.",
+   "detail": ""
+  },
+  {
    "id": "CLA-ART-001",
    "theme": "TH_CLA_ART",
    "ages": [
@@ -34363,6 +37003,2646 @@ export const BANQUE_CLASSIQUE: Banque = {
     "Il a écrit « Le Voyageur sans bagage »."
    ],
    "orale": "La pièce date de 1928.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-241",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Comment appelle-t-on une histoire avec des fées et « Il était une fois » ?",
+   "bonne": "Un conte",
+   "faux": [
+    "Une recette",
+    "Un journal",
+    "Un dictionnaire"
+   ],
+   "explFaux": [
+    "Elle explique comment cuisiner.",
+    "Il donne des nouvelles.",
+    "Il explique les mots."
+   ],
+   "orale": "Les contes commencent souvent par « Il était une fois ».",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-242",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Qui transforme une citrouille en carrosse pour Cendrillon ?",
+   "bonne": "Sa marraine la fée",
+   "faux": [
+    "Sa belle-mère",
+    "Le prince",
+    "Le loup"
+   ],
+   "explFaux": [
+    "Elle ne veut pas qu’elle aille au bal.",
+    "Il attend au bal.",
+    "Il est dans d’autres contes."
+   ],
+   "orale": "La fée utilise sa baguette.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-243",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "À quelle heure la magie de Cendrillon s’arrête-t-elle ?",
+   "bonne": "Minuit",
+   "faux": [
+    "Midi",
+    "Huit heures du matin",
+    "Quatre heures de l’après-midi"
+   ],
+   "explFaux": [
+    "C’est le milieu du jour.",
+    "Le bal est le soir.",
+    "Le bal est la nuit."
+   ],
+   "orale": "Au douzième coup, tout redevient comme avant.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-244",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Dans quoi la princesse sent-elle un petit pois ?",
+   "bonne": "Dans son lit, sous les matelas",
+   "faux": [
+    "Dans sa chaussure",
+    "Dans sa soupe",
+    "Dans son chapeau"
+   ],
+   "explFaux": [
+    "Ce n’est pas le conte.",
+    "Ce n’est pas le conte.",
+    "Ce n’est pas le conte."
+   ],
+   "orale": "La princesse au petit pois est très sensible.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-245",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Quel animal embrasse la princesse dans le conte du prince transformé ?",
+   "bonne": "Une grenouille",
+   "faux": [
+    "Une vache",
+    "Un hérisson",
+    "Une poule"
+   ],
+   "explFaux": [
+    "Ce n’est pas le conte.",
+    "Ce n’est pas le conte le plus connu.",
+    "Ce n’est pas le conte."
+   ],
+   "orale": "La grenouille redevient un prince.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-246",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Qui veut épouser successivement plusieurs femmes et cache un secret dans un conte ?",
+   "bonne": "Barbe bleue",
+   "faux": [
+    "Le Petit Poucet",
+    "Le Chat botté",
+    "Pinocchio"
+   ],
+   "explFaux": [
+    "C’est un enfant.",
+    "C’est un chat.",
+    "C’est un pantin."
+   ],
+   "orale": "Une petite clé révèle son secret.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-247",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 2,
+   "question": "Quelle héroïne vend des allumettes par une nuit froide ?",
+   "bonne": "La petite fille aux allumettes",
+   "faux": [
+    "La petite sirène",
+    "Poucette",
+    "La reine des neiges"
+   ],
+   "explFaux": [
+    "Elle vit dans la mer.",
+    "Elle est minuscule.",
+    "Elle vit dans un palais de glace."
+   ],
+   "orale": "C’est un conte d’Andersen.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-248",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 2,
+   "question": "Quel personnage vit sous la mer et veut avoir des jambes ?",
+   "bonne": "La petite sirène",
+   "faux": [
+    "La fée Clochette",
+    "Blanche-Neige",
+    "Raiponce"
+   ],
+   "explFaux": [
+    "Elle vole avec Peter Pan.",
+    "Elle vit chez les nains.",
+    "Elle vit dans une tour."
+   ],
+   "orale": "C’est aussi un conte d’Andersen.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-249",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Comment s’appelle la petite fée qui accompagne Peter Pan ?",
+   "bonne": "Clochette",
+   "faux": [
+    "Mélusine",
+    "Carabosse",
+    "Morgane"
+   ],
+   "explFaux": [
+    "C’est une fée de légende française.",
+    "C’est une méchante fée.",
+    "Elle est dans les légendes du roi Arthur."
+   ],
+   "orale": "Clochette répand de la poudre de fée.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-250",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Qui est le méchant capitaine avec un crochet ?",
+   "bonne": "Le capitaine Crochet",
+   "faux": [
+    "Le capitaine Haddock",
+    "Le capitaine Nemo",
+    "Barbe-Rouge"
+   ],
+   "explFaux": [
+    "C’est l’ami de Tintin.",
+    "Il commande un sous-marin.",
+    "C’est un autre pirate."
+   ],
+   "orale": "Il déteste Peter Pan.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-251",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Dans la BD, comment s’appelle le marin ami de Tintin qui jure « Mille sabords » ?",
+   "bonne": "Le capitaine Haddock",
+   "faux": [
+    "Tournesol",
+    "Dupont",
+    "Nestor"
+   ],
+   "explFaux": [
+    "C’est le professeur distrait.",
+    "C’est un détective.",
+    "C’est le majordome."
+   ],
+   "orale": "Haddock habite à Moulinsart.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-252",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Dans Astérix, qui prépare la potion magique ?",
+   "bonne": "Panoramix",
+   "faux": [
+    "Assurancetourix",
+    "Abraracourcix",
+    "Ordralfabétix"
+   ],
+   "explFaux": [
+    "C’est le barde.",
+    "C’est le chef.",
+    "C’est le poissonnier."
+   ],
+   "orale": "Le druide garde sa recette.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-253",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Comment s’appelle le petit chien d’Obélix ?",
+   "bonne": "Idéfix",
+   "faux": [
+    "Milou",
+    "Rantanplan",
+    "Bill"
+   ],
+   "explFaux": [
+    "C’est le chien de Tintin.",
+    "C’est le chien de Lucky Luke.",
+    "C’est le chien de Boule."
+   ],
+   "orale": "Idéfix aime les arbres.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-254",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "De quelle couleur sont les Schtroumpfs ?",
+   "bonne": "Bleus",
+   "faux": [
+    "Verts",
+    "Rouges",
+    "Jaunes"
+   ],
+   "explFaux": [
+    "Ce n’est pas leur couleur.",
+    "Seuls leurs bonnets peuvent l’être, comme le Grand Schtroumpf.",
+    "Ce n’est pas leur couleur."
+   ],
+   "orale": "Les petits bonshommes sont bleus.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-255",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Quel instrument joue-t-on en soufflant dans un tube percé de trous ?",
+   "bonne": "La flûte",
+   "faux": [
+    "Le tambour",
+    "Le piano",
+    "La harpe"
+   ],
+   "explFaux": [
+    "On le frappe.",
+    "On appuie sur des touches.",
+    "On pince ses cordes."
+   ],
+   "orale": "On bouche les trous avec les doigts.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-256",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Quel instrument a des cordes et se tient sous le menton ?",
+   "bonne": "Le violon",
+   "faux": [
+    "La guitare",
+    "La trompette",
+    "Le xylophone"
+   ],
+   "explFaux": [
+    "On la tient contre le ventre.",
+    "Elle n’a pas de cordes.",
+    "Il a des lames."
+   ],
+   "orale": "On frotte les cordes avec un archet.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-257",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Quelle couleur obtient-on avec du noir et du blanc ?",
+   "bonne": "Le gris",
+   "faux": [
+    "Le vert",
+    "Le marron",
+    "L’orange"
+   ],
+   "explFaux": [
+    "Il faut bleu et jaune.",
+    "Il faut mélanger plusieurs couleurs.",
+    "Il faut rouge et jaune."
+   ],
+   "orale": "Plus on met de blanc, plus le gris est clair.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-258",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Comment appelle-t-on une image faite à partir de morceaux de papier collés ?",
+   "bonne": "Un collage",
+   "faux": [
+    "Une photo",
+    "Une statue",
+    "Une chanson"
+   ],
+   "explFaux": [
+    "On la prend avec un appareil.",
+    "Elle est en volume.",
+    "Elle s’écoute."
+   ],
+   "orale": "On découpe puis on colle.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-259",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Quelle danseuse porte un tutu ?",
+   "bonne": "La ballerine",
+   "faux": [
+    "La cavalière",
+    "La nageuse",
+    "La cuisinière"
+   ],
+   "explFaux": [
+    "Elle monte à cheval.",
+    "Elle porte un maillot.",
+    "Elle porte un tablier."
+   ],
+   "orale": "La ballerine danse sur les pointes.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-260",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Comment appelle-t-on les phrases d’une chanson qui reviennent entre les couplets ?",
+   "bonne": "Le refrain",
+   "faux": [
+    "Le titre",
+    "La partition",
+    "Le micro"
+   ],
+   "explFaux": [
+    "C’est le nom de la chanson.",
+    "C’est la musique écrite.",
+    "Il sert à amplifier la voix."
+   ],
+   "orale": "Le refrain se répète et se retient facilement.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-261",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « Les Malheurs de Sophie » ?",
+   "bonne": "La comtesse de Ségur",
+   "faux": [
+    "George Sand",
+    "Colette",
+    "Hector Malot"
+   ],
+   "explFaux": [
+    "Elle a écrit « La Petite Fadette ».",
+    "Elle a écrit « Claudine ».",
+    "Il a écrit « Sans famille »."
+   ],
+   "orale": "La comtesse était d’origine russe.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-262",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « Le Petit Nicolas » ?",
+   "bonne": "René Goscinny",
+   "faux": [
+    "Sempé",
+    "Marcel Pagnol",
+    "Daniel Pennac"
+   ],
+   "explFaux": [
+    "Il en a fait les dessins.",
+    "Il a écrit ses souvenirs.",
+    "Il a écrit « Kamo »."
+   ],
+   "orale": "Goscinny a aussi écrit Astérix.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-263",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel auteur a écrit « Le Bon Gros Géant » ?",
+   "bonne": "Roald Dahl",
+   "faux": [
+    "C. S. Lewis",
+    "Tolkien",
+    "Michael Morpurgo"
+   ],
+   "explFaux": [
+    "Il a écrit Narnia.",
+    "Il a écrit « Le Hobbit ».",
+    "Il a écrit « Cheval de guerre »."
+   ],
+   "orale": "Le géant collectionne les rêves.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-264",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « Cheval de guerre » ?",
+   "bonne": "Michael Morpurgo",
+   "faux": [
+    "Roald Dahl",
+    "Anna Sewell",
+    "Jack London"
+   ],
+   "explFaux": [
+    "Il n’en est pas l’auteur.",
+    "Elle a écrit « Black Beauty ».",
+    "Il a écrit « Croc-Blanc »."
+   ],
+   "orale": "Le cheval s’appelle Joey.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-265",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel héros de J. R. R. Tolkien part avec des nains et trouve un anneau ?",
+   "bonne": "Bilbo",
+   "faux": [
+    "Frodon",
+    "Aragorn",
+    "Gandalf"
+   ],
+   "explFaux": [
+    "Il hérite de l’anneau plus tard.",
+    "C’est un homme.",
+    "C’est le magicien."
+   ],
+   "orale": "L’histoire s’appelle « Le Hobbit ».",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-266",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Dans les livres de C. S. Lewis, par quel meuble entre-t-on à Narnia ?",
+   "bonne": "Une armoire",
+   "faux": [
+    "Un coffre",
+    "Un miroir",
+    "Une cheminée"
+   ],
+   "explFaux": [
+    "Ce n’est pas le passage.",
+    "C’est le passage d’Alice.",
+    "Ce n’est pas le passage."
+   ],
+   "orale": "Lucy y découvre un pays enneigé.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-267",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel auteur a créé la série « Kamo » et la saga Malaussène ?",
+   "bonne": "Daniel Pennac",
+   "faux": [
+    "Claude Ponti",
+    "Susie Morgenstern",
+    "Marie-Aude Murail"
+   ],
+   "explFaux": [
+    "Il fait des albums illustrés.",
+    "Elle a écrit d’autres romans jeunesse.",
+    "Elle a écrit « Oh, boy ! »."
+   ],
+   "orale": "Pennac a aussi écrit « Chagrin d’école ».",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-268",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Qui a créé la BD « Boule et Bill » ?",
+   "bonne": "Roba",
+   "faux": [
+    "Franquin",
+    "Peyo",
+    "Morris"
+   ],
+   "explFaux": [
+    "Il a créé Gaston.",
+    "Il a créé les Schtroumpfs.",
+    "Il a créé Lucky Luke."
+   ],
+   "orale": "Bill est un cocker.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-269",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Qui a créé Gaston Lagaffe ?",
+   "bonne": "Franquin",
+   "faux": [
+    "Roba",
+    "Hergé",
+    "Zep"
+   ],
+   "explFaux": [
+    "Il a créé Boule et Bill.",
+    "Il a créé Tintin.",
+    "Il a créé Titeuf."
+   ],
+   "orale": "Gaston travaille à la rédaction de Spirou.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-270",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Comment appelle-t-on une courte histoire avec des animaux et une morale ?",
+   "bonne": "Une fable",
+   "faux": [
+    "Un roman",
+    "Une biographie",
+    "Un reportage"
+   ],
+   "explFaux": [
+    "Il est long.",
+    "Elle raconte une vie.",
+    "Il raconte des faits."
+   ],
+   "orale": "La Fontaine en a écrit beaucoup.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-271",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel nom porte une pièce de théâtre qui fait rire ?",
+   "bonne": "Une comédie",
+   "faux": [
+    "Une tragédie",
+    "Une épopée",
+    "Une élégie"
+   ],
+   "explFaux": [
+    "Elle finit mal et émeut.",
+    "C’est un long récit héroïque.",
+    "C’est un poème plaintif."
+   ],
+   "orale": "Molière a écrit de nombreuses comédies.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-272",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Comment appelle-t-on les indications de jeu écrites dans une pièce ?",
+   "bonne": "Les didascalies",
+   "faux": [
+    "Les répliques",
+    "Les strophes",
+    "Les chapitres"
+   ],
+   "explFaux": [
+    "Ce sont les paroles.",
+    "Elles sont dans les poèmes.",
+    "Ils sont dans les romans."
+   ],
+   "orale": "Elles sont souvent en italique.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-273",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Comment appelle-t-on un groupe de vers dans un poème ?",
+   "bonne": "Une strophe",
+   "faux": [
+    "Un paragraphe",
+    "Une scène",
+    "Une bulle"
+   ],
+   "explFaux": [
+    "Il concerne la prose.",
+    "Elle est au théâtre.",
+    "Elle est en BD."
+   ],
+   "orale": "Les strophes sont séparées par un espace.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-274",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Que fait un artiste qui peint « à l’aquarelle » ?",
+   "bonne": "Il utilise des couleurs diluées à l’eau",
+   "faux": [
+    "Il taille de la pierre",
+    "Il assemble des tesselles",
+    "Il grave du métal"
+   ],
+   "explFaux": [
+    "C’est de la sculpture.",
+    "C’est de la mosaïque.",
+    "C’est de la gravure."
+   ],
+   "orale": "L’aquarelle est légère et transparente.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-275",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Comment appelle-t-on une image faite de petits morceaux de pierre ou de verre ?",
+   "bonne": "Une mosaïque",
+   "faux": [
+    "Une fresque",
+    "Une tapisserie",
+    "Une estampe"
+   ],
+   "explFaux": [
+    "Elle est peinte.",
+    "Elle est tissée.",
+    "Elle est imprimée."
+   ],
+   "orale": "Les Romains en ornaient leurs sols.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-276",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel instrument a des pédales et de longues cordes verticales ?",
+   "bonne": "La harpe",
+   "faux": [
+    "Le violoncelle",
+    "L’orgue",
+    "La contrebasse"
+   ],
+   "explFaux": [
+    "Il n’a pas de pédales.",
+    "Il a des tuyaux.",
+    "Elle n’a pas de pédales."
+   ],
+   "orale": "La harpe de concert a sept pédales.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-277",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le plus grand instrument à cordes frottées de l’orchestre ?",
+   "bonne": "La contrebasse",
+   "faux": [
+    "Le violoncelle",
+    "L’alto",
+    "Le violon"
+   ],
+   "explFaux": [
+    "Il est plus petit.",
+    "Il est à peine plus grand que le violon.",
+    "C’est le plus petit."
+   ],
+   "orale": "On en joue debout ou sur un haut tabouret.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-278",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Qui a composé « Pierre et le Loup » ?",
+   "bonne": "Prokofiev",
+   "faux": [
+    "Tchaïkovski",
+    "Saint-Saëns",
+    "Mozart"
+   ],
+   "explFaux": [
+    "Il a composé « Casse-Noisette ».",
+    "Il a composé « Le Carnaval des animaux ».",
+    "Il n’en est pas l’auteur."
+   ],
+   "orale": "Chaque personnage a son instrument.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-279",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Qui a composé « Le Carnaval des animaux » ?",
+   "bonne": "Saint-Saëns",
+   "faux": [
+    "Prokofiev",
+    "Debussy",
+    "Ravel"
+   ],
+   "explFaux": [
+    "Il a composé « Pierre et le Loup ».",
+    "Il a composé « Children’s Corner ».",
+    "Il a composé « Ma mère l’Oye »."
+   ],
+   "orale": "Le cygne y est joué au violoncelle.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-280",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Comment appelle-t-on un chanteur à la voix la plus grave ?",
+   "bonne": "Une basse",
+   "faux": [
+    "Un ténor",
+    "Un baryton",
+    "Un soprano"
+   ],
+   "explFaux": [
+    "C’est une voix aiguë d’homme.",
+    "C’est une voix moyenne.",
+    "C’est la voix la plus aiguë."
+   ],
+   "orale": "La basse descend très bas.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-281",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « Le Père Goriot » ?",
+   "bonne": "Balzac",
+   "faux": [
+    "Stendhal",
+    "Flaubert",
+    "Zola"
+   ],
+   "explFaux": [
+    "Il a écrit « La Chartreuse de Parme ».",
+    "Il a écrit « L’Éducation sentimentale ».",
+    "Il a écrit « L’Assommoir »."
+   ],
+   "orale": "Rastignac y fait ses débuts.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-282",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « Bel-Ami » ?",
+   "bonne": "Maupassant",
+   "faux": [
+    "Zola",
+    "Daudet",
+    "Balzac"
+   ],
+   "explFaux": [
+    "Il a écrit « La Curée ».",
+    "Il a écrit « Le Nabab ».",
+    "Il était mort avant."
+   ],
+   "orale": "Georges Duroy gravit l’échelle sociale.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-283",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « L’Assommoir » ?",
+   "bonne": "Zola",
+   "faux": [
+    "Victor Hugo",
+    "Maupassant",
+    "Les Goncourt"
+   ],
+   "explFaux": [
+    "Il n’en est pas l’auteur.",
+    "Il a écrit « Une vie ».",
+    "Ils ont écrit « Germinie Lacerteux »."
+   ],
+   "orale": "Gervaise en est l’héroïne.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-284",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « Phèdre » ?",
+   "bonne": "Racine",
+   "faux": [
+    "Corneille",
+    "Molière",
+    "Marivaux"
+   ],
+   "explFaux": [
+    "Il a écrit « Horace ».",
+    "Il a écrit « Tartuffe ».",
+    "Il a écrit « L’Île des esclaves »."
+   ],
+   "orale": "La pièce date de 1677.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-285",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « Le Malade imaginaire » ?",
+   "bonne": "Molière",
+   "faux": [
+    "Beaumarchais",
+    "Marivaux",
+    "Racine"
+   ],
+   "explFaux": [
+    "Il a écrit « Le Barbier de Séville ».",
+    "Il a écrit « La Dispute ».",
+    "Il a écrit « Les Plaideurs »."
+   ],
+   "orale": "Argan se croit malade.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-286",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel personnage de Molière est un faux dévot ?",
+   "bonne": "Tartuffe",
+   "faux": [
+    "Harpagon",
+    "Alceste",
+    "Scapin"
+   ],
+   "explFaux": [
+    "C’est l’avare.",
+    "C’est le misanthrope.",
+    "C’est un valet rusé."
+   ],
+   "orale": "Tartuffe trompe Orgon.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-287",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « Le Mariage de Figaro » ?",
+   "bonne": "Beaumarchais",
+   "faux": [
+    "Marivaux",
+    "Voltaire",
+    "Diderot"
+   ],
+   "explFaux": [
+    "Il n’en est pas l’auteur.",
+    "Il a écrit « Zaïre ».",
+    "Il a écrit « Le Père de famille »."
+   ],
+   "orale": "Mozart en a tiré un opéra.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-288",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « Lorenzaccio » ?",
+   "bonne": "Musset",
+   "faux": [
+    "Victor Hugo",
+    "Dumas fils",
+    "Vigny"
+   ],
+   "explFaux": [
+    "Il a écrit « Ruy Blas ».",
+    "Il a écrit « La Dame aux camélias ».",
+    "Il a écrit « Chatterton »."
+   ],
+   "orale": "La pièce se passe à Florence.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-289",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « Ruy Blas » ?",
+   "bonne": "Victor Hugo",
+   "faux": [
+    "Musset",
+    "Dumas",
+    "Rostand"
+   ],
+   "explFaux": [
+    "Il a écrit « On ne badine pas avec l’amour ».",
+    "Il a écrit « Antony ».",
+    "Il a écrit « L’Aiglon »."
+   ],
+   "orale": "Un valet aime une reine.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-290",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « Le Lac », célèbre poème romantique ?",
+   "bonne": "Lamartine",
+   "faux": [
+    "Hugo",
+    "Vigny",
+    "Nerval"
+   ],
+   "explFaux": [
+    "Il n’en est pas l’auteur.",
+    "Il a écrit « La Mort du loup ».",
+    "Il a écrit « El Desdichado »."
+   ],
+   "orale": "Le poète y voudrait suspendre le temps.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-291",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel mouvement littéraire Victor Hugo a-t-il mené ?",
+   "bonne": "Le romantisme",
+   "faux": [
+    "Le naturalisme",
+    "Le surréalisme",
+    "Le classicisme"
+   ],
+   "explFaux": [
+    "Zola en est le chef.",
+    "Breton en est le chef.",
+    "Il est du 17e siècle."
+   ],
+   "orale": "La bataille d’« Hernani » est célèbre.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-292",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel mouvement Zola a-t-il mené ?",
+   "bonne": "Le naturalisme",
+   "faux": [
+    "Le romantisme",
+    "Le symbolisme",
+    "Le Parnasse"
+   ],
+   "explFaux": [
+    "Hugo en fut le chef.",
+    "Mallarmé y est associé.",
+    "Leconte de Lisle y est associé."
+   ],
+   "orale": "Il veut observer la société comme un savant.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-293",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qui a peint « Le Radeau de la Méduse » ?",
+   "bonne": "Géricault",
+   "faux": [
+    "Delacroix",
+    "David",
+    "Ingres"
+   ],
+   "explFaux": [
+    "Il a peint « La Mort de Sardanapale ».",
+    "Il a peint « La Mort de Marat ».",
+    "Il a peint « La Grande Odalisque »."
+   ],
+   "orale": "Le tableau évoque un naufrage de 1816.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-294",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qui a peint « La Mort de Marat » ?",
+   "bonne": "Jacques-Louis David",
+   "faux": [
+    "Géricault",
+    "Ingres",
+    "Delacroix"
+   ],
+   "explFaux": [
+    "Il n’en est pas l’auteur.",
+    "Il fut l’élève de David.",
+    "Il n’en est pas l’auteur."
+   ],
+   "orale": "Marat est représenté dans sa baignoire.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-295",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qui a peint « La Ronde de nuit » ?",
+   "bonne": "Rembrandt",
+   "faux": [
+    "Vermeer",
+    "Frans Hals",
+    "Rubens"
+   ],
+   "explFaux": [
+    "Il a peint « La Laitière ».",
+    "Il a peint d’autres portraits de groupe.",
+    "Il est flamand."
+   ],
+   "orale": "La toile est à Amsterdam.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-296",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qui a peint « La Laitière » ?",
+   "bonne": "Vermeer",
+   "faux": [
+    "Rembrandt",
+    "Millet",
+    "Chardin"
+   ],
+   "explFaux": [
+    "Il n’en est pas l’auteur.",
+    "Il a peint « Les Glaneuses ».",
+    "Il a peint « Le Bénédicité »."
+   ],
+   "orale": "Elle verse du lait avec calme.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-297",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qui a peint « Les Glaneuses » ?",
+   "bonne": "Jean-François Millet",
+   "faux": [
+    "Courbet",
+    "Corot",
+    "Rosa Bonheur"
+   ],
+   "explFaux": [
+    "Il a peint « Les Casseurs de pierres ».",
+    "Il a peint des paysages vaporeux.",
+    "Elle a peint « Labourage nivernais »."
+   ],
+   "orale": "La toile date de 1857.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-298",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel peintre a réalisé « Impression, soleil levant » ?",
+   "bonne": "Monet",
+   "faux": [
+    "Manet",
+    "Sisley",
+    "Boudin"
+   ],
+   "explFaux": [
+    "Il n’en est pas l’auteur.",
+    "Il peignait aussi des paysages.",
+    "Il fut un maître de Monet."
+   ],
+   "orale": "La vue est celle du port du Havre.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-299",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel peintre français est parti peindre à Tahiti ?",
+   "bonne": "Gauguin",
+   "faux": [
+    "Van Gogh",
+    "Cézanne",
+    "Toulouse-Lautrec"
+   ],
+   "explFaux": [
+    "Il a peint à Arles.",
+    "Il a peint en Provence.",
+    "Il a peint à Paris."
+   ],
+   "orale": "Il mourut aux Marquises.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-300",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle montagne provençale Cézanne a-t-il souvent peinte ?",
+   "bonne": "La Sainte-Victoire",
+   "faux": [
+    "Le mont Ventoux",
+    "La Sainte-Baume",
+    "Le Luberon"
+   ],
+   "explFaux": [
+    "Ce n’est pas son motif principal.",
+    "Ce n’est pas son motif.",
+    "Ce n’est pas son motif."
+   ],
+   "orale": "Il l’a représentée des dizaines de fois.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-301",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « Ulysse », roman irlandais suivant une journée à Dublin ?",
+   "bonne": "James Joyce",
+   "faux": [
+    "Samuel Beckett",
+    "Oscar Wilde",
+    "Yeats"
+   ],
+   "explFaux": [
+    "Il a écrit « Molloy ».",
+    "Il était mort.",
+    "C’est surtout un poète."
+   ],
+   "orale": "Le 16 juin est fêté comme le Bloomsday.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-302",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « Mrs Dalloway » ?",
+   "bonne": "Virginia Woolf",
+   "faux": [
+    "Katherine Mansfield",
+    "E. M. Forster",
+    "Jane Austen"
+   ],
+   "explFaux": [
+    "Elle écrivait surtout des nouvelles.",
+    "Il a écrit « Route des Indes ».",
+    "Elle vécut un siècle avant."
+   ],
+   "orale": "Le roman suit une journée à Londres.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-303",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « La Montagne magique » ?",
+   "bonne": "Thomas Mann",
+   "faux": [
+    "Hermann Hesse",
+    "Robert Musil",
+    "Stefan Zweig"
+   ],
+   "explFaux": [
+    "Il a écrit « Siddhartha ».",
+    "Il a écrit « L’Homme sans qualités ».",
+    "Il a écrit « Le Joueur d’échecs »."
+   ],
+   "orale": "Le héros séjourne dans un sanatorium.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-304",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « Le Joueur d’échecs » ?",
+   "bonne": "Stefan Zweig",
+   "faux": [
+    "Thomas Mann",
+    "Arthur Schnitzler",
+    "Joseph Roth"
+   ],
+   "explFaux": [
+    "Il n’en est pas l’auteur.",
+    "Il a écrit « La Ronde ».",
+    "Il a écrit « La Marche de Radetzky »."
+   ],
+   "orale": "Ce fut l’un de ses derniers textes.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-305",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « Le Nom de la rose » ?",
+   "bonne": "Umberto Eco",
+   "faux": [
+    "Italo Calvino",
+    "Primo Levi",
+    "Elsa Morante"
+   ],
+   "explFaux": [
+    "Il a écrit « Le Baron perché ».",
+    "Il a écrit « Si c’est un homme ».",
+    "Elle a écrit « La Storia »."
+   ],
+   "orale": "Une enquête dans une abbaye médiévale.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-306",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « Si c’est un homme » ?",
+   "bonne": "Primo Levi",
+   "faux": [
+    "Elie Wiesel",
+    "Jorge Semprun",
+    "Robert Antelme"
+   ],
+   "explFaux": [
+    "Il a écrit « La Nuit ».",
+    "Il a écrit « L’Écriture ou la Vie ».",
+    "Il a écrit « L’Espèce humaine »."
+   ],
+   "orale": "Il témoigne d’Auschwitz.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-307",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « Le Procès » ?",
+   "bonne": "Kafka",
+   "faux": [
+    "Camus",
+    "Orwell",
+    "Sartre"
+   ],
+   "explFaux": [
+    "Il a écrit « La Chute ».",
+    "Il a écrit « 1984 ».",
+    "Il a écrit « Le Mur »."
+   ],
+   "orale": "Joseph K. est arrêté sans savoir pourquoi.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-308",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « Lolita » ?",
+   "bonne": "Vladimir Nabokov",
+   "faux": [
+    "Boris Pasternak",
+    "Soljenitsyne",
+    "Boulgakov"
+   ],
+   "explFaux": [
+    "Il a écrit « Le Docteur Jivago ».",
+    "Il a écrit « L’Archipel du Goulag ».",
+    "Il a écrit « Le Maître et Marguerite »."
+   ],
+   "orale": "Nabokov écrivit ce roman en anglais.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-309",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « Le Docteur Jivago » ?",
+   "bonne": "Boris Pasternak",
+   "faux": [
+    "Soljenitsyne",
+    "Cholokhov",
+    "Gorki"
+   ],
+   "explFaux": [
+    "Il a écrit « Le Pavillon des cancéreux ».",
+    "Il a écrit « Le Don paisible ».",
+    "Il a écrit « La Mère »."
+   ],
+   "orale": "L’auteur reçut le Nobel en 1958.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-310",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « Le Maître et Marguerite » ?",
+   "bonne": "Boulgakov",
+   "faux": [
+    "Pasternak",
+    "Gogol",
+    "Nabokov"
+   ],
+   "explFaux": [
+    "Il n’en est pas l’auteur.",
+    "Il vécut au 19e siècle.",
+    "Il n’en est pas l’auteur."
+   ],
+   "orale": "Le diable visite Moscou.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-311",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « Gatsby le Magnifique » ?",
+   "bonne": "F. Scott Fitzgerald",
+   "faux": [
+    "Hemingway",
+    "Dos Passos",
+    "Steinbeck"
+   ],
+   "explFaux": [
+    "Il a écrit « Le soleil se lève aussi ».",
+    "Il a écrit « Manhattan Transfer ».",
+    "Il a écrit « À l’est d’Éden »."
+   ],
+   "orale": "Le roman peint les années folles.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-312",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « Sur la route » ?",
+   "bonne": "Jack Kerouac",
+   "faux": [
+    "Allen Ginsberg",
+    "William Burroughs",
+    "Bukowski"
+   ],
+   "explFaux": [
+    "Il a écrit « Howl ».",
+    "Il a écrit « Le Festin nu ».",
+    "Il a écrit « Women »."
+   ],
+   "orale": "C’est un texte phare de la Beat Generation.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-313",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « Beloved » ?",
+   "bonne": "Toni Morrison",
+   "faux": [
+    "Alice Walker",
+    "Maya Angelou",
+    "Zadie Smith"
+   ],
+   "explFaux": [
+    "Elle a écrit « La Couleur pourpre ».",
+    "Elle a écrit « Je sais pourquoi chante l’oiseau en cage ».",
+    "Elle a écrit « Sourires de loup »."
+   ],
+   "orale": "Morrison eut le Nobel en 1993.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-314",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « Americanah » ?",
+   "bonne": "Chimamanda Ngozi Adichie",
+   "faux": [
+    "Toni Morrison",
+    "Zadie Smith",
+    "Ahmadou Kourouma"
+   ],
+   "explFaux": [
+    "Elle n’en est pas l’autrice.",
+    "Elle est britannique.",
+    "Il a écrit « Allah n’est pas obligé »."
+   ],
+   "orale": "L’autrice est nigériane.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-315",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « Petit Pays » ?",
+   "bonne": "Gaël Faye",
+   "faux": [
+    "Alain Mabanckou",
+    "Léonora Miano",
+    "David Diop"
+   ],
+   "explFaux": [
+    "Il a écrit « Verre cassé ».",
+    "Elle a écrit « La Saison de l’ombre ».",
+    "Il a écrit « Frère d’âme »."
+   ],
+   "orale": "Le roman évoque le Burundi.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-316",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quelle autrice a écrit « Chanson douce », prix Goncourt 2016 ?",
+   "bonne": "Leïla Slimani",
+   "faux": [
+    "Delphine de Vigan",
+    "Lydie Salvayre",
+    "Marie NDiaye"
+   ],
+   "explFaux": [
+    "Elle a écrit « D’après une histoire vraie ».",
+    "Elle eut le prix en 2014.",
+    "Elle eut le prix en 2009."
+   ],
+   "orale": "L’histoire d’une nourrice.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-317",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quel auteur français a reçu le Nobel de littérature en 2014 ?",
+   "bonne": "Patrick Modiano",
+   "faux": [
+    "Le Clézio",
+    "Annie Ernaux",
+    "Claude Simon"
+   ],
+   "explFaux": [
+    "Il l’a reçu en 2008.",
+    "Elle l’a reçu en 2022.",
+    "Il l’a reçu en 1985."
+   ],
+   "orale": "Modiano explore la mémoire et l’Occupation.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-318",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quel auteur a reçu le Nobel en 2008, né à Nice ?",
+   "bonne": "J. M. G. Le Clézio",
+   "faux": [
+    "Modiano",
+    "Claude Simon",
+    "Saint-John Perse"
+   ],
+   "explFaux": [
+    "Il l’a reçu en 2014.",
+    "Il est né à Madagascar.",
+    "Il est né en Guadeloupe."
+   ],
+   "orale": "Il a écrit « Désert ».",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-319",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quel auteur a refusé le prix Nobel de littérature en 1964 ?",
+   "bonne": "Sartre",
+   "faux": [
+    "Camus",
+    "Beckett",
+    "Malraux"
+   ],
+   "explFaux": [
+    "Il l’a accepté en 1957.",
+    "Il l’a reçu en 1969.",
+    "Il ne l’a pas reçu."
+   ],
+   "orale": "Sartre refusait les distinctions officielles.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-320",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quel fut le premier Français lauréat du Nobel de littérature, en 1901 ?",
+   "bonne": "Sully Prudhomme",
+   "faux": [
+    "Frédéric Mistral",
+    "Anatole France",
+    "Victor Hugo"
+   ],
+   "explFaux": [
+    "Il le reçut en 1904.",
+    "Il le reçut en 1921.",
+    "Il était mort."
+   ],
+   "orale": "C’était la toute première édition du prix.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-321",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « Manon Lescaut » ?",
+   "bonne": "L’abbé Prévost",
+   "faux": [
+    "Laclos",
+    "Marivaux",
+    "Restif de La Bretonne"
+   ],
+   "explFaux": [
+    "Il a écrit « Les Liaisons dangereuses ».",
+    "Il a écrit « Le Paysan parvenu ».",
+    "Il a écrit « Les Nuits de Paris »."
+   ],
+   "orale": "Des Grieux suit Manon jusqu’en Amérique.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-322",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « Paul et Virginie » ?",
+   "bonne": "Bernardin de Saint-Pierre",
+   "faux": [
+    "Chateaubriand",
+    "Rousseau",
+    "Florian"
+   ],
+   "explFaux": [
+    "Il a écrit « René ».",
+    "Il a écrit « La Nouvelle Héloïse ».",
+    "Il a écrit des fables."
+   ],
+   "orale": "L’action se passe à l’île de France, aujourd’hui Maurice.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-323",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « Les Mémoires d’outre-tombe » ?",
+   "bonne": "Chateaubriand",
+   "faux": [
+    "Saint-Simon",
+    "Lamartine",
+    "Benjamin Constant"
+   ],
+   "explFaux": [
+    "Il a écrit des Mémoires sur la cour.",
+    "Il a écrit « Graziella ».",
+    "Il a écrit « Adolphe »."
+   ],
+   "orale": "L’œuvre fut publiée après sa mort.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-324",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « Adolphe » ?",
+   "bonne": "Benjamin Constant",
+   "faux": [
+    "Senancour",
+    "Chateaubriand",
+    "Musset"
+   ],
+   "explFaux": [
+    "Il a écrit « Oberman ».",
+    "Il a écrit « Atala ».",
+    "Il a écrit « La Confession d’un enfant du siècle »."
+   ],
+   "orale": "C’est un roman d’analyse.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-325",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « La Chartreuse de Parme » ?",
+   "bonne": "Stendhal",
+   "faux": [
+    "Balzac",
+    "Mérimée",
+    "Dumas"
+   ],
+   "explFaux": [
+    "Il l’a admirée sans l’écrire.",
+    "Il a écrit « Colomba ».",
+    "Il n’en est pas l’auteur."
+   ],
+   "orale": "Fabrice del Dongo en est le héros.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-326",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « Les Faux-Monnayeurs » ?",
+   "bonne": "André Gide",
+   "faux": [
+    "Proust",
+    "Mauriac",
+    "Cocteau"
+   ],
+   "explFaux": [
+    "Il a écrit « Sodome et Gomorrhe ».",
+    "Il a écrit « Génitrix ».",
+    "Il a écrit « Les Enfants terribles »."
+   ],
+   "orale": "C’est un roman sur le roman.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-327",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « La Condition humaine » ?",
+   "bonne": "André Malraux",
+   "faux": [
+    "Camus",
+    "Bernanos",
+    "Montherlant"
+   ],
+   "explFaux": [
+    "Il n’en est pas l’auteur.",
+    "Il a écrit « Sous le soleil de Satan ».",
+    "Il a écrit « Les Jeunes Filles »."
+   ],
+   "orale": "Le roman eut le Goncourt en 1933.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-328",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « Les Mandarins » ?",
+   "bonne": "Simone de Beauvoir",
+   "faux": [
+    "Sartre",
+    "Elsa Triolet",
+    "Françoise Sagan"
+   ],
+   "explFaux": [
+    "Il a écrit « Les Chemins de la liberté ».",
+    "Elle eut le Goncourt avec un autre livre.",
+    "Elle n’en est pas l’autrice."
+   ],
+   "orale": "Le roman eut le Goncourt en 1954.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-329",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « La Vie mode d’emploi » ?",
+   "bonne": "Georges Perec",
+   "faux": [
+    "Raymond Queneau",
+    "Michel Butor",
+    "Robbe-Grillet"
+   ],
+   "explFaux": [
+    "Il a écrit « Exercices de style ».",
+    "Il a écrit « La Modification ».",
+    "Il a écrit « La Jalousie »."
+   ],
+   "orale": "Perec était membre de l’Oulipo.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-330",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « Exercices de style » ?",
+   "bonne": "Raymond Queneau",
+   "faux": [
+    "Georges Perec",
+    "Boris Vian",
+    "Ionesco"
+   ],
+   "explFaux": [
+    "Il a écrit « La Disparition ».",
+    "Il a écrit « L’Arrache-cœur ».",
+    "Il a écrit « La Leçon »."
+   ],
+   "orale": "La même histoire racontée de 99 façons.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-331",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quel roman de Perec est écrit sans la lettre « e » ?",
+   "bonne": "La Disparition",
+   "faux": [
+    "Les Choses",
+    "W ou le Souvenir d’enfance",
+    "Les Revenentes"
+   ],
+   "explFaux": [
+    "Le livre utilise tout l’alphabet.",
+    "Il utilise la lettre e.",
+    "Ce texte n’emploie que la voyelle e."
+   ],
+   "orale": "C’est un célèbre lipogramme.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-332",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Qui a peint « L’Origine du monde », exposé à Orsay ?",
+   "bonne": "Courbet",
+   "faux": [
+    "Manet",
+    "Ingres",
+    "Degas"
+   ],
+   "explFaux": [
+    "Il a peint « Olympia ».",
+    "Il a peint « La Source ».",
+    "Il a peint « L’Absinthe »."
+   ],
+   "orale": "Courbet est le chef du réalisme.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-333",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Qui a peint « Olympia » ?",
+   "bonne": "Édouard Manet",
+   "faux": [
+    "Courbet",
+    "Ingres",
+    "Renoir"
+   ],
+   "explFaux": [
+    "Il n’en est pas l’auteur.",
+    "Il a peint « La Grande Odalisque ».",
+    "Il a peint « Le Moulin de la Galette »."
+   ],
+   "orale": "La toile choqua au Salon de 1865.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-334",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Qui a peint « Le Bal du moulin de la Galette » ?",
+   "bonne": "Renoir",
+   "faux": [
+    "Toulouse-Lautrec",
+    "Manet",
+    "Caillebotte"
+   ],
+   "explFaux": [
+    "Il a peint le Moulin-Rouge.",
+    "Il n’en est pas l’auteur.",
+    "Il a peint « Les Raboteurs de parquet »."
+   ],
+   "orale": "La scène se passe à Montmartre.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-335",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quel peintre russe est un pionnier de l’abstraction ?",
+   "bonne": "Kandinsky",
+   "faux": [
+    "Chagall",
+    "Répine",
+    "Soutine"
+   ],
+   "explFaux": [
+    "Il resta figuratif.",
+    "C’est un peintre réaliste.",
+    "Il resta figuratif."
+   ],
+   "orale": "Il associait couleurs et musique.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-336",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Qui a créé le ready-made « Fontaine » en 1917 ?",
+   "bonne": "Marcel Duchamp",
+   "faux": [
+    "Man Ray",
+    "Francis Picabia",
+    "Jean Arp"
+   ],
+   "explFaux": [
+    "Il est connu pour la photographie.",
+    "Il n’en est pas l’auteur.",
+    "Il créait des formes organiques."
+   ],
+   "orale": "C’est un urinoir renversé et signé.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-337",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quel sculpteur suisse est célèbre pour ses figures filiformes ?",
+   "bonne": "Giacometti",
+   "faux": [
+    "Brancusi",
+    "Calder",
+    "Henry Moore"
+   ],
+   "explFaux": [
+    "Il est roumain et aux formes épurées.",
+    "Il est américain et fait des mobiles.",
+    "Il est britannique aux formes massives."
+   ],
+   "orale": "« L’Homme qui marche » en est l’exemple.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-338",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Qui a inventé les mobiles en sculpture ?",
+   "bonne": "Alexander Calder",
+   "faux": [
+    "Giacometti",
+    "Tinguely",
+    "Brancusi"
+   ],
+   "explFaux": [
+    "Il n’en est pas l’inventeur.",
+    "Il fait des machines animées.",
+    "Il n’en est pas l’inventeur."
+   ],
+   "orale": "Ses formes bougent avec l’air.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-339",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quel architecte a conçu le musée Guggenheim de New York ?",
+   "bonne": "Frank Lloyd Wright",
+   "faux": [
+    "Frank Gehry",
+    "Mies van der Rohe",
+    "Renzo Piano"
+   ],
+   "explFaux": [
+    "Il a conçu celui de Bilbao.",
+    "Il n’en est pas l’auteur.",
+    "Il n’en est pas l’auteur."
+   ],
+   "orale": "Le bâtiment est en spirale.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-340",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quel duo d’architectes, avec Gianfranco Franchini, a conçu le Centre Pompidou ?",
+   "bonne": "Piano et Rogers",
+   "faux": [
+    "Herzog et de Meuron",
+    "Portzamparc et Nouvel",
+    "Perret et Sauvage"
+   ],
+   "explFaux": [
+    "Ils ont conçu la Tate Modern rénovée.",
+    "Ils n’en sont pas les auteurs.",
+    "Ils sont d’une autre époque."
+   ],
+   "orale": "Le centre ouvrit en 1977.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-341",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « Le Château de ma mère » ?",
+   "bonne": "Marcel Pagnol",
+   "faux": [
+    "Jean Giono",
+    "Alphonse Daudet",
+    "Hervé Bazin"
+   ],
+   "explFaux": [
+    "Il a écrit « Colline ».",
+    "Il a écrit « Tartarin de Tarascon ».",
+    "Il a écrit « Qui j’ose aimer »."
+   ],
+   "orale": "C’est la suite de « La Gloire de mon père ».",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-342",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « Tartarin de Tarascon » ?",
+   "bonne": "Alphonse Daudet",
+   "faux": [
+    "Pagnol",
+    "Mistral",
+    "Jules Vallès"
+   ],
+   "explFaux": [
+    "Il n’en est pas l’auteur.",
+    "Il a écrit « Mireille ».",
+    "Il n’en est pas l’auteur."
+   ],
+   "orale": "Tartarin raconte ses exploits.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-343",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quel poète provençal a écrit « Mireille » et reçu le Nobel ?",
+   "bonne": "Frédéric Mistral",
+   "faux": [
+    "Daudet",
+    "Théodore Aubanel",
+    "Joseph Roumanille"
+   ],
+   "explFaux": [
+    "Il n’a pas eu le Nobel.",
+    "Il n’a pas eu le Nobel.",
+    "Il n’a pas eu le Nobel."
+   ],
+   "orale": "Gounod en a tiré un opéra.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-344",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « Le Feu », roman sur la Grande Guerre ?",
+   "bonne": "Henri Barbusse",
+   "faux": [
+    "Roland Dorgelès",
+    "Maurice Genevoix",
+    "Georges Duhamel"
+   ],
+   "explFaux": [
+    "Il a écrit « Les Croix de bois ».",
+    "Il a écrit « Ceux de 14 ».",
+    "Il a écrit « Civilisation »."
+   ],
+   "orale": "Le livre eut le Goncourt en 1916.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-345",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « Les Croix de bois » ?",
+   "bonne": "Roland Dorgelès",
+   "faux": [
+    "Barbusse",
+    "Genevoix",
+    "Jean Giraudoux"
+   ],
+   "explFaux": [
+    "Il a écrit « Le Feu ».",
+    "Il n’en est pas l’auteur.",
+    "Il n’en est pas l’auteur."
+   ],
+   "orale": "C’est un grand témoignage des tranchées.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-346",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « Knock ou le Triomphe de la médecine » ?",
+   "bonne": "Jules Romains",
+   "faux": [
+    "Sacha Guitry",
+    "Marcel Pagnol",
+    "Courteline"
+   ],
+   "explFaux": [
+    "Il n’en est pas l’auteur.",
+    "Il a écrit « Topaze ».",
+    "Il a écrit « Boubouroche »."
+   ],
+   "orale": "Louis Jouvet a immortalisé le rôle.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-347",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « Thérèse Desqueyroux » ?",
+   "bonne": "François Mauriac",
+   "faux": [
+    "Julien Green",
+    "Bernanos",
+    "Colette"
+   ],
+   "explFaux": [
+    "Il a écrit « Adrienne Mesurat ».",
+    "Il a écrit « Journal d’un curé de campagne ».",
+    "Elle n’en est pas l’autrice."
+   ],
+   "orale": "L’histoire se déroule dans les Landes.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-348",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « Le Lion » et coécrit « Le Chant des partisans » ?",
+   "bonne": "Joseph Kessel",
+   "faux": [
+    "Maurice Genevoix",
+    "Romain Gary",
+    "Pierre Benoit"
+   ],
+   "explFaux": [
+    "Il n’en est pas l’auteur.",
+    "Il a écrit « Les Racines du ciel ».",
+    "Il a écrit « L’Atlantide »."
+   ],
+   "orale": "Kessel fut aviateur et reporter.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-349",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « L’Atlantide » en 1919 ?",
+   "bonne": "Pierre Benoit",
+   "faux": [
+    "Jules Verne",
+    "Claude Farrère",
+    "Pierre Loti"
+   ],
+   "explFaux": [
+    "Il était mort.",
+    "Il a écrit « La Bataille ».",
+    "Il a écrit « Pêcheur d’Islande »."
+   ],
+   "orale": "La reine Antinéa y règne au Sahara.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-350",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « Pêcheur d’Islande » ?",
+   "bonne": "Pierre Loti",
+   "faux": [
+    "Victor Hugo",
+    "Roger Vercel",
+    "Henri Queffélec"
+   ],
+   "explFaux": [
+    "Il a écrit « Les Travailleurs de la mer ».",
+    "Il a écrit « Remorques ».",
+    "Il a écrit « Un recteur de l’île de Sein »."
+   ],
+   "orale": "Le roman se passe en Bretagne.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-351",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « La Bicyclette bleue » ?",
+   "bonne": "Régine Deforges",
+   "faux": [
+    "Benoîte Groult",
+    "Juliette Benzoni",
+    "Françoise Bourdin"
+   ],
+   "explFaux": [
+    "Elle a écrit « Les Vaisseaux du cœur ».",
+    "Elle a écrit « Catherine ».",
+    "Elle écrit d’autres sagas."
+   ],
+   "orale": "La saga se déroule pendant l’Occupation.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-352",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « Angélique, marquise des anges » ?",
+   "bonne": "Anne et Serge Golon",
+   "faux": [
+    "Juliette Benzoni",
+    "Maurice Druon",
+    "Cécil Saint-Laurent"
+   ],
+   "explFaux": [
+    "Elle a écrit « Marianne ».",
+    "Il a écrit « Les Rois maudits ».",
+    "Il a écrit « Caroline chérie »."
+   ],
+   "orale": "La série compte de nombreux volumes.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-353",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « Les Thibault » ?",
+   "bonne": "Roger Martin du Gard",
+   "faux": [
+    "Georges Duhamel",
+    "Jules Romains",
+    "Romain Rolland"
+   ],
+   "explFaux": [
+    "Il a écrit la « Chronique des Pasquier ».",
+    "Il a écrit « Les Hommes de bonne volonté ».",
+    "Il a écrit « L’Âme enchantée »."
+   ],
+   "orale": "L’auteur reçut le Nobel en 1937.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-354",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit les paroles de la chanson « Les Feuilles mortes » ?",
+   "bonne": "Jacques Prévert",
+   "faux": [
+    "Joseph Kosma",
+    "Aragon",
+    "Trenet"
+   ],
+   "explFaux": [
+    "Il en a composé la musique.",
+    "Il n’en est pas l’auteur.",
+    "Il n’en est pas l’auteur."
+   ],
+   "orale": "La chanson est devenue un standard mondial.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-355",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Qui a dessiné l’affiche « Dubo, Dubon, Dubonnet » ?",
+   "bonne": "Cassandre",
+   "faux": [
+    "Savignac",
+    "Cappiello",
+    "Mucha"
+   ],
+   "explFaux": [
+    "Il est connu pour la vache Monsavon.",
+    "Il a fait d’autres affiches célèbres.",
+    "Il est de style Art nouveau."
+   ],
+   "orale": "C’est un classique de la publicité.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-356",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quel affichiste a dessiné la vache du savon Monsavon ?",
+   "bonne": "Savignac",
+   "faux": [
+    "Cassandre",
+    "Villemot",
+    "Morvan"
+   ],
+   "explFaux": [
+    "Il a dessiné « Dubonnet ».",
+    "Il est connu pour Orangina.",
+    "Il est connu pour d’autres affiches."
+   ],
+   "orale": "Ce fut le début de son succès.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-357",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quel artiste tchèque est une figure de l’Art nouveau avec ses affiches pour Sarah Bernhardt ?",
+   "bonne": "Alfons Mucha",
+   "faux": [
+    "Toulouse-Lautrec",
+    "Jules Chéret",
+    "Klimt"
+   ],
+   "explFaux": [
+    "Il était français.",
+    "Il était français.",
+    "Il était autrichien."
+   ],
+   "orale": "Ses femmes aux longues chevelures sont célèbres.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-358",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Qui a dessiné les entrées Art nouveau du métro parisien ?",
+   "bonne": "Hector Guimard",
+   "faux": [
+    "Victor Horta",
+    "Eiffel",
+    "Gaudí"
+   ],
+   "explFaux": [
+    "Il a travaillé à Bruxelles.",
+    "Il n’en est pas l’auteur.",
+    "Il a travaillé à Barcelone."
+   ],
+   "orale": "Ses formes imitent des plantes.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-359",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quel peintre a décoré la chapelle du Rosaire à Vence ?",
+   "bonne": "Henri Matisse",
+   "faux": [
+    "Picasso",
+    "Jean Cocteau",
+    "Chagall"
+   ],
+   "explFaux": [
+    "Il a décoré une chapelle à Vallauris.",
+    "Il a décoré une chapelle à Villefranche.",
+    "Il a son musée à Nice."
+   ],
+   "orale": "Matisse y travailla à la fin de sa vie.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-ART-360",
+   "theme": "TH_CLA_ART",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quel artiste a décoré la chapelle Saint-Pierre à Villefranche-sur-Mer ?",
+   "bonne": "Jean Cocteau",
+   "faux": [
+    "Matisse",
+    "Picasso",
+    "Fernand Léger"
+   ],
+   "explFaux": [
+    "Il a décoré celle de Vence.",
+    "Il n’en est pas l’auteur.",
+    "Il n’en est pas l’auteur."
+   ],
+   "orale": "Cocteau était poète et dessinateur.",
    "detail": ""
   },
   {
@@ -40419,6 +45699,2778 @@ export const BANQUE_CLASSIQUE: Banque = {
     "Ce sont deux petits personnages."
    ],
    "orale": "Claude Piéplu en était la voix.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-341",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Comment appelle-t-on le jeu où un joueur touche les autres qui courent ?",
+   "bonne": "Le loup",
+   "faux": [
+    "Le loto",
+    "Les dominos",
+    "Le puzzle"
+   ],
+   "explFaux": [
+    "On reste assis.",
+    "On reste assis.",
+    "On assemble des pièces."
+   ],
+   "orale": "Celui qui est touché devient le loup.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-342",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "À quel jeu a-t-on les yeux bandés pour attraper les autres ?",
+   "bonne": "Colin-maillard",
+   "faux": [
+    "La marelle",
+    "Les billes",
+    "La pétanque"
+   ],
+   "explFaux": [
+    "On y saute sur des cases.",
+    "On y vise des billes.",
+    "On lance des boules."
+   ],
+   "orale": "Il faut reconnaître celui qu’on attrape.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-343",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Quel jeu consiste à s’asseoir sur une chaise quand la musique s’arrête ?",
+   "bonne": "Les chaises musicales",
+   "faux": [
+    "Le mikado",
+    "La bataille navale",
+    "Le morpion"
+   ],
+   "explFaux": [
+    "On retire des baguettes.",
+    "On cherche des bateaux.",
+    "On aligne des signes."
+   ],
+   "orale": "Il y a toujours une chaise de moins.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-344",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Que fait-on avec des bulles de savon ?",
+   "bonne": "On souffle pour les faire voler",
+   "faux": [
+    "On les mange",
+    "On les plante",
+    "On les range dans un tiroir"
+   ],
+   "explFaux": [
+    "Le savon ne se mange pas.",
+    "Elles ne poussent pas.",
+    "Elles éclatent."
+   ],
+   "orale": "On souffle dans un petit anneau.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-345",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Comment s’appelle le manège avec des chevaux qui tournent ?",
+   "bonne": "Un carrousel",
+   "faux": [
+    "Un toboggan",
+    "Une balançoire",
+    "Un tourniquet de métro"
+   ],
+   "explFaux": [
+    "On y glisse.",
+    "On s’y balance.",
+    "C’est un passage."
+   ],
+   "orale": "Le carrousel tourne en musique.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-346",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Sur quoi glisse-t-on au parc ?",
+   "bonne": "Sur un toboggan",
+   "faux": [
+    "Sur un tourniquet",
+    "Sur une balançoire",
+    "Sur un banc"
+   ],
+   "explFaux": [
+    "Il tourne.",
+    "Elle se balance.",
+    "On s’y assoit."
+   ],
+   "orale": "On monte à l’échelle puis on glisse.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-347",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Quel jouet tourne sur sa pointe ?",
+   "bonne": "La toupie",
+   "faux": [
+    "La poupée",
+    "La peluche",
+    "Le cube"
+   ],
+   "explFaux": [
+    "Elle ne tourne pas sur une pointe.",
+    "Elle sert à câliner.",
+    "Il a des faces plates."
+   ],
+   "orale": "On la lance d’un geste des doigts.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-348",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Comment appelle-t-on un ours en tissu tout doux ?",
+   "bonne": "Une peluche",
+   "faux": [
+    "Une figurine en métal",
+    "Une marionnette à fils",
+    "Un robot"
+   ],
+   "explFaux": [
+    "Elle est dure.",
+    "Elle a des fils.",
+    "Il est mécanique."
+   ],
+   "orale": "Les enfants aiment dormir avec.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-349",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Quel jeu de cartes consiste à ne pas garder la dernière carte sans paire ?",
+   "bonne": "Le mistigri",
+   "faux": [
+    "La belote",
+    "Le tarot",
+    "Le rami"
+   ],
+   "explFaux": [
+    "On y fait des plis.",
+    "On y a des bouts.",
+    "On y fait des suites."
+   ],
+   "orale": "Celui qui garde le mistigri a perdu.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-350",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Au jeu des sept familles, que faut-il réunir ?",
+   "bonne": "Les membres d’une même famille",
+   "faux": [
+    "Des cartes de même couleur seulement",
+    "Des chiffres qui se suivent",
+    "Des bateaux"
+   ],
+   "explFaux": [
+    "Ce n’est pas le but.",
+    "C’est le rami.",
+    "C’est la bataille navale."
+   ],
+   "orale": "On demande une carte à un autre joueur.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-351",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Que dit-on quand on a réuni toute la ligne au loto ?",
+   "bonne": "Quine",
+   "faux": [
+    "Échec",
+    "Uno",
+    "Belote"
+   ],
+   "explFaux": [
+    "C’est aux échecs.",
+    "C’est au jeu Uno.",
+    "C’est à la belote."
+   ],
+   "orale": "La quine est une ligne complète.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-352",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 2,
+   "question": "Au morpion, combien de signes faut-il aligner ?",
+   "bonne": "Trois",
+   "faux": [
+    "Deux",
+    "Quatre",
+    "Cinq"
+   ],
+   "explFaux": [
+    "Il en faut un de plus.",
+    "C’est au Puissance 4.",
+    "C’est une autre variante."
+   ],
+   "orale": "On joue avec des croix et des ronds.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-353",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Comment appelle-t-on la personne qui raconte des histoires ?",
+   "bonne": "Le conteur",
+   "faux": [
+    "Le plombier",
+    "Le maçon",
+    "Le boucher"
+   ],
+   "explFaux": [
+    "Il répare les tuyaux.",
+    "Il construit.",
+    "Il vend de la viande."
+   ],
+   "orale": "Le conteur fait vivre les récits.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-354",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Où voit-on des clowns, des acrobates et des jongleurs ?",
+   "bonne": "Au cirque",
+   "faux": [
+    "À la banque",
+    "À la poste",
+    "Chez le médecin"
+   ],
+   "explFaux": [
+    "On y garde l’argent.",
+    "On y envoie le courrier.",
+    "On y soigne."
+   ],
+   "orale": "Le cirque réunit plusieurs artistes.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-355",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Qui marche sur un fil en équilibre ?",
+   "bonne": "Le funambule",
+   "faux": [
+    "Le clown",
+    "Le dompteur",
+    "Le musicien"
+   ],
+   "explFaux": [
+    "Il fait surtout rire.",
+    "Il travaille avec les animaux.",
+    "Il joue d’un instrument."
+   ],
+   "orale": "Le funambule avance très haut.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-356",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Comment appelle-t-on le spectacle de lumières dans le ciel le 14 juillet ?",
+   "bonne": "Un feu d’artifice",
+   "faux": [
+    "Une aurore",
+    "Un orage",
+    "Un arc-en-ciel"
+   ],
+   "explFaux": [
+    "Elle est naturelle.",
+    "Il est naturel.",
+    "Il vient après la pluie."
+   ],
+   "orale": "Les fusées éclatent en couleurs.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-357",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Que porte-t-on sur le visage au carnaval pour se cacher ?",
+   "bonne": "Un masque",
+   "faux": [
+    "Une ceinture",
+    "Des bottes",
+    "Des gants"
+   ],
+   "explFaux": [
+    "Elle se porte à la taille.",
+    "Elles vont aux pieds.",
+    "Ils vont aux mains."
+   ],
+   "orale": "Le masque cache le visage.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-358",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Comment appelle-t-on les petits papiers colorés qu’on lance à la fête ?",
+   "bonne": "Des confettis",
+   "faux": [
+    "Des timbres",
+    "Des tickets",
+    "Des étiquettes"
+   ],
+   "explFaux": [
+    "Ils servent au courrier.",
+    "Ils servent à entrer.",
+    "Elles donnent des informations."
+   ],
+   "orale": "Les confettis volent au carnaval.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-359",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 2,
+   "question": "Comment s’appelle le petit robot qui nettoie la Terre dans un film de Pixar ?",
+   "bonne": "WALL-E",
+   "faux": [
+    "R2-D2",
+    "Baymax",
+    "Bender"
+   ],
+   "explFaux": [
+    "Il vient de Star Wars.",
+    "Il vient des « Nouveaux Héros ».",
+    "Il vient de Futurama."
+   ],
+   "orale": "WALL-E compacte les déchets.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-360",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 2,
+   "question": "Dans quel film un rat veut-il devenir cuisinier ?",
+   "bonne": "Ratatouille",
+   "faux": [
+    "Stuart Little",
+    "Fievel",
+    "Souris City"
+   ],
+   "explFaux": [
+    "Stuart est une souris adoptée.",
+    "C’est une souris émigrante.",
+    "Il n’y est pas question de cuisine gastronomique."
+   ],
+   "orale": "Rémy cuisine à Paris.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-361",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 2,
+   "question": "Comment s’appelle le cow-boy jouet de « Toy Story » ?",
+   "bonne": "Woody",
+   "faux": [
+    "Buzz",
+    "Rex",
+    "Zig-Zag"
+   ],
+   "explFaux": [
+    "C’est le ranger de l’espace.",
+    "C’est le dinosaure.",
+    "C’est le chien à ressort."
+   ],
+   "orale": "Woody appartient à Andy.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-362",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Dans quel film un poisson-clown cherche-t-il son fils ?",
+   "bonne": "Le Monde de Nemo",
+   "faux": [
+    "Gang de requins",
+    "La Petite Sirène",
+    "Luca"
+   ],
+   "explFaux": [
+    "Son héros n’est pas un poisson-clown cherchant son fils.",
+    "L’héroïne est une sirène.",
+    "Il suit des monstres marins amis."
+   ],
+   "orale": "Marin traverse l’océan.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-363",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Dans quel film une reine a-t-elle le pouvoir de créer la glace ?",
+   "bonne": "La Reine des neiges",
+   "faux": [
+    "Raiponce",
+    "Rebelle",
+    "Vaiana"
+   ],
+   "explFaux": [
+    "Son pouvoir est dans ses cheveux.",
+    "L’héroïne est archère.",
+    "L’héroïne navigue sur l’océan."
+   ],
+   "orale": "Elsa est la sœur d’Anna.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-364",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Comment s’appelle le lionceau héros du « Roi lion » ?",
+   "bonne": "Simba",
+   "faux": [
+    "Scar",
+    "Mufasa",
+    "Timon"
+   ],
+   "explFaux": [
+    "C’est son oncle.",
+    "C’est son père.",
+    "C’est le suricate."
+   ],
+   "orale": "Simba devient roi.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-365",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel film met en scène des émotions dans la tête d’une fillette ?",
+   "bonne": "Vice-versa",
+   "faux": [
+    "Soul",
+    "Là-haut",
+    "Coco"
+   ],
+   "explFaux": [
+    "Il suit un musicien.",
+    "Il suit un vieil homme et sa maison volante.",
+    "Il suit un garçon au pays des morts."
+   ],
+   "orale": "Joie et Tristesse y sont des personnages.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-366",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Dans quel film une maison s’envole avec des ballons ?",
+   "bonne": "Là-haut",
+   "faux": [
+    "Le Magicien d’Oz",
+    "Mary Poppins",
+    "Peter Pan"
+   ],
+   "explFaux": [
+    "La maison y est emportée par une tornade.",
+    "Elle vole avec un parapluie.",
+    "Les enfants volent sans maison."
+   ],
+   "orale": "Carl part pour l’Amérique du Sud.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-367",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel panda devient maître de kung-fu au cinéma ?",
+   "bonne": "Po",
+   "faux": [
+    "Shifu",
+    "Baloo",
+    "Kung"
+   ],
+   "explFaux": [
+    "C’est le maître, un panda roux.",
+    "C’est un ours.",
+    "Ce n’est pas son nom."
+   ],
+   "orale": "Po aime aussi les nouilles.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-368",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Comment s’appellent les petites créatures jaunes de « Moi, moche et méchant » ?",
+   "bonne": "Les Minions",
+   "faux": [
+    "Les Gremlins",
+    "Les Ewoks",
+    "Les Trolls"
+   ],
+   "explFaux": [
+    "Ils viennent d’un autre film.",
+    "Ils vivent dans Star Wars.",
+    "Ils viennent d’une autre saga."
+   ],
+   "orale": "Les Minions parlent un drôle de langage.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-369",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle saga de films met en scène des dinosaures recréés ?",
+   "bonne": "Jurassic Park",
+   "faux": [
+    "L’Âge de glace",
+    "King Kong",
+    "Godzilla"
+   ],
+   "explFaux": [
+    "Il met en scène des animaux préhistoriques animés.",
+    "Le héros est un gorille géant.",
+    "Le monstre est unique."
+   ],
+   "orale": "L’ADN ancien est au cœur de l’histoire.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-370",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Comment s’appelle la planète d’origine de Superman ?",
+   "bonne": "Krypton",
+   "faux": [
+    "Vulcain",
+    "Tatooine",
+    "Pandora"
+   ],
+   "explFaux": [
+    "Elle est dans Star Trek.",
+    "Elle est dans Star Wars.",
+    "Elle est dans Avatar."
+   ],
+   "orale": "La kryptonite en vient.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-371",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Dans « Avatar », sur quelle lune vivent les Na’vi ?",
+   "bonne": "Pandora",
+   "faux": [
+    "Krypton",
+    "Arrakis",
+    "Endor"
+   ],
+   "explFaux": [
+    "C’est la planète de Superman.",
+    "C’est la planète de Dune.",
+    "C’est la lune des Ewoks."
+   ],
+   "orale": "James Cameron a réalisé le film.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-372",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel manga met en scène un ninja blond qui veut devenir Hokage ?",
+   "bonne": "Naruto",
+   "faux": [
+    "Bleach",
+    "Fairy Tail",
+    "Hunter x Hunter"
+   ],
+   "explFaux": [
+    "Son héros est un faucheur d’âmes.",
+    "Il suit des mages.",
+    "Son héros s’appelle Gon."
+   ],
+   "orale": "Naruto porte en lui un démon renard.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-373",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Dans « Dragon Ball », combien de boules de cristal faut-il réunir ?",
+   "bonne": "Sept",
+   "faux": [
+    "Trois",
+    "Cinq",
+    "Douze"
+   ],
+   "explFaux": [
+    "Il en faut plus.",
+    "Il en faut plus.",
+    "C’est trop."
+   ],
+   "orale": "Elles font apparaître Shenron.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-374",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel détective de manga a rajeuni après avoir pris un poison ?",
+   "bonne": "Conan",
+   "faux": [
+    "L",
+    "Kindaichi",
+    "Lupin III"
+   ],
+   "explFaux": [
+    "Il vient de Death Note.",
+    "Il n’a pas rajeuni.",
+    "C’est un voleur."
+   ],
+   "orale": "Il s’appelait Shinichi Kudo.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-375",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel jeu vidéo met en scène des îles paisibles avec des animaux voisins ?",
+   "bonne": "Animal Crossing",
+   "faux": [
+    "Fortnite",
+    "Call of Duty",
+    "Street Fighter"
+   ],
+   "explFaux": [
+    "C’est un jeu de survie et combat.",
+    "C’est un jeu de guerre.",
+    "C’est un jeu de combat."
+   ],
+   "orale": "On y pêche et on décore sa maison.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-376",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Comment s’appelle la princesse que Mario doit souvent sauver ?",
+   "bonne": "Peach",
+   "faux": [
+    "Zelda",
+    "Daisy",
+    "Samus"
+   ],
+   "explFaux": [
+    "Elle vient d’une autre saga.",
+    "Elle apparaît dans d’autres épisodes, moins souvent à sauver.",
+    "C’est une chasseuse de primes."
+   ],
+   "orale": "Bowser l’enlève souvent.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-377",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel jeu fait courir des footballeurs avec des voitures ?",
+   "bonne": "Rocket League",
+   "faux": [
+    "FIFA",
+    "Gran Turismo",
+    "Mario Kart"
+   ],
+   "explFaux": [
+    "On y joue avec des footballeurs.",
+    "C’est un jeu de course.",
+    "C’est un jeu de karts."
+   ],
+   "orale": "Des voitures poussent un ballon géant.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-378",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel jeu consiste à danser en suivant l’écran ?",
+   "bonne": "Just Dance",
+   "faux": [
+    "Guitar Hero",
+    "SingStar",
+    "Wii Fit"
+   ],
+   "explFaux": [
+    "On y joue d’une guitare factice.",
+    "On y chante.",
+    "C’est de la forme physique."
+   ],
+   "orale": "On imite le danseur à l’écran.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-379",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Combien de joueurs s’affrontent aux échecs ?",
+   "bonne": "Deux",
+   "faux": [
+    "Un",
+    "Quatre",
+    "Six"
+   ],
+   "explFaux": [
+    "Il faut un adversaire.",
+    "C’est une variante rare.",
+    "Ce n’est pas le jeu classique."
+   ],
+   "orale": "Les blancs commencent.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-380",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Aux échecs, quelle est la pièce la plus puissante ?",
+   "bonne": "La dame",
+   "faux": [
+    "Le roi",
+    "La tour",
+    "Le fou"
+   ],
+   "explFaux": [
+    "Il est essentiel mais se déplace peu.",
+    "Elle est moins mobile.",
+    "Il reste sur une couleur."
+   ],
+   "orale": "La dame va dans toutes les directions.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-381",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Combien de pions chaque joueur a-t-il au début aux échecs ?",
+   "bonne": "Huit",
+   "faux": [
+    "Six",
+    "Dix",
+    "Douze"
+   ],
+   "explFaux": [
+    "Il y en a plus.",
+    "Il y en a moins.",
+    "Ce n’est pas le nombre."
+   ],
+   "orale": "Les pions sont en deuxième rangée.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-382",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel jeu de dés consiste à réussir un « Yams » ?",
+   "bonne": "Le Yahtzee",
+   "faux": [
+    "Le Monopoly",
+    "Le backgammon",
+    "Les petits chevaux"
+   ],
+   "explFaux": [
+    "Ce n’est pas un jeu de combinaisons de dés.",
+    "On y déplace des dames.",
+    "On y fait avancer des chevaux."
+   ],
+   "orale": "Le Yams, ce sont cinq dés identiques.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-383",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel groupe suédois a chanté « Dancing Queen » ?",
+   "bonne": "ABBA",
+   "faux": [
+    "Roxette",
+    "Europe",
+    "A-ha"
+   ],
+   "explFaux": [
+    "Ce n’est pas leur titre.",
+    "Ils chantent « The Final Countdown ».",
+    "Ils sont norvégiens."
+   ],
+   "orale": "Le groupe gagna l’Eurovision 1974.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-384",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel chanteur britannique portait des lunettes extravagantes et chanta « Rocket Man » ?",
+   "bonne": "Elton John",
+   "faux": [
+    "David Bowie",
+    "Rod Stewart",
+    "George Michael"
+   ],
+   "explFaux": [
+    "Il chanta « Space Oddity ».",
+    "Ce n’est pas son titre.",
+    "Ce n’est pas son titre."
+   ],
+   "orale": "Sir Elton est aussi pianiste.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-385",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel groupe irlandais a pour chanteur Bono ?",
+   "bonne": "U2",
+   "faux": [
+    "The Cranberries",
+    "The Pogues",
+    "The Corrs"
+   ],
+   "explFaux": [
+    "La voix était Dolores O’Riordan.",
+    "La voix était Shane MacGowan.",
+    "Ce sont des frères et sœurs."
+   ],
+   "orale": "U2 vient de Dublin.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-386",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel groupe de rock a chanté « Smells Like Teen Spirit » ?",
+   "bonne": "Nirvana",
+   "faux": [
+    "Pearl Jam",
+    "Radiohead",
+    "Oasis"
+   ],
+   "explFaux": [
+    "Ce n’est pas leur titre.",
+    "Ils chantent « Creep ».",
+    "Ils chantent « Wonderwall »."
+   ],
+   "orale": "Kurt Cobain en était le chanteur.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-387",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle chanteuse est surnommée la « Queen B » ?",
+   "bonne": "Beyoncé",
+   "faux": [
+    "Rihanna",
+    "Britney Spears",
+    "Lady Gaga"
+   ],
+   "explFaux": [
+    "Elle n’a pas ce surnom.",
+    "On l’appelle la princesse de la pop.",
+    "Ses fans sont les « little monsters »."
+   ],
+   "orale": "Elle vient de Destiny’s Child.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-388",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel chanteur jamaïcain a popularisé « No Woman, No Cry » ?",
+   "bonne": "Bob Marley",
+   "faux": [
+    "Jimmy Cliff",
+    "Peter Tosh",
+    "Shaggy"
+   ],
+   "explFaux": [
+    "Il chante d’autres titres.",
+    "Il fut un membre des Wailers.",
+    "Il est d’une autre génération."
+   ],
+   "orale": "Marley est l’icône du reggae.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-389",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel instrument joue un « batteur » ?",
+   "bonne": "La batterie",
+   "faux": [
+    "La basse",
+    "Le clavier",
+    "Le saxophone"
+   ],
+   "explFaux": [
+    "C’est le bassiste.",
+    "C’est le claviériste.",
+    "C’est le saxophoniste."
+   ],
+   "orale": "La batterie donne le rythme.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-390",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel réseau de vidéos courtes est associé aux danses virales ?",
+   "bonne": "TikTok",
+   "faux": [
+    "LinkedIn",
+    "Wikipédia",
+    "Deezer"
+   ],
+   "explFaux": [
+    "C’est un réseau professionnel.",
+    "C’est une encyclopédie.",
+    "C’est un service de musique."
+   ],
+   "orale": "Les vidéos y sont brèves.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-391",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle plateforme est célèbre pour les diffusions en direct de jeux ?",
+   "bonne": "Twitch",
+   "faux": [
+    "Spotify",
+    "Netflix",
+    "Pinterest"
+   ],
+   "explFaux": [
+    "C’est de la musique.",
+    "Ce sont surtout des films et séries.",
+    "Ce sont des images."
+   ],
+   "orale": "Les streamers y jouent en direct.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-392",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel streamer français organise le GP Explorer ?",
+   "bonne": "Squeezie",
+   "faux": [
+    "ZeratoR",
+    "Gotaga",
+    "Michou"
+   ],
+   "explFaux": [
+    "Il organise le ZEvent.",
+    "Ce n’est pas son événement.",
+    "Ce n’est pas son événement."
+   ],
+   "orale": "Des créateurs y courent en monoplaces.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-393",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel événement caritatif en ligne est organisé par ZeratoR ?",
+   "bonne": "Le ZEvent",
+   "faux": [
+    "Le GP Explorer",
+    "Le Téléthon",
+    "Les Enfoirés"
+   ],
+   "explFaux": [
+    "Il est organisé par Squeezie.",
+    "C’est un événement télévisé.",
+    "C’est un spectacle pour les Restos du Cœur."
+   ],
+   "orale": "De nombreux streamers y participent.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-394",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel spectacle annuel soutient les Restos du Cœur ?",
+   "bonne": "Les Enfoirés",
+   "faux": [
+    "Le Téléthon",
+    "Le Sidaction",
+    "La Fête de la musique"
+   ],
+   "explFaux": [
+    "Il soutient la recherche contre les maladies rares.",
+    "Il soutient la lutte contre le sida.",
+    "Elle n’est pas caritative."
+   ],
+   "orale": "De nombreux artistes y chantent.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-395",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Au profit de quelle cause le Téléthon collecte-t-il ?",
+   "bonne": "Les maladies génétiques rares",
+   "faux": [
+    "La faim",
+    "La mer",
+    "Les animaux"
+   ],
+   "explFaux": [
+    "C’est le rôle d’autres associations.",
+    "Ce n’est pas le but.",
+    "Ce n’est pas le but."
+   ],
+   "orale": "L’AFM-Téléthon l’organise.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-396",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle saga de films met en scène des voitures et la « famille » de Dom Toretto ?",
+   "bonne": "Fast and Furious",
+   "faux": [
+    "Taxi",
+    "Transformers",
+    "Cars"
+   ],
+   "explFaux": [
+    "C’est une saga française à Marseille.",
+    "Les voitures sont des robots.",
+    "Ce sont des voitures animées."
+   ],
+   "orale": "Vin Diesel joue Dom.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-397",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle saga française met en scène un chauffeur de taxi très rapide à Marseille ?",
+   "bonne": "Taxi",
+   "faux": [
+    "Fast and Furious",
+    "Banlieue 13",
+    "Le Transporteur"
+   ],
+   "explFaux": [
+    "C’est une saga américaine.",
+    "Elle met en scène du parkour.",
+    "Le héros n’est pas chauffeur de taxi."
+   ],
+   "orale": "Luc Besson en est le producteur.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-398",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel agent secret porte le matricule 007 ?",
+   "bonne": "James Bond",
+   "faux": [
+    "Ethan Hunt",
+    "Jason Bourne",
+    "OSS 117"
+   ],
+   "explFaux": [
+    "Il est dans « Mission impossible ».",
+    "Il a perdu la mémoire.",
+    "Son numéro est différent."
+   ],
+   "orale": "Bond aime son martini.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-399",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel acteur joue Ethan Hunt dans « Mission impossible » ?",
+   "bonne": "Tom Cruise",
+   "faux": [
+    "Daniel Craig",
+    "Matt Damon",
+    "Brad Pitt"
+   ],
+   "explFaux": [
+    "Il a joué James Bond.",
+    "Il a joué Jason Bourne.",
+    "Il n’est pas dans cette saga."
+   ],
+   "orale": "Cruise fait beaucoup de cascades.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-400",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel réalisateur a adapté « Le Seigneur des anneaux » ?",
+   "bonne": "Peter Jackson",
+   "faux": [
+    "James Cameron",
+    "George Lucas",
+    "Chris Columbus"
+   ],
+   "explFaux": [
+    "Il a réalisé « Avatar ».",
+    "Il a créé « Star Wars ».",
+    "Il a réalisé les premiers « Harry Potter »."
+   ],
+   "orale": "Les films furent tournés en Nouvelle-Zélande.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-401",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qui a créé la saga « Star Wars » ?",
+   "bonne": "George Lucas",
+   "faux": [
+    "Steven Spielberg",
+    "Ridley Scott",
+    "J. J. Abrams"
+   ],
+   "explFaux": [
+    "C’est un ami, pas le créateur.",
+    "Il a réalisé « Alien ».",
+    "Il a réalisé des épisodes plus tard."
+   ],
+   "orale": "Le premier film date de 1977.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-402",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Comment s’appelle le vaisseau de Han Solo ?",
+   "bonne": "Le Faucon Millenium",
+   "faux": [
+    "L’Enterprise",
+    "L’Étoile de la mort",
+    "Le Nautilus"
+   ],
+   "explFaux": [
+    "Il est dans Star Trek.",
+    "C’est une station de l’Empire.",
+    "C’est celui du capitaine Nemo."
+   ],
+   "orale": "Chewbacca en est le copilote.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-403",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle série de science-fiction suit le vaisseau Enterprise ?",
+   "bonne": "Star Trek",
+   "faux": [
+    "Battlestar Galactica",
+    "Stargate",
+    "Doctor Who"
+   ],
+   "explFaux": [
+    "Son vaisseau est différent.",
+    "On y voyage par une porte.",
+    "Le héros voyage en TARDIS."
+   ],
+   "orale": "Spock en est un personnage célèbre.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-404",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quel film de Damien Chazelle réunit Ryan Gosling et Emma Stone à Los Angeles ?",
+   "bonne": "La La Land",
+   "faux": [
+    "Whiplash",
+    "Babylon",
+    "First Man"
+   ],
+   "explFaux": [
+    "Il suit un batteur.",
+    "Ces deux acteurs ne le portent pas.",
+    "Il suit Neil Armstrong."
+   ],
+   "orale": "C’est une comédie musicale.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-405",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quel acteur a remporté l’Oscar pour « The Revenant » ?",
+   "bonne": "Leonardo DiCaprio",
+   "faux": [
+    "Tom Hardy",
+    "Joaquin Phoenix",
+    "Brad Pitt"
+   ],
+   "explFaux": [
+    "Il joue dans le film sans cet Oscar.",
+    "Il l’a eu pour « Joker ».",
+    "Il l’a eu pour un second rôle ailleurs."
+   ],
+   "orale": "Ce fut son premier Oscar.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-406",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quel acteur a remporté l’Oscar pour « Joker » ?",
+   "bonne": "Joaquin Phoenix",
+   "faux": [
+    "Heath Ledger",
+    "Jared Leto",
+    "Robert De Niro"
+   ],
+   "explFaux": [
+    "Il l’a eu pour « The Dark Knight ».",
+    "Il l’a eu pour « Dallas Buyers Club ».",
+    "Il joue dans le film sans cet Oscar."
+   ],
+   "orale": "Le film date de 2019.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-407",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quelle actrice française a reçu l’Oscar pour « La Môme » ?",
+   "bonne": "Marion Cotillard",
+   "faux": [
+    "Juliette Binoche",
+    "Audrey Tautou",
+    "Isabelle Huppert"
+   ],
+   "explFaux": [
+    "Elle l’a eu pour « Le Patient anglais ».",
+    "Elle n’a pas eu d’Oscar.",
+    "Elle n’a pas eu cet Oscar."
+   ],
+   "orale": "Elle y incarne Édith Piaf.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-408",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quel réalisateur japonais a signé « Le Voyage de Chihiro » ?",
+   "bonne": "Hayao Miyazaki",
+   "faux": [
+    "Isao Takahata",
+    "Mamoru Hosoda",
+    "Makoto Shinkai"
+   ],
+   "explFaux": [
+    "Il a réalisé « Le Tombeau des lucioles ».",
+    "Il a réalisé « Les Enfants loups ».",
+    "Il a réalisé « Your Name »."
+   ],
+   "orale": "Le studio Ghibli l’a produit.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-409",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quel réalisateur a signé « Your Name » ?",
+   "bonne": "Makoto Shinkai",
+   "faux": [
+    "Miyazaki",
+    "Hosoda",
+    "Satoshi Kon"
+   ],
+   "explFaux": [
+    "Il n’en est pas l’auteur.",
+    "Il a réalisé « Summer Wars ».",
+    "Il a réalisé « Perfect Blue »."
+   ],
+   "orale": "Deux lycéens échangent leurs corps.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-410",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quel studio d’animation a pour mascotte Totoro ?",
+   "bonne": "Ghibli",
+   "faux": [
+    "Pixar",
+    "DreamWorks",
+    "Toei"
+   ],
+   "explFaux": [
+    "Sa mascotte est une lampe.",
+    "Son logo montre un enfant sur la lune.",
+    "Il produit « One Piece »."
+   ],
+   "orale": "Totoro figure sur le logo.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-411",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quelle série d’animation française est tirée de l’univers de « League of Legends » ?",
+   "bonne": "Arcane",
+   "faux": [
+    "Wakfu",
+    "Miraculous",
+    "Lastman"
+   ],
+   "explFaux": [
+    "Elle vient de l’univers d’Ankama.",
+    "Elle suit Ladybug.",
+    "Elle vient d’une BD."
+   ],
+   "orale": "Le studio Fortiche l’a réalisée.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-412",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quelle héroïne française se transforme en coccinelle dans une série animée ?",
+   "bonne": "Ladybug",
+   "faux": [
+    "Totally Spies",
+    "Winx",
+    "Kim Possible"
+   ],
+   "explFaux": [
+    "Elles sont trois espionnes.",
+    "Ce sont des fées.",
+    "C’est une héroïne américaine."
+   ],
+   "orale": "Marinette devient Ladybug.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-413",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quel jeu de rôle sur table est célèbre pour son « maître du donjon » ?",
+   "bonne": "Donjons et Dragons",
+   "faux": [
+    "Warhammer 40,000",
+    "Magic",
+    "Risk"
+   ],
+   "explFaux": [
+    "C’est surtout un jeu de figurines.",
+    "C’est un jeu de cartes.",
+    "C’est un jeu de conquête."
+   ],
+   "orale": "On y joue avec des dés à vingt faces.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-414",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quel jeu de cartes à collectionner utilise des « manas » ?",
+   "bonne": "Magic : l’Assemblée",
+   "faux": [
+    "Pokémon",
+    "Yu-Gi-Oh!",
+    "Uno"
+   ],
+   "explFaux": [
+    "Il utilise des énergies.",
+    "Il n’utilise pas de mana.",
+    "Il n’est pas à collectionner."
+   ],
+   "orale": "Richard Garfield l’a créé.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-415",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quel jeu de société coopératif fait combattre des épidémies ?",
+   "bonne": "Pandemic",
+   "faux": [
+    "Catane",
+    "Carcassonne",
+    "Azul"
+   ],
+   "explFaux": [
+    "C’est un jeu compétitif.",
+    "C’est un jeu de tuiles compétitif.",
+    "C’est un jeu de motifs."
+   ],
+   "orale": "Tous les joueurs gagnent ou perdent ensemble.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-416",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Dans quel jeu construit-on des lignes de chemin de fer sur une carte ?",
+   "bonne": "Les Aventuriers du Rail",
+   "faux": [
+    "Monopoly",
+    "Scotland Yard",
+    "Citadelles"
+   ],
+   "explFaux": [
+    "On y achète des gares sans construire de lignes.",
+    "On y poursuit un suspect.",
+    "On y bâtit une cité."
+   ],
+   "orale": "On collectionne des cartes wagons.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-417",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quel jeu de tuiles fait bâtir villes, routes et abbayes ?",
+   "bonne": "Carcassonne",
+   "faux": [
+    "Azul",
+    "Rummikub",
+    "Kingdomino"
+   ],
+   "explFaux": [
+    "On y décore un mur.",
+    "Les tuiles portent des numéros.",
+    "On y assemble des paysages en dominos."
+   ],
+   "orale": "Des petits personnages, les meeples, y sont posés.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-418",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quelle chanteuse belge a sorti « Tout oublier » avec son frère Roméo Elvis ?",
+   "bonne": "Angèle",
+   "faux": [
+    "Pomme",
+    "Clara Luciani",
+    "Juliette Armanet"
+   ],
+   "explFaux": [
+    "Ce n’est pas son titre.",
+    "Elle chante « La Grenade ».",
+    "Elle chante « Le Dernier Jour du disco »."
+   ],
+   "orale": "Le duo a connu un grand succès.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-419",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quelle chanteuse a sorti « La Grenade » ?",
+   "bonne": "Clara Luciani",
+   "faux": [
+    "Angèle",
+    "Izïa",
+    "Hoshi"
+   ],
+   "explFaux": [
+    "Ce n’est pas son titre.",
+    "Ce n’est pas son titre.",
+    "Elle chante « Ta marinière »."
+   ],
+   "orale": "La chanson date de 2018.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-420",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quel artiste a représenté la France à l’Eurovision 2024 avec « Mon amour » ?",
+   "bonne": "Slimane",
+   "faux": [
+    "Barbara Pravi",
+    "La Zarra",
+    "Amir"
+   ],
+   "explFaux": [
+    "Elle chantait en 2021.",
+    "Elle chantait en 2023.",
+    "Il chantait en 2016."
+   ],
+   "orale": "Il termina quatrième.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-421",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quelle chanteuse fut deuxième de l’Eurovision 2021 avec « Voilà » ?",
+   "bonne": "Barbara Pravi",
+   "faux": [
+    "Louane",
+    "Alma",
+    "Madame Monsieur"
+   ],
+   "explFaux": [
+    "Elle chanta en 2025.",
+    "Elle chanta en 2017.",
+    "C’est un duo de 2018."
+   ],
+   "orale": "La chanson a touché le public européen.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-422",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quel pays a remporté l’Eurovision 2024 ?",
+   "bonne": "La Suisse",
+   "faux": [
+    "La Croatie",
+    "La France",
+    "La Suède"
+   ],
+   "explFaux": [
+    "Elle fut deuxième.",
+    "Elle fut quatrième.",
+    "Elle était le pays hôte."
+   ],
+   "orale": "Nemo chantait « The Code ».",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-423",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quel trophée récompense le théâtre en France ?",
+   "bonne": "Les Molières",
+   "faux": [
+    "Les César",
+    "Les Victoires",
+    "Les Flammes"
+   ],
+   "explFaux": [
+    "Ils récompensent le cinéma.",
+    "Elles récompensent la musique.",
+    "Elles récompensent les cultures urbaines."
+   ],
+   "orale": "La cérémonie porte le nom du dramaturge.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-424",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quelle cérémonie récompense la musique aux États-Unis ?",
+   "bonne": "Les Grammy Awards",
+   "faux": [
+    "Les Emmy Awards",
+    "Les Tony Awards",
+    "Les Golden Globes"
+   ],
+   "explFaux": [
+    "Ils récompensent la télévision.",
+    "Ils récompensent le théâtre.",
+    "Ils récompensent cinéma et télévision."
+   ],
+   "orale": "Le trophée est un petit gramophone.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-425",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Dans « Le Grand Blond », de quelle couleur est la chaussure qui fait prendre Pierre Richard pour un espion ?",
+   "bonne": "Noire",
+   "faux": [
+    "Rouge",
+    "Verte",
+    "Blanche"
+   ],
+   "explFaux": [
+    "Ce n’est pas le titre du film.",
+    "Ce n’est pas le titre du film.",
+    "Ce n’est pas le titre du film."
+   ],
+   "orale": "« Le Grand Blond avec une chaussure noire » date de 1972.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-426",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quel duo d’acteurs est réuni dans « Les Compères » et « La Chèvre » ?",
+   "bonne": "Pierre Richard et Gérard Depardieu",
+   "faux": [
+    "Louis de Funès et Bourvil",
+    "Belmondo et Delon",
+    "Lhermitte et Noiret"
+   ],
+   "explFaux": [
+    "Ils sont dans « La Grande Vadrouille ».",
+    "Ils sont dans « Borsalino ».",
+    "Ils sont dans « Les Ripoux »."
+   ],
+   "orale": "Francis Veber les a réalisés.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-427",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Qui a réalisé « La Chèvre » ?",
+   "bonne": "Francis Veber",
+   "faux": [
+    "Claude Zidi",
+    "Yves Robert",
+    "Gérard Oury"
+   ],
+   "explFaux": [
+    "Il a réalisé « L’Aile ou la Cuisse ».",
+    "Il a réalisé « Un éléphant ça trompe énormément ».",
+    "Il a réalisé « Le Corniaud »."
+   ],
+   "orale": "Veber est un maître du duo comique.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-428",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Qui a réalisé « Le Corniaud » ?",
+   "bonne": "Gérard Oury",
+   "faux": [
+    "Francis Veber",
+    "Jean Girault",
+    "Georges Lautner"
+   ],
+   "explFaux": [
+    "Il n’en est pas l’auteur.",
+    "Il a réalisé les Gendarmes.",
+    "Il a réalisé « Les Barbouzes »."
+   ],
+   "orale": "Bourvil et de Funès en sont les vedettes.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-429",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quel film de 1976 avec de Funès et Coluche se moque de la nourriture industrielle ?",
+   "bonne": "L’Aile ou la Cuisse",
+   "faux": [
+    "La Soupe aux choux",
+    "La Zizanie",
+    "Le Grand Restaurant"
+   ],
+   "explFaux": [
+    "Elle date de 1981.",
+    "Le thème est différent.",
+    "Coluche n’en est pas la vedette."
+   ],
+   "orale": "De Funès est un critique gastronomique.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-430",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quel film de Claude Sautet réunit Romy Schneider et Michel Piccoli après un accident ?",
+   "bonne": "Les Choses de la vie",
+   "faux": [
+    "César et Rosalie",
+    "Vincent, François, Paul et les autres",
+    "La Piscine"
+   ],
+   "explFaux": [
+    "Il réunit Montand, Schneider et Frey.",
+    "Romy Schneider n’y est pas.",
+    "Il est de Jacques Deray."
+   ],
+   "orale": "La chanson d’Hélène en est issue.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-431",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quel film de 1969 réunit Delon et Romy Schneider près de Saint-Tropez ?",
+   "bonne": "La Piscine",
+   "faux": [
+    "Plein Soleil",
+    "Le Clan des Siciliens",
+    "Borsalino"
+   ],
+   "explFaux": [
+    "Delon y est sans ce rôle de Romy Schneider.",
+    "Ce n’est pas ce duo.",
+    "Delon y joue avec Belmondo."
+   ],
+   "orale": "Jacques Deray l’a réalisé.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-432",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Qui a réalisé « Jeux interdits » ?",
+   "bonne": "René Clément",
+   "faux": [
+    "Claude Autant-Lara",
+    "Henri-Georges Clouzot",
+    "Julien Duvivier"
+   ],
+   "explFaux": [
+    "Il a réalisé « La Traversée de Paris ».",
+    "Il a réalisé « Le Salaire de la peur ».",
+    "Il a réalisé « Pépé le Moko »."
+   ],
+   "orale": "Le film reçut le Lion d’or en 1952.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-433",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Qui a réalisé « Le Salaire de la peur » ?",
+   "bonne": "Henri-Georges Clouzot",
+   "faux": [
+    "René Clément",
+    "Jacques Becker",
+    "Jean-Pierre Melville"
+   ],
+   "explFaux": [
+    "Il a réalisé « Plein Soleil ».",
+    "Il a réalisé « Casque d’or ».",
+    "Il a réalisé « Le Samouraï »."
+   ],
+   "orale": "Yves Montand y conduit un camion de nitroglycérine.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-434",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Qui a réalisé « Le Samouraï » avec Alain Delon ?",
+   "bonne": "Jean-Pierre Melville",
+   "faux": [
+    "René Clément",
+    "Henri Verneuil",
+    "José Giovanni"
+   ],
+   "explFaux": [
+    "Il n’en est pas l’auteur.",
+    "Il a réalisé « Mélodie en sous-sol ».",
+    "Il a réalisé « Deux hommes dans la ville »."
+   ],
+   "orale": "Delon y joue un tueur solitaire.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-435",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quel mouvement de cinéma réunit Godard, Truffaut et Chabrol ?",
+   "bonne": "La Nouvelle Vague",
+   "faux": [
+    "Le néoréalisme",
+    "L’expressionnisme",
+    "Le Dogme95"
+   ],
+   "explFaux": [
+    "Il est italien.",
+    "Il est allemand.",
+    "Il est danois."
+   ],
+   "orale": "Ce mouvement naît à la fin des années 1950.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-436",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quelle série française suivait une commissaire jouée par Véronique Genest ?",
+   "bonne": "Julie Lescaut",
+   "faux": [
+    "Une femme d’honneur",
+    "L’Instit",
+    "Commissaire Moulin"
+   ],
+   "explFaux": [
+    "L’héroïne est jouée par Corinne Touzet.",
+    "Le héros est un instituteur.",
+    "Le héros est un homme."
+   ],
+   "orale": "La série dura plus de vingt ans.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-437",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quel acteur jouait « L’Instit » ?",
+   "bonne": "Gérard Klein",
+   "faux": [
+    "Roger Hanin",
+    "Victor Lanoux",
+    "Pierre Mondy"
+   ],
+   "explFaux": [
+    "Il jouait Navarro.",
+    "Il jouait Louis la Brocante.",
+    "Il jouait le commissaire Cordier."
+   ],
+   "orale": "Victor Novak changeait d’école.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-438",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Qui présentait l’émission « Ciel, mon mardi ! » ?",
+   "bonne": "Christophe Dechavanne",
+   "faux": [
+    "Patrick Sabatier",
+    "Michel Drucker",
+    "Jean-Pierre Foucault"
+   ],
+   "explFaux": [
+    "Il n’en est pas le présentateur.",
+    "Il n’en est pas le présentateur.",
+    "Il animait « Sacrée Soirée »."
+   ],
+   "orale": "Les débats y étaient animés.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-439",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Qui animait « Sacrée Soirée » ?",
+   "bonne": "Jean-Pierre Foucault",
+   "faux": [
+    "Christophe Dechavanne",
+    "Patrick Sébastien",
+    "Arthur"
+   ],
+   "explFaux": [
+    "Il animait « Ciel, mon mardi ! ».",
+    "Il animait d’autres variétés.",
+    "Il animait « Les Enfants de la télé »."
+   ],
+   "orale": "Foucault surprenait ses invités.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-440",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quelle émission satirique montrait des marionnettes présentant le journal ?",
+   "bonne": "Les Guignols de l’info",
+   "faux": [
+    "Le Bébête Show",
+    "Groland",
+    "Nulle part ailleurs"
+   ],
+   "explFaux": [
+    "Il mettait en scène des animaux politiques.",
+    "Ce sont des acteurs.",
+    "C’est l’émission qui les accueillait."
+   ],
+   "orale": "PPD était leur présentateur vedette.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-441",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quelle chaîne diffusait « Les Guignols de l’info » ?",
+   "bonne": "Canal+",
+   "faux": [
+    "TF1",
+    "France 2",
+    "M6"
+   ],
+   "explFaux": [
+    "Elle diffusait le Bébête Show.",
+    "Ce n’est pas elle.",
+    "Ce n’est pas elle."
+   ],
+   "orale": "Ils passaient en clair le soir.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-442",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quel jeu télévisé consiste à deviner le prix d’objets ?",
+   "bonne": "Le Juste Prix",
+   "faux": [
+    "La Roue de la fortune",
+    "Motus",
+    "Tout le monde veut prendre sa place"
+   ],
+   "explFaux": [
+    "On y devine des phrases.",
+    "On y devine des mots.",
+    "C’est un jeu de culture générale."
+   ],
+   "orale": "« Venez, descendez ! » est resté célèbre.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-443",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quel jeu animé par Thierry Beccaro faisait deviner des mots avec des boules ?",
+   "bonne": "Motus",
+   "faux": [
+    "Le Juste Prix",
+    "Pyramide",
+    "Des chiffres et des lettres"
+   ],
+   "explFaux": [
+    "On y devine des prix.",
+    "On y fait deviner par indices.",
+    "Il n’est pas animé par lui."
+   ],
+   "orale": "Il fallait éviter la boule noire.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-444",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quel jeu télé animé par Nagui teste la mémoire des paroles ?",
+   "bonne": "N’oubliez pas les paroles",
+   "faux": [
+    "Taratata",
+    "Qui veut gagner des millions",
+    "The Voice"
+   ],
+   "explFaux": [
+    "C’est une émission de concerts.",
+    "C’est un jeu de culture.",
+    "C’est un concours de chant."
+   ],
+   "orale": "Le micro se transmet aux maestros.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-445",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quel animateur présenta « Fort Boyard » pendant de nombreuses années ?",
+   "bonne": "Olivier Minne",
+   "faux": [
+    "Nagui",
+    "Denis Brogniart",
+    "Stéphane Rotenberg"
+   ],
+   "explFaux": [
+    "Il n’en est pas le présentateur.",
+    "Il présente Koh-Lanta.",
+    "Il présente Pékin Express."
+   ],
+   "orale": "Olivier Minne est belge d’origine.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-446",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Que mêlait le jeu télévisé « La Tête et les Jambes » ?",
+   "bonne": "Culture et épreuves sportives",
+   "faux": [
+    "Cuisine et chant",
+    "Jardinage et couture",
+    "Bricolage et peinture"
+   ],
+   "explFaux": [
+    "Ce n’est pas le thème.",
+    "Ce n’est pas le thème.",
+    "Ce n’est pas le thème."
+   ],
+   "orale": "Un sportif rattrapait les erreurs du candidat.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-447",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quel homme de radio prénommé Pierre racontait des histoires extraordinaires ?",
+   "bonne": "Pierre Bellemare",
+   "faux": [
+    "Pierre Desgraupes",
+    "Pierre Sabbagh",
+    "Pierre Tchernia"
+   ],
+   "explFaux": [
+    "C’était un journaliste de télévision.",
+    "Il créa « Au théâtre ce soir ».",
+    "Il est lié au cinéma à la télé."
+   ],
+   "orale": "Bellemare avait une voix captivante.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-448",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quelle émission théâtrale Pierre Sabbagh produisait-il ?",
+   "bonne": "Au théâtre ce soir",
+   "faux": [
+    "Cinq colonnes à la une",
+    "La Caméra invisible",
+    "Lecture pour tous"
+   ],
+   "explFaux": [
+    "C’est un magazine d’information.",
+    "C’est une émission de gags.",
+    "C’est une émission littéraire."
+   ],
+   "orale": "Les décors de Roger Harth sont restés célèbres.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-449",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quelle émission piégeait des passants avec une caméra cachée ?",
+   "bonne": "La Caméra invisible",
+   "faux": [
+    "Au théâtre ce soir",
+    "Les Coulisses de l’exploit",
+    "La Séquence du spectateur"
+   ],
+   "explFaux": [
+    "C’est du théâtre.",
+    "C’est un magazine sportif.",
+    "Elle montre des extraits de films."
+   ],
+   "orale": "Jacques Legras en fut un complice célèbre.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-450",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quel homme de télévision présentait « Monsieur Cinéma » ?",
+   "bonne": "Pierre Tchernia",
+   "faux": [
+    "Léon Zitrone",
+    "Guy Lux",
+    "Georges de Caunes"
+   ],
+   "explFaux": [
+    "Il n’en est pas le présentateur.",
+    "Il n’en est pas le présentateur.",
+    "Il n’en est pas le présentateur."
+   ],
+   "orale": "Tchernia aimait le 7e art.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-451",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quelle speakerine est restée célèbre des débuts de la télévision ?",
+   "bonne": "Catherine Langeais",
+   "faux": [
+    "Danièle Gilbert",
+    "Ménie Grégoire",
+    "Anne Sinclair"
+   ],
+   "explFaux": [
+    "Elle animait « Midi première ».",
+    "Elle est connue à la radio.",
+    "Elle est journaliste plus tardive."
+   ],
+   "orale": "Les speakerines annonçaient les programmes.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-452",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quelle animatrice présentait « Midi première » ?",
+   "bonne": "Danièle Gilbert",
+   "faux": [
+    "Denise Fabre",
+    "Catherine Langeais",
+    "Évelyne Dhéliat"
+   ],
+   "explFaux": [
+    "Elle était speakerine.",
+    "Elle était speakerine d’avant.",
+    "Elle présente la météo."
+   ],
+   "orale": "L’émission se déplaçait en province.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-453",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quelle émission musicale de Maritie et Gilbert Carpentier présentait un artiste vedette ?",
+   "bonne": "Numéro un",
+   "faux": [
+    "Taratata",
+    "Champs-Élysées",
+    "Palmarès des chansons"
+   ],
+   "explFaux": [
+    "Elle est animée par Nagui.",
+    "Elle est de Michel Drucker.",
+    "Elle est de Guy Lux."
+   ],
+   "orale": "Les duos y étaient fréquents.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-454",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Qui animait « Champs-Élysées » le samedi soir ?",
+   "bonne": "Michel Drucker",
+   "faux": [
+    "Guy Lux",
+    "Jacques Martin",
+    "Patrick Sabatier"
+   ],
+   "explFaux": [
+    "Il n’en est pas l’animateur.",
+    "Il animait le dimanche.",
+    "Il animait « Le Jeu de la vérité »."
+   ],
+   "orale": "L’émission débuta en 1982.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-455",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Qui chantait « Ma cabane au Canada » ?",
+   "bonne": "Line Renaud",
+   "faux": [
+    "Édith Piaf",
+    "Dalida",
+    "Annie Cordy"
+   ],
+   "explFaux": [
+    "Ce n’est pas son titre.",
+    "Ce n’est pas son titre.",
+    "Elle chante « Tata Yoyo »."
+   ],
+   "orale": "Ce fut un grand succès d’après-guerre.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-456",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Qui chantait « Tata Yoyo » ?",
+   "bonne": "Annie Cordy",
+   "faux": [
+    "Line Renaud",
+    "Sheila",
+    "Chantal Goya"
+   ],
+   "explFaux": [
+    "Elle chante « Ma cabane au Canada ».",
+    "Ce n’est pas son titre.",
+    "Elle chante pour les enfants d’autres titres."
+   ],
+   "orale": "Annie Cordy était pleine d’énergie.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-457",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Qui chantait « Le Plus Beau de tous les tangos du monde » ?",
+   "bonne": "Tino Rossi",
+   "faux": [
+    "Luis Mariano",
+    "André Dassary",
+    "Charles Trenet"
+   ],
+   "explFaux": [
+    "Il chantait « Mexico ».",
+    "Ce n’est pas son titre.",
+    "Ce n’est pas son titre."
+   ],
+   "orale": "Tino Rossi était corse.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-458",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quel chanteur-acteur chantait « La Tendresse » avec simplicité ?",
+   "bonne": "Bourvil",
+   "faux": [
+    "Fernandel",
+    "Jean Gabin",
+    "Francis Lemarque"
+   ],
+   "explFaux": [
+    "Il chantait « Félicie aussi ».",
+    "Ce n’est pas son titre.",
+    "Il chantait « À Paris »."
+   ],
+   "orale": "Bourvil savait aussi émouvoir.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-459",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Qui chantait « Félicie aussi » ?",
+   "bonne": "Fernandel",
+   "faux": [
+    "Bourvil",
+    "Maurice Chevalier",
+    "Ray Ventura"
+   ],
+   "explFaux": [
+    "Ce n’est pas son titre.",
+    "Ce n’est pas son titre.",
+    "Son orchestre chantait « Tout va très bien »."
+   ],
+   "orale": "Fernandel était aussi chanteur comique.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-460",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quel orchestre chantait « Tout va très bien, madame la marquise » ?",
+   "bonne": "Ray Ventura et ses Collégiens",
+   "faux": [
+    "Les Compagnons de la chanson",
+    "Jacques Hélian",
+    "Aimé Barelli"
+   ],
+   "explFaux": [
+    "Ce n’est pas leur titre.",
+    "Ce n’est pas lui qui l’a créée.",
+    "Ce n’est pas son titre."
+   ],
+   "orale": "La chanson date de 1935.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-461",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Qui chantait « Douce France » ?",
+   "bonne": "Charles Trenet",
+   "faux": [
+    "Maurice Chevalier",
+    "Yves Montand",
+    "Georges Ulmer"
+   ],
+   "explFaux": [
+    "Ce n’est pas son titre.",
+    "Ce n’est pas son titre.",
+    "Il chantait « Pigalle »."
+   ],
+   "orale": "La chanson évoque l’enfance.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-462",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Qui chantait « Mon manège à moi » et « Milord » ?",
+   "bonne": "Édith Piaf",
+   "faux": [
+    "Barbara",
+    "Juliette Gréco",
+    "Patachou"
+   ],
+   "explFaux": [
+    "Ce ne sont pas ses titres.",
+    "Ce ne sont pas ses titres.",
+    "Elle n’a pas créé ces deux succès."
+   ],
+   "orale": "Piaf reste une légende.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-463",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quel acteur jouait le commissaire Juve ?",
+   "bonne": "Louis de Funès",
+   "faux": [
+    "Jean Marais",
+    "Bernard Blier",
+    "Paul Meurisse"
+   ],
+   "explFaux": [
+    "Il jouait Fandor et Fantômas.",
+    "Il n’a pas ce rôle.",
+    "Il jouait le Monocle."
+   ],
+   "orale": "La trilogie date des années 1960.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-464",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quel acteur incarnait « Le Monocle » ?",
+   "bonne": "Paul Meurisse",
+   "faux": [
+    "Lino Ventura",
+    "Bernard Blier",
+    "Francis Blanche"
+   ],
+   "explFaux": [
+    "Il jouait le Gorille.",
+    "Il n’a pas ce rôle.",
+    "Il n’a pas ce rôle."
+   ],
+   "orale": "Georges Lautner l’a réalisé.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-465",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quel acteur d’origine italienne jouait dans « Les Tontons flingueurs » Fernand Naudin ?",
+   "bonne": "Lino Ventura",
+   "faux": [
+    "Jean Lefebvre",
+    "Francis Blanche",
+    "Bernard Blier"
+   ],
+   "explFaux": [
+    "Il jouait un autre personnage.",
+    "Il jouait le notaire.",
+    "Il jouait Raoul."
+   ],
+   "orale": "Ventura fut aussi lutteur.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-DA-466",
+   "theme": "TH_CLA_DA",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Qui chantait « Gigi l’amoroso » ?",
+   "bonne": "Dalida",
+   "faux": [
+    "Sheila",
+    "Mireille Mathieu",
+    "Nicoletta"
+   ],
+   "explFaux": [
+    "Ce n’est pas son titre.",
+    "Elle chante « La Dernière Valse ».",
+    "Elle chante « Il est mort le soleil »."
+   ],
+   "orale": "La chanson date de 1974.",
    "detail": ""
   }
  ]

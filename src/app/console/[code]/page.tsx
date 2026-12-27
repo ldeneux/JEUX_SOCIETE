@@ -12,6 +12,7 @@ import { PlateauBataille } from '@/components/bataille/PlateauBataille';
 import { PlateauBiomes } from '@/components/biomes/PlateauBiomes';
 import { CartesConsole } from '@/components/cartes/CartesConsole';
 import { estJeuDeCartes } from '@/lib/jeux/cartes/registre';
+import { FinPartieCartes } from '@/components/cartes/FinPartieCartes';
 
 export default function ConsolePartie() {
   const { code: brut } = useParams<{ code: string }>();
@@ -112,7 +113,11 @@ export default function ConsolePartie() {
           <button className="btn" style={{ position: 'fixed', bottom: 'calc(.8rem + var(--bas))', left: '1rem', minHeight: 40, padding: '.4rem .9rem' }} onClick={() => { setVoix(!voix); speechSynthesis?.cancel(); }}>
             {voix ? '🔊' : '🔇'}
           </button>
-          {diff.vue.ecran === 'fin' && salon?.jeu_code !== 'archives' && salon?.jeu_code !== 'eldoria' && (
+          {/* Jeux de cartes (La Tour des As) : 10 s après la fin, REJOUER / NOUVEAU JEU / QUITTER */}
+          {diff.vue.ecran === 'fin' && estJeuDeCartes(salon?.jeu_code) && (
+            <FinPartieCartes code={code} jeuCode={salon!.jeu_code} jeux={jeux} nbJoueurs={joueurs.length} onChange={diff.rafraichir} onQuitter={() => router.push('/console')} />
+          )}
+          {diff.vue.ecran === 'fin' && salon?.jeu_code !== 'archives' && salon?.jeu_code !== 'eldoria' && !estJeuDeCartes(salon?.jeu_code) && (
             <div style={{ textAlign: 'center', marginTop: '1rem' }}>
               <button className="btn btn-or btn-grand" onClick={() => router.push('/console')}>Nouvelle partie</button>
             </div>
