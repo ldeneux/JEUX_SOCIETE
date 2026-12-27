@@ -1,0 +1,15991 @@
+/** Banque de questions de l’édition Collège (générée par scripts/importer-trivial.ts depuis les classeurs Excel : ne pas modifier à la main). */
+import type { Banque } from '../banque';
+
+export const BANQUE_COLLEGE: Banque = {
+ "edition": {
+  "id": "ED_COL",
+  "nom": "Collège"
+ },
+ "themes": [
+  {
+   "id": "TH_COL_FRA",
+   "nom": "Français",
+   "emoji": "📚",
+   "couleur": "#eab308"
+  },
+  {
+   "id": "TH_COL_MAT",
+   "nom": "Mathématiques",
+   "emoji": "📐",
+   "couleur": "#8b5cf6"
+  },
+  {
+   "id": "TH_COL_HGO",
+   "nom": "Histoire-Géographie",
+   "emoji": "🗺️",
+   "couleur": "#3b82f6"
+  }
+ ],
+ "questions": [
+  {
+   "id": "COL-FRA-001",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le pluriel de « cheval » ?",
+   "bonne": "Chevaux",
+   "faux": [
+    "Chevals",
+    "Chevaus",
+    "Chevaulx"
+   ],
+   "explFaux": [
+    "Forme incorrecte.",
+    "Oubli du x.",
+    "Graphie inexistante."
+   ],
+   "orale": "Les noms en -al font souvent leur pluriel en -aux.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-002",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle est la nature grammaticale du mot « rapidement » ?",
+   "bonne": "Un adverbe",
+   "faux": [
+    "Un nom",
+    "Un adjectif",
+    "Un verbe"
+   ],
+   "explFaux": [
+    "Ce n'est pas un nom.",
+    "Il ne s'accorde pas.",
+    "Il n'indique pas d'action."
+   ],
+   "orale": "Les mots en -ment sont très souvent des adverbes invariables.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-003",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Dans « Les élèves écoutent », quel est le sujet du verbe ?",
+   "bonne": "Les élèves",
+   "faux": [
+    "Écoutent",
+    "Les",
+    "Aucun"
+   ],
+   "explFaux": [
+    "C'est le verbe.",
+    "Ce n'est que le déterminant.",
+    "Le sujet est bien présent."
+   ],
+   "orale": "On pose la question : qui est-ce qui écoute ?",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-004",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel temps exprime une action qui se déroule en ce moment ?",
+   "bonne": "Le présent",
+   "faux": [
+    "L'imparfait",
+    "Le futur",
+    "Le passé simple"
+   ],
+   "explFaux": [
+    "Temps du passé.",
+    "Temps à venir.",
+    "Temps du passé."
+   ],
+   "orale": "Le présent situe l'action au moment où l'on parle.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-005",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Comment appelle-t-on un mot de sens contraire ?",
+   "bonne": "Un antonyme",
+   "faux": [
+    "Un synonyme",
+    "Un homonyme",
+    "Un préfixe"
+   ],
+   "explFaux": [
+    "Sens proche.",
+    "Même prononciation.",
+    "Élément placé devant un mot."
+   ],
+   "orale": "Exemple : grand et petit sont des antonymes.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-006",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Comment appelle-t-on un mot de sens proche ?",
+   "bonne": "Un synonyme",
+   "faux": [
+    "Un antonyme",
+    "Un adjectif",
+    "Un verbe"
+   ],
+   "explFaux": [
+    "Sens contraire.",
+    "Qualifie un nom.",
+    "Exprime une action."
+   ],
+   "orale": "Exemple : joyeux et heureux sont des synonymes.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-007",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le féminin de « acteur » ?",
+   "bonne": "Actrice",
+   "faux": [
+    "Acteuse",
+    "Actriceuse",
+    "Acteure"
+   ],
+   "explFaux": [
+    "Forme incorrecte.",
+    "Inexistant.",
+    "Incorrect."
+   ],
+   "orale": "Les noms en -teur font généralement -trice au féminin.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-008",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le pluriel de « bijou » ?",
+   "bonne": "Bijoux",
+   "faux": [
+    "Bijous",
+    "Bijaux",
+    "Bijoues"
+   ],
+   "explFaux": [
+    "Il faut un x.",
+    "Pas en -aux.",
+    "Incorrect."
+   ],
+   "orale": "Les 7 exceptions en -ou prennent un x : bijou, caillou, chou, genou, hibou, joujou, pou.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-009",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Dans « Je mange une pomme », quelle est la fonction de « une pomme » ?",
+   "bonne": "COD",
+   "faux": [
+    "Sujet",
+    "COI",
+    "Attribut"
+   ],
+   "explFaux": [
+    "Le sujet est « Je ».",
+    "Pas de préposition.",
+    "Pas de verbe d'état."
+   ],
+   "orale": "Je mange quoi ? Une pomme.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-010",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle ponctuation termine une question directe ?",
+   "bonne": "Le point d'interrogation",
+   "faux": [
+    "Le point d'exclamation",
+    "La virgule",
+    "Les deux-points"
+   ],
+   "explFaux": [
+    "Pour l'émotion.",
+    "Simple pause.",
+    "Introduit une liste."
+   ],
+   "orale": "On place « ? » à la fin d'une phrase interrogative.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-011",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est l'infinitif de « nous irons » ?",
+   "bonne": "Aller",
+   "faux": [
+    "Ir",
+    "Venir",
+    "Partir"
+   ],
+   "explFaux": [
+    "N'existe pas.",
+    "Autre verbe.",
+    "Autre verbe."
+   ],
+   "orale": "« Irons » est le futur du verbe aller.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-012",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Dans « Une maison blanche », quelle est la nature de « blanche » ?",
+   "bonne": "Adjectif qualificatif",
+   "faux": [
+    "Nom commun",
+    "Pronom",
+    "Déterminant"
+   ],
+   "explFaux": [
+    "Pas un nom.",
+    "Ne remplace pas un nom.",
+    "Pas un article."
+   ],
+   "orale": "Il qualifie le nom « maison ».",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-013",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le contraire de « courageux » ?",
+   "bonne": "Peureux",
+   "faux": [
+    "Joyeux",
+    "Rapide",
+    "Patient"
+   ],
+   "explFaux": [
+    "Sens différent.",
+    "Sens différent.",
+    "Sens différent."
+   ],
+   "orale": "Celui qui manque de courage est peureux.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-014",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Combien y a-t-il de voyelles dans l'alphabet français ?",
+   "bonne": "6",
+   "faux": [
+    "5",
+    "4",
+    "7"
+   ],
+   "explFaux": [
+    "Il manque le Y.",
+    "Trop peu.",
+    "Trop élevé."
+   ],
+   "orale": "A, E, I, O, U et Y.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-015",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le genre du mot « arbre » ?",
+   "bonne": "Masculin",
+   "faux": [
+    "Féminin",
+    "Neutre",
+    "Variable"
+   ],
+   "explFaux": [
+    "Incorrect.",
+    "Pas de genre neutre en français.",
+    "Genre fixe."
+   ],
+   "orale": "On dit « un arbre ».",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-016",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le pluriel de « journal » ?",
+   "bonne": "Journaux",
+   "faux": [
+    "Journals",
+    "Journales",
+    "Journalx"
+   ],
+   "explFaux": [
+    "Incorrect.",
+    "Incorrect.",
+    "Incorrect."
+   ],
+   "orale": "Pluriel en -aux pour les noms en -al.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-017",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle figure de style compare deux éléments avec « comme » ?",
+   "bonne": "Une comparaison",
+   "faux": [
+    "Une métaphore",
+    "Une répétition",
+    "Une rime"
+   ],
+   "explFaux": [
+    "Sans outil.",
+    "Reprise de mot.",
+    "Son identique en fin de vers."
+   ],
+   "orale": "La comparaison utilise un mot-outil.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-018",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Dans « Il a fini », à quel temps est le verbe ?",
+   "bonne": "Passé composé",
+   "faux": [
+    "Présent",
+    "Futur simple",
+    "Imparfait"
+   ],
+   "explFaux": [
+    "Temps simple.",
+    "Temps à venir.",
+    "Temps simple du passé."
+   ],
+   "orale": "Auxiliaire au présent + participe passé.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-019",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est l'intrus parmi ces mots : courir, chien, chat, cheval ?",
+   "bonne": "Courir",
+   "faux": [
+    "Chien",
+    "Chat",
+    "Cheval"
+   ],
+   "explFaux": [
+    "Nom.",
+    "Nom.",
+    "Nom."
+   ],
+   "orale": "« Courir » est un verbe, les autres sont des noms.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-020",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Combien de syllabes orales compte le mot « chocolat » ?",
+   "bonne": "3",
+   "faux": [
+    "2",
+    "4",
+    "5"
+   ],
+   "explFaux": [
+    "Trop peu.",
+    "Trop.",
+    "Trop."
+   ],
+   "orale": "Cho-co-lat : 3 syllabes.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-021",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le féminin de « lion » ?",
+   "bonne": "Lionne",
+   "faux": [
+    "Lione",
+    "Lionette",
+    "Lionse"
+   ],
+   "explFaux": [
+    "Un seul n manquant.",
+    "Incorrect.",
+    "Incorrect."
+   ],
+   "orale": "On double le n devant le e.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-022",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Dans « Le petit chat dort », quel mot est le verbe ?",
+   "bonne": "Dort",
+   "faux": [
+    "Petit",
+    "Chat",
+    "Le"
+   ],
+   "explFaux": [
+    "Adjectif.",
+    "Nom.",
+    "Déterminant."
+   ],
+   "orale": "« Dormir » est l'action.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-023",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel pronom personnel remplace « Paul et Marie » ?",
+   "bonne": "Ils",
+   "faux": [
+    "Elle",
+    "Elles",
+    "Nous"
+   ],
+   "explFaux": [
+    "Singulier.",
+    "Féminin pluriel.",
+    "Inclut le locuteur."
+   ],
+   "orale": "Le masculin l'emporte au pluriel.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-024",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le pluriel de « hibou » ?",
+   "bonne": "Hiboux",
+   "faux": [
+    "Hibous",
+    "Hibaux",
+    "Hiboues"
+   ],
+   "explFaux": [
+    "Incorrect.",
+    "Incorrect.",
+    "Incorrect."
+   ],
+   "orale": "Fait partie des 7 exceptions en -ou.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-025",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel mot désigne le contraire de « monter » ?",
+   "bonne": "Descendre",
+   "faux": [
+    "Grimper",
+    "Sauter",
+    "Avancer"
+   ],
+   "explFaux": [
+    "Synonyme.",
+    "Autre action.",
+    "Autre action."
+   ],
+   "orale": "Sens inverse.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-026",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "À quel groupe appartient le verbe « chanter » ?",
+   "bonne": "1er groupe",
+   "faux": [
+    "2e groupe",
+    "3e groupe",
+    "Aucun"
+   ],
+   "explFaux": [
+    "Verbes en -ir/-issant.",
+    "Verbes irréguliers.",
+    "Faux."
+   ],
+   "orale": "Tous les verbes en -er sauf aller.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-027",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le féminin de « boulanger » ?",
+   "bonne": "Boulangère",
+   "faux": [
+    "Boulangere",
+    "Boulangette",
+    "Boulangeuse"
+   ],
+   "explFaux": [
+    "Oubli de l'accent.",
+    "Incorrect.",
+    "Incorrect."
+   ],
+   "orale": "Accent grave sur le e.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-028",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel mot est un nom propre ?",
+   "bonne": "Paris",
+   "faux": [
+    "Ville",
+    "Capitale",
+    "Pays"
+   ],
+   "explFaux": [
+    "Nom commun.",
+    "Nom commun.",
+    "Nom commun."
+   ],
+   "orale": "Il commence toujours par une majuscule.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-029",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le pluriel de « genou » ?",
+   "bonne": "Genoux",
+   "faux": [
+    "Genous",
+    "Genaux",
+    "Genoues"
+   ],
+   "explFaux": [
+    "Incorrect.",
+    "Incorrect.",
+    "Incorrect."
+   ],
+   "orale": "Exception en -ou prenant un x.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-030",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle est la première lettre de l'alphabet grec ?",
+   "bonne": "Alpha",
+   "faux": [
+    "Bêta",
+    "Gamma",
+    "Oméga"
+   ],
+   "explFaux": [
+    "Deuxième.",
+    "Troisième.",
+    "Dernière."
+   ],
+   "orale": "L'alphabet tire son nom d'alpha et bêta.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-031",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le synonyme de « minuscule » ?",
+   "bonne": "Tout petit",
+   "faux": [
+    "Énorme",
+    "Rapide",
+    "Bruyant"
+   ],
+   "explFaux": [
+    "Contraire.",
+    "Sans rapport.",
+    "Sans rapport."
+   ],
+   "orale": "De très petite taille.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-032",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Dans « Tu parles fort », quel est le sujet ?",
+   "bonne": "Tu",
+   "faux": [
+    "Parles",
+    "Fort",
+    "Aucun"
+   ],
+   "explFaux": [
+    "Verbe.",
+    "Adverbe.",
+    "Faux."
+   ],
+   "orale": "Pronom personnel sujet.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-033",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le pluriel de « caillou » ?",
+   "bonne": "Cailloux",
+   "faux": [
+    "Caillous",
+    "Caillaux",
+    "Cailloues"
+   ],
+   "explFaux": [
+    "Incorrect.",
+    "Incorrect.",
+    "Incorrect."
+   ],
+   "orale": "Exception en -ou prenant un x.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-034",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Comment s'appelle l'auteur des Fables célèbres en France ?",
+   "bonne": "Jean de La Fontaine",
+   "faux": [
+    "Molière",
+    "Victor Hugo",
+    "Charles Perrault"
+   ],
+   "explFaux": [
+    "Théâtre.",
+    "Roman/Poésie.",
+    "Contes."
+   ],
+   "orale": "Il a écrit Le Corbeau et le Renard.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-035",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le féminin de « sportif » ?",
+   "bonne": "Sportive",
+   "faux": [
+    "Sportife",
+    "Sportifve",
+    "Sportie"
+   ],
+   "explFaux": [
+    "Incorrect.",
+    "Incorrect.",
+    "Incorrect."
+   ],
+   "orale": "Les adjectifs en -if font -ive.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-036",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Combien de lettres contient le mot « français » ?",
+   "bonne": "8",
+   "faux": [
+    "7",
+    "6",
+    "9"
+   ],
+   "explFaux": [
+    "Erreur de comptage.",
+    "Erreur.",
+    "Erreur."
+   ],
+   "orale": "f-r-a-n-ç-a-i-s.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-037",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le contraire de « silence » ?",
+   "bonne": "Bruit",
+   "faux": [
+    "Calme",
+    "Repos",
+    "Paix"
+   ],
+   "explFaux": [
+    "Synonyme.",
+    "Synonyme proche.",
+    "Proche."
+   ],
+   "orale": "Absence de silence.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-038",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel mot est une conjonction de coordination ?",
+   "bonne": "Mais",
+   "faux": [
+    "Dans",
+    "Avec",
+    "Chez"
+   ],
+   "explFaux": [
+    "Préposition.",
+    "Préposition.",
+    "Préposition."
+   ],
+   "orale": "Mais, ou, et, donc, or, ni, car.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-039",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le pluriel de « château » ?",
+   "bonne": "Châteaux",
+   "faux": [
+    "Châteaus",
+    "Château",
+    "Châteausx"
+   ],
+   "explFaux": [
+    "Incorrect.",
+    "Singulier.",
+    "Incorrect."
+   ],
+   "orale": "Les noms en -eau prennent un x au pluriel.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-040",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Dans « Mon vélo rouge », quel est le déterminant ?",
+   "bonne": "Mon",
+   "faux": [
+    "Vélo",
+    "Rouge",
+    "Aucun"
+   ],
+   "explFaux": [
+    "Nom.",
+    "Adjectif.",
+    "Faux."
+   ],
+   "orale": "Déterminant possessif.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-041",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la différence entre « a » et « à » ?",
+   "bonne": "« a » est un verbe, « à » est une préposition",
+   "faux": [
+    "« à » est un verbe, « a » est un nom",
+    "Deux pronoms",
+    "Aucune différence"
+   ],
+   "explFaux": [
+    "Inversé.",
+    "Faux.",
+    "Sens distincts."
+   ],
+   "orale": "On peut remplacer « a » par « avait ».",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-042",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la différence entre « son » et « sont » ?",
+   "bonne": "« son » est déterminant, « sont » est verbe",
+   "faux": [
+    "« sont » est déterminant, « son » est verbe",
+    "Deux adverbes",
+    "Deux conjonctions"
+   ],
+   "explFaux": [
+    "Inversé.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "On peut remplacer « sont » par « étaient ».",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-043",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le mode de « Mange ta soupe ! » ?",
+   "bonne": "L'impératif",
+   "faux": [
+    "L'indicatif",
+    "Le conditionnel",
+    "Le subjonctif"
+   ],
+   "explFaux": [
+    "Constat.",
+    "Hypothèse.",
+    "Souhait/doute."
+   ],
+   "orale": "L'impératif donne un ordre ou un conseil.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-044",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Dans « Le chat que j'ai adopté », quelle est la nature de « que » ?",
+   "bonne": "Pronom relatif",
+   "faux": [
+    "Déterminant",
+    "Conjonction",
+    "Préposition"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Il reprend « le chat ».",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-045",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Comment appelle-t-on un récit court et moral avec des animaux ?",
+   "bonne": "Une fable",
+   "faux": [
+    "Un roman",
+    "Une pièce",
+    "Une biographie"
+   ],
+   "explFaux": [
+    "Long.",
+    "Théâtre.",
+    "Vie réelle."
+   ],
+   "orale": "La Fontaine a popularisé ce genre.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-046",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le participe passé du verbe « écrire » ?",
+   "bonne": "Écrit",
+   "faux": [
+    "Écris",
+    "Écrié",
+    "Écrivant"
+   ],
+   "explFaux": [
+    "Forme conjuguée.",
+    "Inexistant.",
+    "Participe présent."
+   ],
+   "orale": "Féminin : écrite.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-047",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la fonction de « dans le jardin » dans « Il joue dans le jardin » ?",
+   "bonne": "CC de lieu",
+   "faux": [
+    "COD",
+    "Sujet",
+    "Attribut du sujet"
+   ],
+   "explFaux": [
+    "Pas un COD.",
+    "Le sujet est Il.",
+    "Pas de verbe d'état."
+   ],
+   "orale": "Répond à la question « où ? ».",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-048",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le féminin de « héros » ?",
+   "bonne": "Héroïne",
+   "faux": [
+    "Héros",
+    "Héroïque",
+    "Héroïsme"
+   ],
+   "explFaux": [
+    "Masculin.",
+    "Adjectif.",
+    "Nom abstrait."
+   ],
+   "orale": "Avec un tréma sur le i.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-049",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel mot est un homonyme de « verre » ?",
+   "bonne": "Ver",
+   "faux": [
+    "Livre",
+    "Table",
+    "Cahier"
+   ],
+   "explFaux": [
+    "Sans lien.",
+    "Sans lien.",
+    "Sans lien."
+   ],
+   "orale": "Même son, sens différent.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-050",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Dans « Ils se sont souri », pourquoi « souri » est-il invariable ?",
+   "bonne": "On sourit à quelqu'un (COI)",
+   "faux": [
+    "C'est un adjectif",
+    "C'est un impératif",
+    "C'est un futur"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Pas de COD antéposé ici.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-051",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le contraire de « fragile » ?",
+   "bonne": "Résistant",
+   "faux": [
+    "Cassant",
+    "Léger",
+    "Tendre"
+   ],
+   "explFaux": [
+    "Synonyme.",
+    "Autre sens.",
+    "Autre sens."
+   ],
+   "orale": "Supporte les chocs.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-052",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle valeur a le présent dans « La Terre tourne autour du Soleil » ?",
+   "bonne": "Vérité générale",
+   "faux": [
+    "Action en cours",
+    "Futur proche",
+    "Passé récent"
+   ],
+   "explFaux": [
+    "Pas momentané.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Fait scientifique permanent.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-053",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Que signifie le préfixe « re- » dans « relire » ?",
+   "bonne": "Faire de nouveau",
+   "faux": [
+    "Ne pas faire",
+    "Faire mal",
+    "Faire vite"
+   ],
+   "explFaux": [
+    "Préfixe négatif.",
+    "Préfixe péjoratif.",
+    "Faux."
+   ],
+   "orale": "Indique la répétition.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-054",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le pluriel de « œil » ?",
+   "bonne": "Yeux",
+   "faux": [
+    "Œils",
+    "Œux",
+    "Yeulx"
+   ],
+   "explFaux": [
+    "Incorrect.",
+    "Incorrect.",
+    "Incorrect."
+   ],
+   "orale": "Pluriel irrégulier.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-055",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Dans « Marie est malade », quelle est la fonction de « malade » ?",
+   "bonne": "Attribut du sujet",
+   "faux": [
+    "COD",
+    "Complément du nom",
+    "Sujet"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Le sujet est Marie."
+   ],
+   "orale": "Après le verbe d'état « être ».",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-056",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel registre de langue utilise des expressions très soignées ?",
+   "bonne": "Soutenu",
+   "faux": [
+    "Familier",
+    "Courant",
+    "Argotique"
+   ],
+   "explFaux": [
+    "Relâché.",
+    "Standard.",
+    "Très familier."
+   ],
+   "orale": "Vocabulaire recherché et syntaxe complexe.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-057",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Comment appelle-t-on un groupe de vers dans un poème ?",
+   "bonne": "Une strophe",
+   "faux": [
+    "Un chapitre",
+    "Une scène",
+    "Un paragraphe"
+   ],
+   "explFaux": [
+    "Roman.",
+    "Théâtre.",
+    "Prose."
+   ],
+   "orale": "Ex. : un quatrain a 4 vers.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-058",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le temps du verbe dans « Si tu venais, je serais content » ?",
+   "bonne": "Imparfait",
+   "faux": [
+    "Présent",
+    "Passé simple",
+    "Futur antérieur"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Condition avec « si + imparfait ».",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-059",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le synonyme de « débuter » ?",
+   "bonne": "Commencer",
+   "faux": [
+    "Achever",
+    "Interrompre",
+    "Effacer"
+   ],
+   "explFaux": [
+    "Contraire.",
+    "Arrêter.",
+    "Supprimer."
+   ],
+   "orale": "Même sens.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-060",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la nature de « leur » dans « Je leur parle » ?",
+   "bonne": "Pronom personnel",
+   "faux": [
+    "Déterminant possessif",
+    "Adverbe",
+    "Conjonction"
+   ],
+   "explFaux": [
+    "Devant un nom.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Devant un verbe, invariable.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-061",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Qui est le dieu grec de la mer ?",
+   "bonne": "Poséidon",
+   "faux": [
+    "Zeus",
+    "Hadès",
+    "Apollon"
+   ],
+   "explFaux": [
+    "Ciel/foudre.",
+    "Enfers.",
+    "Arts/soleil."
+   ],
+   "orale": "Son attribut est le trident.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-062",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Comment appelle-t-on une rime en ABAB ?",
+   "bonne": "Rime croisée",
+   "faux": [
+    "Rime plate",
+    "Rime embrassée",
+    "Rime libre"
+   ],
+   "explFaux": [
+    "AABB.",
+    "ABBA.",
+    "Sans schéma."
+   ],
+   "orale": "Alternance d'un vers sur deux.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-063",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la forme conjuguée de « faire » à la 1re personne du pluriel au présent ?",
+   "bonne": "Nous faisons",
+   "faux": [
+    "Nous fesons",
+    "Nous font",
+    "Nous faisez"
+   ],
+   "explFaux": [
+    "Phonétique fausse.",
+    "3e personne.",
+    "2e personne."
+   ],
+   "orale": "Attention à l'orthographe « ai ».",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-064",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Dans « Il lit un livre », à quelle voix est la phrase ?",
+   "bonne": "Voix active",
+   "faux": [
+    "Voix passive",
+    "Voix pronominale",
+    "Aucune"
+   ],
+   "explFaux": [
+    "Le sujet subit.",
+    "Avec « se ».",
+    "Faux."
+   ],
+   "orale": "Le sujet fait l'action.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-065",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Comment appelle-t-on le texte d'un conte qui présente la situation de départ ?",
+   "bonne": "Situation initiale",
+   "faux": [
+    "Élément perturbateur",
+    "Péripétie",
+    "Situation finale"
+   ],
+   "explFaux": [
+    "Casse l'équilibre.",
+    "Action.",
+    "Fin."
+   ],
+   "orale": "Souvent « Il était une fois... ».",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-066",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le féminin de « doux » ?",
+   "bonne": "Douce",
+   "faux": [
+    "Douxe",
+    "Doucette",
+    "Douze"
+   ],
+   "explFaux": [
+    "Incorrect.",
+    "Diminutif.",
+    "Nombre."
+   ],
+   "orale": "Terminaison irrégulière -ce.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-067",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est l'infinitif de « je vins » ?",
+   "bonne": "Venir",
+   "faux": [
+    "Vivre",
+    "Voir",
+    "Vaincre"
+   ],
+   "explFaux": [
+    "Je vécus.",
+    "Je vis.",
+    "Je vainquis."
+   ],
+   "orale": "Passé simple de venir.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-068",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Dans « C'est un roi courageux », « un roi courageux » est un :",
+   "bonne": "Groupe nominal",
+   "faux": [
+    "Groupe verbal",
+    "Adverbe",
+    "Pronom"
+   ],
+   "explFaux": [
+    "Contient un verbe.",
+    "Invariable.",
+    "Remplace un nom."
+   ],
+   "orale": "Organisé autour du nom noyau « roi ».",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-069",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le pluriel de « travail » ?",
+   "bonne": "Travaux",
+   "faux": [
+    "Travails",
+    "Travailles",
+    "Travaulx"
+   ],
+   "explFaux": [
+    "Incorrect.",
+    "Autre verbe.",
+    "Inexistant."
+   ],
+   "orale": "Un des noms en -ail faisant -aux.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-070",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le temps du verbe dans « Nous aurons terminé » ?",
+   "bonne": "Futur antérieur",
+   "faux": [
+    "Futur simple",
+    "Passé composé",
+    "Conditionnel"
+   ],
+   "explFaux": [
+    "Simple.",
+    "Auxiliaire présent.",
+    "Avec -rais."
+   ],
+   "orale": "Auxiliaire au futur + participe passé.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-071",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la bonne orthographe : « les enfants se sont ... » ?",
+   "bonne": "lavés",
+   "faux": [
+    "lavé",
+    "lavée",
+    "lavées"
+   ],
+   "explFaux": [
+    "Oubli d'accord.",
+    "Féminin.",
+    "Féminin pluriel."
+   ],
+   "orale": "Accord au masculin pluriel (COD « se »).",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-072",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel mot contient un suffixe indiquant un métier ?",
+   "bonne": "Coiffeur",
+   "faux": [
+    "Coiffe",
+    "Coiffer",
+    "Coiffure"
+   ],
+   "explFaux": [
+    "Nom simple.",
+    "Verbe.",
+    "Résultat."
+   ],
+   "orale": "Le suffixe -eur désigne celui qui fait l'action.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-073",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Dans « Elle lui donne un stylo », quelle est la fonction de « lui » ?",
+   "bonne": "COI",
+   "faux": [
+    "COD",
+    "Sujet",
+    "CC de temps"
+   ],
+   "explFaux": [
+    "Un stylo.",
+    "Elle.",
+    "Pas le temps."
+   ],
+   "orale": "Elle donne à qui ? À lui.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-074",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel héros grec a affronté le Cyclope Polyphème ?",
+   "bonne": "Ulysse",
+   "faux": [
+    "Hercule",
+    "Thésée",
+    "Achille"
+   ],
+   "explFaux": [
+    "Douze travaux.",
+    "Minotaure.",
+    "Guerre de Troie."
+   ],
+   "orale": "Épisode célèbre de l'Odyssée.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-075",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Comment s'appelle un poème de 14 vers ?",
+   "bonne": "Un sonnet",
+   "faux": [
+    "Un haïku",
+    "Une fable",
+    "Un roman"
+   ],
+   "explFaux": [
+    "3 vers.",
+    "Récit.",
+    "Prose."
+   ],
+   "orale": "2 quatrains + 2 tercets.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-076",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le pluriel de « bleu » ?",
+   "bonne": "Bleus",
+   "faux": [
+    "Bleux",
+    "Bleues",
+    "Bleu"
+   ],
+   "explFaux": [
+    "Faux pour bleu.",
+    "Féminin.",
+    "Singulier."
+   ],
+   "orale": "Les noms en -eu prennent -s pour bleu et pneu.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-077",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le synonyme de « redouter » ?",
+   "bonne": "Craindre",
+   "faux": [
+    "Aimer",
+    "Oublier",
+    "Choisir"
+   ],
+   "explFaux": [
+    "Contraire.",
+    "Sans rapport.",
+    "Sans rapport."
+   ],
+   "orale": "Avoir peur de.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-078",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Dans « Quelle belle journée ! », quel est le type de phrase ?",
+   "bonne": "Exclamative",
+   "faux": [
+    "Déclarative",
+    "Interrogative",
+    "Impérative"
+   ],
+   "explFaux": [
+    "Constat.",
+    "Question.",
+    "Ordre."
+   ],
+   "orale": "Exprime une émotion avec « ! ».",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-079",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est l'antonyme de « abondant » ?",
+   "bonne": "Rare",
+   "faux": [
+    "Nombreux",
+    "Copieux",
+    "Riche"
+   ],
+   "explFaux": [
+    "Synonyme.",
+    "Synonyme.",
+    "Proche."
+   ],
+   "orale": "Qui manque ou existe peu.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-080",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la nature du mot « sous » dans « sous la table » ?",
+   "bonne": "Préposition",
+   "faux": [
+    "Adverbe",
+    "Conjonction",
+    "Nom"
+   ],
+   "explFaux": [
+    "Invariable seul.",
+    "Relie.",
+    "Désigne."
+   ],
+   "orale": "Introduit un groupe nominal.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-081",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle figure de style consiste à exagérer une idée ?",
+   "bonne": "L'hyperbole",
+   "faux": [
+    "L'euphémisme",
+    "La litote",
+    "L'antithèse"
+   ],
+   "explFaux": [
+    "Atténue.",
+    "Sous-entend plus.",
+    "Opposition."
+   ],
+   "orale": "Ex. : « mourir de rire ».",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-082",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle figure de style atténue une réalité dure ?",
+   "bonne": "L'euphémisme",
+   "faux": [
+    "L'hyperbole",
+    "La personnification",
+    "L'anaphore"
+   ],
+   "explFaux": [
+    "Exagère.",
+    "Humanise.",
+    "Répétition."
+   ],
+   "orale": "Ex. : « partir » pour mourir.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-083",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Dans « Les pommes que j'ai mangées », pourquoi « mangées » s'accorde-t-il ?",
+   "bonne": "COD placé avant « avoir »",
+   "faux": [
+    "Accord sujet",
+    "Accord auxiliaire",
+    "Toujours variable"
+   ],
+   "explFaux": [
+    "Faux avec avoir.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Le COD « que » (= les pommes) précède le verbe.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-084",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce qu'une subordonnée relative ?",
+   "bonne": "Une proposition complétant un nom",
+   "faux": [
+    "Une phrase indépendante",
+    "Un groupe sans verbe",
+    "Une interjection"
+   ],
+   "explFaux": [
+    "Dépendante.",
+    "A un verbe.",
+    "Faux."
+   ],
+   "orale": "Introduite par qui, que, dont, où.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-085",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel temps du passé domine au premier plan dans un récit classique ?",
+   "bonne": "Le passé simple",
+   "faux": [
+    "Le futur simple",
+    "Le conditionnel",
+    "L'impératif"
+   ],
+   "explFaux": [
+    "Futur.",
+    "Hypothèse.",
+    "Ordre."
+   ],
+   "orale": "Il fait progresser les actions clés.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-086",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce qu'une métaphore ?",
+   "bonne": "Une comparaison sans outil",
+   "faux": [
+    "Une rime croisée",
+    "Un jeu de mots",
+    "Une ponctuation"
+   ],
+   "explFaux": [
+    "Pas une rime.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Ex. : « Cet homme est un lion. »",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-087",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le rôle du connecteur « cependant » ?",
+   "bonne": "Exprimer une opposition",
+   "faux": [
+    "Exprimer la cause",
+    "Donner un exemple",
+    "Conclure"
+   ],
+   "explFaux": [
+    "Car.",
+    "Notamment.",
+    "Enfin."
+   ],
+   "orale": "Équivalent de « pourtant ».",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-088",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Dans « Il faut que tu viennes », quel est le mode de « viennes » ?",
+   "bonne": "Subjonctif",
+   "faux": [
+    "Indicatif",
+    "Impératif",
+    "Conditionnel"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Exigé par « il faut que ».",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-089",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce qu'un champ lexical ?",
+   "bonne": "Un ensemble de mots sur le même thème",
+   "faux": [
+    "Une figure de style",
+    "Un type de rime",
+    "Une règle d'accord"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Peut mélanger noms, verbes, adjectifs.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-090",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle est la différence entre « quoique » et « quoi que » ?",
+   "bonne": "« quoique » = bien que ; « quoi que » = quelle que soit la chose",
+   "faux": [
+    "Aucune",
+    "Un nom et un verbe",
+    "Un temps du passé"
+   ],
+   "explFaux": [
+    "Sens différents.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Astuce : remplacer par « bien que ».",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-091",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est l'antonyme de « éphémère » ?",
+   "bonne": "Durable",
+   "faux": [
+    "Passager",
+    "Bref",
+    "Fugace"
+   ],
+   "explFaux": [
+    "Synonyme.",
+    "Synonyme.",
+    "Synonyme."
+   ],
+   "orale": "Qui dure longtemps.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-092",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Dans « La forêt murmure », quelle figure de style est utilisée ?",
+   "bonne": "La personnification",
+   "faux": [
+    "La comparaison",
+    "La litote",
+    "L'oxymore"
+   ],
+   "explFaux": [
+    "Pas de « comme ».",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Prête une action humaine à un élément naturel.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-093",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le subjonctif présent de « être » à la 2e personne du singulier ?",
+   "bonne": "Que tu sois",
+   "faux": [
+    "Que tu es",
+    "Que tu seras",
+    "Que tu étais"
+   ],
+   "explFaux": [
+    "Indicatif.",
+    "Futur.",
+    "Imparfait."
+   ],
+   "orale": "Forme irrégulière à connaître.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-094",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le pluriel de « bonhomme » ?",
+   "bonne": "Bonshommes",
+   "faux": [
+    "Bonhommes",
+    "Bons-hommes",
+    "Bonhomaux"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Les deux éléments prennent la marque du pluriel.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-095",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle est la fonction de « de Paul » dans « Le livre de Paul » ?",
+   "bonne": "Complément du nom",
+   "faux": [
+    "COD",
+    "Sujet",
+    "Attribut"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Précise le nom « livre ».",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-096",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce qu'un oxymore ?",
+   "bonne": "Réunion de deux mots contraires",
+   "faux": [
+    "Une exagération",
+    "Une répétition en début de vers",
+    "Une question fictive"
+   ],
+   "explFaux": [
+    "Hyperbole.",
+    "Anaphore.",
+    "Question rhétorique."
+   ],
+   "orale": "Ex. : « une obscure clarté ».",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-097",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Comment appelle-t-on la répétition d'un son consonne ?",
+   "bonne": "Une allitération",
+   "faux": [
+    "Une assonance",
+    "Une anaphore",
+    "Une métaphore"
+   ],
+   "explFaux": [
+    "Voyelles.",
+    "Mots en début.",
+    "Image."
+   ],
+   "orale": "Ex. : « Pour qui sont ces serpents qui sifflent... »",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-098",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Comment appelle-t-on la répétition d'un son voyelle ?",
+   "bonne": "Une assonance",
+   "faux": [
+    "Une allitération",
+    "Une litote",
+    "Une comparaison"
+   ],
+   "explFaux": [
+    "Consonnes.",
+    "Atténuation.",
+    "Image."
+   ],
+   "orale": "Ex. : « Les sanglots longs des violons ».",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-099",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce qu'une rime embrassée ?",
+   "bonne": "ABBA",
+   "faux": [
+    "AABB",
+    "ABAB",
+    "AAAA"
+   ],
+   "explFaux": [
+    "Plates.",
+    "Croisées.",
+    "Monorime."
+   ],
+   "orale": "Les deux rimes extrêmes entourent les deux centrales.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-100",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Dans « Il a beau crier, personne n'écoute », que marque « avoir beau » ?",
+   "bonne": "La concession",
+   "faux": [
+    "La cause",
+    "La conséquence",
+    "Le but"
+   ],
+   "explFaux": [
+    "Parce que.",
+    "Donc.",
+    "Pour."
+   ],
+   "orale": "Équivalent de « bien que ».",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-101",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le sens du mot grec « chronos » dans « chronologie » ?",
+   "bonne": "Le temps",
+   "faux": [
+    "Le lieu",
+    "L'eau",
+    "La vie"
+   ],
+   "explFaux": [
+    "Topos.",
+    "Hydro.",
+    "Bios."
+   ],
+   "orale": "Racine grecque très utile en français.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-102",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le sens du préfixe grec « télé- » ?",
+   "bonne": "À distance / loin",
+   "faux": [
+    "Petit",
+    "Grand",
+    "Rapide"
+   ],
+   "explFaux": [
+    "Micro.",
+    "Macro.",
+    "Tachy."
+   ],
+   "orale": "Télévision, téléphone, téléscope.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-103",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Comment appelle-t-on un vers de 12 syllabes ?",
+   "bonne": "Un alexandrin",
+   "faux": [
+    "Un décasyllabe",
+    "Un octosyllabe",
+    "Un hexasyllabe"
+   ],
+   "explFaux": [
+    "10 syllabes.",
+    "8 syllabes.",
+    "6 syllabes."
+   ],
+   "orale": "Le grand vers classique français.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-104",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Qui a écrit « L'Odyssée » selon la tradition antique ?",
+   "bonne": "Homère",
+   "faux": [
+    "Virgile",
+    "Sophocle",
+    "Esope"
+   ],
+   "explFaux": [
+    "Poète romain.",
+    "Tragédien.",
+    "Fabuliste."
+   ],
+   "orale": "Poète grec de l'Iliade et l'Odyssée.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-105",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Dans la phrase « Je pense qu'il réussira », « qu'il réussira » est une :",
+   "bonne": "Subordonnée complétive",
+   "faux": [
+    "Relative",
+    "Circonstancielle",
+    "Indépendante"
+   ],
+   "explFaux": [
+    "Complète un nom.",
+    "Temps/cause/etc.",
+    "Dépendante."
+   ],
+   "orale": "Elle complète le verbe « pense » (COD).",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-106",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel temps du passé s'utilise pour les descriptions et habitudes ?",
+   "bonne": "L'imparfait",
+   "faux": [
+    "Le passé simple",
+    "Le futur",
+    "Le présent"
+   ],
+   "explFaux": [
+    "Premier plan.",
+    "À venir.",
+    "Actuel."
+   ],
+   "orale": "Temps de l'arrière-plan.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-107",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce qu'une périphrase ?",
+   "bonne": "Remplacer un mot par une expression",
+   "faux": [
+    "Une faute d'accord",
+    "Une rime",
+    "Un verbe pronominal"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Ex. : « La Ville Lumière » pour Paris.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-108",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le pluriel de « un garde-malade » ?",
+   "bonne": "Des gardes-malades",
+   "faux": [
+    "Des garde-malades",
+    "Des garde-malade",
+    "Des gardes-malade"
+   ],
+   "explFaux": [
+    "Faux ici.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Celui qui garde (nom) + le malade (nom).",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-109",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle est la bonne graphie : « ... soit votre choix » ?",
+   "bonne": "Quel que",
+   "faux": [
+    "Quelque",
+    "Quelques",
+    "Quels que"
+   ],
+   "explFaux": [
+    "Adverbe/dét.",
+    "Pluriel.",
+    "Masculin pluriel."
+   ],
+   "orale": "Devant le verbe être, en deux mots.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-110",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Que signifie le suffixe latin « -cide » (ex. insecticide) ?",
+   "bonne": "Qui tue",
+   "faux": [
+    "Qui aime",
+    "Qui écrit",
+    "Qui mesure"
+   ],
+   "explFaux": [
+    "-phile.",
+    "-graphe.",
+    "-mètre."
+   ],
+   "orale": "De caedere : tuer.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-111",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le sens du mot « ambigu » ?",
+   "bonne": "Qui a plusieurs sens possibles",
+   "faux": [
+    "Très clair",
+    "Très rapide",
+    "Très court"
+   ],
+   "explFaux": [
+    "Contraire.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Prête à confusion.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-112",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Comment appelle-t-on une phrase sans verbe conjugué ?",
+   "bonne": "Phrase nominale",
+   "faux": [
+    "Phrase complexe",
+    "Phrase passive",
+    "Phrase interrogative"
+   ],
+   "explFaux": [
+    "Plusieurs verbes.",
+    "Subi.",
+    "Question."
+   ],
+   "orale": "Ex. : « Entrée interdite ! »",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-113",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le pluriel de « un gratte-ciel » ?",
+   "bonne": "Des gratte-ciel",
+   "faux": [
+    "Des grattes-ciels",
+    "Des gratte-cieux",
+    "Des grattes-ciel"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Des bâtiments qui grattent le ciel (singulier).",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-114",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle figure de style consiste à dire moins pour faire entendre plus ?",
+   "bonne": "La litote",
+   "faux": [
+    "L'hyperbole",
+    "La métaphore",
+    "L'allégorie"
+   ],
+   "explFaux": [
+    "Exagération.",
+    "Image.",
+    "Symbole."
+   ],
+   "orale": "Ex. : « Ce n'est pas mal ! »",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-115",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel mot désigne un mot qui se lit de la même façon dans les deux sens ?",
+   "bonne": "Un palindrome",
+   "faux": [
+    "Un acronyme",
+    "Un antonyme",
+    "Un paronyme"
+   ],
+   "explFaux": [
+    "Sigle.",
+    "Contraire.",
+    "Sons proches."
+   ],
+   "orale": "Ex. : « kayak », « radar ».",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-116",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Que sont des paronymes ?",
+   "bonne": "Des mots de forme/son très proches mais de sens différent",
+   "faux": [
+    "Des mots identiques",
+    "Des contraires",
+    "Des synonymes"
+   ],
+   "explFaux": [
+    "Homonymes.",
+    "Antonymes.",
+    "Synonymes."
+   ],
+   "orale": "Ex. : « collision » et « collusion ».",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-117",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Dans un récit, quel est le rôle d'un narrateur omniscient ?",
+   "bonne": "Il sait tout des personnages et du futur",
+   "faux": [
+    "Il est un personnage secondaire",
+    "Il ne décrit que l'extérieur",
+    "Il pose des questions"
+   ],
+   "explFaux": [
+    "Point de vue interne.",
+    "Point de vue externe.",
+    "Faux."
+   ],
+   "orale": "Point de vue zéro.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-118",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le participe passé de « craindre » ?",
+   "bonne": "Craint",
+   "faux": [
+    "Craind",
+    "Craigné",
+    "Craindu"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Féminin : crainte.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-119",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Que signifie l'expression « être tiré à quatre épingles » ?",
+   "bonne": "Être habillé avec grand soin",
+   "faux": [
+    "Être très fatigué",
+    "Être en colère",
+    "Être pressé"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Tenue impeccable.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-FRA-120",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le féminin de « paysan » ?",
+   "bonne": "Paysanne",
+   "faux": [
+    "Paysane",
+    "Paysanette",
+    "Paysante"
+   ],
+   "explFaux": [
+    "Un seul n.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Double n devant le e.",
+   "detail": "Édition Collège (6E) — Français (6e)"
+  },
+  {
+   "id": "COL-MAT-001",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Combien font 25 + 37 ?",
+   "bonne": "62",
+   "faux": [
+    "52",
+    "72",
+    "63"
+   ],
+   "explFaux": [
+    "Erreur de retenue.",
+    "Trop grand.",
+    "Erreur d'unité."
+   ],
+   "orale": "25 + 30 = 55, puis + 7 = 62.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-002",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Combien font 8 × 7 ?",
+   "bonne": "56",
+   "faux": [
+    "54",
+    "64",
+    "48"
+   ],
+   "explFaux": [
+    "7 × 7 + 5.",
+    "8 × 8.",
+    "6 × 8."
+   ],
+   "orale": "Table de 7 ou 8 : 56.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-003",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le périmètre d'un carré de côté 5 cm ?",
+   "bonne": "20 cm",
+   "faux": [
+    "25 cm",
+    "10 cm",
+    "15 cm"
+   ],
+   "explFaux": [
+    "C'est l'aire.",
+    "2 × 5.",
+    "3 × 5."
+   ],
+   "orale": "Périmètre = 4 × côté = 20 cm.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-004",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle fraction représente la moitié ?",
+   "bonne": "1/2",
+   "faux": [
+    "1/4",
+    "2/3",
+    "3/4"
+   ],
+   "explFaux": [
+    "Un quart.",
+    "Deux tiers.",
+    "Trois quarts."
+   ],
+   "orale": "1 part sur 2 parts égales.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-005",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Combien font 100 - 38 ?",
+   "bonne": "62",
+   "faux": [
+    "72",
+    "58",
+    "68"
+   ],
+   "explFaux": [
+    "Erreur de dizaine.",
+    "Erreur.",
+    "Erreur d'unité."
+   ],
+   "orale": "100 - 30 = 70, puis - 8 = 62.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-006",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Combien y a-t-il de minutes dans 2 heures ?",
+   "bonne": "120",
+   "faux": [
+    "200",
+    "90",
+    "100"
+   ],
+   "explFaux": [
+    "Base 100 fausse.",
+    "1 h 30.",
+    "Base 100 fausse."
+   ],
+   "orale": "2 × 60 = 120 minutes.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-007",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le double de 35 ?",
+   "bonne": "70",
+   "faux": [
+    "65",
+    "60",
+    "75"
+   ],
+   "explFaux": [
+    "Erreur.",
+    "Erreur.",
+    "Erreur."
+   ],
+   "orale": "2 × 35 = 70.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-008",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le quart de 40 ?",
+   "bonne": "10",
+   "faux": [
+    "20",
+    "8",
+    "4"
+   ],
+   "explFaux": [
+    "Moitié.",
+    "40 ÷ 5.",
+    "40 ÷ 10."
+   ],
+   "orale": "40 ÷ 4 = 10.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-009",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Dans 4,56, quel est le chiffre des dixièmes ?",
+   "bonne": "5",
+   "faux": [
+    "6",
+    "4",
+    "0"
+   ],
+   "explFaux": [
+    "Centièmes.",
+    "Unités.",
+    "Absent."
+   ],
+   "orale": "Premier chiffre après la virgule.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-010",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Combien font 9 × 6 ?",
+   "bonne": "54",
+   "faux": [
+    "48",
+    "63",
+    "56"
+   ],
+   "explFaux": [
+    "6 × 8.",
+    "9 × 7.",
+    "7 × 8."
+   ],
+   "orale": "Table de 9 : 54.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-011",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle est l'aire d'un rectangle de 6 cm sur 4 cm ?",
+   "bonne": "24 cm²",
+   "faux": [
+    "20 cm²",
+    "10 cm²",
+    "12 cm²"
+   ],
+   "explFaux": [
+    "Périmètre.",
+    "Somme.",
+    "Moitié."
+   ],
+   "orale": "Longueur × largeur = 24 cm².",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-012",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Combien font 1 000 × 0,1 ?",
+   "bonne": "100",
+   "faux": [
+    "10",
+    "1 000",
+    "10 000"
+   ],
+   "explFaux": [
+    "Divisé par 100.",
+    "Inchangé.",
+    "× 10."
+   ],
+   "orale": "Multiplier par 0,1 divise par 10.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-013",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel angle mesure 90° ?",
+   "bonne": "Un angle droit",
+   "faux": [
+    "Un angle aigu",
+    "Un angle obtus",
+    "Un angle plat"
+   ],
+   "explFaux": [
+    "< 90°.",
+    "Entre 90° et 180°.",
+    "180°."
+   ],
+   "orale": "Correspond à l'équerre.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-014",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Combien font 144 ÷ 12 ?",
+   "bonne": "12",
+   "faux": [
+    "11",
+    "14",
+    "10"
+   ],
+   "explFaux": [
+    "11 × 12 = 132.",
+    "Trop grand.",
+    "10 × 12 = 120."
+   ],
+   "orale": "12 × 12 = 144.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-015",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le nombre suivant dans la suite 2, 4, 6, 8… ?",
+   "bonne": "10",
+   "faux": [
+    "9",
+    "12",
+    "11"
+   ],
+   "explFaux": [
+    "Impair.",
+    "Saut de 4.",
+    "Impair."
+   ],
+   "orale": "On ajoute 2 à chaque étape.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-016",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Combien font 15 + 15 + 15 ?",
+   "bonne": "45",
+   "faux": [
+    "30",
+    "50",
+    "40"
+   ],
+   "explFaux": [
+    "2 × 15.",
+    "Erreur.",
+    "Erreur."
+   ],
+   "orale": "3 × 15 = 45.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-017",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le périmètre d'un triangle équilatéral de 7 cm ?",
+   "bonne": "21 cm",
+   "faux": [
+    "14 cm",
+    "49 cm",
+    "28 cm"
+   ],
+   "explFaux": [
+    "2 × 7.",
+    "7².",
+    "4 × 7."
+   ],
+   "orale": "3 × 7 = 21 cm.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-018",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Combien font 3,5 + 2,5 ?",
+   "bonne": "6",
+   "faux": [
+    "5",
+    "5,1",
+    "6,5"
+   ],
+   "explFaux": [
+    "Oubli de retenue.",
+    "Erreur.",
+    "Trop grand."
+   ],
+   "orale": "3 + 2 = 5 et 0,5 + 0,5 = 1.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-019",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le chiffre des centaines dans 3 842 ?",
+   "bonne": "8",
+   "faux": [
+    "3",
+    "4",
+    "2"
+   ],
+   "explFaux": [
+    "Milliers.",
+    "Dizaines.",
+    "Unités."
+   ],
+   "orale": "3 milliers, 8 centaines, 4 dizaines, 2 unités.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-020",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Combien font 50 % de 80 ?",
+   "bonne": "40",
+   "faux": [
+    "20",
+    "60",
+    "50"
+   ],
+   "explFaux": [
+    "25 %.",
+    "75 %.",
+    "Erreur."
+   ],
+   "orale": "50 % = la moitié.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-021",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Combien font 7 × 9 ?",
+   "bonne": "63",
+   "faux": [
+    "56",
+    "72",
+    "54"
+   ],
+   "explFaux": [
+    "7 × 8.",
+    "8 × 9.",
+    "6 × 9."
+   ],
+   "orale": "Table de 7 ou 9 : 63.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-022",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Combien y a-t-il de secondes dans 1 minute ?",
+   "bonne": "60",
+   "faux": [
+    "100",
+    "30",
+    "120"
+   ],
+   "explFaux": [
+    "Base 100 fausse.",
+    "Demi-minute.",
+    "2 minutes."
+   ],
+   "orale": "1 min = 60 s.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-023",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le triple de 12 ?",
+   "bonne": "36",
+   "faux": [
+    "24",
+    "32",
+    "48"
+   ],
+   "explFaux": [
+    "Double.",
+    "Erreur.",
+    "Quadruple."
+   ],
+   "orale": "3 × 12 = 36.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-024",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Combien font 200 ÷ 4 ?",
+   "bonne": "50",
+   "faux": [
+    "40",
+    "25",
+    "100"
+   ],
+   "explFaux": [
+    "Erreur.",
+    "200 ÷ 8.",
+    "200 ÷ 2."
+   ],
+   "orale": "La moitié de 100 est 50.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-025",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Dans 7,19, quel est le chiffre des centièmes ?",
+   "bonne": "9",
+   "faux": [
+    "1",
+    "7",
+    "0"
+   ],
+   "explFaux": [
+    "Dixièmes.",
+    "Unités.",
+    "Absent."
+   ],
+   "orale": "Deuxième chiffre après la virgule.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-026",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Combien font 45 + 55 ?",
+   "bonne": "100",
+   "faux": [
+    "90",
+    "110",
+    "95"
+   ],
+   "explFaux": [
+    "Oubli de retenue.",
+    "Trop grand.",
+    "Erreur."
+   ],
+   "orale": "40 + 50 + 10 = 100.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-027",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Combien de côtés possède un hexagone ?",
+   "bonne": "6",
+   "faux": [
+    "5",
+    "7",
+    "8"
+   ],
+   "explFaux": [
+    "Pentagone.",
+    "Heptagone.",
+    "Octogone."
+   ],
+   "orale": "Hexa = 6.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-028",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Combien de côtés possède un pentagone ?",
+   "bonne": "5",
+   "faux": [
+    "6",
+    "4",
+    "8"
+   ],
+   "explFaux": [
+    "Hexagone.",
+    "Quadrilatère.",
+    "Octogone."
+   ],
+   "orale": "Penta = 5.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-029",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Combien font 6 × 8 ?",
+   "bonne": "48",
+   "faux": [
+    "42",
+    "56",
+    "54"
+   ],
+   "explFaux": [
+    "6 × 7.",
+    "7 × 8.",
+    "6 × 9."
+   ],
+   "orale": "Table de 6 ou 8 : 48.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-030",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle est la moitié de 90 ?",
+   "bonne": "45",
+   "faux": [
+    "40",
+    "50",
+    "35"
+   ],
+   "explFaux": [
+    "Erreur.",
+    "Trop grand.",
+    "Erreur."
+   ],
+   "orale": "90 ÷ 2 = 45.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-031",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Combien font 10 × 4,2 ?",
+   "bonne": "42",
+   "faux": [
+    "4,2",
+    "420",
+    "0,42"
+   ],
+   "explFaux": [
+    "Inchangé.",
+    "× 100.",
+    "÷ 10."
+   ],
+   "orale": "On décale la virgule d'un rang à droite.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-032",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Combien y a-t-il de millimètres dans 1 centimètre ?",
+   "bonne": "10 mm",
+   "faux": [
+    "100 mm",
+    "1 000 mm",
+    "5 mm"
+   ],
+   "explFaux": [
+    "1 dm.",
+    "1 m.",
+    "Demi-cm."
+   ],
+   "orale": "1 cm = 10 mm.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-033",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel instrument sert à mesurer un angle ?",
+   "bonne": "Un rapporteur",
+   "faux": [
+    "Une équerre",
+    "Un compas",
+    "Une règle"
+   ],
+   "explFaux": [
+    "Angles droits.",
+    "Cercles.",
+    "Longueurs."
+   ],
+   "orale": "Gradué en degrés.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-034",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel instrument sert à tracer un cercle ?",
+   "bonne": "Un compas",
+   "faux": [
+    "Une équerre",
+    "Un rapporteur",
+    "Une règle"
+   ],
+   "explFaux": [
+    "Angles droits.",
+    "Angles.",
+    "Segments."
+   ],
+   "orale": "Permet de garder un rayon constant.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-035",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Combien font 12 + 19 ?",
+   "bonne": "31",
+   "faux": [
+    "29",
+    "30",
+    "32"
+   ],
+   "explFaux": [
+    "Erreur.",
+    "Erreur.",
+    "Erreur."
+   ],
+   "orale": "12 + 20 - 1 = 31.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-036",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Combien de mois dans 3 ans ?",
+   "bonne": "36",
+   "faux": [
+    "24",
+    "30",
+    "48"
+   ],
+   "explFaux": [
+    "2 ans.",
+    "2,5 ans.",
+    "4 ans."
+   ],
+   "orale": "3 × 12 = 36 mois.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-037",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le résultat de 5 × 0 ?",
+   "bonne": "0",
+   "faux": [
+    "5",
+    "1",
+    "10"
+   ],
+   "explFaux": [
+    "Addition avec 0.",
+    "Erreur.",
+    "Erreur."
+   ],
+   "orale": "Tout nombre multiplié par 0 vaut 0.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-038",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Combien font 81 ÷ 9 ?",
+   "bonne": "9",
+   "faux": [
+    "8",
+    "7",
+    "6"
+   ],
+   "explFaux": [
+    "72 ÷ 9.",
+    "63 ÷ 9.",
+    "54 ÷ 9."
+   ],
+   "orale": "9 × 9 = 81.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-039",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est l'opposé de l'addition ?",
+   "bonne": "La soustraction",
+   "faux": [
+    "La multiplication",
+    "La division",
+    "Le carré"
+   ],
+   "explFaux": [
+    "Inverse de la division.",
+    "Inverse de la multiplication.",
+    "Puissance."
+   ],
+   "orale": "Elle annule une addition.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-040",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Combien de grammes dans 1 kilogramme ?",
+   "bonne": "1 000 g",
+   "faux": [
+    "100 g",
+    "10 g",
+    "500 g"
+   ],
+   "explFaux": [
+    "Trop peu.",
+    "Trop peu.",
+    "Demi-kg."
+   ],
+   "orale": "Kilo signifie mille.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-041",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle fraction est égale à 0,75 ?",
+   "bonne": "3/4",
+   "faux": [
+    "1/3",
+    "2/5",
+    "4/5"
+   ],
+   "explFaux": [
+    "≈ 0,33.",
+    "0,4.",
+    "0,8."
+   ],
+   "orale": "0,75 = 75/100 = 3/4.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-042",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Combien font 12,4 × 100 ?",
+   "bonne": "1 240",
+   "faux": [
+    "124",
+    "12 400",
+    "1,24"
+   ],
+   "explFaux": [
+    "1 rang.",
+    "3 rangs.",
+    "Gauche."
+   ],
+   "orale": "Décalage de 2 rangs à droite.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-043",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la moyenne de 10, 14 et 18 ?",
+   "bonne": "14",
+   "faux": [
+    "12",
+    "16",
+    "15"
+   ],
+   "explFaux": [
+    "Erreur.",
+    "Erreur.",
+    "Erreur."
+   ],
+   "orale": "(10+14+18) ÷ 3 = 14.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-044",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le volume d'un cube d'arête 3 cm ?",
+   "bonne": "27 cm³",
+   "faux": [
+    "9 cm³",
+    "18 cm³",
+    "12 cm³"
+   ],
+   "explFaux": [
+    "3².",
+    "6 × 3.",
+    "4 × 3."
+   ],
+   "orale": "3 × 3 × 3 = 27 cm³.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-045",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Combien font 2/5 + 1/5 ?",
+   "bonne": "3/5",
+   "faux": [
+    "3/10",
+    "2/10",
+    "1/5"
+   ],
+   "explFaux": [
+    "Ne pas additionner les dénominateurs.",
+    "Incorrect.",
+    "Incorrect."
+   ],
+   "orale": "On additionne les numérateurs.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-046",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Si un pull à 40 € est soldé à -25 %, quel est le prix ?",
+   "bonne": "30 €",
+   "faux": [
+    "10 €",
+    "35 €",
+    "25 €"
+   ],
+   "explFaux": [
+    "C'est la remise.",
+    "Erreur.",
+    "Erreur."
+   ],
+   "orale": "40 - 10 = 30 €.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-047",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Combien de faces possède un cube ?",
+   "bonne": "6",
+   "faux": [
+    "8",
+    "12",
+    "4"
+   ],
+   "explFaux": [
+    "8 sommets.",
+    "12 arêtes.",
+    "Tétraèdre."
+   ],
+   "orale": "6 faces carrées.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-048",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la valeur de x dans x + 7 = 19 ?",
+   "bonne": "12",
+   "faux": [
+    "26",
+    "11",
+    "13"
+   ],
+   "explFaux": [
+    "Addition.",
+    "Erreur.",
+    "Erreur."
+   ],
+   "orale": "19 - 7 = 12.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-049",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Combien font 0,25 × 4 ?",
+   "bonne": "1",
+   "faux": [
+    "0,1",
+    "10",
+    "4"
+   ],
+   "explFaux": [
+    "Erreur.",
+    "Erreur.",
+    "Erreur."
+   ],
+   "orale": "Un quart × 4 = 1.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-050",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le plus grand diviseur commun de 12 et 18 ?",
+   "bonne": "6",
+   "faux": [
+    "3",
+    "9",
+    "12"
+   ],
+   "explFaux": [
+    "Trop petit.",
+    "Ne divise pas 12.",
+    "Ne divise pas 18."
+   ],
+   "orale": "6 divise 12 et 18.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-051",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Combien font 3,6 ÷ 0,6 ?",
+   "bonne": "6",
+   "faux": [
+    "0,6",
+    "60",
+    "3"
+   ],
+   "explFaux": [
+    "Erreur de virgule.",
+    "Erreur de virgule.",
+    "Erreur."
+   ],
+   "orale": "Revient à 36 ÷ 6 = 6.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-052",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est l'aire d'un triangle de base 8 cm et hauteur 5 cm ?",
+   "bonne": "20 cm²",
+   "faux": [
+    "40 cm²",
+    "13 cm²",
+    "16 cm²"
+   ],
+   "explFaux": [
+    "Oubli du ÷ 2.",
+    "Somme.",
+    "Erreur."
+   ],
+   "orale": "(8 × 5) ÷ 2 = 20 cm².",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-053",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Combien font 7 - (-3) ?",
+   "bonne": "10",
+   "faux": [
+    "4",
+    "-10",
+    "-4"
+   ],
+   "explFaux": [
+    "Signe erroné.",
+    "Erreur.",
+    "Erreur."
+   ],
+   "orale": "Soustraire -3 revient à ajouter +3.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-054",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la conversion de 2,5 km en mètres ?",
+   "bonne": "2 500 m",
+   "faux": [
+    "250 m",
+    "25 000 m",
+    "25 m"
+   ],
+   "explFaux": [
+    "Trop petit.",
+    "Trop grand.",
+    "Trop petit."
+   ],
+   "orale": "1 km = 1 000 m.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-055",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel nombre est divisible par 9 ?",
+   "bonne": "729",
+   "faux": [
+    "724",
+    "731",
+    "722"
+   ],
+   "explFaux": [
+    "Somme = 13.",
+    "Somme = 11.",
+    "Somme = 11."
+   ],
+   "orale": "7+2+9 = 18 (multiple de 9).",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-056",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Combien font 3/4 de 20 ?",
+   "bonne": "15",
+   "faux": [
+    "5",
+    "10",
+    "12"
+   ],
+   "explFaux": [
+    "1/4.",
+    "1/2.",
+    "Erreur."
+   ],
+   "orale": "(20 ÷ 4) × 3 = 15.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-057",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le périmètre d'un cercle de rayon r ?",
+   "bonne": "2 × π × r",
+   "faux": [
+    "π × r²",
+    "π × r",
+    "4 × r"
+   ],
+   "explFaux": [
+    "Aire.",
+    "Demi-périmètre.",
+    "Carré."
+   ],
+   "orale": "Formule de la circonférence.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-058",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Combien font 18 × 5 ?",
+   "bonne": "90",
+   "faux": [
+    "80",
+    "100",
+    "70"
+   ],
+   "explFaux": [
+    "Erreur.",
+    "Erreur.",
+    "Erreur."
+   ],
+   "orale": "18 × 10 ÷ 2 = 90.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-059",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est l'arrondi à l'unité de 6,7 ?",
+   "bonne": "7",
+   "faux": [
+    "6",
+    "6,5",
+    "8"
+   ],
+   "explFaux": [
+    "Inférieur.",
+    "Pas une unité.",
+    "Trop haut."
+   ],
+   "orale": "7 ≥ 5 donc on arrondit à 7.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-060",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Combien d'axes de symétrie possède un carré ?",
+   "bonne": "4",
+   "faux": [
+    "2",
+    "1",
+    "8"
+   ],
+   "explFaux": [
+    "Rectangle.",
+    "Triangle isocèle.",
+    "Trop."
+   ],
+   "orale": "2 diagonales et 2 médiatrices.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-061",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Combien de sommets possède un cube ?",
+   "bonne": "8",
+   "faux": [
+    "6",
+    "12",
+    "4"
+   ],
+   "explFaux": [
+    "Faces.",
+    "Arêtes.",
+    "Tétraèdre."
+   ],
+   "orale": "4 en haut et 4 en bas.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-062",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Combien d'arêtes possède un cube ?",
+   "bonne": "12",
+   "faux": [
+    "6",
+    "8",
+    "10"
+   ],
+   "explFaux": [
+    "Faces.",
+    "Sommets.",
+    "Erreur."
+   ],
+   "orale": "4 en haut, 4 en bas, 4 verticales.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-063",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Combien font 0,5 × 0,2 ?",
+   "bonne": "0,1",
+   "faux": [
+    "1",
+    "0,01",
+    "0,7"
+   ],
+   "explFaux": [
+    "Trop grand.",
+    "Trop petit.",
+    "Somme."
+   ],
+   "orale": "La moitié de 0,2 est 0,1.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-064",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le nombre décimal égal à 1/4 ?",
+   "bonne": "0,25",
+   "faux": [
+    "0,4",
+    "0,5",
+    "0,75"
+   ],
+   "explFaux": [
+    "2/5.",
+    "1/2.",
+    "3/4."
+   ],
+   "orale": "1 ÷ 4 = 0,25.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-065",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Un triangle qui a deux côtés égaux est :",
+   "bonne": "Isocèle",
+   "faux": [
+    "Équilatéral",
+    "Rectangle",
+    "Scalène"
+   ],
+   "explFaux": [
+    "3 côtés égaux.",
+    "Un angle droit.",
+    "3 côtés différents."
+   ],
+   "orale": "Définition du triangle isocèle.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-066",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Un angle supérieur à 90° et inférieur à 180° est :",
+   "bonne": "Obtus",
+   "faux": [
+    "Aigu",
+    "Droit",
+    "Plat"
+   ],
+   "explFaux": [
+    "Moins de 90°.",
+    "90°.",
+    "180°."
+   ],
+   "orale": "Plus ouvert qu'un angle droit.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-067",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Combien font 400 × 0,25 ?",
+   "bonne": "100",
+   "faux": [
+    "200",
+    "50",
+    "1 000"
+   ],
+   "explFaux": [
+    "Moitié.",
+    "÷ 8.",
+    "Erreur."
+   ],
+   "orale": "Reviens à 400 ÷ 4.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-068",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la conversion de 1,5 L en centilitres ?",
+   "bonne": "150 cL",
+   "faux": [
+    "15 cL",
+    "1 500 cL",
+    "1,5 cL"
+   ],
+   "explFaux": [
+    "Trop petit.",
+    "En mL.",
+    "Inchangé."
+   ],
+   "orale": "1 L = 100 cL.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-069",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel nombre est divisible par 3 ?",
+   "bonne": "123",
+   "faux": [
+    "122",
+    "124",
+    "125"
+   ],
+   "explFaux": [
+    "Somme = 5.",
+    "Somme = 7.",
+    "Somme = 8."
+   ],
+   "orale": "1+2+3 = 6 (multiple de 3).",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-070",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est l'écriture décimale de 3/10 ?",
+   "bonne": "0,3",
+   "faux": [
+    "0,03",
+    "3",
+    "30"
+   ],
+   "explFaux": [
+    "3/100.",
+    "Trop grand.",
+    "Trop grand."
+   ],
+   "orale": "Trois dixièmes.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-071",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Combien font 15 % de 200 ?",
+   "bonne": "30",
+   "faux": [
+    "15",
+    "20",
+    "40"
+   ],
+   "explFaux": [
+    "Pour 100.",
+    "10 %.",
+    "20 %."
+   ],
+   "orale": "15 × 2 = 30.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-072",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Comment appelle-t-on le résultat d'une division ?",
+   "bonne": "Le quotient",
+   "faux": [
+    "Le produit",
+    "La somme",
+    "La différence"
+   ],
+   "explFaux": [
+    "Multiplication.",
+    "Addition.",
+    "Soustraction."
+   ],
+   "orale": "Dividende ÷ diviseur = quotient.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-073",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Comment appelle-t-on le résultat d'une multiplication ?",
+   "bonne": "Le produit",
+   "faux": [
+    "La somme",
+    "Le quotient",
+    "La différence"
+   ],
+   "explFaux": [
+    "Addition.",
+    "Division.",
+    "Soustraction."
+   ],
+   "orale": "Facteur × facteur = produit.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-074",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Deux droites qui se coupent à angle droit sont :",
+   "bonne": "Perpendiculaires",
+   "faux": [
+    "Parallèles",
+    "Confondues",
+    "Courbes"
+   ],
+   "explFaux": [
+    "Ne se coupent jamais.",
+    "Superposées.",
+    "Faux."
+   ],
+   "orale": "Elles forment un angle de 90°.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-075",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Deux droites du plan qui ne se coupent jamais sont :",
+   "bonne": "Parallèles",
+   "faux": [
+    "Perpendiculaires",
+    "Sécantes",
+    "Obliques"
+   ],
+   "explFaux": [
+    "90°.",
+    "Se coupent.",
+    "Inclinées."
+   ],
+   "orale": "Écart constant.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-076",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la valeur de 10² ?",
+   "bonne": "100",
+   "faux": [
+    "20",
+    "1 000",
+    "12"
+   ],
+   "explFaux": [
+    "10 × 2.",
+    "10³.",
+    "10 + 2."
+   ],
+   "orale": "10 × 10 = 100.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-077",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Combien font 1/2 + 1/4 ?",
+   "bonne": "3/4",
+   "faux": [
+    "2/6",
+    "1/6",
+    "1/4"
+   ],
+   "explFaux": [
+    "Erreur.",
+    "Erreur.",
+    "Erreur."
+   ],
+   "orale": "2/4 + 1/4 = 3/4.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-078",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le périmètre d'un rectangle de 7 cm sur 3 cm ?",
+   "bonne": "20 cm",
+   "faux": [
+    "21 cm",
+    "10 cm",
+    "14 cm"
+   ],
+   "explFaux": [
+    "Aire.",
+    "Demi-périmètre.",
+    "2 × 7."
+   ],
+   "orale": "2 × (7 + 3) = 20 cm.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-079",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la fraction égale à 20 % ?",
+   "bonne": "1/5",
+   "faux": [
+    "1/4",
+    "1/2",
+    "1/10"
+   ],
+   "explFaux": [
+    "25 %.",
+    "50 %.",
+    "10 %."
+   ],
+   "orale": "20/100 = 1/5.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-080",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Combien font 90 ÷ 0,5 ?",
+   "bonne": "180",
+   "faux": [
+    "45",
+    "90",
+    "18"
+   ],
+   "explFaux": [
+    "Multiplié par 0,5.",
+    "Inchangé.",
+    "Erreur."
+   ],
+   "orale": "Diviser par 0,5 revient à multiplier par 2.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-081",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle est la valeur de 2³ ?",
+   "bonne": "8",
+   "faux": [
+    "6",
+    "9",
+    "16"
+   ],
+   "explFaux": [
+    "2 × 3.",
+    "3².",
+    "2⁴."
+   ],
+   "orale": "2 × 2 × 2 = 8.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-082",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Résous : 3x = 21. Que vaut x ?",
+   "bonne": "7",
+   "faux": [
+    "18",
+    "24",
+    "3"
+   ],
+   "explFaux": [
+    "Soustraction.",
+    "Addition.",
+    "Erreur."
+   ],
+   "orale": "21 ÷ 3 = 7.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-083",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel pourcentage représente 15 sur 60 ?",
+   "bonne": "25 %",
+   "faux": [
+    "15 %",
+    "20 %",
+    "30 %"
+   ],
+   "explFaux": [
+    "Erreur.",
+    "Erreur.",
+    "Erreur."
+   ],
+   "orale": "15/60 = 1/4 = 25 %.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-084",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle est l'aire d'un disque de rayon 2 cm (π ≈ 3,14) ?",
+   "bonne": "12,56 cm²",
+   "faux": [
+    "6,28 cm²",
+    "4 cm²",
+    "25,12 cm²"
+   ],
+   "explFaux": [
+    "Périmètre.",
+    "2².",
+    "8π."
+   ],
+   "orale": "π × 2² ≈ 12,56.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-085",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Combien font (-4) × (-5) ?",
+   "bonne": "20",
+   "faux": [
+    "-20",
+    "-9",
+    "9"
+   ],
+   "explFaux": [
+    "Signe faux.",
+    "Somme.",
+    "Erreur."
+   ],
+   "orale": "Négatif × négatif = positif.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-086",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Dans un triangle, la somme des angles vaut toujours :",
+   "bonne": "180°",
+   "faux": [
+    "90°",
+    "360°",
+    "120°"
+   ],
+   "explFaux": [
+    "Angle droit.",
+    "Quadrilatère.",
+    "Un angle équilatéral."
+   ],
+   "orale": "Règle universelle.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-087",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle fraction irréductible est égale à 24/36 ?",
+   "bonne": "2/3",
+   "faux": [
+    "4/6",
+    "6/9",
+    "12/18"
+   ],
+   "explFaux": [
+    "Réductible.",
+    "Réductible.",
+    "Réductible."
+   ],
+   "orale": "Diviser par 12.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-088",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Si 3 cahiers coûtent 6 €, combien coûtent 5 cahiers ?",
+   "bonne": "10 €",
+   "faux": [
+    "8 €",
+    "12 €",
+    "9 €"
+   ],
+   "explFaux": [
+    "Erreur.",
+    "Erreur.",
+    "Erreur."
+   ],
+   "orale": "2 € l'unité × 5 = 10 €.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-089",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle est la médiane de 2, 5, 9, 12, 15 ?",
+   "bonne": "9",
+   "faux": [
+    "5",
+    "12",
+    "8,6"
+   ],
+   "explFaux": [
+    "2e.",
+    "4e.",
+    "Moyenne."
+   ],
+   "orale": "Valeur du milieu.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-090",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Combien font 10⁻² ?",
+   "bonne": "0,01",
+   "faux": [
+    "-100",
+    "0,1",
+    "100"
+   ],
+   "explFaux": [
+    "Signe faux.",
+    "10⁻¹.",
+    "10²."
+   ],
+   "orale": "1 / 100 = 0,01.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-091",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le périmètre d'un rectangle L et l ?",
+   "bonne": "2 × (L + l)",
+   "faux": [
+    "L × l",
+    "L + l",
+    "4 × L"
+   ],
+   "explFaux": [
+    "Aire.",
+    "Demi.",
+    "Carré."
+   ],
+   "orale": "Somme des 4 côtés.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-092",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Probabilité d'obtenir pile avec une pièce équilibrée ?",
+   "bonne": "1/2",
+   "faux": [
+    "1/4",
+    "1/6",
+    "1"
+   ],
+   "explFaux": [
+    "2 pièces.",
+    "Dé.",
+    "Certain."
+   ],
+   "orale": "1 chance sur 2.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-093",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Simplifie : 4a + 2a - a.",
+   "bonne": "5a",
+   "faux": [
+    "6a",
+    "4a",
+    "7a"
+   ],
+   "explFaux": [
+    "Oubli -a.",
+    "Erreur.",
+    "Erreur."
+   ],
+   "orale": "4 + 2 - 1 = 5.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-094",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Combien de litres dans 1 m³ ?",
+   "bonne": "1 000 L",
+   "faux": [
+    "100 L",
+    "10 L",
+    "10 000 L"
+   ],
+   "explFaux": [
+    "Trop petit.",
+    "Trop petit.",
+    "Trop grand."
+   ],
+   "orale": "1 m³ = 1 000 dm³ = 1 000 L.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-095",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le résultat de (5 + 3) × 2 - 4 ?",
+   "bonne": "12",
+   "faux": [
+    "16",
+    "10",
+    "8"
+   ],
+   "explFaux": [
+    "Oubli -4.",
+    "Priorité.",
+    "Erreur."
+   ],
+   "orale": "8 × 2 - 4 = 12.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-096",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel solide a une base circulaire et une pointe ?",
+   "bonne": "Un cône",
+   "faux": [
+    "Un cylindre",
+    "Une sphère",
+    "Un prisme"
+   ],
+   "explFaux": [
+    "2 bases.",
+    "Sans base.",
+    "Polygone."
+   ],
+   "orale": "Cône de révolution.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-097",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Écriture scientifique de 4 500 ?",
+   "bonne": "4,5 × 10³",
+   "faux": [
+    "45 × 10²",
+    "0,45 × 10⁴",
+    "4,5 × 10²"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Puissance fausse."
+   ],
+   "orale": "Chiffre entre 1 et 9 avant virgule.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-098",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Combien font 5/6 - 1/3 ?",
+   "bonne": "1/2",
+   "faux": [
+    "4/3",
+    "4/6",
+    "1/6"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Non simplifié.",
+    "Erreur."
+   ],
+   "orale": "5/6 - 2/6 = 3/6 = 1/2.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-099",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Rectangle d'aire 30 cm² et largeur 5 cm : longueur ?",
+   "bonne": "6 cm",
+   "faux": [
+    "25 cm",
+    "150 cm",
+    "5 cm"
+   ],
+   "explFaux": [
+    "Soustraction.",
+    "Produit.",
+    "Erreur."
+   ],
+   "orale": "30 ÷ 5 = 6 cm.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-100",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel nombre est premier ?",
+   "bonne": "17",
+   "faux": [
+    "15",
+    "21",
+    "27"
+   ],
+   "explFaux": [
+    "3×5.",
+    "3×7.",
+    "3×9."
+   ],
+   "orale": "Divisible seulement par 1 et 17.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-101",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Combien font 3⁴ ?",
+   "bonne": "81",
+   "faux": [
+    "12",
+    "27",
+    "64"
+   ],
+   "explFaux": [
+    "3 × 4.",
+    "3³.",
+    "4³."
+   ],
+   "orale": "3 × 3 × 3 × 3 = 81.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-102",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Que vaut √64 ?",
+   "bonne": "8",
+   "faux": [
+    "6",
+    "16",
+    "32"
+   ],
+   "explFaux": [
+    "6×6=36.",
+    "16×16=256.",
+    "Moitié."
+   ],
+   "orale": "8 × 8 = 64.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-103",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Résous : 2x + 5 = 17.",
+   "bonne": "6",
+   "faux": [
+    "11",
+    "12",
+    "5"
+   ],
+   "explFaux": [
+    "Erreur.",
+    "2x.",
+    "Erreur."
+   ],
+   "orale": "2x = 12 donc x = 6.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-104",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Combien de degrés dans un tour complet ?",
+   "bonne": "360°",
+   "faux": [
+    "180°",
+    "90°",
+    "270°"
+   ],
+   "explFaux": [
+    "Plat.",
+    "Droit.",
+    "Trois quarts."
+   ],
+   "orale": "Cercle entier.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-105",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle est l'échelle si 1 cm sur carte vaut 1 km réel ?",
+   "bonne": "1/100 000",
+   "faux": [
+    "1/1 000",
+    "1/10 000",
+    "1/100"
+   ],
+   "explFaux": [
+    "10 m.",
+    "100 m.",
+    "1 m."
+   ],
+   "orale": "1 km = 100 000 cm.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-106",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Probabilité d'obtenir un 6 sur un dé équilibré à 6 faces ?",
+   "bonne": "1/6",
+   "faux": [
+    "1/2",
+    "1/3",
+    "1/12"
+   ],
+   "explFaux": [
+    "Pair.",
+    "2 faces.",
+    "2 dés."
+   ],
+   "orale": "1 issue favorable sur 6.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-107",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle est la somme des angles d'un quadrilatère ?",
+   "bonne": "360°",
+   "faux": [
+    "180°",
+    "270°",
+    "540°"
+   ],
+   "explFaux": [
+    "Triangle.",
+    "Faux.",
+    "Pentagone."
+   ],
+   "orale": "Deux triangles : 2 × 180°.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-108",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Combien font 2/3 × 3/4 ?",
+   "bonne": "1/2",
+   "faux": [
+    "6/7",
+    "5/12",
+    "1/3"
+   ],
+   "explFaux": [
+    "Somme.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "6/12 = 1/2.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-109",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le volume d'un pavé droit 2 cm × 3 cm × 4 cm ?",
+   "bonne": "24 cm³",
+   "faux": [
+    "9 cm³",
+    "12 cm³",
+    "48 cm³"
+   ],
+   "explFaux": [
+    "Somme.",
+    "2 faces.",
+    "Double."
+   ],
+   "orale": "L × l × h = 24 cm³.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-110",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Combien font (-8) + 3 ?",
+   "bonne": "-5",
+   "faux": [
+    "-11",
+    "5",
+    "11"
+   ],
+   "explFaux": [
+    "Erreur.",
+    "Signe.",
+    "Erreur."
+   ],
+   "orale": "On remonte de 3 à partir de -8.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-111",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le périmètre d'un demi-cercle de diamètre 10 cm (arc seul) ?",
+   "bonne": "5π cm",
+   "faux": [
+    "10π cm",
+    "25π cm",
+    "20π cm"
+   ],
+   "explFaux": [
+    "Cercle entier.",
+    "Aire.",
+    "Faux."
+   ],
+   "orale": "π × d ÷ 2 = 5π.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-112",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Si a = 3, que vaut 2a² + 1 ?",
+   "bonne": "19",
+   "faux": [
+    "13",
+    "37",
+    "7"
+   ],
+   "explFaux": [
+    "2×6+1.",
+    "(2a)²+1.",
+    "2×3+1."
+   ],
+   "orale": "2 × 9 + 1 = 19.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-113",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le PGCD de 15 et 25 ?",
+   "bonne": "5",
+   "faux": [
+    "3",
+    "10",
+    "15"
+   ],
+   "explFaux": [
+    "Pas 25.",
+    "Pas 15.",
+    "Pas 25."
+   ],
+   "orale": "5 divise 15 et 25.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-114",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Combien de secondes dans 1 heure ?",
+   "bonne": "3 600 s",
+   "faux": [
+    "600 s",
+    "60 s",
+    "1 800 s"
+   ],
+   "explFaux": [
+    "Erreur.",
+    "1 min.",
+    "30 min."
+   ],
+   "orale": "60 × 60 = 3 600 s.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-115",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le carré de 11 ?",
+   "bonne": "121",
+   "faux": [
+    "111",
+    "101",
+    "144"
+   ],
+   "explFaux": [
+    "Erreur.",
+    "Erreur.",
+    "12²."
+   ],
+   "orale": "11 × 11 = 121.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-116",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Combien font 1,25 × 8 ?",
+   "bonne": "10",
+   "faux": [
+    "8",
+    "12",
+    "100"
+   ],
+   "explFaux": [
+    "Erreur.",
+    "Erreur.",
+    "Erreur."
+   ],
+   "orale": "1,25 × 4 = 5 ; × 2 = 10.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-117",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle fraction est la plus grande : 3/5 ou 2/3 ?",
+   "bonne": "2/3",
+   "faux": [
+    "3/5",
+    "Égales",
+    "Impossible"
+   ],
+   "explFaux": [
+    "9/15.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "9/15 vs 10/15.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-118",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Si un objet parcourt 120 km en 2 h, sa vitesse moyenne est :",
+   "bonne": "60 km/h",
+   "faux": [
+    "240 km/h",
+    "120 km/h",
+    "30 km/h"
+   ],
+   "explFaux": [
+    "d × t.",
+    "Inchangé.",
+    "Erreur."
+   ],
+   "orale": "v = d ÷ t = 120 ÷ 2.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-119",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle est l'étendue de la série 4, 8, 15, 19 ?",
+   "bonne": "15",
+   "faux": [
+    "19",
+    "4",
+    "11,5"
+   ],
+   "explFaux": [
+    "Max.",
+    "Min.",
+    "Moyenne."
+   ],
+   "orale": "Max - Min = 19 - 4 = 15.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-MAT-120",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Que vaut 50 × 0,04 ?",
+   "bonne": "2",
+   "faux": [
+    "0,2",
+    "20",
+    "4"
+   ],
+   "explFaux": [
+    "÷ 10.",
+    "× 10.",
+    "Erreur."
+   ],
+   "orale": "50 × 4 ÷ 100 = 2.",
+   "detail": "Édition Collège (6E) — Mathématiques (6e)"
+  },
+  {
+   "id": "COL-HGO-001",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle est la capitale de la France ?",
+   "bonne": "Paris",
+   "faux": [
+    "Lyon",
+    "Marseille",
+    "Bordeaux"
+   ],
+   "explFaux": [
+    "Grande ville du sud-est.",
+    "Grand port méditerranéen.",
+    "Grande ville du sud-ouest."
+   ],
+   "orale": "Paris est la capitale de la France.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-002",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Sur quel continent se trouve l'Égypte ?",
+   "bonne": "L'Afrique",
+   "faux": [
+    "L'Europe",
+    "L'Asie",
+    "L'Amérique"
+   ],
+   "explFaux": [
+    "Autre continent.",
+    "Autre continent.",
+    "Autre continent."
+   ],
+   "orale": "L'Égypte est au nord-est de l'Afrique.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-003",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel fleuve traverse Paris ?",
+   "bonne": "La Seine",
+   "faux": [
+    "La Loire",
+    "Le Rhône",
+    "La Garonne"
+   ],
+   "explFaux": [
+    "Plus long fleuve de France.",
+    "Fleuve du sud-est.",
+    "Fleuve du sud-ouest."
+   ],
+   "orale": "La Seine passe au cœur de Paris.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-004",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "En quelle année débute la Révolution française ?",
+   "bonne": "1789",
+   "faux": [
+    "1815",
+    "1914",
+    "1515"
+   ],
+   "explFaux": [
+    "Fin de l'Empire napoléonien.",
+    "Première Guerre mondiale.",
+    "Bataille de Marignan."
+   ],
+   "orale": "Prise de la Bastille le 14 juillet 1789.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-005",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel océan borde la côte ouest de la France ?",
+   "bonne": "L'océan Atlantique",
+   "faux": [
+    "L'océan Indien",
+    "L'océan Pacifique",
+    "L'océan Arctique"
+   ],
+   "explFaux": [
+    "Trop au sud et à l'est.",
+    "Autre hémisphère.",
+    "Trop au nord."
+   ],
+   "orale": "La façade atlantique est à l'ouest.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-006",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle est la mer au sud-est de la France ?",
+   "bonne": "La Méditerranée",
+   "faux": [
+    "La mer du Nord",
+    "La Manche",
+    "La mer Baltique"
+   ],
+   "explFaux": [
+    "Au nord.",
+    "Entre France et Angleterre.",
+    "Au nord-est de l'Europe."
+   ],
+   "orale": "La Côte d'Azur borde la Méditerranée.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-007",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le plus haut sommet d'Europe occidentale ?",
+   "bonne": "Le mont Blanc",
+   "faux": [
+    "L'Everest",
+    "Le Kilimandjaro",
+    "Le mont Fuji"
+   ],
+   "explFaux": [
+    "En Asie (Himalaya).",
+    "En Afrique (Tanzanie).",
+    "Au Japon."
+   ],
+   "orale": "Il culmine à environ 4 805 m dans les Alpes.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-008",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel pays est voisin de la France au sud-ouest ?",
+   "bonne": "L'Espagne",
+   "faux": [
+    "L'Allemagne",
+    "La Belgique",
+    "La Suisse"
+   ],
+   "explFaux": [
+    "Au nord-est.",
+    "Au nord.",
+    "À l'est."
+   ],
+   "orale": "Frontière naturelle des Pyrénées.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-009",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Comment s'appelle l'écriture des anciens Égyptiens ?",
+   "bonne": "Les hiéroglyphes",
+   "faux": [
+    "Le cunéiforme",
+    "Le latin",
+    "Le cyrillique"
+   ],
+   "explFaux": [
+    "Écriture de Mésopotamie.",
+    "Langue des Romains.",
+    "Alphabet slave."
+   ],
+   "orale": "Signes figuratifs gravés ou peints.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-010",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle ligne imaginaire partage la Terre en deux hémisphères ?",
+   "bonne": "L'équateur",
+   "faux": [
+    "Le méridien de Greenwich",
+    "Le tropique du Cancer",
+    "Le cercle polaire"
+   ],
+   "explFaux": [
+    "Référence des longitudes.",
+    "Parallèle tropical.",
+    "Haute latitude."
+   ],
+   "orale": "Il sépare l'hémisphère nord et l'hémisphère sud.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-011",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel roi de France était surnommé le Roi-Soleil ?",
+   "bonne": "Louis XIV",
+   "faux": [
+    "Henri IV",
+    "François Ier",
+    "Louis XVI"
+   ],
+   "explFaux": [
+    "Édit de Nantes.",
+    "Renaissance.",
+    "Révolution française."
+   ],
+   "orale": "Il a régné au XVIIe siècle.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-012",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle est la capitale de l'Italie ?",
+   "bonne": "Rome",
+   "faux": [
+    "Milan",
+    "Naples",
+    "Venise"
+   ],
+   "explFaux": [
+    "Capitale économique.",
+    "Ville du sud.",
+    "Ville sur la lagune."
+   ],
+   "orale": "Rome est la capitale italienne.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-013",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel monument parisien a été construit pour 1889 ?",
+   "bonne": "La tour Eiffel",
+   "faux": [
+    "L'Arc de triomphe",
+    "Le Panthéon",
+    "Notre-Dame"
+   ],
+   "explFaux": [
+    "Plus ancien.",
+    "Plus ancien.",
+    "Cathédrale médiévale."
+   ],
+   "orale": "Érigée par Gustave Eiffel pour l'Exposition universelle.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-014",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le point cardinal opposé au nord ?",
+   "bonne": "Le sud",
+   "faux": [
+    "L'est",
+    "L'ouest",
+    "Le nord-est"
+   ],
+   "explFaux": [
+    "Opposé à l'ouest.",
+    "Opposé à l'est.",
+    "Direction intermédiaire."
+   ],
+   "orale": "Nord ↔ Sud, Est ↔ Ouest.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-015",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Dans quelle ville se trouve l'Acropole ?",
+   "bonne": "Athènes",
+   "faux": [
+    "Madrid",
+    "Berlin",
+    "Lisbonne"
+   ],
+   "explFaux": [
+    "Espagne.",
+    "Allemagne.",
+    "Portugal."
+   ],
+   "orale": "Symbole majeur de la Grèce antique.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-016",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le plus grand désert chaud du monde ?",
+   "bonne": "Le Sahara",
+   "faux": [
+    "Gobi",
+    "Atacama",
+    "Kalahari"
+   ],
+   "explFaux": [
+    "Désert froid d'Asie.",
+    "Amérique du Sud.",
+    "Afrique australe."
+   ],
+   "orale": "Situé en Afrique du Nord.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-017",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel instrument indique le nord magnétique ?",
+   "bonne": "La boussole",
+   "faux": [
+    "Le thermomètre",
+    "Le baromètre",
+    "Le chronomètre"
+   ],
+   "explFaux": [
+    "Température.",
+    "Pression.",
+    "Temps."
+   ],
+   "orale": "Son aiguille aimantée pointe vers le nord.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-018",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Qui était Jules César ?",
+   "bonne": "Un général romain",
+   "faux": [
+    "Un pharaon",
+    "Un roi de France",
+    "Un explorateur chinois"
+   ],
+   "explFaux": [
+    "Égypte.",
+    "France.",
+    "Asie."
+   ],
+   "orale": "Figure majeure de la Rome antique.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-019",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle est la capitale de l'Espagne ?",
+   "bonne": "Madrid",
+   "faux": [
+    "Barcelone",
+    "Séville",
+    "Valence"
+   ],
+   "explFaux": [
+    "Catalogne.",
+    "Andalousie.",
+    "Côte est."
+   ],
+   "orale": "Située au centre du pays.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-020",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel continent est surnommé le « vieux continent » ?",
+   "bonne": "L'Europe",
+   "faux": [
+    "L'Amérique",
+    "L'Océanie",
+    "L'Antarctique"
+   ],
+   "explFaux": [
+    "Nouveau Monde.",
+    "Plus petit continent.",
+    "Continent glacé."
+   ],
+   "orale": "Par opposition au Nouveau Monde.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-021",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle planète habitons-nous ?",
+   "bonne": "La Terre",
+   "faux": [
+    "Mars",
+    "Vénus",
+    "Jupiter"
+   ],
+   "explFaux": [
+    "Planète rouge.",
+    "Planète la plus chaude.",
+    "Plus grosse planète."
+   ],
+   "orale": "Troisième planète du système solaire.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-022",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Comment appelle-t-on le lieu où un fleuve se jette dans la mer ?",
+   "bonne": "L'embouchure",
+   "faux": [
+    "La source",
+    "L'affluent",
+    "Le méandre"
+   ],
+   "explFaux": [
+    "Début du fleuve.",
+    "Cours d'eau qui le rejoint.",
+    "Courbe du fleuve."
+   ],
+   "orale": "Peut être un estuaire ou un delta.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-023",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le plus long fleuve de France ?",
+   "bonne": "La Loire",
+   "faux": [
+    "La Seine",
+    "Le Rhône",
+    "La Garonne"
+   ],
+   "explFaux": [
+    "Environ 775 km.",
+    "Environ 812 km.",
+    "Environ 600 km."
+   ],
+   "orale": "Environ 1 006 km.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-024",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "De quel matériau étaient principalement faites les pyramides d'Égypte ?",
+   "bonne": "De pierre",
+   "faux": [
+    "De bois",
+    "De fer",
+    "De verre"
+   ],
+   "explFaux": [
+    "Trop fragile.",
+    "Métal rare.",
+    "Matériau inadapté."
+   ],
+   "orale": "Des millions de blocs de calcaire.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-025",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel pays a pour capitale Tokyo ?",
+   "bonne": "Le Japon",
+   "faux": [
+    "La Chine",
+    "La Corée du Sud",
+    "La Thaïlande"
+   ],
+   "explFaux": [
+    "Pékin.",
+    "Séoul.",
+    "Bangkok."
+   ],
+   "orale": "Mégapole japonaise.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-026",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le point cardinal où le soleil se lève ?",
+   "bonne": "L'est",
+   "faux": [
+    "L'ouest",
+    "Le nord",
+    "Le sud"
+   ],
+   "explFaux": [
+    "Coucher.",
+    "Jamais.",
+    "Zénith au nord."
+   ],
+   "orale": "Le soleil se lève à l'est et se couche à l'ouest.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-027",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle couleur représente généralement l'eau sur une carte ?",
+   "bonne": "Le bleu",
+   "faux": [
+    "Le vert",
+    "Le rouge",
+    "Le jaune"
+   ],
+   "explFaux": [
+    "Plaines/forêts.",
+    "Routes/villes.",
+    "Déserts/cultures."
+   ],
+   "orale": "Convention cartographique universelle.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-028",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Combien d'années compte un siècle ?",
+   "bonne": "100 ans",
+   "faux": [
+    "10 ans",
+    "1 000 ans",
+    "50 ans"
+   ],
+   "explFaux": [
+    "Décennie.",
+    "Millénaire.",
+    "Demi-siècle."
+   ],
+   "orale": "Exemple : le XXIe siècle va de 2001 à 2100.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-029",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Combien d'années compte un millénaire ?",
+   "bonne": "1 000 ans",
+   "faux": [
+    "100 ans",
+    "10 ans",
+    "500 ans"
+   ],
+   "explFaux": [
+    "Siècle.",
+    "Décennie.",
+    "Cinq siècles."
+   ],
+   "orale": "Mille années.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-030",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Comment appelle-t-on la période avant l'invention de l'écriture ?",
+   "bonne": "La Préhistoire",
+   "faux": [
+    "L'Antiquité",
+    "Le Moyen Âge",
+    "Les Temps modernes"
+   ],
+   "explFaux": [
+    "Débute avec l'écriture.",
+    "Après l'Antiquité.",
+    "Après 1492."
+   ],
+   "orale": "Étudiée grâce à l'archéologie.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-031",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle est la capitale des États-Unis ?",
+   "bonne": "Washington",
+   "faux": [
+    "New York",
+    "Los Angeles",
+    "Chicago"
+   ],
+   "explFaux": [
+    "Plus grande ville.",
+    "Californie.",
+    "Illinois."
+   ],
+   "orale": "Washington D.C. est la capitale fédérale.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-032",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel océan est le plus grand du monde ?",
+   "bonne": "L'océan Pacifique",
+   "faux": [
+    "L'océan Atlantique",
+    "L'océan Indien",
+    "L'océan Arctique"
+   ],
+   "explFaux": [
+    "Deuxième.",
+    "Troisième.",
+    "Le plus petit."
+   ],
+   "orale": "Couvre près d'un tiers de la Terre.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-033",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel pays a pour capitale Pékin ?",
+   "bonne": "La Chine",
+   "faux": [
+    "Le Japon",
+    "Le Vietnam",
+    "L'Inde"
+   ],
+   "explFaux": [
+    "Tokyo.",
+    "Hanoï.",
+    "New Delhi."
+   ],
+   "orale": "Beijing en transcription internationale.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-034",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Comment appelle-t-on une grande île très sèche et peu peuplée dans l'hémisphère sud ?",
+   "bonne": "L'Australie",
+   "faux": [
+    "Le Groenland",
+    "Madagascar",
+    "L'Islande"
+   ],
+   "explFaux": [
+    "Île arctique.",
+    "Océan Indien.",
+    "Île volcanique du nord."
+   ],
+   "orale": "À la fois un pays et un continent.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-035",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le nom du continent le plus froid ?",
+   "bonne": "L'Antarctique",
+   "faux": [
+    "L'Europe",
+    "L'Afrique",
+    "L'Asie"
+   ],
+   "explFaux": [
+    "Tempéré.",
+    "Chaud.",
+    "Varié."
+   ],
+   "orale": "Autour du pôle Sud.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-036",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Comment s'appelle l'ancêtre de l'homme qui a domestiqué le feu ?",
+   "bonne": "Homo erectus",
+   "faux": [
+    "Le dinosaure",
+    "Le mammouth",
+    "Le pharaon"
+   ],
+   "explFaux": [
+    "Reptile disparu.",
+    "Animal.",
+    "Roi d'Égypte."
+   ],
+   "orale": "Il y a environ 400 000 ans.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-037",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel animal peignait-on souvent sur les murs de la grotte de Lascaux ?",
+   "bonne": "Des bisons et chevaux",
+   "faux": [
+    "Des dauphins",
+    "Des pingouins",
+    "Des kangourous"
+   ],
+   "explFaux": [
+    "Milieu marin.",
+    "Pôle Sud.",
+    "Australie."
+   ],
+   "orale": "Art pariétal du Paléolithique.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-038",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle est la capitale de la Belgique ?",
+   "bonne": "Bruxelles",
+   "faux": [
+    "Anvers",
+    "Liège",
+    "Gand"
+   ],
+   "explFaux": [
+    "Grand port.",
+    "Wallonie.",
+    "Flandre."
+   ],
+   "orale": "Aussi siège de nombreuses institutions européennes.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-039",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel massif montagneux sépare la France et l'Espagne ?",
+   "bonne": "Les Pyrénées",
+   "faux": [
+    "Les Alpes",
+    "Le Massif central",
+    "Le Jura"
+   ],
+   "explFaux": [
+    "France/Italie.",
+    "Centre.",
+    "France/Suisse."
+   ],
+   "orale": "Entre la Méditerranée et l'Atlantique.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-040",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Comment s'appelle le roi chez les anciens Égyptiens ?",
+   "bonne": "Le pharaon",
+   "faux": [
+    "Le consul",
+    "L'empereur",
+    "Le maire"
+   ],
+   "explFaux": [
+    "Rome.",
+    "Empire.",
+    "Ville moderne."
+   ],
+   "orale": "Considéré comme un dieu vivant.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-041",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce que le Croissant fertile ?",
+   "bonne": "Une région du Proche-Orient berceau de l'agriculture",
+   "faux": [
+    "Un archipel du Pacifique",
+    "Un désert d'Australie",
+    "Un massif alpin"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Situé entre le Nil, le Tigre et l'Euphrate.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-042",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la période de la Préhistoire où l'on taille la pierre ?",
+   "bonne": "Le Paléolithique",
+   "faux": [
+    "Le Néolithique",
+    "L'Antiquité",
+    "Le Moyen Âge"
+   ],
+   "explFaux": [
+    "Pierre polie.",
+    "Histoire.",
+    "Histoire."
+   ],
+   "orale": "Paléo = ancien, lithos = pierre.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-043",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle période de la Préhistoire voit apparaître l'agriculture ?",
+   "bonne": "Le Néolithique",
+   "faux": [
+    "Le Paléolithique",
+    "La Renaissance",
+    "L'Époque contemporaine"
+   ],
+   "explFaux": [
+    "Chasseurs-cueilleurs.",
+    "XVIe siècle.",
+    "Après 1789."
+   ],
+   "orale": "Vers -10 000 av. J.-C., les humains se sédentarisent.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-044",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la différence entre météo et climat ?",
+   "bonne": "La météo est ponctuelle, le climat est sur le long terme",
+   "faux": [
+    "Aucune différence",
+    "Le climat change chaque heure",
+    "La météo ne concerne que la mer"
+   ],
+   "explFaux": [
+    "Distincts.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Le climat se mesure sur au moins 30 ans.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-045",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle cité grecque était célèbre pour son éducation militaire ?",
+   "bonne": "Sparte",
+   "faux": [
+    "Athènes",
+    "Corinthe",
+    "Thèbes"
+   ],
+   "explFaux": [
+    "Démocratie.",
+    "Commerce.",
+    "Autre cité."
+   ],
+   "orale": "Rivalité célèbre avec Athènes.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-046",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel fleuve fertilisait l'Égypte antique par ses crues ?",
+   "bonne": "Le Nil",
+   "faux": [
+    "Le Tigre",
+    "L'Euphrate",
+    "Le Danube"
+   ],
+   "explFaux": [
+    "Mésopotamie.",
+    "Mésopotamie.",
+    "Europe."
+   ],
+   "orale": "Les crues déposaient un limon fertile.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-047",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la capitale de l'Allemagne ?",
+   "bonne": "Berlin",
+   "faux": [
+    "Munich",
+    "Hambourg",
+    "Francfort"
+   ],
+   "explFaux": [
+    "Bavière.",
+    "Port du nord.",
+    "Centre financier."
+   ],
+   "orale": "Capitale fédérale allemande.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-048",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel détroit sépare l'Europe de l'Afrique au sud de l'Espagne ?",
+   "bonne": "Gibraltar",
+   "faux": [
+    "Béring",
+    "Ormuz",
+    "Bosphore"
+   ],
+   "explFaux": [
+    "Asie/Amérique.",
+    "Golfe Persique.",
+    "Mer Noire."
+   ],
+   "orale": "Relie l'Atlantique à la Méditerranée.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-049",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Comment appelle-t-on une carte représentant les altitudes ?",
+   "bonne": "Topographique",
+   "faux": [
+    "Routière",
+    "Météo",
+    "De métro"
+   ],
+   "explFaux": [
+    "Routes.",
+    "Temps.",
+    "Transports."
+   ],
+   "orale": "Utilise des courbes de niveau.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-050",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel peuple est associé à la fondation de Rome ?",
+   "bonne": "Les Latins",
+   "faux": [
+    "Les Vikings",
+    "Les Incas",
+    "Les Mayas"
+   ],
+   "explFaux": [
+    "Scandinavie.",
+    "Andes.",
+    "Mésoamérique."
+   ],
+   "orale": "Peuple d'Italie centrale.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-051",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel événement marque traditionnellement la fin de la Préhistoire ?",
+   "bonne": "L'invention de l'écriture",
+   "faux": [
+    "La chute de Rome",
+    "La découverte de l'Amérique",
+    "La Révolution française"
+   ],
+   "explFaux": [
+    "476 apr. J.-C.",
+    "1492.",
+    "1789."
+   ],
+   "orale": "Vers -3300 av. J.-C. en Mésopotamie.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-052",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle chaîne montagneuse sépare la France et l'Italie ?",
+   "bonne": "Les Alpes",
+   "faux": [
+    "Les Pyrénées",
+    "Les Vosges",
+    "Le Jura"
+   ],
+   "explFaux": [
+    "Espagne.",
+    "Est.",
+    "Suisse."
+   ],
+   "orale": "Massif le plus haut d'Europe occidentale.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-053",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce qu'une métropole en géographie ?",
+   "bonne": "Une grande ville concentrant population et fonctions",
+   "faux": [
+    "Un petit village",
+    "Un désert",
+    "Une île inhabitée"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Pôle majeur d'un territoire.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-054",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel empire s'étendait autour de la Méditerranée à l'Antiquité ?",
+   "bonne": "L'Empire romain",
+   "faux": [
+    "L'Empire mongol",
+    "L'Empire aztèque",
+    "L'Empire inca"
+   ],
+   "explFaux": [
+    "Asie.",
+    "Mexique.",
+    "Pérou."
+   ],
+   "orale": "Ils appelaient la Méditerranée « Mare Nostrum ».",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-055",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel volcan a détruit Pompéi en 79 apr. J.-C. ?",
+   "bonne": "Le Vésuve",
+   "faux": [
+    "L'Etna",
+    "Le Teide",
+    "Le Stromboli"
+   ],
+   "explFaux": [
+    "Sicile.",
+    "Canaries.",
+    "Îles éoliennes."
+   ],
+   "orale": "Situé près de Naples.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-056",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel pays partage la péninsule ibérique avec l'Espagne ?",
+   "bonne": "Le Portugal",
+   "faux": [
+    "La Grèce",
+    "La Pologne",
+    "La Suède"
+   ],
+   "explFaux": [
+    "Balkans.",
+    "Europe centrale.",
+    "Scandinavie."
+   ],
+   "orale": "À l'ouest de la péninsule.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-057",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce que la densité de population ?",
+   "bonne": "Le nombre d'habitants par km²",
+   "faux": [
+    "La taille d'un pays",
+    "Le nombre de villes",
+    "L'altitude moyenne"
+   ],
+   "explFaux": [
+    "Superficie.",
+    "Comptage.",
+    "Relief."
+   ],
+   "orale": "Unité : hab./km².",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-058",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle pierre a permis de déchiffrer les hiéroglyphes ?",
+   "bonne": "La pierre de Rosette",
+   "faux": [
+    "Un menhir",
+    "Un obélisque",
+    "Un dolmen"
+   ],
+   "explFaux": [
+    "Mégalithe.",
+    "Colonne.",
+    "Sépulture."
+   ],
+   "orale": "Déchiffrée par Champollion en 1822.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-059",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel fleuve forme une frontière naturelle entre la France et l'Allemagne ?",
+   "bonne": "Le Rhin",
+   "faux": [
+    "La Loire",
+    "Le Tage",
+    "L'Èbre"
+   ],
+   "explFaux": [
+    "Centre France.",
+    "Ibérie.",
+    "Espagne."
+   ],
+   "orale": "En Alsace.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-060",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Qui est considéré comme le premier empereur romain ?",
+   "bonne": "Auguste",
+   "faux": [
+    "Jules César",
+    "Néron",
+    "Trajan"
+   ],
+   "explFaux": [
+    "Dictateur, pas empereur.",
+    "Plus tardif.",
+    "IIe siècle."
+   ],
+   "orale": "Il fonde le Principat en 27 av. J.-C.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-061",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce qu'un nomade ?",
+   "bonne": "Une personne sans habitation fixe qui se déplace",
+   "faux": [
+    "Un agriculteur sédentaire",
+    "Un habitant de ville",
+    "Un roi"
+   ],
+   "explFaux": [
+    "Sédentaire.",
+    "Citadin.",
+    "Souverain."
+   ],
+   "orale": "Mode de vie dominant au Paléolithique.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-062",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la définition d'un sédentaire ?",
+   "bonne": "Qui vit en un lieu fixe",
+   "faux": [
+    "Qui voyage toujours",
+    "Qui vit en mer",
+    "Qui chasse seul"
+   ],
+   "explFaux": [
+    "Nomade.",
+    "Marin.",
+    "Faux."
+   ],
+   "orale": "Lié à l'apparition des premiers villages.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-063",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel dieu grec est le roi de l'Olympe ?",
+   "bonne": "Zeus",
+   "faux": [
+    "Poséidon",
+    "Hadès",
+    "Arès"
+   ],
+   "explFaux": [
+    "Mer.",
+    "Enfers.",
+    "Guerre."
+   ],
+   "orale": "Dieu du ciel et de la foudre.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-064",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Dans quelle région se trouve la Mésopotamie ?",
+   "bonne": "Entre le Tigre et l'Euphrate",
+   "faux": [
+    "Autour du Nil",
+    "En Amérique du Nord",
+    "En Scandinavie"
+   ],
+   "explFaux": [
+    "Égypte.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Aujourd'hui principalement en Irak.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-065",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est l'écriture la plus ancienne de Mésopotamie ?",
+   "bonne": "Le cunéiforme",
+   "faux": [
+    "Les hiéroglyphes",
+    "L'alphabet latin",
+    "Le grec"
+   ],
+   "explFaux": [
+    "Égypte.",
+    "Rome.",
+    "Grèce."
+   ],
+   "orale": "Signes en forme de coins dans l'argile.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-066",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel célèbre citoyen athénien a donné son nom au siècle d'or d'Athènes ?",
+   "bonne": "Périclès",
+   "faux": [
+    "Socrate",
+    "Alexandre",
+    "Achille"
+   ],
+   "explFaux": [
+    "Philosophe.",
+    "Macédoine.",
+    "Héros mythique."
+   ],
+   "orale": "Ve siècle av. J.-C.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-067",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce que l'agora à Athènes ?",
+   "bonne": "La place publique et centre politique",
+   "faux": [
+    "Un temple",
+    "Un port",
+    "Une prison"
+   ],
+   "explFaux": [
+    "Parthénon.",
+    "Le Pirée.",
+    "Faux."
+   ],
+   "orale": "Lieu de réunion et de marché.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-068",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Comment appelle-t-on un système politique où le peuple décide ?",
+   "bonne": "La démocratie",
+   "faux": [
+    "La monarchie",
+    "La dictature",
+    "L'empire"
+   ],
+   "explFaux": [
+    "Un seul roi.",
+    "Pouvoir absolu.",
+    "Empereur."
+   ],
+   "orale": "Démos = peuple, kratos = pouvoir.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-069",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le plus grand fleuve d'Afrique ?",
+   "bonne": "Le Nil",
+   "faux": [
+    "L'Amazone",
+    "Le Mississippi",
+    "Le Danube"
+   ],
+   "explFaux": [
+    "Amérique du Sud.",
+    "Amérique du Nord.",
+    "Europe."
+   ],
+   "orale": "Environ 6 650 km.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-070",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le nom du continent le plus vaste ?",
+   "bonne": "L'Asie",
+   "faux": [
+    "L'Afrique",
+    "L'Amérique",
+    "L'Europe"
+   ],
+   "explFaux": [
+    "Deuxième.",
+    "Troisième.",
+    "Petit."
+   ],
+   "orale": "Environ 44 millions de km².",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-071",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Comment appelle-t-on un climat très chaud toute l'année avec peu de pluie ?",
+   "bonne": "Désertique",
+   "faux": [
+    "Océanique",
+    "Polaire",
+    "Montagnard"
+   ],
+   "explFaux": [
+    "Doux et humide.",
+    "Très froid.",
+    "Lié à l'altitude."
+   ],
+   "orale": "Forte amplitude thermique jour/nuit.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-072",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce qu'une mégalopole ?",
+   "bonne": "Un vaste réseau continu de grandes métropoles",
+   "faux": [
+    "Un désert",
+    "Une forêt",
+    "Un village"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Ex. : la BosWash aux États-Unis.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-073",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la capitale de la Suisse ?",
+   "bonne": "Berne",
+   "faux": [
+    "Genève",
+    "Zurich",
+    "Lausanne"
+   ],
+   "explFaux": [
+    "Organisations intl.",
+    "Centre économique.",
+    "Lac Léman."
+   ],
+   "orale": "Ville fédérale suisse.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-074",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le nom du canal reliant la Méditerranée à la mer Rouge ?",
+   "bonne": "Canal de Suez",
+   "faux": [
+    "Canal de Panama",
+    "Canal du Midi",
+    "Canal de Corinthe"
+   ],
+   "explFaux": [
+    "Amérique centrale.",
+    "Sud de la France.",
+    "Grèce."
+   ],
+   "orale": "En Égypte.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-075",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel fleuve traverse l'Europe centrale jusqu'à la mer Noire ?",
+   "bonne": "Le Danube",
+   "faux": [
+    "Le Rhin",
+    "La Tamise",
+    "Le Tibre"
+   ],
+   "explFaux": [
+    "Mer du Nord.",
+    "Londres.",
+    "Rome."
+   ],
+   "orale": "Passe par Vienne, Budapest, Belgrade.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-076",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel peuple a fondé la cité de Carthage ?",
+   "bonne": "Les Phéniciens",
+   "faux": [
+    "Les Gaulois",
+    "Les Grecs",
+    "Les Égyptiens"
+   ],
+   "explFaux": [
+    "Gaule.",
+    "Grèce.",
+    "Égypte."
+   ],
+   "orale": "En actuelle Tunisie.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-077",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Que signifie l'acronyme « av. J.-C. » ?",
+   "bonne": "Avant Jésus-Christ",
+   "faux": [
+    "Après Jésus-Christ",
+    "Avant la civilisation",
+    "Ancien calendrier"
+   ],
+   "explFaux": [
+    "apr. J.-C.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Point de départ de notre ère.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-078",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce qu'une oasis ?",
+   "bonne": "Un point d'eau fertile dans un désert",
+   "faux": [
+    "Un sommet glacé",
+    "Une île volcanique",
+    "Un marécage polaire"
+   ],
+   "explFaux": [
+    "Montagne.",
+    "Mer.",
+    "Froid."
+   ],
+   "orale": "Permet l'agriculture et l'habitat.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-079",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle ville française est le grand port de la Méditerranée ?",
+   "bonne": "Marseille",
+   "faux": [
+    "Nantes",
+    "Brest",
+    "Calais"
+   ],
+   "explFaux": [
+    "Atlantique.",
+    "Bretagne.",
+    "Manche."
+   ],
+   "orale": "Fondée par les Grecs sous le nom de Massalia.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-080",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le nom du premier code de lois gravé en Mésopotamie ?",
+   "bonne": "Code d'Hammurabi",
+   "faux": [
+    "Loi des XII Tables",
+    "Code civil",
+    "Déclaration de 1789"
+   ],
+   "explFaux": [
+    "Rome.",
+    "Napoléon.",
+    "Révolution."
+   ],
+   "orale": "Vers 1750 av. J.-C.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-081",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce que l'urbanisation ?",
+   "bonne": "L'augmentation de la part de population vivant en ville",
+   "faux": [
+    "La construction de routes",
+    "La déforestation",
+    "Le recul des océans"
+   ],
+   "explFaux": [
+    "Trop restrictif.",
+    "Écologie.",
+    "Faux."
+   ],
+   "orale": "Tendance mondiale majeure.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-082",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Dans la Grèce antique, qu'est-ce qu'une polis ?",
+   "bonne": "Une cité-État indépendante",
+   "faux": [
+    "Un temple",
+    "Un bateau",
+    "Un impôt"
+   ],
+   "explFaux": [
+    "Édifice.",
+    "Navire.",
+    "Taxe."
+   ],
+   "orale": "Chaque polis a ses lois et ses dieux.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-083",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le rôle d'un planisphère ?",
+   "bonne": "Représenter toute la Terre à plat",
+   "faux": [
+    "Mesurer la pluie",
+    "Calculer l'heure",
+    "Tracer des routes locales"
+   ],
+   "explFaux": [
+    "Pluviomètre.",
+    "Cadran.",
+    "Carte locale."
+   ],
+   "orale": "Projection cartographique mondiale.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-084",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle civilisation a bâti le Machu Picchu ?",
+   "bonne": "Les Incas",
+   "faux": [
+    "Les Égyptiens",
+    "Les Grecs",
+    "Les Romains"
+   ],
+   "explFaux": [
+    "Égypte.",
+    "Grèce.",
+    "Italie."
+   ],
+   "orale": "Dans les Andes péruviennes.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-085",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce qu'un littoral ?",
+   "bonne": "Zone de contact entre la terre et la mer",
+   "faux": [
+    "Sommet montagneux",
+    "Forêt tropicale",
+    "Plaine intérieure"
+   ],
+   "explFaux": [
+    "Montagne.",
+    "Forêt.",
+    "Intérieur."
+   ],
+   "orale": "Espace très attractif et fragile.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-086",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Qui a mené la conquête de la Gaule entre 58 et 51 av. J.-C. ?",
+   "bonne": "Jules César",
+   "faux": [
+    "Périclès",
+    "Ramsès II",
+    "Alexandre le Grand"
+   ],
+   "explFaux": [
+    "Athènes.",
+    "Égypte.",
+    "Macédoine."
+   ],
+   "orale": "Guerre des Gaules.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-087",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce qu'un espace rural ?",
+   "bonne": "Un territoire peu dense à dominante agricole ou naturelle",
+   "faux": [
+    "Un centre d'affaires",
+    "Un port industriel",
+    "Un quartier d'immeubles"
+   ],
+   "explFaux": [
+    "Urbain.",
+    "Portuaire.",
+    "Urbain."
+   ],
+   "orale": "S'oppose aux aires urbaines denses.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-088",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel fleuve arrose Rome ?",
+   "bonne": "Le Tibre",
+   "faux": [
+    "Le Pô",
+    "L'Arno",
+    "Le Tage"
+   ],
+   "explFaux": [
+    "Nord de l'Italie.",
+    "Florence.",
+    "Ibérie."
+   ],
+   "orale": "Fleuve historique de la cité.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-089",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle période historique suit l'Antiquité en Europe ?",
+   "bonne": "Le Moyen Âge",
+   "faux": [
+    "La Préhistoire",
+    "L'Époque contemporaine",
+    "La Renaissance"
+   ],
+   "explFaux": [
+    "Avant l'écriture.",
+    "Après 1789.",
+    "Fin XVe."
+   ],
+   "orale": "De 476 à 1492 environ.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-090",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce qu'une contrainte géographique ?",
+   "bonne": "Un élément naturel compliquant l'installation humaine",
+   "faux": [
+    "Une loi fiscale",
+    "Une règle de grammaire",
+    "Un traité"
+   ],
+   "explFaux": [
+    "Juridique.",
+    "Linguistique.",
+    "Diplomatique."
+   ],
+   "orale": "Ex. : désert, haute montagne, froid extrême.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-091",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel peuple est l'auteur des premières villes de Mésopotamie ?",
+   "bonne": "Les Sumériens",
+   "faux": [
+    "Les Celtes",
+    "Les Vikings",
+    "Les Gaulois"
+   ],
+   "explFaux": [
+    "Europe.",
+    "Nord.",
+    "Gaule."
+   ],
+   "orale": "Cités comme Ur et Uruk.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-092",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel détroit relie la Méditerranée à la mer Noire ?",
+   "bonne": "Le Bosphore",
+   "faux": [
+    "Gibraltar",
+    "Ormuz",
+    "Malacca"
+   ],
+   "explFaux": [
+    "Atlantique.",
+    "Golfe Persique.",
+    "Océan Indien."
+   ],
+   "orale": "Situé à Istanbul.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-093",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel dieu égyptien incarne le Soleil ?",
+   "bonne": "Rê (ou Râ)",
+   "faux": [
+    "Anubis",
+    "Poséidon",
+    "Zeus"
+   ],
+   "explFaux": [
+    "Embaumement.",
+    "Mer grecque.",
+    "Ciel grec."
+   ],
+   "orale": "Divinité majeure du panthéon égyptien.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-094",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle est la différence entre relief et altitude ?",
+   "bonne": "Le relief est la forme du terrain, l'altitude la hauteur",
+   "faux": [
+    "Aucune",
+    "L'altitude est toujours négative",
+    "Le relief est marin seul"
+   ],
+   "explFaux": [
+    "Distincts.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Mesurée par rapport au niveau de la mer.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-095",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle est la capitale du Royaume-Uni ?",
+   "bonne": "Londres",
+   "faux": [
+    "Dublin",
+    "Édimbourg",
+    "Cardiff"
+   ],
+   "explFaux": [
+    "Irlande.",
+    "Écosse.",
+    "Pays de Galles."
+   ],
+   "orale": "Traversée par la Tamise.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-096",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce que l'étalement urbain ?",
+   "bonne": "L'extension des surfaces bâties en périphérie",
+   "faux": [
+    "La disparition des villes",
+    "Le gel polaire",
+    "La baisse des transports"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Consomme des terres agricoles et naturelles.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-097",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel était le nom de la France sous l'Antiquité ?",
+   "bonne": "La Gaule",
+   "faux": [
+    "La Germanie",
+    "L'Ibérie",
+    "La Lusitanie"
+   ],
+   "explFaux": [
+    "Allemagne.",
+    "Espagne.",
+    "Portugal."
+   ],
+   "orale": "Peuplée de peuples celtes (Gaulois).",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-098",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Qui a battu Vercingétorix à Alésia en 52 av. J.-C. ?",
+   "bonne": "Jules César",
+   "faux": [
+    "Scipion",
+    "Hannibal",
+    "Néron"
+   ],
+   "explFaux": [
+    "Contre Carthage.",
+    "Carthaginois.",
+    "Empereur tardif."
+   ],
+   "orale": "Victoire décisive romaine en Gaule.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-099",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce que la romanisation ?",
+   "bonne": "La diffusion de la culture et du mode de vie romains",
+   "faux": [
+    "La destruction de Rome",
+    "La fuite en Égypte",
+    "L'invention de l'écriture"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Langue latine, routes, thermes, amphithéâtres.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-100",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle est la fonction d'un aqueduc romain ?",
+   "bonne": "Transporter l'eau vers les villes",
+   "faux": [
+    "Défendre les frontières",
+    "Servir de prison",
+    "Enterrer les morts"
+   ],
+   "explFaux": [
+    "Limes.",
+    "Faux.",
+    "Nécropole."
+   ],
+   "orale": "Ex. : le pont du Gard.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-101",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce que la « paix romaine » (Pax Romana) ?",
+   "bonne": "Une longue période de stabilité dans l'Empire",
+   "faux": [
+    "Une bataille navale",
+    "Une guerre civile",
+    "Une taxe agricole"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Aux Ier et IIe siècles apr. J.-C.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-102",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce que le Forum romain ?",
+   "bonne": "Le cœur politique, religieux et commercial de Rome",
+   "faux": [
+    "Un navire de guerre",
+    "Un temple isolé",
+    "Un stade de course"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Cirque."
+   ],
+   "orale": "Équivalent de l'agora grecque.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-103",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel monument romain accueillait les combats de gladiateurs ?",
+   "bonne": "Le Colisée",
+   "faux": [
+    "Le Parthénon",
+    "La pyramide de Khéops",
+    "Le Panthéon grec"
+   ],
+   "explFaux": [
+    "Athènes.",
+    "Égypte.",
+    "Grèce."
+   ],
+   "orale": "Amphithéâtre flavien à Rome.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-104",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce qu'une ligne de latitude ?",
+   "bonne": "Un parallèle parallèle à l'équateur",
+   "faux": [
+    "Un méridien reliant les pôles",
+    "Une frontière de pays",
+    "Une route maritime"
+   ],
+   "explFaux": [
+    "Longitude.",
+    "Politique.",
+    "Faux."
+   ],
+   "orale": "Mesurée en degrés nord ou sud.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-105",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce qu'une ligne de longitude ?",
+   "bonne": "Un méridien reliant les pôles",
+   "faux": [
+    "Un parallèle à l'équateur",
+    "Une courbe de niveau",
+    "Un tropique"
+   ],
+   "explFaux": [
+    "Latitude.",
+    "Altitude.",
+    "Parallèle."
+   ],
+   "orale": "Référence : méridien de Greenwich (0°).",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-106",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle région française est la plus densément peuplée ?",
+   "bonne": "L'Île-de-France",
+   "faux": [
+    "La Guyane",
+    "La Corse",
+    "La Lozère"
+   ],
+   "explFaux": [
+    "Très faible.",
+    "Faible.",
+    "Faible."
+   ],
+   "orale": "Sous l'influence de la métropole parisienne.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-107",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce qu'une ZEE en géographie ?",
+   "bonne": "Zone Économique Exclusive (en mer)",
+   "faux": [
+    "Zone d'Entraînement Européenne",
+    "Zone d'Énergie Éolienne",
+    "Zone d'Élevage Extensif"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "S'étend jusqu'à 200 milles marins des côtes.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-108",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce que la transition démographique ?",
+   "bonne": "Passage d'une forte natalité/mortalité à une faible",
+   "faux": [
+    "Migration vers les pôles",
+    "Construction d'usines",
+    "Augmentation du niveau marin"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Modèle d'évolution de la population.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-109",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel pays est traversé par l'équateur ?",
+   "bonne": "Le Brésil",
+   "faux": [
+    "La France",
+    "Le Canada",
+    "L'Australie"
+   ],
+   "explFaux": [
+    "Hémisphère nord.",
+    "Hémisphère nord.",
+    "Hémisphère sud."
+   ],
+   "orale": "Ainsi que l'Indonésie et le Kenya.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-110",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce qu'un pôle de compétitivité / technopôle ?",
+   "bonne": "Concentration d'entreprises innovantes et de recherche",
+   "faux": [
+    "Un port de pêche",
+    "Une exploitation forestière",
+    "Un village touristique"
+   ],
+   "explFaux": [
+    "Primaire.",
+    "Primaire.",
+    "Loisirs."
+   ],
+   "orale": "Activités de haute technologie.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-111",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle mer est située entre l'Italie et les Balkans ?",
+   "bonne": "La mer Adriatique",
+   "faux": [
+    "La mer Égée",
+    "La mer Ionienne",
+    "La mer Noire"
+   ],
+   "explFaux": [
+    "Entre Grèce et Turquie.",
+    "Sud de l'Italie.",
+    "Est de l'Europe."
+   ],
+   "orale": "À l'est de la botte italienne.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-112",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce que la mondialisation ?",
+   "bonne": "Mise en relation des économies et sociétés à l'échelle du globe",
+   "faux": [
+    "Disparition des échanges",
+    "Fermeture des frontières",
+    "Fin des transports"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Accélérée par les porte-conteneurs et internet.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-113",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce qu'un espace à fortes contraintes naturelles ?",
+   "bonne": "Un espace difficilement habitable (froid, sec, relief)",
+   "faux": [
+    "Un centre commercial",
+    "Une capitale",
+    "Une plaine tempérée"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Favorable."
+   ],
+   "orale": "Faibles densités de population.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-114",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Comment appelle-t-on le texte religieux fondateur du judaïsme ?",
+   "bonne": "La Torah",
+   "faux": [
+    "La Bible entière",
+    "Le Coran",
+    "L'Odyssée"
+   ],
+   "explFaux": [
+    "Christianisme.",
+    "Islam.",
+    "Grèce."
+   ],
+   "orale": "Premiers livres de la Bible hébraïque.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-115",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Où est né le christianisme au Ier siècle ?",
+   "bonne": "En Palestine / Judée romaine",
+   "faux": [
+    "En Gaule",
+    "En Égypte",
+    "En Chine"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Dans l'Empire romain oriental.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-116",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel empereur romain a autorisé le christianisme (édit de Milan) ?",
+   "bonne": "Constantin",
+   "faux": [
+    "Néron",
+    "César",
+    "Auguste"
+   ],
+   "explFaux": [
+    "Persécuteur.",
+    "Antérieur.",
+    "Antérieur."
+   ],
+   "orale": "En 313 apr. J.-C.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-117",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le nom du plateau qui entoure la ville de Paris ?",
+   "bonne": "Le Bassin parisien",
+   "faux": [
+    "Le Massif armoricain",
+    "Le Bassin aquitain",
+    "Le Massif central"
+   ],
+   "explFaux": [
+    "Bretagne.",
+    "Sud-ouest.",
+    "Centre."
+   ],
+   "orale": "Vaste région sédimentaire.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-118",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce que l'agriculture productiviste ?",
+   "bonne": "Agriculture visant des rendements maximaux",
+   "faux": [
+    "Agriculture sans outil",
+    "Agriculture de simple cueillette",
+    "Agriculture exclusivement urbaine"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Préhistoire.",
+    "Faux."
+   ],
+   "orale": "Utilise machines, engrais et sélection.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-119",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce qu'une façade maritime ?",
+   "bonne": "Ensemble de littoraux équipés de grands ports",
+   "faux": [
+    "Un mur de château",
+    "Un désert côtier",
+    "Une chaîne d'îles"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Interface clé du commerce mondial.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-HGO-120",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle est la date traditionnelle de la chute de l'Empire romain d'Occident ?",
+   "bonne": "476 apr. J.-C.",
+   "faux": [
+    "1492",
+    "1789",
+    "313 apr. J.-C."
+   ],
+   "explFaux": [
+    "Amérique.",
+    "Révolution.",
+    "Édit de Milan."
+   ],
+   "orale": "Marque souvent le début du Moyen Âge.",
+   "detail": "Édition Collège (6E) — Histoire-Géographie (6e)"
+  },
+  {
+   "id": "COL-FRA-5E-001",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel roman célèbre met en scène le chevalier Lancelot ?",
+   "bonne": "Les romans de la Table ronde",
+   "faux": [
+    "L'Odyssée",
+    "Les Misérables",
+    "Vingt mille lieues sous les mers"
+   ],
+   "explFaux": [
+    "Œuvre antique d'Homère.",
+    "Roman du XIXe siècle.",
+    "Roman de Jules Verne."
+   ],
+   "orale": "Lancelot est l'un des chevaliers du roi Arthur.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-002",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Dans le Moyen Âge, comment appelle-t-on un poète-musicien qui chante l'amour courtois ?",
+   "bonne": "Un troubadour",
+   "faux": [
+    "Un pharaon",
+    "Un consul",
+    "Un mousquetaire"
+   ],
+   "explFaux": [
+    "Égypte antique.",
+    "Rome antique.",
+    "XVIIe siècle."
+   ],
+   "orale": "Dans le sud de la France, on les appelait troubadours (trouvères au nord).",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-003",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est l'infinitif du verbe dans « Nous prendrons le train » ?",
+   "bonne": "Prendre",
+   "faux": [
+    "Prend",
+    "Pris",
+    "Apprendre"
+   ],
+   "explFaux": [
+    "Forme conjuguée.",
+    "Participe passé.",
+    "Autre verbe."
+   ],
+   "orale": "« Prendrons » est le futur simple de prendre.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-004",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le pluriel de « chevalier » ?",
+   "bonne": "Chevaliers",
+   "faux": [
+    "Chevalieux",
+    "Chevalie",
+    "Chevalierss"
+   ],
+   "explFaux": [
+    "Incorrect.",
+    "Incorrect.",
+    "Incorrect."
+   ],
+   "orale": "On ajoute simplement un s.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-005",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Dans « Le dragon crache du feu », quel est le COD ?",
+   "bonne": "Du feu",
+   "faux": [
+    "Le dragon",
+    "Crache",
+    "Aucun"
+   ],
+   "explFaux": [
+    "Sujet.",
+    "Verbe.",
+    "Le COD est bien présent."
+   ],
+   "orale": "Le dragon crache quoi ? Du feu.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-006",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Comment appelle-t-on une pièce de théâtre qui fait rire ?",
+   "bonne": "Une comédie",
+   "faux": [
+    "Une tragédie",
+    "Un poème",
+    "Un essai"
+   ],
+   "explFaux": [
+    "Genre sérieux et souvent triste.",
+    "Texte en vers.",
+    "Texte argumentatif."
+   ],
+   "orale": "Molière est le maître de la comédie française.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-007",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel auteur français du XVIIe siècle a écrit « Le Médecin malgré lui » ?",
+   "bonne": "Molière",
+   "faux": [
+    "Corneille",
+    "Racine",
+    "La Fontaine"
+   ],
+   "explFaux": [
+    "Auteur de tragédies.",
+    "Auteur de tragédies.",
+    "Auteur de fables."
+   ],
+   "orale": "C'est une comédie célèbre de Molière.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-008",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le féminin de « seigneur » ?",
+   "bonne": "Dame",
+   "faux": [
+    "Seigneure",
+    "Seigneuse",
+    "Reine"
+   ],
+   "explFaux": [
+    "Forme moderne rare.",
+    "Incorrect.",
+    "Épouse du roi."
+   ],
+   "orale": "Au Moyen Âge, l'épouse du seigneur est la dame.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-009",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "À quel temps est le verbe dans « Il marchait lentement » ?",
+   "bonne": "Imparfait",
+   "faux": [
+    "Présent",
+    "Futur",
+    "Passé simple"
+   ],
+   "explFaux": [
+    "Marche.",
+    "Marchera.",
+    "Marcha."
+   ],
+   "orale": "Terminaison -ait caractéristique de l'imparfait.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-010",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle est la nature du mot « courageusement » ?",
+   "bonne": "Adverbe",
+   "faux": [
+    "Adjectif",
+    "Nom",
+    "Verbe"
+   ],
+   "explFaux": [
+    "Courageux.",
+    "Courage.",
+    "Encourager."
+   ],
+   "orale": "Il est invariable et précise le verbe.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-011",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le synonyme de « redoutable » ?",
+   "bonne": "Effrayant",
+   "faux": [
+    "Gentil",
+    "Faible",
+    "Mignon"
+   ],
+   "explFaux": [
+    "Contraire.",
+    "Contraire.",
+    "Sans rapport."
+   ],
+   "orale": "Qui inspire la crainte.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-012",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est l'antonyme de « loyal » ?",
+   "bonne": "Traître",
+   "faux": [
+    "Fidèle",
+    "Honnête",
+    "Juste"
+   ],
+   "explFaux": [
+    "Synonyme.",
+    "Synonyme proche.",
+    "Proche."
+   ],
+   "orale": "Qui manque à sa parole ou à son devoir.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-013",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Combien de vers compte un quatrain ?",
+   "bonne": "4",
+   "faux": [
+    "2",
+    "3",
+    "6"
+   ],
+   "explFaux": [
+    "Distique.",
+    "Tercet.",
+    "Sizain."
+   ],
+   "orale": "Quatrain vient de « quatre ».",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-014",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Combien de vers compte un tercet ?",
+   "bonne": "3",
+   "faux": [
+    "4",
+    "5",
+    "2"
+   ],
+   "explFaux": [
+    "Quatrain.",
+    "Quintil.",
+    "Distique."
+   ],
+   "orale": "Tercet vient de « trois ».",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-015",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Dans un récit d'aventure, quel est le contraire du « héros » ?",
+   "bonne": "L'antagoniste (ou l'opposant)",
+   "faux": [
+    "L'adjuvant",
+    "Le narrateur",
+    "Le lecteur"
+   ],
+   "explFaux": [
+    "Celui qui aide le héros.",
+    "Celui qui raconte.",
+    "Celui qui lit."
+   ],
+   "orale": "Il s'oppose à la quête du héros.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-016",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le participe passé du verbe « finir » ?",
+   "bonne": "Fini",
+   "faux": [
+    "Finis",
+    "Finit",
+    "Finissant"
+   ],
+   "explFaux": [
+    "Forme conjuguée ou pluriel.",
+    "Présent.",
+    "Participe présent."
+   ],
+   "orale": "Verbe du 2e groupe en -ir.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-017",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel mot est une préposition ?",
+   "bonne": "Avec",
+   "faux": [
+    "Et",
+    "Ou",
+    "Mais"
+   ],
+   "explFaux": [
+    "Conjonction.",
+    "Conjonction.",
+    "Conjonction."
+   ],
+   "orale": "« Avec » introduit un groupe nominal.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-018",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Dans « Elle a lu ce livre », quel est le déterminant démonstratif ?",
+   "bonne": "Ce",
+   "faux": [
+    "Elle",
+    "A",
+    "Livre"
+   ],
+   "explFaux": [
+    "Pronom.",
+    "Auxiliaire.",
+    "Nom."
+   ],
+   "orale": "Ce, cet, cette, ces sont démonstratifs.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-019",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le pluriel de « feu » ?",
+   "bonne": "Feux",
+   "faux": [
+    "Feus",
+    "Faux",
+    "Feu"
+   ],
+   "explFaux": [
+    "Incorrect.",
+    "Autre mot.",
+    "Singulier."
+   ],
+   "orale": "Les noms en -eu prennent presque tous un x.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-020",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le féminin de « prince » ?",
+   "bonne": "Princesse",
+   "faux": [
+    "Princeuse",
+    "Princette",
+    "Princine"
+   ],
+   "explFaux": [
+    "Incorrect.",
+    "Incorrect.",
+    "Incorrect."
+   ],
+   "orale": "Suffixe féminin -esse.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-021",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel auteur a écrit « L'Île au trésor » ?",
+   "bonne": "Robert Louis Stevenson",
+   "faux": [
+    "Jules Verne",
+    "Alexandre Dumas",
+    "Daniel Defoe"
+   ],
+   "explFaux": [
+    "Autre auteur.",
+    "Les Trois Mousquetaires.",
+    "Robinson Crusoé."
+   ],
+   "orale": "Roman d'aventure célèbre avec Long John Silver.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-022",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Comment s'appelle l'auteur de « Robinson Crusoé » ?",
+   "bonne": "Daniel Defoe",
+   "faux": [
+    "Jules Verne",
+    "Victor Hugo",
+    "Émile Zola"
+   ],
+   "explFaux": [
+    "Vingt mille lieues sous les mers.",
+    "Les Misérables.",
+    "Germinal."
+   ],
+   "orale": "Publié en 1719.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-023",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel temps est utilisé dans « Demain, nous partirons » ?",
+   "bonne": "Futur simple",
+   "faux": [
+    "Imparfait",
+    "Présent",
+    "Passé composé"
+   ],
+   "explFaux": [
+    "Passé.",
+    "Actuel.",
+    "Passé."
+   ],
+   "orale": "Exprime une action à venir.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-024",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle est la bonne orthographe : « ils ... allés au cinéma » ?",
+   "bonne": "sont",
+   "faux": [
+    "son",
+    "s'ont",
+    "sonts"
+   ],
+   "explFaux": [
+    "Déterminant.",
+    "Incorrect.",
+    "Incorrect."
+   ],
+   "orale": "Auxiliaire être au présent.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-025",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Dans « Le roi Arthur », quelle est la fonction de « Arthur » ?",
+   "bonne": "Apposition",
+   "faux": [
+    "Sujet",
+    "COD",
+    "COI"
+   ],
+   "explFaux": [
+    "Le groupe entier est sujet.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Il précise directement le nom « roi ».",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-026",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel mot désigne un récit de voyages réels ou imaginaires ?",
+   "bonne": "Un récit de voyage",
+   "faux": [
+    "Une fable",
+    "Un sonnet",
+    "Un dictionnaire"
+   ],
+   "explFaux": [
+    "Animaux.",
+    "Poème.",
+    "Lexique."
+   ],
+   "orale": "Thème classique du programme de 5e.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-027",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le pluriel de « chapeau » ?",
+   "bonne": "Chapeaux",
+   "faux": [
+    "Chapeaus",
+    "Chapeauxs",
+    "Chapeau"
+   ],
+   "explFaux": [
+    "Incorrect.",
+    "Incorrect.",
+    "Singulier."
+   ],
+   "orale": "Les noms en -eau prennent un x.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-028",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le contraire de « généreux » ?",
+   "bonne": "Avare",
+   "faux": [
+    "Gentil",
+    "Doux",
+    "Fort"
+   ],
+   "explFaux": [
+    "Positif.",
+    "Positif.",
+    "Autre sens."
+   ],
+   "orale": "Qui refuse de partager ou de donner.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-029",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Comment appelle-t-on une épée légendaire du roi Arthur ?",
+   "bonne": "Excalibur",
+   "faux": [
+    "Durandal",
+    "Joyeuse",
+    "Dard"
+   ],
+   "explFaux": [
+    "Roland.",
+    "Charlemagne.",
+    "Le Hobbit."
+   ],
+   "orale": "Offerte selon la légende par la Dame du Lac.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-030",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle est la nature du mot « rapidement » ?",
+   "bonne": "Adverbe",
+   "faux": [
+    "Nom",
+    "Verbe",
+    "Préposition"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Mot invariable modifiant un verbe.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-031",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est l'infinitif de « tu sais » ?",
+   "bonne": "Savoir",
+   "faux": [
+    "Sentir",
+    "Suivre",
+    "Sortir"
+   ],
+   "explFaux": [
+    "Tu sens.",
+    "Tu suis.",
+    "Tu sors."
+   ],
+   "orale": "Verbe du 3e groupe.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-032",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel mot est un synonyme de « péril » ?",
+   "bonne": "Danger",
+   "faux": [
+    "Bonheur",
+    "Trésor",
+    "Repos"
+   ],
+   "explFaux": [
+    "Contraire.",
+    "Sans rapport.",
+    "Sans rapport."
+   ],
+   "orale": "Un grand péril est un grand danger.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-033",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Dans « Ils mangent des fraises », quel est le groupe verbal ?",
+   "bonne": "Mangent des fraises",
+   "faux": [
+    "Ils",
+    "Des fraises",
+    "Aucun"
+   ],
+   "explFaux": [
+    "Sujet.",
+    "COD seul.",
+    "Faux."
+   ],
+   "orale": "Le verbe et son complément.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-034",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le pluriel de « hibou » ?",
+   "bonne": "Hiboux",
+   "faux": [
+    "Hibous",
+    "Hibaux",
+    "Hibou"
+   ],
+   "explFaux": [
+    "Incorrect.",
+    "Incorrect.",
+    "Singulier."
+   ],
+   "orale": "Une des 7 exceptions en -ou.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-035",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le genre du mot « aventure » ?",
+   "bonne": "Féminin",
+   "faux": [
+    "Masculin",
+    "Neutre",
+    "Variable"
+   ],
+   "explFaux": [
+    "Incorrect.",
+    "Inexistant.",
+    "Fixe."
+   ],
+   "orale": "On dit « une aventure ».",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-036",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel signe de ponctuation introduit une énumération ?",
+   "bonne": "Les deux-points",
+   "faux": [
+    "Le point final",
+    "Le point d'interrogation",
+    "Les guillemets"
+   ],
+   "explFaux": [
+    "Termine la phrase.",
+    "Question.",
+    "Citations."
+   ],
+   "orale": "Exemple : « J'ai acheté : du pain, du lait... »",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-037",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le féminin de « empereur » ?",
+   "bonne": "Impératrice",
+   "faux": [
+    "Empereuse",
+    "Empereure",
+    "Emperesse"
+   ],
+   "explFaux": [
+    "Incorrect.",
+    "Incorrect.",
+    "Incorrect."
+   ],
+   "orale": "Forme féminine particulière.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-038",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "À quel groupe appartient le verbe « choisir » ?",
+   "bonne": "2e groupe",
+   "faux": [
+    "1er groupe",
+    "3e groupe",
+    "Aucun"
+   ],
+   "explFaux": [
+    "Verbes en -er.",
+    "Irréguliers.",
+    "Faux."
+   ],
+   "orale": "Il fait « nous choisissons ».",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-039",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel mot désigne un cheval de guerre médiéval ?",
+   "bonne": "Un destrier",
+   "faux": [
+    "Un mulet",
+    "Un poney",
+    "Un âne"
+   ],
+   "explFaux": [
+    "Transport.",
+    "Petit cheval.",
+    "Transport."
+   ],
+   "orale": "Monture noble du chevalier.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-040",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le contraire de « vérité » ?",
+   "bonne": "Mensonge",
+   "faux": [
+    "Justice",
+    "Sagesse",
+    "Courage"
+   ],
+   "explFaux": [
+    "Autre vertu.",
+    "Autre vertu.",
+    "Autre vertu."
+   ],
+   "orale": "Contraire direct.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-041",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel écrivain français du XVIe siècle a créé le géant Gargantua ?",
+   "bonne": "François Rabelais",
+   "faux": [
+    "Molière",
+    "Voltaire",
+    "Victor Hugo"
+   ],
+   "explFaux": [
+    "XVIIe.",
+    "XVIIIe.",
+    "XIXe."
+   ],
+   "orale": "Œuvre majeure de la Renaissance.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-042",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Dans « Le Corbeau et le Renard », quel est le défaut moqué chez le corbeau ?",
+   "bonne": "La vanité",
+   "faux": [
+    "La paresse",
+    "La colère",
+    "L'avarice"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Il veut montrer sa belle voix et lâche son fromage.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-043",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce qu'un adjectif épithète ?",
+   "bonne": "Un adjectif placé directement près du nom",
+   "faux": [
+    "Un adjectif après le verbe être",
+    "Un verbe conjugué",
+    "Un pronom personnel"
+   ],
+   "explFaux": [
+    "Attribut du sujet.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Ex. : « un grand château ».",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-044",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la différence entre « ce » et « se » ?",
+   "bonne": "« ce » est démonstratif, « se » est pronom personnel",
+   "faux": [
+    "Aucune",
+    "« ce » est un verbe",
+    "« se » est un nom"
+   ],
+   "explFaux": [
+    "Distincts.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "« Se » est toujours devant un verbe (se laver).",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-045",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Comment appelle-t-on le texte d'une pièce de théâtre qui indique les gestes ?",
+   "bonne": "Les didascalies",
+   "faux": [
+    "Les répliques",
+    "Les vers",
+    "Les chapitres"
+   ],
+   "explFaux": [
+    "Paroles des acteurs.",
+    "Poésie.",
+    "Roman."
+   ],
+   "orale": "Souvent écrites en italique.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-046",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce qu'un monologue au théâtre ?",
+   "bonne": "Un personnage parle seul sur scène",
+   "faux": [
+    "Deux personnages se disputent",
+    "Le public répond",
+    "Un silence complet"
+   ],
+   "explFaux": [
+    "Dialogue.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Permet d'exprimer les pensées intérieures.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-047",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel temps exprime une action antérieure à une autre au passé ?",
+   "bonne": "Le plus-que-parfait",
+   "faux": [
+    "Le présent",
+    "Le futur simple",
+    "L'impératif"
+   ],
+   "explFaux": [
+    "Actuel.",
+    "À venir.",
+    "Ordre."
+   ],
+   "orale": "Ex. : « Il avait déjà mangé quand je suis arrivé. »",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-048",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le pluriel de « œuf » à l'oral ?",
+   "bonne": "On ne prononce ni le f ni le s",
+   "faux": [
+    "On prononce le f",
+    "On prononce le s",
+    "Inchangé"
+   ],
+   "explFaux": [
+    "Singulier.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Un œuf (f prononcé), des œufs (f muet).",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-049",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel explorateur vénitien a raconté son voyage en Asie au XIIIe siècle ?",
+   "bonne": "Marco Polo",
+   "faux": [
+    "Christophe Colomb",
+    "Magellan",
+    "Vasco de Gama"
+   ],
+   "explFaux": [
+    "Amérique (1492).",
+    "Tour du monde.",
+    "Inde (1498)."
+   ],
+   "orale": "Auteur du « Devisement du monde ».",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-050",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Dans « Il a donné un livre à sa sœur », quelle est la fonction de « à sa sœur » ?",
+   "bonne": "COI (ou COS)",
+   "faux": [
+    "COD",
+    "Sujet",
+    "Attribut"
+   ],
+   "explFaux": [
+    "Un livre.",
+    "Il.",
+    "Faux."
+   ],
+   "orale": "Il a donné à qui ? À sa sœur.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-051",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la bonne orthographe : « Elles se sont ... dans la forêt » ?",
+   "bonne": "perdues",
+   "faux": [
+    "perdu",
+    "perdus",
+    "perdue"
+   ],
+   "explFaux": [
+    "Oubli d'accord.",
+    "Masculin.",
+    "Singulier."
+   ],
+   "orale": "Accord féminin pluriel avec le COD « se ».",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-052",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Que signifie le préfixe « in- » dans « invisible » ?",
+   "bonne": "La négation / le contraire",
+   "faux": [
+    "La répétition",
+    "La grandeur",
+    "La vitesse"
+   ],
+   "explFaux": [
+    "Re-.",
+    "Macro-.",
+    "Tachy-."
+   ],
+   "orale": "In- signifie « qui n'est pas ».",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-053",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le féminin de « traître » ?",
+   "bonne": "Traîtresse",
+   "faux": [
+    "Traîtreuse",
+    "Traîtrette",
+    "Traître"
+   ],
+   "explFaux": [
+    "Incorrect.",
+    "Incorrect.",
+    "Masculin."
+   ],
+   "orale": "Accent circonflexe conservé.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-054",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est l'infinitif de « nous vîmes » ?",
+   "bonne": "Voir",
+   "faux": [
+    "Venir",
+    "Vivre",
+    "Vouloir"
+   ],
+   "explFaux": [
+    "Nous vînmes.",
+    "Nous vécûmes.",
+    "Nous voulûmes."
+   ],
+   "orale": "Passé simple du verbe voir.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-055",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Comment appelle-t-on une phrase qui contient plusieurs verbes conjugués ?",
+   "bonne": "Une phrase complexe",
+   "faux": [
+    "Une phrase simple",
+    "Une phrase nominale",
+    "Une interjection"
+   ],
+   "explFaux": [
+    "Un seul verbe.",
+    "Sans verbe.",
+    "Mot seul."
+   ],
+   "orale": "Autant de propositions que de verbes conjugués.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-056",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la nature du mot « dont » dans « Le livre dont je parle » ?",
+   "bonne": "Pronom relatif",
+   "faux": [
+    "Conjonction",
+    "Adverbe",
+    "Préposition"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Remplace « du livre ».",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-057",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce que l'amour courtois au Moyen Âge ?",
+   "bonne": "Un amour idéal et respectueux d'un chevalier pour sa dame",
+   "faux": [
+    "Un mariage forcé",
+    "Une guerre de territoire",
+    "Un chant de marins"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Thème central de la littérature médiévale.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-058",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Dans « Le loup et l'agneau », qui l'emporte à la fin ?",
+   "bonne": "Le loup",
+   "faux": [
+    "L'agneau",
+    "Le berger",
+    "Le chien"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Absent.",
+    "Absent."
+   ],
+   "orale": "« La raison du plus fort est toujours la meilleure. »",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-059",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le pluriel de « un bail » ?",
+   "bonne": "Des baux",
+   "faux": [
+    "Des bails",
+    "Des bailx",
+    "Des bailes"
+   ],
+   "explFaux": [
+    "Incorrect.",
+    "Incorrect.",
+    "Incorrect."
+   ],
+   "orale": "Un des noms en -ail qui font -aux.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-060",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la valeur de l'imparfait dans « Tous les matins, il courait » ?",
+   "bonne": "L'habitude",
+   "faux": [
+    "Une action soudaine",
+    "Une vérité scientifique",
+    "Un ordre"
+   ],
+   "explFaux": [
+    "Passé simple.",
+    "Présent.",
+    "Impératif."
+   ],
+   "orale": "Action qui se répète dans le passé.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-061",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Comment appelle-t-on deux mots reliés par « mais, ou, et, donc, or, ni, car » ?",
+   "bonne": "Coordonnés",
+   "faux": [
+    "Subordonnés",
+    "Juxtaposés",
+    "Inversés"
+   ],
+   "explFaux": [
+    "Avec que, quand...",
+    "Séparés par virgule.",
+    "Faux."
+   ],
+   "orale": "Conjonctions de coordination.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-062",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Comment appelle-t-on deux propositions séparées simplement par une virgule ?",
+   "bonne": "Juxtaposées",
+   "faux": [
+    "Coordonnées",
+    "Subordonnées",
+    "Passives"
+   ],
+   "explFaux": [
+    "Avec mais, ou, et...",
+    "Avec pronom/conj.",
+    "Faux."
+   ],
+   "orale": "Sans mot de liaison.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-063",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le participe présent de « savoir » ?",
+   "bonne": "Sachant",
+   "faux": [
+    "Savant",
+    "Su",
+    "Savoirant"
+   ],
+   "explFaux": [
+    "Adjectif/nom.",
+    "Participe passé.",
+    "Inexistant."
+   ],
+   "orale": "Forme irrégulière à retenir.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-064",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le synonyme de « dissimuler » ?",
+   "bonne": "Cacher",
+   "faux": [
+    "Montrer",
+    "Expliquer",
+    "Cribler"
+   ],
+   "explFaux": [
+    "Contraire.",
+    "Sans rapport.",
+    "Sans rapport."
+   ],
+   "orale": "Soustraire aux regards.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-065",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est l'antonyme de « humble » ?",
+   "bonne": "Orgueilleux",
+   "faux": [
+    "Modeste",
+    "Simple",
+    "Discret"
+   ],
+   "explFaux": [
+    "Synonyme.",
+    "Proche.",
+    "Proche."
+   ],
+   "orale": "Qui a trop bonne opinion de lui-même.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-066",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Dans « Le lion rugit férocement », quel est le rôle de « férocement » ?",
+   "bonne": "Complément circonstanciel de manière",
+   "faux": [
+    "COD",
+    "Sujet",
+    "Attribut"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Répond à la question « comment ? ».",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-067",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Qui a écrit « Le Tour du monde en quatre-vingts jours » ?",
+   "bonne": "Jules Verne",
+   "faux": [
+    "Victor Hugo",
+    "Stendhal",
+    "Balzac"
+   ],
+   "explFaux": [
+    "Autre auteur.",
+    "Autre auteur.",
+    "Autre auteur."
+   ],
+   "orale": "Héros : Phileas Fogg.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-068",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le mode verbal exprimant une action soumise à une condition ?",
+   "bonne": "Le conditionnel",
+   "faux": [
+    "L'impératif",
+    "L'indicatif",
+    "L'infinitif"
+   ],
+   "explFaux": [
+    "Ordre.",
+    "Fait réel.",
+    "Non conjugué."
+   ],
+   "orale": "Ex. : « Je viendrais si j'avais le temps. »",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-069",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel mot signifie « qui ne peut pas mourir » ?",
+   "bonne": "Immortel",
+   "faux": [
+    "Invincible",
+    "Invisible",
+    "Infaillible"
+   ],
+   "explFaux": [
+    "Ne peut être vaincu.",
+    "Ne peut être vu.",
+    "Ne se trompe pas."
+   ],
+   "orale": "Du latin mors (la mort).",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-070",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la bonne graphie : « ... soit votre âge » ?",
+   "bonne": "Quel que",
+   "faux": [
+    "Quelque",
+    "Quelques",
+    "Quels que"
+   ],
+   "explFaux": [
+    "En un mot devant nom.",
+    "Pluriel.",
+    "Masculin pluriel."
+   ],
+   "orale": "En deux mots devant le verbe être.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-071",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le genre du mot « pétale » ?",
+   "bonne": "Masculin",
+   "faux": [
+    "Féminin",
+    "Neutre",
+    "Les deux"
+   ],
+   "explFaux": [
+    "Erreur fréquente.",
+    "Inexistant.",
+    "Fixe."
+   ],
+   "orale": "On dit « un pétale ».",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-072",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le genre du mot « tentacule » ?",
+   "bonne": "Masculin",
+   "faux": [
+    "Féminin",
+    "Neutre",
+    "Variable"
+   ],
+   "explFaux": [
+    "Erreur fréquente.",
+    "Inexistant.",
+    "Fixe."
+   ],
+   "orale": "On dit « un tentacule ».",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-073",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Comment appelle-t-on une pièce en 1 acte très courte et comique ?",
+   "bonne": "Une farce",
+   "faux": [
+    "Une épopée",
+    "Une tragédie",
+    "Un roman"
+   ],
+   "explFaux": [
+    "Long poème.",
+    "Sérieux.",
+    "Prose."
+   ],
+   "orale": "Très populaire au Moyen Âge (ex. La Farce de Maître Pathelin).",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-074",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le contraire de « lucide » ?",
+   "bonne": "Confus / aveugle",
+   "faux": [
+    "Clairvoyant",
+    "Intelligent",
+    "Éveillé"
+   ],
+   "explFaux": [
+    "Synonyme.",
+    "Proche.",
+    "Proche."
+   ],
+   "orale": "Qui ne perçoit pas clairement la réalité.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-075",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Dans « Cette histoire me plaît », quelle est la fonction de « me » ?",
+   "bonne": "COI",
+   "faux": [
+    "COD",
+    "Sujet",
+    "Attribut"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Cette histoire.",
+    "Faux."
+   ],
+   "orale": "Cette histoire plaît à qui ? À moi (me).",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-076",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le pluriel de « un porte-monnaie » ?",
+   "bonne": "Des porte-monnaie",
+   "faux": [
+    "Des portes-monnaies",
+    "Des porte-monnaies",
+    "Des portes-monnaie"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Invariable (objet qui porte la monnaie).",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-077",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le sens du suffixe « -phobe » (ex. claustrophobe) ?",
+   "bonne": "Qui a peur de / rejette",
+   "faux": [
+    "Qui aime",
+    "Qui mesure",
+    "Qui écrit"
+   ],
+   "explFaux": [
+    "-phile.",
+    "-mètre.",
+    "-graphe."
+   ],
+   "orale": "Du grec phobos (crainte).",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-078",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le sens du suffixe « -phile » (ex. cinéphile) ?",
+   "bonne": "Qui aime",
+   "faux": [
+    "Qui a peur",
+    "Qui tue",
+    "Qui mange"
+   ],
+   "explFaux": [
+    "-phobe.",
+    "-cide.",
+    "-phage."
+   ],
+   "orale": "Du grec philos (ami).",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-079",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le passé simple de « venir » à la 3e personne du singulier ?",
+   "bonne": "Il vint",
+   "faux": [
+    "Il venit",
+    "Il vena",
+    "Il vient"
+   ],
+   "explFaux": [
+    "Inexistant.",
+    "Inexistant.",
+    "Présent."
+   ],
+   "orale": "Forme irrégulière à retenir.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-080",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le participe passé de « résoudre » ?",
+   "bonne": "Résolu",
+   "faux": [
+    "Résoud",
+    "Résous",
+    "Résolvé"
+   ],
+   "explFaux": [
+    "Inexistant.",
+    "Ancien.",
+    "Inexistant."
+   ],
+   "orale": "Féminin : résolue.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-081",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle figure de style oppose deux idées dans une même phrase ?",
+   "bonne": "L'antithèse",
+   "faux": [
+    "L'hyperbole",
+    "La litote",
+    "L'euphémisme"
+   ],
+   "explFaux": [
+    "Exagération.",
+    "Atténuation.",
+    "Adoucissement."
+   ],
+   "orale": "Ex. : « Je vis, je meurs. »",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-082",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce qu'une antiphrase ?",
+   "bonne": "Dire le contraire de ce que l'on pense (ironie)",
+   "faux": [
+    "Répéter un son",
+    "Comparer deux objets",
+    "Décrire un lieu"
+   ],
+   "explFaux": [
+    "Allitération/assonance.",
+    "Comparaison.",
+    "Description."
+   ],
+   "orale": "Ex. : « Bravo, c'est du propre ! »",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-083",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Dans « Il est parti sans dire un mot », quelle est la fonction de « sans dire un mot » ?",
+   "bonne": "CC de manière",
+   "faux": [
+    "COD",
+    "Sujet",
+    "Épithète"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Précise comment il est parti.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-084",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle est la voix de « Le château est défendu par les gardes » ?",
+   "bonne": "Voix passive",
+   "faux": [
+    "Voix active",
+    "Voix pronominale",
+    "Voix neutre"
+   ],
+   "explFaux": [
+    "Sujet actif.",
+    "Avec « se ».",
+    "Inexistant."
+   ],
+   "orale": "Le sujet « le château » subit l'action.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-085",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le complément d'agent dans « Le texte est lu par l'élève » ?",
+   "bonne": "Par l'élève",
+   "faux": [
+    "Le texte",
+    "Est lu",
+    "Aucun"
+   ],
+   "explFaux": [
+    "Sujet.",
+    "Verbe.",
+    "Présent."
+   ],
+   "orale": "Introduit par « par » ou « de » à la voix passive.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-086",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce qu'une proposition subordonnée circonstancielle de cause ?",
+   "bonne": "Elle explique pourquoi l'action a lieu",
+   "faux": [
+    "Elle indique le but",
+    "Elle indique le temps",
+    "Elle décrit un nom"
+   ],
+   "explFaux": [
+    "Pour que.",
+    "Quand.",
+    "Relative."
+   ],
+   "orale": "Introduite par parce que, puisque, car...",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-087",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle est la différence entre « quand » et « quant à » ?",
+   "bonne": "« quand » = lorsque ; « quant à » = en ce qui concerne",
+   "faux": [
+    "Aucune",
+    "« quant » est un verbe",
+    "« quand » est un nom"
+   ],
+   "explFaux": [
+    "Distincts.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Ne pas confondre les deux homophones.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-088",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le passé antérieur de « finir » à la 1re personne ?",
+   "bonne": "J'eus fini",
+   "faux": [
+    "J'avais fini",
+    "J'ai fini",
+    "J'aurai fini"
+   ],
+   "explFaux": [
+    "Plus-que-parfait.",
+    "Passé composé.",
+    "Futur antérieur."
+   ],
+   "orale": "Auxiliaire au passé simple + participe passé.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-089",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Comment appelle-t-on le vers de 8 syllabes ?",
+   "bonne": "Un octosyllabe",
+   "faux": [
+    "Un alexandrin",
+    "Un décasyllabe",
+    "Un hexasyllabe"
+   ],
+   "explFaux": [
+    "12.",
+    "10.",
+    "6."
+   ],
+   "orale": "Octo = huit.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-090",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Comment appelle-t-on le vers de 10 syllabes ?",
+   "bonne": "Un décasyllabe",
+   "faux": [
+    "Un alexandrin",
+    "Un octosyllabe",
+    "Un heptasyllabe"
+   ],
+   "explFaux": [
+    "12.",
+    "8.",
+    "7."
+   ],
+   "orale": "Déca = dix.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-091",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce qu'une anaphore ?",
+   "bonne": "Répétition d'un mot en début de vers ou de phrase",
+   "faux": [
+    "Comparaison sans outil",
+    "Opposition de deux mots contraires",
+    "Exagération"
+   ],
+   "explFaux": [
+    "Métaphore.",
+    "Oxymore.",
+    "Hyperbole."
+   ],
+   "orale": "Crée un effet d'insistance et de rythme.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-092",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce qu'un chiasme ?",
+   "bonne": "Croisement de mots/structures selon le schéma ABBA",
+   "faux": [
+    "Une répétition sonore",
+    "Une question fictive",
+    "Une énumération"
+   ],
+   "explFaux": [
+    "Allitération.",
+    "Rhétorique.",
+    "Gradation."
+   ],
+   "orale": "Ex. : « Il faut manger pour vivre et non pas vivre pour manger. »",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-093",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce qu'une gradation ?",
+   "bonne": "Suite de termes classés par intensité croissante ou décroissante",
+   "faux": [
+    "Phrase sans verbe",
+    "Rime plate",
+    "Nom propre"
+   ],
+   "explFaux": [
+    "Nominale.",
+    "AABB.",
+    "Faux."
+   ],
+   "orale": "Ex. : « Va, cours, vole et nous venge. »",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-094",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Dans « C'est un vrai Hercule », quelle figure de style est utilisée ?",
+   "bonne": "Une antonomase",
+   "faux": [
+    "Une litote",
+    "Une allitération",
+    "Une assonance"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Consonne.",
+    "Voyelle."
+   ],
+   "orale": "Un nom propre devient nom commun (ou vice versa).",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-095",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce qu'une épopée ?",
+   "bonne": "Long poème narratif racontant les exploits d'un héros",
+   "faux": [
+    "Petit conte pour enfants",
+    "Pièce comique",
+    "Article de journal"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Comédie.",
+    "Presse."
+   ],
+   "orale": "Ex. : La Chanson de Roland, L'Iliade.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-096",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel célèbre texte médiéval raconte le combat de Roncevaux ?",
+   "bonne": "La Chanson de Roland",
+   "faux": [
+    "Gargantua",
+    "L'Avare",
+    "Les Misérables"
+   ],
+   "explFaux": [
+    "XVIe.",
+    "XVIIe.",
+    "XIXe."
+   ],
+   "orale": "Écrite vers la fin du XIe siècle.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-097",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le pluriel de « un chef-d'œuvre » ?",
+   "bonne": "Des chefs-d'œuvre",
+   "faux": [
+    "Des chefs-d'œuvres",
+    "Des chef-d'œuvres",
+    "Des chefs-dœuvre"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Seul « chef » prend le pluriel.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-098",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle est la nature de « tout » dans « Elles sont toutes surprises » ?",
+   "bonne": "Adverbe (variable ici devant adjectif fém. commençant par consonne)",
+   "faux": [
+    "Pronom",
+    "Nom",
+    "Verbe"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Règle d'accord particulière de l'adverbe « tout ».",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-099",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le mode de « Pourvu qu'il fasse beau ! » ?",
+   "bonne": "Subjonctif",
+   "faux": [
+    "Indicatif",
+    "Conditionnel",
+    "Impératif"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Exprime le souhait.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-100",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce qu'un néologisme ?",
+   "bonne": "Un mot nouvellement créé dans une langue",
+   "faux": [
+    "Un mot très ancien",
+    "Un mot étranger",
+    "Une faute de frappe"
+   ],
+   "explFaux": [
+    "Archaïsme.",
+    "Emprunt.",
+    "Coquille."
+   ],
+   "orale": "Ex. : « cliquer », « podcast ».",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-101",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce qu'un archaïsme ?",
+   "bonne": "Un mot ou tournure tombé en désuétude",
+   "faux": [
+    "Un mot nouveau",
+    "Un acronyme",
+    "Un synonyme"
+   ],
+   "explFaux": [
+    "Néologisme.",
+    "Sigle.",
+    "Faux."
+   ],
+   "orale": "Souvent présent dans les textes anciens.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-102",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Que signifie le préfixe grec « ortho- » (ex. orthographe) ?",
+   "bonne": "Droit, correct",
+   "faux": [
+    "Faux",
+    "Rapide",
+    "Grand"
+   ],
+   "explFaux": [
+    "Pseudo.",
+    "Tachy.",
+    "Macro."
+   ],
+   "orale": "Orthographe = écriture correcte.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-103",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Que signifie le préfixe grec « poly- » (ex. polyglotte) ?",
+   "bonne": "Plusieurs / nombreux",
+   "faux": [
+    "Un seul",
+    "Petit",
+    "Loin"
+   ],
+   "explFaux": [
+    "Mono.",
+    "Micro.",
+    "Télé."
+   ],
+   "orale": "Polyglotte = qui parle plusieurs langues.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-104",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le sens du mot « équivoque » ?",
+   "bonne": "Ambigu, qui prête à double interprétation",
+   "faux": [
+    "Très clair",
+    "Très juste",
+    "Très court"
+   ],
+   "explFaux": [
+    "Univoque.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Souvent utilisé pour une phrase ambiguë.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-105",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Dans un récit, qu'est-ce qu'une ellipse temporelle ?",
+   "bonne": "Passer sous silence une période de temps",
+   "faux": [
+    "Revenir en arrière",
+    "Raconter le futur",
+    "Répéter une action"
+   ],
+   "explFaux": [
+    "Analepse.",
+    "Prolepse.",
+    "Répétition."
+   ],
+   "orale": "Ex. : « Dix ans plus tard... »",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-106",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Comment appelle-t-on un retour en arrière dans un récit ?",
+   "bonne": "Une analepse (flash-back)",
+   "faux": [
+    "Une prolepse",
+    "Une ellipse",
+    "Une métaphore"
+   ],
+   "explFaux": [
+    "Anticipation.",
+    "Saut temporel.",
+    "Image."
+   ],
+   "orale": "Évoque un événement antérieur.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-107",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Comment appelle-t-on une anticipation du futur dans un récit ?",
+   "bonne": "Une prolepse",
+   "faux": [
+    "Une analepse",
+    "Une ellipse",
+    "Une comparaison"
+   ],
+   "explFaux": [
+    "Flash-back.",
+    "Saut.",
+    "Image."
+   ],
+   "orale": "Annonce un événement à venir.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-108",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le féminin de « malin » ?",
+   "bonne": "Maligne",
+   "faux": [
+    "Maline",
+    "Malinette",
+    "Malin"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Masculin."
+   ],
+   "orale": "Forme irrégulière en -gne.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-109",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le féminin de « bénin » ?",
+   "bonne": "Bénigne",
+   "faux": [
+    "Bénine",
+    "Béninette",
+    "Bénin"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Masculin."
+   ],
+   "orale": "Même formation que malin/maligne.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-110",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le pluriel de « un arc-en-ciel » ?",
+   "bonne": "Des arcs-en-ciel",
+   "faux": [
+    "Des arcs-en-ciels",
+    "Des arc-en-ciels",
+    "Des arc-en-ciel"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Plusieurs arcs dans un seul ciel.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-111",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle est la différence entre « plutôt » et « plus tôt » ?",
+   "bonne": "« plutôt » = de préférence ; « plus tôt » = avant",
+   "faux": [
+    "Aucune",
+    "« plutôt » = temps",
+    "« plus tôt » = lieu"
+   ],
+   "explFaux": [
+    "Distincts.",
+    "Inversé.",
+    "Faux."
+   ],
+   "orale": "Astuce : remplacer « plus tôt » par « plus tard ».",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-112",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce qu'une proposition participiale ?",
+   "bonne": "Proposition construite autour d'un participe ayant son propre sujet",
+   "faux": [
+    "Phrase interrogative",
+    "Verbe à l'infinitif",
+    "Phrase sans sujet"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Ex. : « La nuit tombée, nous partîmes. »",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-113",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel écrivain a écrit « Les Trois Mousquetaires » ?",
+   "bonne": "Alexandre Dumas",
+   "faux": [
+    "Victor Hugo",
+    "Émile Zola",
+    "Gustave Flaubert"
+   ],
+   "explFaux": [
+    "Autre auteur.",
+    "Autre auteur.",
+    "Autre auteur."
+   ],
+   "orale": "Roman de cape et d'épée (1844).",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-114",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel personnage est le quatrième mousquetaire qui rejoint Athos, Porthos et Aramis ?",
+   "bonne": "D'Artagnan",
+   "faux": [
+    "Cyrano",
+    "Javert",
+    "Gavroche"
+   ],
+   "explFaux": [
+    "Edmond Rostand.",
+    "Les Misérables.",
+    "Les Misérables."
+   ],
+   "orale": "Jeune Gascon intrépide.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-115",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le sens du mot « péjoratif » ?",
+   "bonne": "Qui donne une image négative ou dévalorisante",
+   "faux": [
+    "Qui flatte",
+    "Qui est neutre",
+    "Qui est drôle"
+   ],
+   "explFaux": [
+    "Mélioratif.",
+    "Neutre.",
+    "Comique."
+   ],
+   "orale": "S'oppose à mélioratif.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-116",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le contraire de « péjoratif » ?",
+   "bonne": "Mélioratif",
+   "faux": [
+    "Négatif",
+    "Critique",
+    "Triste"
+   ],
+   "explFaux": [
+    "Proche.",
+    "Proche.",
+    "Faux."
+   ],
+   "orale": "Qui valorise ou donne une image positive.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-117",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce qu'un quiproquo au théâtre ?",
+   "bonne": "Un malentendu où un personnage prend quelqu'un/quelque chose pour un autre",
+   "faux": [
+    "Un décor peint",
+    "Un monologue",
+    "Un baisser de rideau"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Ressort comique fréquent chez Molière.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-118",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce qu'un aparté au théâtre ?",
+   "bonne": "Parole dite par un personnage à part, censée être entendue du seul public",
+   "faux": [
+    "Un cri général",
+    "Un silence",
+    "Une chanson"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Permet la complicité avec les spectateurs.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-119",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le subjonctif présent de « faire » à la 1re personne du singulier ?",
+   "bonne": "Que je fasse",
+   "faux": [
+    "Que je fais",
+    "Que je ferai",
+    "Que je fis"
+   ],
+   "explFaux": [
+    "Indicatif.",
+    "Futur.",
+    "Passé simple."
+   ],
+   "orale": "Forme irrégulière courante.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-5E-120",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le participe passé du verbe « dissoudre » ?",
+   "bonne": "Dissous (fém. dissoute)",
+   "faux": [
+    "Dissolvé",
+    "Dissolu",
+    "Dissoudé"
+   ],
+   "explFaux": [
+    "Inexistant.",
+    "Sens moral différent.",
+    "Inexistant."
+   ],
+   "orale": "Forme particulière à ne pas confondre avec dissolu.",
+   "detail": "Édition Collège (5E) — Français (5e)"
+  },
+  {
+   "id": "COL-FRA-4E-001",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel écrivain français du XIXe siècle a écrit « Les Misérables » ?",
+   "bonne": "Victor Hugo",
+   "faux": [
+    "Émile Zola",
+    "Honoré de Balzac",
+    "Gustave Flaubert"
+   ],
+   "explFaux": [
+    "Auteur de Germinal.",
+    "Auteur de La Comédie humaine.",
+    "Auteur de Madame Bovary."
+   ],
+   "orale": "Roman social majeur publié en 1862.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-002",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le personnage principal des « Misérables » ?",
+   "bonne": "Jean Valjean",
+   "faux": [
+    "Gavroche",
+    "Cosette",
+    "Javert"
+   ],
+   "explFaux": [
+    "Enfant des rues.",
+    "Fille adoptive de Jean Valjean.",
+    "Inspecteur de police."
+   ],
+   "orale": "Ancien forçat qui cherche à se racheter.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-003",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel mouvement littéraire du XIXe siècle privilégie les émotions et la nature ?",
+   "bonne": "Le romantisme",
+   "faux": [
+    "Le réalisme",
+    "Le classicisme",
+    "Le surréalisme"
+   ],
+   "explFaux": [
+    "Décrire le réel sans idéalisation.",
+    "XVIIe siècle, règles strictes.",
+    "XXe siècle, rêve et inconscient."
+   ],
+   "orale": "Ex. : Victor Hugo, Lamartine, Musset.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-004",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel genre de récit mêle quotidien réaliste et événement surnaturel inexplicable ?",
+   "bonne": "Le fantastique",
+   "faux": [
+    "Le réalisme",
+    "Le policier",
+    "La biographie"
+   ],
+   "explFaux": [
+    "Uniquement réel.",
+    "Enquête rationnelle.",
+    "Récit de vie."
+   ],
+   "orale": "Ex. : Maupassant, Poe.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-005",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Qui a écrit « Le Horla » ?",
+   "bonne": "Guy de Maupassant",
+   "faux": [
+    "Victor Hugo",
+    "Alexandre Dumas",
+    "Jules Verne"
+   ],
+   "explFaux": [
+    "Romantisme.",
+    "Cape et épée.",
+    "Science-fiction."
+   ],
+   "orale": "Nouvelle fantastique célèbre (1887).",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-006",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel auteur a écrit « Cyrano de Bergerac » ?",
+   "bonne": "Edmond Rostand",
+   "faux": [
+    "Molière",
+    "Beaumarchais",
+    "Corneille"
+   ],
+   "explFaux": [
+    "XVIIe siècle.",
+    "XVIIIe siècle.",
+    "XVIIe siècle."
+   ],
+   "orale": "Pièce en vers créée en 1897.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-007",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le trait physique célèbre de Cyrano de Bergerac ?",
+   "bonne": "Un très grand nez",
+   "faux": [
+    "Une barbe bleue",
+    "Une jambe de bois",
+    "Des cheveux blancs"
+   ],
+   "explFaux": [
+    "Conte de Perrault.",
+    "Pirate.",
+    "Faux."
+   ],
+   "orale": "Il en fait l'objet de sa célèbre tirade.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-008",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Comment appelle-t-on le genre de « La Vénus d'Ille » de Mérimée ?",
+   "bonne": "Une nouvelle fantastique",
+   "faux": [
+    "Une tragédie",
+    "Une fable",
+    "Un sonnet"
+   ],
+   "explFaux": [
+    "Théâtre.",
+    "Animaux.",
+    "Poème."
+   ],
+   "orale": "Récit bref où une statue semble prendre vie.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-009",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel courant littéraire du XIXe siècle veut peindre la société telle qu'elle est ?",
+   "bonne": "Le réalisme",
+   "faux": [
+    "Le romantisme",
+    "Le baroque",
+    "Le merveilleux"
+   ],
+   "explFaux": [
+    "Émotions.",
+    "XVIIe siècle.",
+    "Contes de fées."
+   ],
+   "orale": "Ex. : Balzac, Flaubert, Maupassant.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-010",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le synonyme de « mélancolie » ?",
+   "bonne": "Tristesse douce et rêveuse",
+   "faux": [
+    "Colère violente",
+    "Joie intense",
+    "Peur panique"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Contraire.",
+    "Faux."
+   ],
+   "orale": "Sentiment très présent chez les romantiques.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-011",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le pluriel de « un récit fantastique » ?",
+   "bonne": "Des récits fantastiques",
+   "faux": [
+    "Des récit fantastiques",
+    "Des récits fantastique",
+    "Des récits fantastiquex"
+   ],
+   "explFaux": [
+    "Oubli sur récit.",
+    "Oubli sur fantastique.",
+    "Incorrect."
+   ],
+   "orale": "Nom et adjectif prennent un s.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-012",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle est la nature du mot « cependant » ?",
+   "bonne": "Conjonction de coordination (ou adverbe de liaison)",
+   "faux": [
+    "Verbe",
+    "Adjectif",
+    "Préposition"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Il exprime l'opposition.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-013",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel temps est utilisé dans « Il ouvrit la porte et vit un monstre » ?",
+   "bonne": "Passé simple",
+   "faux": [
+    "Imparfait",
+    "Présent",
+    "Futur simple"
+   ],
+   "explFaux": [
+    "Descriptions.",
+    "Actuel.",
+    "À venir."
+   ],
+   "orale": "Temps des actions soudaines au passé.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-014",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Dans un article de presse, comment appelle-t-on le titre en gros caractères ?",
+   "bonne": "La une / le titre",
+   "faux": [
+    "La légende",
+    "La signature",
+    "La colonne"
+   ],
+   "explFaux": [
+    "Texte sous photo.",
+    "Nom du journaliste.",
+    "Bloc de texte."
+   ],
+   "orale": "Il doit capter l'attention du lecteur.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-015",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Comment appelle-t-on le petit texte explicatif sous une photo de journal ?",
+   "bonne": "La légende",
+   "faux": [
+    "Le chapeau",
+    "L'édito",
+    "Le titre"
+   ],
+   "explFaux": [
+    "Résumé introductif.",
+    "Avis du journal.",
+    "Gros titre."
+   ],
+   "orale": "Décrit ou contextualise l'image.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-016",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Qui a écrit « Le Cid » ?",
+   "bonne": "Pierre Corneille",
+   "faux": [
+    "Jean Racine",
+    "Molière",
+    "Victor Hugo"
+   ],
+   "explFaux": [
+    "Phèdre.",
+    "L'Avare.",
+    "Ruy Blas."
+   ],
+   "orale": "Tragi-comédie célèbre du XVIIe siècle.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-017",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Qui est le héros de « Le Cid » ?",
+   "bonne": "Rodrigue",
+   "faux": [
+    "Hamlet",
+    "Roméo",
+    "Ulysse"
+   ],
+   "explFaux": [
+    "Shakespeare.",
+    "Shakespeare.",
+    "Homère."
+   ],
+   "orale": "Il doit venger son père contre le père de Chimène.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-018",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le féminin de « menteur » ?",
+   "bonne": "Menteuse",
+   "faux": [
+    "Mentrice",
+    "Mentette",
+    "Menteure"
+   ],
+   "explFaux": [
+    "Incorrect.",
+    "Incorrect.",
+    "Incorrect."
+   ],
+   "orale": "Les adjectifs en -eur font souvent -euse.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-019",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est l'antonyme de « réaliste » ?",
+   "bonne": "Imaginaire / irréaliste",
+   "faux": [
+    "Précis",
+    "Concret",
+    "Vrai"
+   ],
+   "explFaux": [
+    "Proche.",
+    "Synonyme.",
+    "Synonyme."
+   ],
+   "orale": "Qui s'éloigne de la réalité observable.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-020",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Dans « Il est arrivé en retard », quelle est la nature de « en retard » ?",
+   "bonne": "Locution adverbiale",
+   "faux": [
+    "Sujet",
+    "Verbe",
+    "Pronom"
+   ],
+   "explFaux": [
+    "Il.",
+    "Est arrivé.",
+    "Faux."
+   ],
+   "orale": "Précise le moment / la manière.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-021",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le pluriel de « un journal quotidien » ?",
+   "bonne": "Des journaux quotidiens",
+   "faux": [
+    "Des journals quotidiens",
+    "Des journaux quotidien",
+    "Des journaux quotidiensse"
+   ],
+   "explFaux": [
+    "Incorrect.",
+    "Oubli du s.",
+    "Incorrect."
+   ],
+   "orale": "Les mots en -al font souvent -aux.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-022",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est l'auteur de « Germinal » ?",
+   "bonne": "Émile Zola",
+   "faux": [
+    "Victor Hugo",
+    "Guy de Maupassant",
+    "Stendhal"
+   ],
+   "explFaux": [
+    "Les Misérables.",
+    "Bel-Ami.",
+    "Le Rouge et le Noir."
+   ],
+   "orale": "Roman naturaliste sur les mineurs du Nord.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-023",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le sens du mot « presse » dans « la liberté de la presse » ?",
+   "bonne": "L'ensemble des journaux et médias d'information",
+   "faux": [
+    "Un outil de menuisier",
+    "La foule",
+    "La rapidité"
+   ],
+   "explFaux": [
+    "Sens propre.",
+    "Sens figuré.",
+    "Autre sens."
+   ],
+   "orale": "Droit fondamental en démocratie.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-024",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Comment appelle-t-on une fausse nouvelle diffusée volontairement sur Internet ?",
+   "bonne": "Une fake news (infox)",
+   "faux": [
+    "Un éditorial",
+    "Une tribune",
+    "Une dépêche"
+   ],
+   "explFaux": [
+    "Article d'opinion.",
+    "Point de vue.",
+    "Information brève."
+   ],
+   "orale": "Terme officiel français : infox.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-025",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est l'infinitif du verbe dans « Ils durent partir tôt » ?",
+   "bonne": "Devoir",
+   "faux": [
+    "Durer",
+    "Dire",
+    "Dormir"
+   ],
+   "explFaux": [
+    "Ils durèrent.",
+    "Ils dirent.",
+    "Ils dormirent."
+   ],
+   "orale": "Passé simple du verbe devoir.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-026",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le contraire de « liberté » ?",
+   "bonne": "Esclavage / soumission",
+   "faux": [
+    "Justice",
+    "Égalité",
+    "Fraternité"
+   ],
+   "explFaux": [
+    "Autre valeur.",
+    "Autre valeur.",
+    "Autre valeur."
+   ],
+   "orale": "Privation de liberté.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-027",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel signe de ponctuation encadre une citation ?",
+   "bonne": "Les guillemets",
+   "faux": [
+    "Les parenthèses",
+    "Les crochets",
+    "Les points de suspension"
+   ],
+   "explFaux": [
+    "Précision.",
+    "Coupure.",
+    "Hésitation."
+   ],
+   "orale": "Ex. : « Je pense, donc je suis. »",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-028",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Dans « La ville que j'aime », quel est l'antécédent de « que » ?",
+   "bonne": "La ville",
+   "faux": [
+    "J'",
+    "Aime",
+    "Aucun"
+   ],
+   "explFaux": [
+    "Sujet.",
+    "Verbe.",
+    "Présent."
+   ],
+   "orale": "Le pronom relatif reprend « la ville ».",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-029",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le féminin de « directeur » ?",
+   "bonne": "Directrice",
+   "faux": [
+    "Directeuse",
+    "Directeure",
+    "Directine"
+   ],
+   "explFaux": [
+    "Incorrect.",
+    "Incorrect.",
+    "Incorrect."
+   ],
+   "orale": "Les noms en -teur font souvent -trice.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-030",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le synonyme de « redondance » ?",
+   "bonne": "Répétition inutile",
+   "faux": [
+    "Silence",
+    "Clarté",
+    "Rapidité"
+   ],
+   "explFaux": [
+    "Contraire.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Dire plusieurs fois la même chose.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-031",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Comment appelle-t-on la première page d'un journal ?",
+   "bonne": "La une",
+   "faux": [
+    "La quatrième de couverture",
+    "Le sommaire",
+    "Le lexique"
+   ],
+   "explFaux": [
+    "Livre.",
+    "Magazine.",
+    "Dictionnaire."
+   ],
+   "orale": "Elle résume les grands sujets du jour.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-032",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le temps du verbe dans « J'aurais aimé venir » ?",
+   "bonne": "Conditionnel passé",
+   "faux": [
+    "Conditionnel présent",
+    "Plus-que-parfait",
+    "Futur antérieur"
+   ],
+   "explFaux": [
+    "J'aimerais.",
+    "J'avais aimé.",
+    "J'aurai aimé."
+   ],
+   "orale": "Auxiliaire au conditionnel présent + participe passé.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-033",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel auteur a écrit « Le Rouge et le Noir » ?",
+   "bonne": "Stendhal",
+   "faux": [
+    "Balzac",
+    "Flaubert",
+    "Zola"
+   ],
+   "explFaux": [
+    "Le Père Goriot.",
+    "Madame Bovary.",
+    "Germinal."
+   ],
+   "orale": "Héros : Julien Sorel.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-034",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le pluriel de « un fait divers » ?",
+   "bonne": "Des faits divers",
+   "faux": [
+    "Des fait divers",
+    "Des faits diver",
+    "Des faits-diverses"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Les deux mots s'accordent.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-035",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le contraire de « vérifiable » ?",
+   "bonne": "Invérifiable",
+   "faux": [
+    "Démontrable",
+    "Prouvé",
+    "Exact"
+   ],
+   "explFaux": [
+    "Synonyme.",
+    "Synonyme.",
+    "Synonyme."
+   ],
+   "orale": "Préfixe privatif in-.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-036",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le rôle principal d'un journaliste ?",
+   "bonne": "Informer en vérifiant les faits",
+   "faux": [
+    "Inventer des fictions",
+    "Vendre des voitures",
+    "Juger au tribunal"
+   ],
+   "explFaux": [
+    "Romancier.",
+    "Vendeur.",
+    "Magistrat."
+   ],
+   "orale": "Respect de la déontologie journalistique.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-037",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel mot désigne une histoire courte publiée dans la presse ou en recueil ?",
+   "bonne": "Une nouvelle",
+   "faux": [
+    "Une épopée",
+    "Une encyclopédie",
+    "Une tragédie"
+   ],
+   "explFaux": [
+    "Long poème.",
+    "Ouvrage de savoir.",
+    "Théâtre."
+   ],
+   "orale": "Récit bref, souvent avec une chute.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-038",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le féminin de « curieux » ?",
+   "bonne": "Curieuse",
+   "faux": [
+    "Curieusse",
+    "Curieue",
+    "Curieure"
+   ],
+   "explFaux": [
+    "Incorrect.",
+    "Incorrect.",
+    "Incorrect."
+   ],
+   "orale": "Les adjectifs en -eux font -euse.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-039",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Dans « Elle a écrit une lettre à son amie », quel est le COD ?",
+   "bonne": "Une lettre",
+   "faux": [
+    "À son amie",
+    "Elle",
+    "A écrit"
+   ],
+   "explFaux": [
+    "COI.",
+    "Sujet.",
+    "Verbe."
+   ],
+   "orale": "Écrit quoi ? Une lettre.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-040",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est l'infinitif de « nous peignons » ?",
+   "bonne": "Peindre",
+   "faux": [
+    "Payer",
+    "Penser",
+    "Prendre"
+   ],
+   "explFaux": [
+    "Nous payons.",
+    "Nous pensons.",
+    "Nous prenons."
+   ],
+   "orale": "Verbe du 3e groupe en -eindre.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-041",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Dans « Madame Bovary », comment s'appelle l'héroïne ?",
+   "bonne": "Emma Bovary",
+   "faux": [
+    "Claire Bovary",
+    "Julie Bovary",
+    "Sophie Bovary"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Épouse de Charles Bovary, roman de Flaubert (1857).",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-042",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le sous-titre ou thème central du mouvement naturaliste de Zola ?",
+   "bonne": "Étudier l'hérédité et le milieu social de façon scientifique",
+   "faux": [
+    "Écrire des contes de fées",
+    "Chanter la nature vierge",
+    "Rédiger des lois"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Romantisme.",
+    "Faux."
+   ],
+   "orale": "Zola s'inspire des sciences de son époque.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-043",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce qu'une chute dans une nouvelle ?",
+   "bonne": "Une fin brutale, surprenante ou ironique",
+   "faux": [
+    "Une description longue",
+    "Le début du récit",
+    "La biographie de l'auteur"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Incipit.",
+    "Faux."
+   ],
+   "orale": "Effet caractéristique des nouvelles de Maupassant.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-044",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Comment appelle-t-on le début d'un roman ?",
+   "bonne": "L'incipit",
+   "faux": [
+    "L'excipit",
+    "L'ellipse",
+    "La tirade"
+   ],
+   "explFaux": [
+    "La fin.",
+    "Saut temporel.",
+    "Longue réplique."
+   ],
+   "orale": "Présente les personnages, le lieu, le temps.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-045",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Comment appelle-t-on la fin d'un roman ?",
+   "bonne": "L'excipit",
+   "faux": [
+    "L'incipit",
+    "La péripétie",
+    "Le prologue"
+   ],
+   "explFaux": [
+    "Le début.",
+    "Événement.",
+    "Introduction."
+   ],
+   "orale": "S'oppose à l'incipit.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-046",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Dans un journal, qu'est-ce que le « chapeau » ?",
+   "bonne": "Un court paragraphe de résumé sous le titre",
+   "faux": [
+    "La photo principale",
+    "Le nom du journal",
+    "Une publicité"
+   ],
+   "explFaux": [
+    "Illustration.",
+    "Manchette.",
+    "Pub."
+   ],
+   "orale": "Accroche le lecteur et donne l'essentiel.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-047",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce que la « source » d'une information ?",
+   "bonne": "L'origine ou la personne/institution dont provient le fait",
+   "faux": [
+    "Le prix du journal",
+    "Le nombre de pages",
+    "La date d'impression"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Toujours vérifier et croiser ses sources.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-048",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel écrivain français du XIXe siècle a écrit « La Parure » ?",
+   "bonne": "Guy de Maupassant",
+   "faux": [
+    "Honoré de Balzac",
+    "Victor Hugo",
+    "Alphonse Daudet"
+   ],
+   "explFaux": [
+    "Autre auteur.",
+    "Autre auteur.",
+    "Autre auteur."
+   ],
+   "orale": "Nouvelle réaliste célèbre avec une chute ironique.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-049",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce qu'une tirade au théâtre ?",
+   "bonne": "Une longue suite de phrases dite sans interruption par un personnage",
+   "faux": [
+    "Un mot seul",
+    "Un silence",
+    "Une didascalie"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Indication scénique."
+   ],
+   "orale": "Ex. : la tirade du nez de Cyrano.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-050",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la différence entre « un » fait et « une » opinion ?",
+   "bonne": "Un fait est prouvable, une opinion est un point de vue personnel",
+   "faux": [
+    "Aucune",
+    "Un fait est toujours faux",
+    "Une opinion est scientifique"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Distinction clé en éducation aux médias.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-051",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce qu'un éditorial (édito) ?",
+   "bonne": "Un article reflétant le point de vue de la rédaction",
+   "faux": [
+    "La météo",
+    "Les mots croisés",
+    "Un fait divers"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Jeux.",
+    "Fait court."
+   ],
+   "orale": "Souvent écrit par le rédacteur en chef.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-052",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le passé simple de « tenir » à la 3e personne du pluriel ?",
+   "bonne": "Ils tinrent",
+   "faux": [
+    "Ils tenèrent",
+    "Ils tenirent",
+    "Ils tiennent"
+   ],
+   "explFaux": [
+    "Inexistant.",
+    "Inexistant.",
+    "Présent."
+   ],
+   "orale": "Forme irrégulière à connaître.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-053",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Dans « Je doute qu'il vienne », pourquoi emploie-t-on le subjonctif ?",
+   "bonne": "Parce que le verbe « douter » exprime l'incertitude",
+   "faux": [
+    "Parce que c'est le passé",
+    "Parce que c'est un ordre",
+    "Parce que c'est une question"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Impératif.",
+    "Faux."
+   ],
+   "orale": "Le subjonctif marque le doute, le souhait, la nécessité.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-054",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la nature du mot « puisque » ?",
+   "bonne": "Conjonction de subordination",
+   "faux": [
+    "Pronom relatif",
+    "Adjectif",
+    "Adverbe"
+   ],
+   "explFaux": [
+    "Qui, que, dont.",
+    "Qualifie un nom.",
+    "Invariable seul."
+   ],
+   "orale": "Introduit une proposition de cause connue.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-055",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le féminin de « faux » ?",
+   "bonne": "Fausse",
+   "faux": [
+    "Fauxe",
+    "Faussette",
+    "Fauve"
+   ],
+   "explFaux": [
+    "Incorrect.",
+    "Incorrect.",
+    "Autre mot."
+   ],
+   "orale": "Terminaison en -sse.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-056",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Dans « Bien qu'il pleuve, nous sortons », quelle est la nuance exprimée ?",
+   "bonne": "La concession / l'opposition",
+   "faux": [
+    "La cause",
+    "Le but",
+    "Le temps"
+   ],
+   "explFaux": [
+    "Parce que.",
+    "Pour que.",
+    "Quand."
+   ],
+   "orale": "« Bien que » est toujours suivi du subjonctif.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-057",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel poète français est célèbre pour « Les Fleurs du mal » (1857) ?",
+   "bonne": "Charles Baudelaire",
+   "faux": [
+    "Arthur Rimbaud",
+    "Paul Verlaine",
+    "Victor Hugo"
+   ],
+   "explFaux": [
+    "Le Bateau ivre.",
+    "Romances sans paroles.",
+    "Les Contemplations."
+   ],
+   "orale": "Recueil majeur de la poésie moderne.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-058",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la fonction de « triste » dans « Elle semble triste » ?",
+   "bonne": "Attribut du sujet",
+   "faux": [
+    "Épithète",
+    "COD",
+    "COI"
+   ],
+   "explFaux": [
+    "Sans verbe d'état.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Après le verbe d'état « sembler ».",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-059",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le synonyme de « véracité » ?",
+   "bonne": "Caractère vrai / exactitude",
+   "faux": [
+    "Fausseté",
+    "Vitesse",
+    "Tristesse"
+   ],
+   "explFaux": [
+    "Contraire.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "La véracité d'un témoignage.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-060",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le contraire de « objectif » (pour un journaliste) ?",
+   "bonne": "Subjectif",
+   "faux": [
+    "Neutre",
+    "Impartial",
+    "Honnête"
+   ],
+   "explFaux": [
+    "Synonyme.",
+    "Synonyme.",
+    "Proche."
+   ],
+   "orale": "Qui reflète un avis ou des sentiments personnels.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-061",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce qu'une « dépêche » de presse ?",
+   "bonne": "Une information courte et rapide transmise par une agence",
+   "faux": [
+    "Un roman entier",
+    "Une publicité",
+    "Un dessin humoristique"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Caricature."
+   ],
+   "orale": "Ex. : dépêche AFP.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-062",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel écrivain a écrit « La Vénus d'Ille » ?",
+   "bonne": "Prosper Mérimée",
+   "faux": [
+    "Guy de Maupassant",
+    "Théophile Gautier",
+    "Edgar Allan Poe"
+   ],
+   "explFaux": [
+    "Le Horla.",
+    "La Morte amoureuse.",
+    "Le Chat noir."
+   ],
+   "orale": "Publiée en 1837.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-063",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Comment appelle-t-on le vers de 6 syllabes ?",
+   "bonne": "Un hexasyllabe",
+   "faux": [
+    "Un octosyllabe",
+    "Un décasyllabe",
+    "Un alexandrin"
+   ],
+   "explFaux": [
+    "8.",
+    "10.",
+    "12."
+   ],
+   "orale": "Hexa = six.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-064",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le pluriel de « un porte-parole » ?",
+   "bonne": "Des porte-parole",
+   "faux": [
+    "Des portes-paroles",
+    "Des porte-paroles",
+    "Des portes-parole"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Généralement invariable (qui porte la parole).",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-065",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Dans « Il lit un livre passionnant », « passionnant » est :",
+   "bonne": "Adjectif verbal (épithète)",
+   "faux": [
+    "Participe présent",
+    "Verbe conjugué",
+    "Adverbe"
+   ],
+   "explFaux": [
+    "Invariable.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Il s'accorde avec « livre ».",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-066",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le participe passé du verbe « convaincre » ?",
+   "bonne": "Convaincu",
+   "faux": [
+    "Convainqui",
+    "Convaincre",
+    "Convainquant"
+   ],
+   "explFaux": [
+    "Inexistant.",
+    "Infinitif.",
+    "Participe présent."
+   ],
+   "orale": "Féminin : convaincue.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-067",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le sens du mot « ambiguïté » ?",
+   "bonne": "Caractère de ce qui peut être compris de plusieurs façons",
+   "faux": [
+    "Évidence absolue",
+    "Rapidité",
+    "Beauté"
+   ],
+   "explFaux": [
+    "Contraire.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Attention au tréma sur le i.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-068",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel auteur du XVIIIe siècle a écrit « Le Mariage de Figaro » ?",
+   "bonne": "Beaumarchais",
+   "faux": [
+    "Molière",
+    "Voltaire",
+    "Rousseau"
+   ],
+   "explFaux": [
+    "XVIIe.",
+    "Contes philos.",
+    "Essais."
+   ],
+   "orale": "Pièce satirique contre les privilèges de la noblesse.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-069",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce qu'une « satire » ?",
+   "bonne": "Une œuvre qui critique en se moquant",
+   "faux": [
+    "Un éloge funèbre",
+    "Un mode d'emploi",
+    "Un poème d'amour pur"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Fréquente au théâtre et dans la presse.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-070",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le genre du mot « espace » au sens de lieu infini ?",
+   "bonne": "Masculin",
+   "faux": [
+    "Féminin",
+    "Neutre",
+    "Variable"
+   ],
+   "explFaux": [
+    "Typographie seule.",
+    "Inexistant.",
+    "Faux."
+   ],
+   "orale": "On dit « un espace » (féminin seulement en typographie).",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-071",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le contraire de « concis » ?",
+   "bonne": "Verbeux / bavard",
+   "faux": [
+    "Bref",
+    "Court",
+    "Précis"
+   ],
+   "explFaux": [
+    "Synonyme.",
+    "Synonyme.",
+    "Proche."
+   ],
+   "orale": "Qui utilise trop de mots.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-072",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le synonyme de « persuader » ?",
+   "bonne": "Convaincre par l'émotion ou la rhétorique",
+   "faux": [
+    "Décourager",
+    "Oublier",
+    "Ignorer"
+   ],
+   "explFaux": [
+    "Contraire.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Proche de convaincre mais joue souvent sur le sentiment.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-073",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Dans « C'est toi qui décides », pourquoi le verbe est-il au singulier ?",
+   "bonne": "Accord avec le pronom « toi » repris par « qui »",
+   "faux": [
+    "Accord avec « c'est »",
+    "Erreur",
+    "Toujours singulier"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "« Qui » a la personne de son antécédent.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-074",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce qu'un « registre lyrique » ?",
+   "bonne": "Expression des sentiments personnels et de l'émotion",
+   "faux": [
+    "Explication scientifique",
+    "Humour noir",
+    "Description froide"
+   ],
+   "explFaux": [
+    "Didactique.",
+    "Ironique.",
+    "Neutre."
+   ],
+   "orale": "Très fréquent en poésie romantique.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-075",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce qu'un « registre fantastique » ?",
+   "bonne": "Hésitation entre explication rationnelle et surnaturelle",
+   "faux": [
+    "Humour léger",
+    "Satire politique",
+    "Récit historique pur"
+   ],
+   "explFaux": [
+    "Comique.",
+    "Satirique.",
+    "Documentaire."
+   ],
+   "orale": "Définition classique de Tzvetan Todorov.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-076",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le rôle d'une « caricature » dans un journal ?",
+   "bonne": "Exagérer des traits pour faire rire ou critiquer",
+   "faux": [
+    "Représenter exactement comme une photo",
+    "Remplacer le titre",
+    "Indiquer le prix"
+   ],
+   "explFaux": [
+    "Portrait fidèle.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Liée à la liberté d'expression.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-077",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel mot désigne la mise en doute de l'exactitude d'une information ?",
+   "bonne": "Le scepticisme / esprit critique",
+   "faux": [
+    "La crédulité",
+    "L'oubli",
+    "La colère"
+   ],
+   "explFaux": [
+    "Contraire.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Essentiel face aux infox.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-078",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le pluriel de « un ciel » en peinture/poésie (ou pluriel courant) ?",
+   "bonne": "Des cieux",
+   "faux": [
+    "Des ciels",
+    "Des cieuxs",
+    "Des cieles"
+   ],
+   "explFaux": [
+    "Spécifique.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "« Ciels » s'emploie en peinture/météo ; « cieux » est le pluriel courant.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-079",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le féminin de « vengeur » ?",
+   "bonne": "Vengeresse",
+   "faux": [
+    "Vengeuse",
+    "Vengeure",
+    "Vengerette"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Terminaison soutenue en -eresse.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-080",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la bonne graphie : « Ils ont ... à la gare » ?",
+   "bonne": "couru",
+   "faux": [
+    "courus",
+    "courue",
+    "courut"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Passé simple."
+   ],
+   "orale": "Pas d'accord avec « avoir » sans COD antéposé.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-081",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle figure de style attribue une valeur symbolique abstraite à un personnage ?",
+   "bonne": "Une allégorie",
+   "faux": [
+    "Une hyperbole",
+    "Une litote",
+    "Une allitération"
+   ],
+   "explFaux": [
+    "Exagération.",
+    "Atténuation.",
+    "Consonne."
+   ],
+   "orale": "Ex. : La Justice aux yeux bandés, la Faucheuse pour la mort.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-082",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce qu'une « métonymie » ?",
+   "bonne": "Remplacer un mot par un autre qui lui est lié logiquement",
+   "faux": [
+    "Une rime interne",
+    "Une question rhétorique",
+    "Une répétition"
+   ],
+   "explFaux": [
+    "Son.",
+    "Faux.",
+    "Anaphore."
+   ],
+   "orale": "Ex. : « Boire un verre » (le contenant pour le contenu).",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-083",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce qu'une « synecdoque » ?",
+   "bonne": "Désigner le tout par une partie (ou inversement)",
+   "faux": [
+    "Une opposition",
+    "Un mot nouveau",
+    "Un retour en arrière"
+   ],
+   "explFaux": [
+    "Antithèse.",
+    "Néologisme.",
+    "Analepse."
+   ],
+   "orale": "Ex. : « Une voile » pour désigner un bateau.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-084",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Dans « Il est trop fier pour céder », que marque « pour céder » ?",
+   "bonne": "La conséquence (excessive)",
+   "faux": [
+    "Le lieu",
+    "La cause",
+    "Le temps"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Construction « trop + adjectif + pour + infinitif ».",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-085",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le subjonctif présent de « savoir » à la 3e personne du singulier ?",
+   "bonne": "Qu'il sache",
+   "faux": [
+    "Qu'il sait",
+    "Qu'il saura",
+    "Qu'il sut"
+   ],
+   "explFaux": [
+    "Indicatif.",
+    "Futur.",
+    "Passé simple."
+   ],
+   "orale": "Forme irrégulière indispensable.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-086",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le passé simple de « naître » à la 3e personne du singulier ?",
+   "bonne": "Il naquit",
+   "faux": [
+    "Il naissa",
+    "Il nait",
+    "Il naîtra"
+   ],
+   "explFaux": [
+    "Inexistant.",
+    "Présent.",
+    "Futur."
+   ],
+   "orale": "Pluriel : ils naquirent.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-087",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le passé simple de « mourir » à la 3e personne du singulier ?",
+   "bonne": "Il mourut",
+   "faux": [
+    "Il mourit",
+    "Il meura",
+    "Il mourra"
+   ],
+   "explFaux": [
+    "Inexistant.",
+    "Inexistant.",
+    "Futur."
+   ],
+   "orale": "Pluriel : ils moururent.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-088",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce qu'une « question rhétorique » ?",
+   "bonne": "Une fausse question dont la réponse est évidente",
+   "faux": [
+    "Une question sans point d'interrogation",
+    "Une devinette",
+    "Une question d'examen"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Ex. : « Ne sommes-nous pas tous humains ? »",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-089",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Dans « Je préfère partir plutôt que de rester », quelle est la nature de « plutôt » ?",
+   "bonne": "Adverbe",
+   "faux": [
+    "Nom",
+    "Verbe",
+    "Pronom"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Indique la préférence.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-090",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle est la fonction de « effrayé par le bruit » dans « Effrayé par le bruit, le cheval s'enfuit » ?",
+   "bonne": "Épithète détachée (ou apposition)",
+   "faux": [
+    "COD",
+    "COI",
+    "Sujet"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Séparée du nom « le cheval » par une virgule.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-091",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce que le « discours indirect libre » ?",
+   "bonne": "Paroles rapportées sans verbe introducteur ni guillemets, mêlées au récit",
+   "faux": [
+    "Citation entre guillemets",
+    "Dialogue théâtral",
+    "Monologue intérieur pur"
+   ],
+   "explFaux": [
+    "Discours direct.",
+    "Théâtre.",
+    "Pensées seules."
+   ],
+   "orale": "Procédé favori de Flaubert et Zola.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-092",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Dans le discours indirect, que devient « Demain » dans « Il dit : Je viendrai demain » au passé ?",
+   "bonne": "Le lendemain",
+   "faux": [
+    "La veille",
+    "Le jour même",
+    "L'avant-veille"
+   ],
+   "explFaux": [
+    "Hier.",
+    "Aujourd'hui.",
+    "Avant-hier."
+   ],
+   "orale": "Concordance des indicateurs temporels.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-093",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Dans le discours indirect au passé, que devient « Hier » ?",
+   "bonne": "La veille",
+   "faux": [
+    "Le lendemain",
+    "Plus tard",
+    "Maintenant"
+   ],
+   "explFaux": [
+    "Demain.",
+    "Futur.",
+    "Présent."
+   ],
+   "orale": "Transformation classique à maîtriser.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-094",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le sens du mot « pragmatique » ?",
+   "bonne": "Tourné vers l'action concrète et l'efficacité",
+   "faux": [
+    "Très rêveur",
+    "Très poétique",
+    "Très agressif"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "S'oppose à théorique ou utopique.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-095",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le sens du mot « utopie » ?",
+   "bonne": "Société idéale mais imaginaire et souvent irréalisable",
+   "faux": [
+    "Dictature réelle",
+    "Récit de guerre",
+    "Poème court"
+   ],
+   "explFaux": [
+    "Dystopie.",
+    "Épopée.",
+    "Haïku."
+   ],
+   "orale": "Du grec ou-topos : « lieu qui n'existe pas ».",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-096",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le contraire de « utopie » dans la littérature d'anticipation ?",
+   "bonne": "Dystopie (contre-utopie)",
+   "faux": [
+    "Biographie",
+    "Comédie",
+    "Fable"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Société imaginaire oppressive (ex. 1984).",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-097",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le pluriel de « un laissé-pour-compte » ?",
+   "bonne": "Des laissés-pour-compte",
+   "faux": [
+    "Des laissé-pour-comptes",
+    "Des laissés-pour-comptes",
+    "Des laissé-pour-compte"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Seul le participe passé « laissé » s'accorde.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-098",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle est la différence entre « censé » et « sensé » ?",
+   "bonne": "« censé » = supposé ; « sensé » = qui a du bon sens",
+   "faux": [
+    "Aucune",
+    "Un verbe et un nom",
+    "Deux antonymes"
+   ],
+   "explFaux": [
+    "Distincts.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Ex. : « Nul n'est censé ignorer la loi. »",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-099",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle est la différence entre « davantage » et « d'avantage » ?",
+   "bonne": "« davantage » = plus ; « d'avantage » = un bénéfice/intérêt",
+   "faux": [
+    "Aucune",
+    "Synonyme parfait",
+    "Temps différents"
+   ],
+   "explFaux": [
+    "Distincts.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Astuce : remplacer « davantage » par « plus ».",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-100",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel écrivain français a prononcé le discours célèbre « J'accuse… ! » ?",
+   "bonne": "Émile Zola",
+   "faux": [
+    "Victor Hugo",
+    "Voltaire",
+    "Jean Jaurès"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Calas.",
+    "Fondateur de L'Humanité."
+   ],
+   "orale": "Article paru dans L'Aurore en 1898 (affaire Dreyfus).",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-101",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce qu'un « pamphlet » ?",
+   "bonne": "Un texte court, violent et satirique contre une personne ou une idée",
+   "faux": [
+    "Un conte doux",
+    "Une notice technique",
+    "Un dictionnaire"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Texte engagé et polémique.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-102",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce que la « polysémie » d'un mot ?",
+   "bonne": "Le fait d'avoir plusieurs sens",
+   "faux": [
+    "Le fait de n'avoir qu'un sens",
+    "Un mot inventé",
+    "Un mot sans voyelle"
+   ],
+   "explFaux": [
+    "Monosémie.",
+    "Néologisme.",
+    "Faux."
+   ],
+   "orale": "Ex. : « avocat » (fruit ou métier).",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-103",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le mode verbal de « Puissiez-vous réussir ! » ?",
+   "bonne": "Subjonctif présent",
+   "faux": [
+    "Indicatif présent",
+    "Impératif",
+    "Conditionnel"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Subjonctif de souhait avec inversion du sujet.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-104",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le temps de « Nous eûmes compris » ?",
+   "bonne": "Passé antérieur",
+   "faux": [
+    "Plus-que-parfait",
+    "Passé simple",
+    "Passé composé"
+   ],
+   "explFaux": [
+    "Avions compris.",
+    "Comprîmes.",
+    "Avons compris."
+   ],
+   "orale": "Auxiliaire avoir au passé simple + participe passé.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-105",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le sens du mot « laconique » ?",
+   "bonne": "Bref, sec et concis dans ses paroles",
+   "faux": [
+    "Très bavard",
+    "Très drôle",
+    "Très triste"
+   ],
+   "explFaux": [
+    "Prolixe.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Vient de Laconie (région de Sparte).",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-106",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le synonyme de « prolixe » ?",
+   "bonne": "Trop bavard / trop long",
+   "faux": [
+    "Bref",
+    "Silencieux",
+    "Précis"
+   ],
+   "explFaux": [
+    "Antonyme.",
+    "Antonyme.",
+    "Faux."
+   ],
+   "orale": "Contraire de laconique ou concis.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-107",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce qu'une « préterition » ?",
+   "bonne": "Dire qu'on ne va pas parler de quelque chose tout en en parlant",
+   "faux": [
+    "Répéter un vers",
+    "Faire une pause",
+    "Comparer avec comme"
+   ],
+   "explFaux": [
+    "Anaphore.",
+    "Césure.",
+    "Comparaison."
+   ],
+   "orale": "Ex. : « Je ne rappellerai pas ses nombreuses erreurs... »",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-108",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Dans un alexandrin, comment appelle-t-on la pause au milieu (6+6) ?",
+   "bonne": "La césure (à l'hémistiche)",
+   "faux": [
+    "La rime",
+    "La strophe",
+    "La métaphore"
+   ],
+   "explFaux": [
+    "Fin de vers.",
+    "Groupe de vers.",
+    "Image."
+   ],
+   "orale": "Sépare le vers en deux hémistiches de 6 syllabes.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-109",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle est la bonne graphie : « Ci-... les documents demandés » ?",
+   "bonne": "joint (ou joints selon place)",
+   "faux": [
+    "toujours joinde",
+    "joignés",
+    "joindus"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Invariable devant le nom (ci-joint les pièces), variable après.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-110",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le sens du mot « pléonasme » ?",
+   "bonne": "Répétition superflue de mots de même sens",
+   "faux": [
+    "Un mot anglais",
+    "Une rime pauvre",
+    "Une inversion"
+   ],
+   "explFaux": [
+    "Anglicisme.",
+    "Son.",
+    "Syntaxe."
+   ],
+   "orale": "Ex. : « monter en haut », « descendre en bas ».",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-111",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le pluriel de « un timbre-poste » ?",
+   "bonne": "Des timbres-poste",
+   "faux": [
+    "Des timbres-postes",
+    "Des timbre-postes",
+    "Des timbre-poste"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Timbre pour la poste (singulier).",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-112",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Dans « Il agit de façon à ce que tous soient prêts », « de façon à ce que » introduit :",
+   "bonne": "Le but (ou la conséquence)",
+   "faux": [
+    "La cause",
+    "La condition",
+    "Le lieu"
+   ],
+   "explFaux": [
+    "Parce que.",
+    "Si.",
+    "Où."
+   ],
+   "orale": "Suivi du subjonctif.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-113",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le féminin de « favori » ?",
+   "bonne": "Favorite",
+   "faux": [
+    "Favorie",
+    "Favorise",
+    "Favoritte"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Verbe.",
+    "Faux."
+   ],
+   "orale": "Forme irrégulière en -ite.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-114",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le féminin de « coi » ?",
+   "bonne": "Coite",
+   "faux": [
+    "Coie",
+    "Cotte",
+    "Coise"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Ex. : « rester coite » (silencieuse).",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-115",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Que signifie l'expression « ménager la chèvre et le chou » ?",
+   "bonne": "Satisfaire deux parties opposées sans froisser personne",
+   "faux": [
+    "Faire la cuisine",
+    "Élever des animaux",
+    "Prendre un grand risque"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Locution figurée classique.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-116",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel auteur réaliste a écrit « Le Père Goriot » ?",
+   "bonne": "Honoré de Balzac",
+   "faux": [
+    "Gustave Flaubert",
+    "Émile Zola",
+    "Guy de Maupassant"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Fait partie de « La Comédie humaine » (1835).",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-117",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel personnage de Balzac est célèbre pour son ambition « À nous deux maintenant ! » ?",
+   "bonne": "Eugène de Rastignac",
+   "faux": [
+    "Jean Valjean",
+    "Julien Sorel",
+    "Gargantua"
+   ],
+   "explFaux": [
+    "Hugo.",
+    "Stendhal.",
+    "Rabelais."
+   ],
+   "orale": "À la fin du « Père Goriot ».",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-118",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce qu'un « champ sémantique » ?",
+   "bonne": "L'ensemble des sens que peut prendre un même mot",
+   "faux": [
+    "L'ensemble des mots sur un même thème",
+    "Une figure de style",
+    "Un type de rime"
+   ],
+   "explFaux": [
+    "Champ lexical.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "À ne pas confondre avec le champ lexical.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-119",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le participe passé de « absoudre » ?",
+   "bonne": "Absous (fém. absoute)",
+   "faux": [
+    "Absolvé",
+    "Absolu",
+    "Absoud"
+   ],
+   "explFaux": [
+    "Inexistant.",
+    "Sens différent.",
+    "Inexistant."
+   ],
+   "orale": "Rare mais classique en orthographe.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-4E-120",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Que signifie le préfixe grec « néo- » ?",
+   "bonne": "Nouveau",
+   "faux": [
+    "Ancien",
+    "Faux",
+    "Petit"
+   ],
+   "explFaux": [
+    "Paléo.",
+    "Pseudo.",
+    "Micro."
+   ],
+   "orale": "Néologisme, néoclassique.",
+   "detail": "Édition Collège (4E) — Français (4e)"
+  },
+  {
+   "id": "COL-FRA-3E-001",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel genre littéraire consiste à raconter sa propre vie à la première personne ?",
+   "bonne": "L'autobiographie",
+   "faux": [
+    "La biographie",
+    "La tragédie",
+    "La fable"
+   ],
+   "explFaux": [
+    "Écrite par un autre.",
+    "Genre théâtral.",
+    "Récit court moral."
+   ],
+   "orale": "Auto = soi-même, bio = vie, graphie = écriture.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-002",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Dans une autobiographie, qui sont l'auteur, le narrateur et le personnage principal ?",
+   "bonne": "Une seule et même personne",
+   "faux": [
+    "Trois personnes différentes",
+    "Deux personnes différentes",
+    "Uniquement des personnages fictifs"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "C'est le pacte autobiographique défini par Philippe Lejeune.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-003",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel écrivain a écrit le récit autobiographique « La Gloire de mon père » ?",
+   "bonne": "Marcel Pagnol",
+   "faux": [
+    "Victor Hugo",
+    "Émile Zola",
+    "Albert Camus"
+   ],
+   "explFaux": [
+    "Autre siècle.",
+    "Roman naturaliste.",
+    "Auteur de L'Étranger."
+   ],
+   "orale": "Publié en 1957, il raconte son enfance en Provence.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-004",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel écrivain a écrit « La Ferme des animaux » ?",
+   "bonne": "George Orwell",
+   "faux": [
+    "Jules Verne",
+    "Marcel Proust",
+    "Jean Anouilh"
+   ],
+   "explFaux": [
+    "Science-fiction.",
+    "Autofiction/mémoire.",
+    "Théâtre."
+   ],
+   "orale": "C'est une fable politique et dystopique publiée en 1945.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-005",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel dramaturge français a réécrit « Antigone » en 1944 ?",
+   "bonne": "Jean Anouilh",
+   "faux": [
+    "Jean Racine",
+    "Molière",
+    "Edmond Rostand"
+   ],
+   "explFaux": [
+    "XVIIe siècle.",
+    "Comédies.",
+    "Cyrano."
+   ],
+   "orale": "Pièce de théâtre emblématique du programme de 3e.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-006",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le sujet principal du poème « Liberté » de Paul Éluard ?",
+   "bonne": "La résistance et l'espoir de libération",
+   "faux": [
+    "Un voyage en mer",
+    "Une fable sur des animaux",
+    "La vie à la campagne"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Écrit en 1942 pendant l'Occupation.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-007",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle est la nature du mot « rapidement » dans une phrase ?",
+   "bonne": "Un adverbe",
+   "faux": [
+    "Un adjectif",
+    "Un nom commun",
+    "Un pronom"
+   ],
+   "explFaux": [
+    "Qualifie un nom.",
+    "Désigne une chose.",
+    "Remplace un nom."
+   ],
+   "orale": "Les mots en -ment sont invariables et précisent un verbe.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-008",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Dans « Il faut que tu réussisses ton brevet », quel est le mode de « réussisses » ?",
+   "bonne": "Le subjonctif",
+   "faux": [
+    "L'indicatif",
+    "L'impératif",
+    "Le conditionnel"
+   ],
+   "explFaux": [
+    "Temps du réel.",
+    "Ordre.",
+    "Hypothèse."
+   ],
+   "orale": "Après « il faut que », on utilise le subjonctif.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-009",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le pluriel de « un travail difficile » ?",
+   "bonne": "Des travaux difficiles",
+   "faux": [
+    "Des travails difficiles",
+    "Des travaux difficile",
+    "Des travail difficiles"
+   ],
+   "explFaux": [
+    "Forme fausse.",
+    "Oubli du s sur difficiles.",
+    "Faux."
+   ],
+   "orale": "Travail fait travaux au pluriel.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-010",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle figure de style rapproche deux éléments à l'aide d'un mot comme « tel » ou « comme » ?",
+   "bonne": "La comparaison",
+   "faux": [
+    "La métaphore",
+    "L'hyperbole",
+    "L'anaphore"
+   ],
+   "explFaux": [
+    "Sans outil.",
+    "Exagération.",
+    "Répétition."
+   ],
+   "orale": "La présence de l'outil de comparaison la distingue de la métaphore.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-011",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle figure de style consiste à répéter un mot ou un groupe de mots en début de phrase ou de vers ?",
+   "bonne": "L'anaphore",
+   "faux": [
+    "L'antithèse",
+    "La litote",
+    "L'oxymore"
+   ],
+   "explFaux": [
+    "Opposition.",
+    "Atténuation.",
+    "Deux mots contraires collés."
+   ],
+   "orale": "Ex. : « Sur mes cahiers d'écolier / Sur mon pupitre... »",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-012",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Dans l'épreuve de français du Brevet, quel exercice demande d'écrire sous la dictée ?",
+   "bonne": "La dictée",
+   "faux": [
+    "La réécriture",
+    "La rédaction",
+    "La compréhension"
+   ],
+   "explFaux": [
+    "Changement de temps/personne.",
+    "Texte long.",
+    "Questions sur le texte."
+   ],
+   "orale": "Elle évalue l'orthographe grammaticale et lexicale.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-013",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Dans « Les livres que j'ai lus », pourquoi « lus » prend-il un « s » ?",
+   "bonne": "Le COD « que » (= les livres) est placé avant l'auxiliaire avoir",
+   "faux": [
+    "Accord avec le sujet « j' »",
+    "Accord systématique avec avoir",
+    "Parce que c'est le présent"
+   ],
+   "explFaux": [
+    "Avec avoir on n'accorde jamais avec le sujet.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Règle d'or de la dictée au Brevet.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-014",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est l'infinitif du verbe conjugué « nous peignîmes » ?",
+   "bonne": "Peindre",
+   "faux": [
+    "Payer",
+    "Penser",
+    "Plaire"
+   ],
+   "explFaux": [
+    "Nous payâmes.",
+    "Nous pensâmes.",
+    "Nous plûmes."
+   ],
+   "orale": "Passé simple du verbe peindre.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-015",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le contraire du mot « engagé » en littérature ?",
+   "bonne": "Neutre / indifférent",
+   "faux": [
+    "Militant",
+    "Convaincu",
+    "Courageux"
+   ],
+   "explFaux": [
+    "Synonyme.",
+    "Proche.",
+    "Qualité."
+   ],
+   "orale": "Un écrivain engagé défend des causes.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-016",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le genre littéraire de « Le Journal d'Anne Frank » ?",
+   "bonne": "Le journal intime (autobiographique)",
+   "faux": [
+    "Le roman policier",
+    "La science-fiction",
+    "L'épopée"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Écrit au jour le jour pendant la Seconde Guerre mondiale.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-017",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel temps exprime une action terminée dans le passé, souvent au premier plan d'un récit ?",
+   "bonne": "Le passé simple",
+   "faux": [
+    "L'imparfait",
+    "Le futur simple",
+    "Le conditionnel"
+   ],
+   "explFaux": [
+    "Arrière-plan/description.",
+    "Avenir.",
+    "Hypothèse."
+   ],
+   "orale": "Ex. : « Il ouvrit la porte. »",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-018",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le féminin de « acteur engagé » ?",
+   "bonne": "Actrice engagée",
+   "faux": [
+    "Acteuse engagée",
+    "Actrice engagé",
+    "Acteure engagée"
+   ],
+   "explFaux": [
+    "Incorrect.",
+    "Oubli du e.",
+    "Incorrect."
+   ],
+   "orale": "Nom en -teur → -trice, et accord de l'adjectif.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-019",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Dans une argumentation, comment appelle-t-on l'idée défendue par l'auteur ?",
+   "bonne": "La thèse",
+   "faux": [
+    "L'exemple",
+    "L'argument",
+    "La rime"
+   ],
+   "explFaux": [
+    "Illustration.",
+    "Raison.",
+    "Poésie."
+   ],
+   "orale": "La thèse est soutenue par des arguments illustrés d'exemples.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-020",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel mot est un connecteur logique exprimant la conséquence ?",
+   "bonne": "Donc",
+   "faux": [
+    "Car",
+    "Mais",
+    "Pourtant"
+   ],
+   "explFaux": [
+    "Cause.",
+    "Opposition.",
+    "Opposition."
+   ],
+   "orale": "« Donc », « ainsi », « par conséquent » introduisent une conséquence.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-021",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel mot est un connecteur logique exprimant la cause ?",
+   "bonne": "Parce que",
+   "faux": [
+    "Donc",
+    "Enfin",
+    "Cependant"
+   ],
+   "explFaux": [
+    "Conséquence.",
+    "Conclusion.",
+    "Opposition."
+   ],
+   "orale": "« Car », « puisque », « parce que » expliquent la raison.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-022",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle est la bonne orthographe : « Ils se sont ... la main » ?",
+   "bonne": "serré",
+   "faux": [
+    "serrés",
+    "serrée",
+    "serrées"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "« Se » est COI (serrer la main à quelqu'un), pas d'accord.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-023",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Dans « C'est un roman passionnant », quelle est la fonction de « passionnant » ?",
+   "bonne": "Épithète",
+   "faux": [
+    "Attribut du sujet",
+    "COD",
+    "Sujet"
+   ],
+   "explFaux": [
+    "Après verbe d'état.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Placé directement à côté du nom « roman ».",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-024",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel poète français du XIXe siècle a écrit « Demain, dès l'aube… » ?",
+   "bonne": "Victor Hugo",
+   "faux": [
+    "Charles Baudelaire",
+    "Arthur Rimbaud",
+    "Paul Verlaine"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Poème des « Contemplations » dédié à sa fille Léopoldine.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-025",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le nom du genre théâtral qui met en scène un destin funeste et des héros nobles ?",
+   "bonne": "La tragédie",
+   "faux": [
+    "La comédie",
+    "La farce",
+    "Le vaudeville"
+   ],
+   "explFaux": [
+    "Fait rire.",
+    "Courte et comique.",
+    "Comédie légère."
+   ],
+   "orale": "Ex. : Antigone, Phèdre, Le Cid.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-026",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le pluriel de « un porte-manteau » ?",
+   "bonne": "Des porte-manteaux",
+   "faux": [
+    "Des portes-manteaux",
+    "Des porte-manteau",
+    "Des portes-manteau"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "« Porte » reste invariable, « manteau » prend un x.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-027",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle est la nature du mot « qui » dans « L'élève qui révise réussira » ?",
+   "bonne": "Pronom relatif",
+   "faux": [
+    "Conjonction de coordination",
+    "Adverbe",
+    "Déterminant"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Il introduit une proposition subordonnée relative.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-028",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel temps est utilisé dans « Quand il aura fini, il sortira » ?",
+   "bonne": "Futur antérieur",
+   "faux": [
+    "Futur simple",
+    "Passé composé",
+    "Plus-que-parfait"
+   ],
+   "explFaux": [
+    "Simple.",
+    "Présent.",
+    "Imparfait."
+   ],
+   "orale": "Auxiliaire au futur + participe passé.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-029",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le synonyme de « dénoncer » dans un texte engagé ?",
+   "bonne": "Critiquer vivement / condamner",
+   "faux": [
+    "Approuver",
+    "Ignorer",
+    "Oublier"
+   ],
+   "explFaux": [
+    "Contraire.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Les écrivains engagés dénoncent les injustices.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-030",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le contraire de « éphémère » ?",
+   "bonne": "Durable / éternel",
+   "faux": [
+    "Passager",
+    "Bref",
+    "Rapide"
+   ],
+   "explFaux": [
+    "Synonyme.",
+    "Synonyme.",
+    "Proche."
+   ],
+   "orale": "Qui dure longtemps.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-031",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Dans la phrase « La réécriture est facile », quel est le verbe ?",
+   "bonne": "Est",
+   "faux": [
+    "La",
+    "Réécriture",
+    "Facile"
+   ],
+   "explFaux": [
+    "Déterminant.",
+    "Nom.",
+    "Adjectif."
+   ],
+   "orale": "Verbe d'état « être » au présent.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-032",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle ponctuation utilise-t-on pour marquer une hésitation ou un sous-entendu ?",
+   "bonne": "Les points de suspension",
+   "faux": [
+    "Le point-virgule",
+    "Les guillemets",
+    "Les deux-points"
+   ],
+   "explFaux": [
+    "Pause moyenne.",
+    "Citation.",
+    "Explication."
+   ],
+   "orale": "Toujours trois points (...).",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-033",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le féminin de « citoyen » ?",
+   "bonne": "Citoyenne",
+   "faux": [
+    "Citoyene",
+    "Citoyenette",
+    "Citoyense"
+   ],
+   "explFaux": [
+    "Un seul n.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Doublement du n devant le e.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-034",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel roman de science-fiction de Ray Bradbury dénonce la censure des livres ?",
+   "bonne": "Fahrenheit 451",
+   "faux": [
+    "1984",
+    "Le Meilleur des mondes",
+    "Germinal"
+   ],
+   "explFaux": [
+    "George Orwell.",
+    "Aldous Huxley.",
+    "Émile Zola."
+   ],
+   "orale": "Température à laquelle le papier s'enflamme selon le roman.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-035",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Dans un récit, comment appelle-t-on le point de vue où le narrateur sait tout ?",
+   "bonne": "Omniscient (ou zéro)",
+   "faux": [
+    "Interne",
+    "Externe",
+    "Neutre"
+   ],
+   "explFaux": [
+    "Un seul personnage.",
+    "Caméra extérieure.",
+    "Faux."
+   ],
+   "orale": "Il connaît les pensées, le passé et l'avenir de tous.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-036",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le participe passé de « écrire » ?",
+   "bonne": "Écrit",
+   "faux": [
+    "Écris",
+    "Écrivant",
+    "Écrié"
+   ],
+   "explFaux": [
+    "Présent/pluriel.",
+    "Participe présent.",
+    "Faux."
+   ],
+   "orale": "Féminin : écrite.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-037",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est l'antonyme de « pacifiste » ?",
+   "bonne": "Belliqueux / guerrier",
+   "faux": [
+    "Calme",
+    "Doux",
+    "Tolérant"
+   ],
+   "explFaux": [
+    "Proche.",
+    "Proche.",
+    "Proche."
+   ],
+   "orale": "Qui aime ou favorise la guerre.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-038",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le pluriel de « un cheval fou » ?",
+   "bonne": "Des chevaux fous",
+   "faux": [
+    "Des chevals fous",
+    "Des chevaux fou",
+    "Des chevals fou"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Cheval → chevaux ; fou → fous.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-039",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Dans « Elle lui a envoyé un message », quelle est la fonction de « lui » ?",
+   "bonne": "COI (ou COS)",
+   "faux": [
+    "COD",
+    "Sujet",
+    "Attribut"
+   ],
+   "explFaux": [
+    "Un message.",
+    "Elle.",
+    "Faux."
+   ],
+   "orale": "Envoyé à qui ? À lui/elle.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-040",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle est la bonne graphie : « ... soit votre niveau, vous pouvez progresser » ?",
+   "bonne": "Quel que",
+   "faux": [
+    "Quelque",
+    "Quelques",
+    "Quels que"
+   ],
+   "explFaux": [
+    "Un mot devant nom.",
+    "Pluriel.",
+    "Masculin pluriel."
+   ],
+   "orale": "Devant le verbe être au subjonctif : deux mots.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-041",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel auteur a écrit « Si c'est un homme » (1947), témoignage sur les camps ?",
+   "bonne": "Primo Levi",
+   "faux": [
+    "Robert Antelme",
+    "Élie Wiesel",
+    "Georges Perec"
+   ],
+   "explFaux": [
+    "L'Espèce humaine.",
+    "La Nuit.",
+    "W ou le souvenir d'enfance."
+   ],
+   "orale": "Œuvre majeure du devoir de mémoire au programme de 3e.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-042",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Dans « 1984 » de George Orwell, comment s'appelle le dirigeant omniprésent ?",
+   "bonne": "Big Brother",
+   "faux": [
+    "O'Brien",
+    "Winston",
+    "Napoléon"
+   ],
+   "explFaux": [
+    "Membre du Parti.",
+    "Héros.",
+    "La Ferme des animaux."
+   ],
+   "orale": "« Big Brother is watching you. »",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-043",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le principe de la « novlangue » dans « 1984 » ?",
+   "bonne": "Réduire le vocabulaire pour limiter la pensée libre",
+   "faux": [
+    "Apprendre plusieurs langues",
+    "Créer des poèmes",
+    "Traduire des romans"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Outil totalitaire de contrôle des esprits.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-044",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel écrivain français est l'auteur de « La Peste » et « L'Étranger » ?",
+   "bonne": "Albert Camus",
+   "faux": [
+    "Jean-Paul Sartre",
+    "André Malraux",
+    "Louis Aragon"
+   ],
+   "explFaux": [
+    "Les Mouches.",
+    "La Condition humaine.",
+    "Les Yeux d'Elsa."
+   ],
+   "orale": "Prix Nobel de littérature en 1957.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-045",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce qu'une « proposition subordonnée conjonctive » ?",
+   "bonne": "Une proposition introduite par une conjonction de subordination (que, quand, parce que…)",
+   "faux": [
+    "Une phrase sans verbe",
+    "Une proposition indépendante",
+    "Un groupe nominal"
+   ],
+   "explFaux": [
+    "Nominale.",
+    "Autonome.",
+    "Faux."
+   ],
+   "orale": "Elle dépend d'une proposition principale.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-046",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Dans « Il travaille afin que vous réussissiez », quelle est la circonstance exprimée ?",
+   "bonne": "Le but",
+   "faux": [
+    "La cause",
+    "La conséquence",
+    "La concession"
+   ],
+   "explFaux": [
+    "Parce que.",
+    "Si bien que.",
+    "Bien que."
+   ],
+   "orale": "« Afin que » + subjonctif exprime le but.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-047",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la différence entre « à » et « a » ?",
+   "bonne": "« a » est le verbe avoir, « à » est une préposition",
+   "faux": [
+    "« à » est le verbe avoir",
+    "Deux adverbes",
+    "Aucune"
+   ],
+   "explFaux": [
+    "Inversé.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Astuce : remplacer « a » par « avait ».",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-048",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Dans « Le livre dont je t'ai parlé est génial », quelle est la fonction de « dont » ?",
+   "bonne": "COI du verbe parler",
+   "faux": [
+    "Sujet",
+    "COD",
+    "Attribut"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Parler de quoi ? Du livre (COI).",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-049",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle figure de style unit deux termes opposés côte à côte (ex. « un silence assourdissant ») ?",
+   "bonne": "Un oxymore",
+   "faux": [
+    "Une antithèse",
+    "Une hyperbole",
+    "Une métaphore"
+   ],
+   "explFaux": [
+    "Séparés dans la phrase.",
+    "Exagération.",
+    "Comparaison sans outil."
+   ],
+   "orale": "Alliance paradoxale de deux mots contraires.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-050",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle figure de style consiste à dire le contraire de ce que l'on pense pour ironiser ?",
+   "bonne": "L'antiphrase",
+   "faux": [
+    "La litote",
+    "L'euphémisme",
+    "La comparaison"
+   ],
+   "explFaux": [
+    "Dire moins pour plus.",
+    "Adoucir.",
+    "Avec comme."
+   ],
+   "orale": "Ex. : « Quel génie ! » devant une erreur grossière.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-051",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel registre littéraire cherche à provoquer la pitié et la compassion face à la souffrance ?",
+   "bonne": "Le registre pathétique",
+   "faux": [
+    "Le registre comique",
+    "Le registre épique",
+    "Le registre satirique"
+   ],
+   "explFaux": [
+    "Rire.",
+    "Exploits.",
+    "Moquerie."
+   ],
+   "orale": "Pathos = souffrance en grec.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-052",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel registre littéraire amplifie les exploits et les combats pour susciter l'admiration ?",
+   "bonne": "Le registre épique",
+   "faux": [
+    "Le registre lyrique",
+    "Le registre tragique",
+    "Le registre didactique"
+   ],
+   "explFaux": [
+    "Sentiments.",
+    "Fatalité.",
+    "Enseignement."
+   ],
+   "orale": "Ex. : les récits de bataille chez Victor Hugo.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-053",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce qu'une « tragédie moderne » comme celle de Jean Anouilh ?",
+   "bonne": "Une tragédie reprenant un mythe antique dans un contexte contemporain",
+   "faux": [
+    "Une comédie musicale",
+    "Un roman policier",
+    "Une fable animale"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Anouilh actualise le mythe d'Antigone en 1944.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-054",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel personnage de l'Antigone d'Anouilh s'oppose à Créon ?",
+   "bonne": "Antigone",
+   "faux": [
+    "Ismène",
+    "Hémon",
+    "Le Chœur"
+   ],
+   "explFaux": [
+    "Sa sœur hésitante.",
+    "Son fiancé.",
+    "Le narrateur."
+   ],
+   "orale": "Elle veut enterrer son frère Polynice malgré l'interdit.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-055",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce que le « pacte autobiographique » ?",
+   "bonne": "L'engagement de l'auteur à dire la vérité sur sa propre vie",
+   "faux": [
+    "Un contrat d'édition secret",
+    "Une règle de rime",
+    "Un serment de chevalerie"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Concept théorisé par Philippe Lejeune.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-056",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel poète de la Résistance a écrit « L'Affiche rouge » (Strophes pour se souvenir) ?",
+   "bonne": "Louis Aragon",
+   "faux": [
+    "Paul Éluard",
+    "Robert Desnos",
+    "René Char"
+   ],
+   "explFaux": [
+    "Liberté.",
+    "Poésie engagée.",
+    "Feuillets d'Hypnos."
+   ],
+   "orale": "Hommage au groupe Manouchian.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-057",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la bonne graphie : « Elles se sont ... dans la cour » ?",
+   "bonne": "rencontrées",
+   "faux": [
+    "rencontré",
+    "rencontrés",
+    "rencontrée"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Masculin.",
+    "Singulier."
+   ],
+   "orale": "Rencontrer quelqu'un : « se » est COD antéposé.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-058",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le mode verbal de « Nous aimerions partir tôt » ?",
+   "bonne": "Le conditionnel présent",
+   "faux": [
+    "L'indicatif futur",
+    "Le subjonctif présent",
+    "L'impératif"
+   ],
+   "explFaux": [
+    "Nous aimerons.",
+    "Que nous aimions.",
+    "Faux."
+   ],
+   "orale": "Terminaison -ions avec radical du futur.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-059",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Dans une rédaction au Brevet, quel est l'intérêt du « brouillon » ?",
+   "bonne": "Structurer ses idées et éviter les fautes",
+   "faux": [
+    "Recopier tout deux fois",
+    "Perdre du temps",
+    "Ignorer le sujet"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Indispensable pour un plan clair et une langue soignée.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-060",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce qu'une « concession » dans un texte argumentatif ?",
+   "bonne": "Admettre un argument adverse avant de le nuancer ou le réfuter",
+   "faux": [
+    "Refuser de débattre",
+    "Donner un ordre",
+    "Raconter un souvenir"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Ex. : « Certes…, mais… »",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-061",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le temps du verbe dans « Aussitôt qu'il eut parlé, la foule applaudit » ?",
+   "bonne": "Passé antérieur",
+   "faux": [
+    "Plus-que-parfait",
+    "Passé composé",
+    "Futur antérieur"
+   ],
+   "explFaux": [
+    "Avait parlé.",
+    "A parlé.",
+    "Aura parlé."
+   ],
+   "orale": "Exprime l'antériorité immédiate avant un passé simple.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-062",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le participe passé de « résoudre » ?",
+   "bonne": "Résolu",
+   "faux": [
+    "Résoud",
+    "Résolvé",
+    "Résous"
+   ],
+   "explFaux": [
+    "Inexistant.",
+    "Inexistant.",
+    "Ancien."
+   ],
+   "orale": "Féminin : résolue.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-063",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le sens du mot « ambigu » ?",
+   "bonne": "Qui peut avoir plusieurs interprétations",
+   "faux": [
+    "Très clair",
+    "Très faux",
+    "Très rapide"
+   ],
+   "explFaux": [
+    "Contraire.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Source fréquente de malentendus.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-064",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel écrivain français a écrit « Les Mots » (autobiographie d'enfance) ?",
+   "bonne": "Jean-Paul Sartre",
+   "faux": [
+    "Albert Camus",
+    "André Gide",
+    "François Mauriac"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Si le grain ne meurt.",
+    "Faux."
+   ],
+   "orale": "Publié en 1964.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-065",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel mot désigne une longue réplique adressée à un autre personnage au théâtre ?",
+   "bonne": "Une tirade",
+   "faux": [
+    "Un monologue",
+    "Un aparté",
+    "Une didascalie"
+   ],
+   "explFaux": [
+    "Seul sur scène.",
+    "À part pour le public.",
+    "Indication scénique."
+   ],
+   "orale": "Se distingue du monologue où le personnage est seul.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-066",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce qu'une « stichomythie » au théâtre ?",
+   "bonne": "Un échange rapide de répliques très courtes (un vers ou moins)",
+   "faux": [
+    "Un silence prolongé",
+    "Un chant",
+    "Une description"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Crée une forte tension dramatique.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-067",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le pluriel de « un gratte-ciel » ?",
+   "bonne": "Des gratte-ciel",
+   "faux": [
+    "Des grattes-ciels",
+    "Des gratte-cieux",
+    "Des grattes-ciel"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Les deux mots restent invariables (ou ciel au singulier).",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-068",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Dans « Il est parti parce qu'il pleuvait », quelle est la fonction de « parce qu'il pleuvait » ?",
+   "bonne": "CC de cause",
+   "faux": [
+    "CC de but",
+    "CC de conséquence",
+    "COD"
+   ],
+   "explFaux": [
+    "But.",
+    "Conséquence.",
+    "COD."
+   ],
+   "orale": "Répond à la question « pourquoi ? ».",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-069",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la différence entre « plutôt » et « plus tôt » ?",
+   "bonne": "« plutôt » = de préférence ; « plus tôt » = avant dans le temps",
+   "faux": [
+    "Aucune",
+    "« plutôt » = temps",
+    "« plus tôt » = lieu"
+   ],
+   "explFaux": [
+    "Distincts.",
+    "Inversé.",
+    "Faux."
+   ],
+   "orale": "Remplacer « plus tôt » par « plus tard » pour vérifier.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-070",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le synonyme de « éluder » une question ?",
+   "bonne": "Éviter habilement d'y répondre",
+   "faux": [
+    "Répondre clairement",
+    "Poser une question",
+    "Écrire"
+   ],
+   "explFaux": [
+    "Contraire.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Synonyme : esquiver.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-071",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est l'antonyme de « lucide » ?",
+   "bonne": "Confus / aveuglé",
+   "faux": [
+    "Clairvoyant",
+    "Intelligent",
+    "Éveillé"
+   ],
+   "explFaux": [
+    "Synonyme.",
+    "Proche.",
+    "Proche."
+   ],
+   "orale": "Qui ne voit pas clairement la réalité.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-072",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le féminin de « paysan » ?",
+   "bonne": "Paysanne",
+   "faux": [
+    "Paysane",
+    "Paysanette",
+    "Paysante"
+   ],
+   "explFaux": [
+    "Un seul n.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "On double le n devant le e.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-073",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le sens du suffixe « -cide » (ex. liberticide) ?",
+   "bonne": "Qui tue / détruit",
+   "faux": [
+    "Qui protège",
+    "Qui aime",
+    "Qui écrit"
+   ],
+   "explFaux": [
+    "Faux.",
+    "-phile.",
+    "-graphe."
+   ],
+   "orale": "Liberticide = qui détruit la liberté.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-074",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le sens du préfixe « dys- » (ex. dystopie) ?",
+   "bonne": "Difficulté, mauvais fonctionnement",
+   "faux": [
+    "Perfection",
+    "Grandeur",
+    "Répétition"
+   ],
+   "explFaux": [
+    "Eu-.",
+    "Macro-.",
+    "Re-."
+   ],
+   "orale": "S'oppose à eu- (bien).",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-075",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Dans « Un silence de mort », quelle figure de style est employée ?",
+   "bonne": "Une métaphore (ou hyperbole)",
+   "faux": [
+    "Une litote",
+    "Une anaphore",
+    "Un chiasme"
+   ],
+   "explFaux": [
+    "Atténuation.",
+    "Répétition.",
+    "Croisement."
+   ],
+   "orale": "Évoque un silence absolu et pesant.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-076",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le genre du mot « équivoque » ?",
+   "bonne": "Féminin",
+   "faux": [
+    "Masculin",
+    "Neutre",
+    "Variable"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Inexistant.",
+    "Fixe."
+   ],
+   "orale": "On dit « une équivoque ».",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-077",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la bonne graphie : « Ci-joint les ... » ou « Les pièces ci-... » ?",
+   "bonne": "jointes (après le nom)",
+   "faux": [
+    "joint (après le nom)",
+    "joignés",
+    "joindues"
+   ],
+   "explFaux": [
+    "Devant le nom.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Après le nom, « ci-joint » s'accorde toujours.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-078",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est l'infinitif de « je crus » (du verbe croire) ?",
+   "bonne": "Croire",
+   "faux": [
+    "Croître",
+    "Courir",
+    "Craindre"
+   ],
+   "explFaux": [
+    "Avec circonflexe.",
+    "Je courus.",
+    "Je craignis."
+   ],
+   "orale": "Croître fait « je crûs » (avec circonflexe).",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-079",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le participe passé de « inclure » ?",
+   "bonne": "Inclus (fém. incluse)",
+   "faux": [
+    "Inclu",
+    "Includ",
+    "Incluant"
+   ],
+   "explFaux": [
+    "Oubli du s.",
+    "Faux.",
+    "Participe présent."
+   ],
+   "orale": "Attention au « s » final muet au masculin.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-080",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel mot désigne le fait de citer un auteur sans le nommer ?",
+   "bonne": "Le plagiat",
+   "faux": [
+    "La paraphrase",
+    "La citation",
+    "La note"
+   ],
+   "explFaux": [
+    "Reformulation.",
+    "Entre guillemets.",
+    "Bas de page."
+   ],
+   "orale": "Copie non autorisée d'un texte.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-081",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle figure de style consiste à remplacer un mot par une expression explicative (ex. « La Ville Lumière ») ?",
+   "bonne": "La périphrase",
+   "faux": [
+    "La métonymie",
+    "La synecdoque",
+    "La litote"
+   ],
+   "explFaux": [
+    "Contenant/contenu.",
+    "Partie/tout.",
+    "Atténuation."
+   ],
+   "orale": "Évite la répétition et enrichit l'image.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-082",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle figure de style consiste à dire moins pour faire entendre plus (ex. « Va, je ne te hais point ») ?",
+   "bonne": "La litote",
+   "faux": [
+    "L'hyperbole",
+    "L'euphémisme",
+    "L'antithèse"
+   ],
+   "explFaux": [
+    "Exagération.",
+    "Adoucir.",
+    "Opposition."
+   ],
+   "orale": "Procédé célèbre chez Corneille dans « Le Cid ».",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-083",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle figure de style consiste à adoucir une réalité brutale (ex. « Il nous a quittés ») ?",
+   "bonne": "L'euphémisme",
+   "faux": [
+    "La litote",
+    "L'antiphrase",
+    "L'anaphore"
+   ],
+   "explFaux": [
+    "Sous-entend plus.",
+    "Ironie.",
+    "Répétition."
+   ],
+   "orale": "Évite de heurter la sensibilité.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-084",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce qu'une « paronomase » ?",
+   "bonne": "Rapprochement de mots de sonorité voisine mais de sens différent",
+   "faux": [
+    "Opposition de deux idées",
+    "Répétition d'une consonne",
+    "Saut temporel"
+   ],
+   "explFaux": [
+    "Antithèse.",
+    "Allitération.",
+    "Ellipse."
+   ],
+   "orale": "Ex. : « Qui se ressemble s'assemble. »",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-085",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Dans un vers, comment appelle-t-on le fait que la phrase se poursuive sur le vers suivant sans pause ?",
+   "bonne": "Un enjambement",
+   "faux": [
+    "Une césure",
+    "Une rime interne",
+    "Un hémistiche"
+   ],
+   "explFaux": [
+    "Pause centrale.",
+    "Son.",
+    "Moitié d'alexandrin."
+   ],
+   "orale": "Crée un effet de continuité ou de surprise.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-086",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le subjonctif imparfait de « être » à la 3e personne du singulier ?",
+   "bonne": "Qu'il fût",
+   "faux": [
+    "Qu'il soit",
+    "Qu'il fut",
+    "Qu'il était"
+   ],
+   "explFaux": [
+    "Subjonctif présent.",
+    "Passé simple.",
+    "Imparfait."
+   ],
+   "orale": "Attention à l'accent circonflexe qui le distingue du passé simple.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-087",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le subjonctif imparfait de « avoir » à la 3e personne du singulier ?",
+   "bonne": "Qu'il eût",
+   "faux": [
+    "Qu'il ait",
+    "Qu'il eut",
+    "Qu'il avait"
+   ],
+   "explFaux": [
+    "Subjonctif présent.",
+    "Passé simple.",
+    "Imparfait."
+   ],
+   "orale": "Accent circonflexe indispensable.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-088",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Dans « Il est impossible qu'il ne vienne pas », quel est le rôle de « ne » ?",
+   "bonne": "Négation véritable",
+   "faux": [
+    "Ne explétif",
+    "Adverbe de lieu",
+    "Pronom"
+   ],
+   "explFaux": [
+    "Sans pas.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Forme la négation avec « pas ».",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-089",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce que le « ne explétif » (ex. « Je crains qu'il ne vienne ») ?",
+   "bonne": "Un « ne » facultatif qui n'exprime pas la négation",
+   "faux": [
+    "Une faute de grammaire",
+    "Une double négation",
+    "Un pronom"
+   ],
+   "explFaux": [
+    "Correct.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Fréquent après les verbes de crainte ou avant « que ».",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-090",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le pluriel de « un ayant droit » ?",
+   "bonne": "Des ayants droit",
+   "faux": [
+    "Des ayants droits",
+    "Des ayant droits",
+    "Des ayant droit"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Seul « ayant » prend la marque du pluriel.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-091",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle est la bonne graphie : « Les efforts qu'il a ... » ?",
+   "bonne": "fallu (invariable)",
+   "faux": [
+    "fallus",
+    "fallue",
+    "fallues"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Le verbe impersonnel « falloir » a un participe passé toujours invariable.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-092",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est l'accord correct : « Les cinq cents euros qu'elle a ... » ?",
+   "bonne": "coûté (sens intransitif) / invariable",
+   "faux": [
+    "coûtés",
+    "coûtée",
+    "coûtées"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Les verbes de mesure (coûter, peser, valoir) restent invariables au sens propre.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-093",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce qu'une « hypallage » ?",
+   "bonne": "Attribuer à un mot d'une phrase ce qui convient en fait à un autre",
+   "faux": [
+    "Une exagération",
+    "Une répétition",
+    "Une rime pauvre"
+   ],
+   "explFaux": [
+    "Hyperbole.",
+    "Anaphore.",
+    "Son."
+   ],
+   "orale": "Ex. : « Il avançait dans l'ombre solitaire. »",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-094",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Dans « C'est un homme de bien », quelle est la nature de « de bien » ?",
+   "bonne": "Locution adjective (complément du nom)",
+   "faux": [
+    "Adverbe",
+    "COD",
+    "Sujet"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Équivaut à « honnête, vertueux ».",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-095",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel écrivain français a théorisé le « nouveau roman » dans les années 1950 ?",
+   "bonne": "Alain Robbe-Grillet",
+   "faux": [
+    "Victor Hugo",
+    "Émile Zola",
+    "Guy de Maupassant"
+   ],
+   "explFaux": [
+    "XIXe.",
+    "XIXe.",
+    "XIXe."
+   ],
+   "orale": "Remise en cause de l'intrigue et du personnage classique.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-096",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le sens du mot « manichéen » ?",
+   "bonne": "Qui divise tout de façon simpliste entre le Bien et le Mal",
+   "faux": [
+    "Très nuancé",
+    "Très drôle",
+    "Très ancien"
+   ],
+   "explFaux": [
+    "Contraire.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Critique fréquente des récits sans nuance.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-097",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le sens du mot « catharsis » dans la tragédie grecque ?",
+   "bonne": "Purification des passions et des émotions du spectateur",
+   "faux": [
+    "Décor de scène",
+    "Fin heureuse",
+    "Monologue"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Concept défini par Aristote dans « La Poétique ».",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-098",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce que l'« hubris » chez un héros tragique ?",
+   "bonne": "La démesure et l'orgueil qui causent sa perte",
+   "faux": [
+    "La sagesse",
+    "La timidité",
+    "La richesse"
+   ],
+   "explFaux": [
+    "Contraire.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Concept clé de la tragédie antique.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-099",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Dans « La Fontaine, dont tout le monde connaît les fables… », quel est l'antécédent de « dont » ?",
+   "bonne": "La Fontaine",
+   "faux": [
+    "Tout le monde",
+    "Les fables",
+    "Aucun"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Présent."
+   ],
+   "orale": "Les fables de La Fontaine.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-100",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le participe passé de « moudre » ?",
+   "bonne": "Moulu",
+   "faux": [
+    "Moud",
+    "Moulé",
+    "Moudré"
+   ],
+   "explFaux": [
+    "Inexistant.",
+    "De mouler.",
+    "Inexistant."
+   ],
+   "orale": "Féminin : moulue (ex. café moulu).",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-101",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le participe passé de « coudre » ?",
+   "bonne": "Cousu",
+   "faux": [
+    "Coud",
+    "Cousé",
+    "Coudré"
+   ],
+   "explFaux": [
+    "Inexistant.",
+    "Inexistant.",
+    "Inexistant."
+   ],
+   "orale": "Féminin : cousue.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-102",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le pluriel de « un porte-bonheur » ?",
+   "bonne": "Des porte-bonheur",
+   "faux": [
+    "Des portes-bonheurs",
+    "Des porte-bonheurs",
+    "Des portes-bonheur"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Invariable (objets qui portent bonheur).",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-103",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle est la différence entre « collision » et « collusion » ?",
+   "bonne": "Collision = choc ; collusion = entente secrète frauduleuse",
+   "faux": [
+    "Aucune",
+    "Deux synonymes",
+    "Deux antonymes"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Paronymes classiques.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-104",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle est la différence entre « éruption » et « irruption » ?",
+   "bonne": "Éruption = sortie violente (volcan) ; irruption = entrée soudaine",
+   "faux": [
+    "Aucune",
+    "Synonyme",
+    "Verbes"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Noms."
+   ],
+   "orale": "Paronymes fréquents au Brevet.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-105",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce qu'un « barbarisme » ?",
+   "bonne": "Une faute de forme sur un mot (ex. « aéroport » mal dit, « croiver »)",
+   "faux": [
+    "Une métaphore",
+    "Une rime",
+    "Un vers court"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Mot déformé ou inexistant.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-106",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce qu'un « solécisme » ?",
+   "bonne": "Une faute de construction syntaxique (ex. « malgré que »)",
+   "faux": [
+    "Une faute d'orthographe d'usage",
+    "Une citation",
+    "Un néologisme"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Erreur de grammaire dans la phrase.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-107",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le sens du mot « sibyllin » ?",
+   "bonne": "Mystérieux, obscur et difficile à comprendre",
+   "faux": [
+    "Très clair",
+    "Très rapide",
+    "Très joyeux"
+   ],
+   "explFaux": [
+    "Contraire.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Vient des oracles de la Sibylle.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-108",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le sens du mot « péremptoire » ?",
+   "bonne": "Sans réplique, catégorique, qui impose son autorité",
+   "faux": [
+    "Hésitant",
+    "Drôle",
+    "Doux"
+   ],
+   "explFaux": [
+    "Contraire.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Ex. : « un ton péremptoire ».",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-109",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le féminin de « bénin » ?",
+   "bonne": "Bénigne",
+   "faux": [
+    "Bénine",
+    "Béninette",
+    "Bénise"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Comme malin → maligne.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-110",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le féminin de « absous » ?",
+   "bonne": "Absoute",
+   "faux": [
+    "Absouse",
+    "Absoue",
+    "Absotte"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Comme dissous → dissoute.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-111",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle est la valeur du futur dans « Tu rangeras ta chambre immédiatement ! » ?",
+   "bonne": "L'ordre (valeur impérative)",
+   "faux": [
+    "Une prédiction",
+    "Un souhait",
+    "Une hypothèse"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Le futur peut atténuer ou remplacer l'impératif.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-112",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle est la valeur du conditionnel dans « Un accord aurait été signé ce matin » ?",
+   "bonne": "L'information non confirmée (journalistique)",
+   "faux": [
+    "Le souhait",
+    "La politesse",
+    "L'ordre"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Très courant dans la presse.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-113",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le pluriel de « un chef-lieu » ?",
+   "bonne": "Des chefs-lieux",
+   "faux": [
+    "Des chef-lieux",
+    "Des chefs-lieu",
+    "Des chef-lieu"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Les deux noms s'accordent.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-114",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Que signifie le préfixe grec « épi- » (ex. épilogue) ?",
+   "bonne": "Sur / après",
+   "faux": [
+    "Avant",
+    "Sous",
+    "Contre"
+   ],
+   "explFaux": [
+    "Pro-.",
+    "Hypo-.",
+    "Anti-."
+   ],
+   "orale": "Épilogue = discours final après le récit.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-115",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Que signifie le préfixe grec « hypo- » (ex. hypothèse) ?",
+   "bonne": "Sous / inférieur",
+   "faux": [
+    "Au-dessus",
+    "Grand",
+    "Rapide"
+   ],
+   "explFaux": [
+    "Hyper-.",
+    "Macro-.",
+    "Tachy-."
+   ],
+   "orale": "Hypothèse = ce qui est posé en dessous comme base.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-116",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel écrivain français a reçu le prix Nobel en 2022 pour son œuvre autobiographique ?",
+   "bonne": "Annie Ernaux",
+   "faux": [
+    "Patrick Modiano",
+    "Le Clézio",
+    "Albert Camus"
+   ],
+   "explFaux": [
+    "2014.",
+    "2008.",
+    "1957."
+   ],
+   "orale": "Connue pour « La Place » et « Les Années ».",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-117",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce qu'une « prosopopée » ?",
+   "bonne": "Faire parler un mort, un absent, un animal ou un objet",
+   "faux": [
+    "Répéter un mot",
+    "Faire une pause",
+    "Comparer"
+   ],
+   "explFaux": [
+    "Anaphore.",
+    "Césure.",
+    "Comparaison."
+   ],
+   "orale": "Procédé oratoire fréquent dans les textes engagés.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-118",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce qu'un « zeugma » ?",
+   "bonne": "Rattacher un nom concret et un nom abstrait au même verbe",
+   "faux": [
+    "Une rime croisée",
+    "Un adverbe",
+    "Une virgule"
+   ],
+   "explFaux": [
+    "ABAB.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Ex. : « Il prit son chapeau et la porte. »",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-119",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle est la bonne graphie : « Les enfants se sont ... de rire » ?",
+   "bonne": "tordus",
+   "faux": [
+    "tordu",
+    "tordue",
+    "tordues"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Tordre quelqu'un : « se » est COD masculin pluriel.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  },
+  {
+   "id": "COL-FRA-3E-120",
+   "theme": "TH_COL_FRA",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le sens du mot « acrimonie » ?",
+   "bonne": "Aigreur, amertume et agressivité dans les propos",
+   "faux": [
+    "Grande douceur",
+    "Immense joie",
+    "Silence"
+   ],
+   "explFaux": [
+    "Contraire.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Souvent dans un registre polémique.",
+   "detail": "Édition Collège (3E) — Français (3e - Brevet)"
+  }
+ ]
+};
