@@ -5326,6 +5326,2646 @@ export const BANQUE_CLASSIQUE: Banque = {
    "detail": ""
   },
   {
+   "id": "CLA-GEO-241",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Quel goût a l’eau de mer ?",
+   "bonne": "Salé",
+   "faux": [
+    "Sucré",
+    "Acide comme le citron",
+    "Aucun goût"
+   ],
+   "explFaux": [
+    "La mer n’est pas sucrée.",
+    "Ce n’est pas son goût.",
+    "L’eau de mer a un goût marqué."
+   ],
+   "orale": "L’eau de mer contient du sel.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-242",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Où commence une rivière ?",
+   "bonne": "À sa source",
+   "faux": [
+    "À la mer",
+    "À la gare",
+    "Au bout d’un pont"
+   ],
+   "explFaux": [
+    "C’est souvent là que l’eau finit.",
+    "Aucun rapport.",
+    "Le pont passe au-dessus."
+   ],
+   "orale": "La source est le point de départ.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-243",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Comment s’appelle la maison faite de blocs de neige ?",
+   "bonne": "Un igloo",
+   "faux": [
+    "Une yourte",
+    "Un tipi",
+    "Un chalet"
+   ],
+   "explFaux": [
+    "C’est une tente ronde de la steppe.",
+    "C’est une tente d’Amérique du Nord.",
+    "C’est une maison en bois."
+   ],
+   "orale": "Les Inuits construisaient des igloos.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-244",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Quel animal à bosses traverse le désert ?",
+   "bonne": "Le dromadaire",
+   "faux": [
+    "La vache",
+    "Le pingouin",
+    "L’hippopotame"
+   ],
+   "explFaux": [
+    "Elle n’a pas de bosse au désert.",
+    "Il aime le froid.",
+    "Il aime l’eau."
+   ],
+   "orale": "Le dromadaire a une seule bosse.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-245",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Comment appelle-t-on une petite ville à la campagne ?",
+   "bonne": "Un village",
+   "faux": [
+    "Un continent",
+    "Un océan",
+    "Une planète"
+   ],
+   "explFaux": [
+    "C’est une très grande terre.",
+    "C’est une grande mer.",
+    "C’est un astre."
+   ],
+   "orale": "Un village a peu d’habitants.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-246",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Que montre une carte routière ?",
+   "bonne": "Les routes",
+   "faux": [
+    "Les recettes",
+    "Les notes de musique",
+    "Les dents"
+   ],
+   "explFaux": [
+    "C’est un livre de cuisine.",
+    "C’est une partition.",
+    "Aucun rapport."
+   ],
+   "orale": "La carte aide à trouver son chemin.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-247",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Comment appelle-t-on le bord d’une rivière ?",
+   "bonne": "La rive",
+   "faux": [
+    "La cime",
+    "La dune",
+    "La grotte"
+   ],
+   "explFaux": [
+    "C’est le sommet.",
+    "C’est un tas de sable.",
+    "C’est un creux dans la roche."
+   ],
+   "orale": "On pêche depuis la rive.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-248",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Qu’est-ce qui permet de traverser une rivière à pied sec ?",
+   "bonne": "Un pont",
+   "faux": [
+    "Un phare",
+    "Un moulin",
+    "Un puits"
+   ],
+   "explFaux": [
+    "Il guide les bateaux.",
+    "Il moud le grain.",
+    "Il sert à puiser l’eau."
+   ],
+   "orale": "Le pont enjambe l’eau.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-249",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Quel pays est célèbre pour ses tulipes ?",
+   "bonne": "Les Pays-Bas",
+   "faux": [
+    "Le Maroc",
+    "Le Canada",
+    "Le Japon"
+   ],
+   "explFaux": [
+    "Il est connu pour d’autres choses.",
+    "Il est connu pour l’érable.",
+    "Il est connu pour les cerisiers."
+   ],
+   "orale": "Les champs de tulipes sont aux Pays-Bas.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-250",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Quel arbre en fleurs est célèbre au Japon ?",
+   "bonne": "Le cerisier",
+   "faux": [
+    "Le baobab",
+    "Le sapin",
+    "Le cocotier"
+   ],
+   "explFaux": [
+    "Il pousse en Afrique.",
+    "Il ne fleurit pas ainsi.",
+    "Il aime les tropiques."
+   ],
+   "orale": "Les Japonais fêtent les cerisiers en fleurs.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-251",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Comment appelle-t-on une ouverture creusée dans la roche ?",
+   "bonne": "Une grotte",
+   "faux": [
+    "Une plaine",
+    "Une île",
+    "Un champ"
+   ],
+   "explFaux": [
+    "C’est une étendue plate.",
+    "C’est une terre dans l’eau.",
+    "C’est une terre cultivée."
+   ],
+   "orale": "On visite certaines grottes.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-252",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Dans quel pays est née la paella ?",
+   "bonne": "L’Espagne",
+   "faux": [
+    "La Chine",
+    "L’Angleterre",
+    "La Russie"
+   ],
+   "explFaux": [
+    "Elle a d’autres plats de riz.",
+    "Elle est connue pour le fish and chips.",
+    "Elle est connue pour le bortsch."
+   ],
+   "orale": "La paella vient de la région de Valence.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-253",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Quel pays est connu pour le chocolat, les montres et les montagnes ?",
+   "bonne": "La Suisse",
+   "faux": [
+    "L’Égypte",
+    "Le Sénégal",
+    "Les Maldives"
+   ],
+   "explFaux": [
+    "Elle est connue pour ses pyramides.",
+    "Il n’a pas de hautes montagnes.",
+    "Ce sont des îles plates."
+   ],
+   "orale": "La Suisse est dans les Alpes.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-254",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Quel monument pointu et célèbre trouve-t-on en Égypte ?",
+   "bonne": "La pyramide",
+   "faux": [
+    "La tour Eiffel",
+    "Big Ben",
+    "Le Colisée"
+   ],
+   "explFaux": [
+    "Elle est à Paris.",
+    "Il est à Londres.",
+    "Il est à Rome."
+   ],
+   "orale": "Les pyramides ont des faces triangulaires.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-255",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Comment appelle-t-on les gens qui habitent la France ?",
+   "bonne": "Les Français",
+   "faux": [
+    "Les Belges",
+    "Les Suisses",
+    "Les Italiens"
+   ],
+   "explFaux": [
+    "Ils habitent la Belgique.",
+    "Ils habitent la Suisse.",
+    "Ils habitent l’Italie."
+   ],
+   "orale": "On habite la France, on est Français.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-256",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Quelle forme donne-t-on souvent à la France métropolitaine ?",
+   "bonne": "Un hexagone",
+   "faux": [
+    "Un cercle",
+    "Un triangle",
+    "Un carré"
+   ],
+   "explFaux": [
+    "La France n’est pas ronde.",
+    "Elle a plus de côtés.",
+    "Elle a plus de côtés."
+   ],
+   "orale": "Un hexagone a six côtés.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-257",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 2,
+   "question": "Quelle grande ville française a un vieux port et la Bonne Mère ?",
+   "bonne": "Marseille",
+   "faux": [
+    "Lyon",
+    "Strasbourg",
+    "Nantes"
+   ],
+   "explFaux": [
+    "Elle n’est pas au bord de la mer.",
+    "Elle est près de l’Allemagne.",
+    "Elle n’a pas la Bonne Mère."
+   ],
+   "orale": "Notre-Dame de la Garde domine Marseille.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-258",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 2,
+   "question": "Dans quel pays parle-t-on surtout l’allemand ?",
+   "bonne": "L’Allemagne",
+   "faux": [
+    "L’Espagne",
+    "L’Angleterre",
+    "L’Italie"
+   ],
+   "explFaux": [
+    "On y parle espagnol.",
+    "On y parle anglais.",
+    "On y parle italien."
+   ],
+   "orale": "L’allemand se parle aussi en Autriche.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-259",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 2,
+   "question": "Quel pays a un drapeau vert, blanc et rouge à bandes verticales, sans emblème au centre ?",
+   "bonne": "L’Italie",
+   "faux": [
+    "La France",
+    "L’Irlande",
+    "La Belgique"
+   ],
+   "explFaux": [
+    "Son drapeau est bleu, blanc, rouge.",
+    "Son drapeau est vert, blanc, orange.",
+    "Il est noir, jaune, rouge."
+   ],
+   "orale": "C’est le drapeau italien.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-260",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le nom de la grande forêt tropicale d’Amérique du Sud ?",
+   "bonne": "L’Amazonie",
+   "faux": [
+    "La taïga",
+    "La savane",
+    "La toundra"
+   ],
+   "explFaux": [
+    "C’est la forêt froide du Nord.",
+    "C’est une étendue herbeuse.",
+    "Elle n’a presque pas d’arbres."
+   ],
+   "orale": "L’Amazonie est immense et très humide.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-261",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la capitale de l’Algérie ?",
+   "bonne": "Alger",
+   "faux": [
+    "Oran",
+    "Constantine",
+    "Annaba"
+   ],
+   "explFaux": [
+    "C’est la deuxième ville.",
+    "C’est la ville des ponts.",
+    "C’est une ville côtière."
+   ],
+   "orale": "Alger est surnommée la Blanche.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-262",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la capitale de la Finlande ?",
+   "bonne": "Helsinki",
+   "faux": [
+    "Turku",
+    "Tampere",
+    "Oslo"
+   ],
+   "explFaux": [
+    "C’est l’ancienne capitale.",
+    "C’est une grande ville de l’intérieur.",
+    "Capitale de la Norvège."
+   ],
+   "orale": "Helsinki est au bord de la Baltique.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-263",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la capitale de la Chine ?",
+   "bonne": "Pékin",
+   "faux": [
+    "Shanghai",
+    "Hong Kong",
+    "Canton"
+   ],
+   "explFaux": [
+    "C’est la grande métropole économique.",
+    "C’est une région administrative spéciale.",
+    "C’est une grande ville du sud."
+   ],
+   "orale": "La Cité interdite est à Pékin.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-264",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la capitale de l’Inde ?",
+   "bonne": "New Delhi",
+   "faux": [
+    "Bombay",
+    "Calcutta",
+    "Bangalore"
+   ],
+   "explFaux": [
+    "C’est la capitale économique.",
+    "Elle fut capitale sous les Britanniques.",
+    "C’est un pôle technologique."
+   ],
+   "orale": "New Delhi est au nord du pays.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-265",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la capitale du Mexique ?",
+   "bonne": "Mexico",
+   "faux": [
+    "Guadalajara",
+    "Cancún",
+    "Monterrey"
+   ],
+   "explFaux": [
+    "C’est une grande ville de l’ouest.",
+    "C’est une station balnéaire.",
+    "C’est une ville industrielle."
+   ],
+   "orale": "Mexico est située en altitude.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-266",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la capitale du Brésil ?",
+   "bonne": "Brasilia",
+   "faux": [
+    "Rio de Janeiro",
+    "São Paulo",
+    "Salvador"
+   ],
+   "explFaux": [
+    "Elle l’était jusqu’en 1960.",
+    "C’est la plus grande ville.",
+    "Elle fut la première capitale."
+   ],
+   "orale": "Brasilia a été construite pour cela.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-267",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Dans quel pays se trouve le célèbre Opéra en forme de voiles ?",
+   "bonne": "L’Australie",
+   "faux": [
+    "La Nouvelle-Zélande",
+    "Le Canada",
+    "Le Japon"
+   ],
+   "explFaux": [
+    "L’Opéra de Sydney n’y est pas.",
+    "Il n’y est pas.",
+    "Il n’y est pas."
+   ],
+   "orale": "C’est l’Opéra de Sydney.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-268",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le principal fleuve de Rome ?",
+   "bonne": "Le Tibre",
+   "faux": [
+    "L’Arno",
+    "Le Pô",
+    "L’Adige"
+   ],
+   "explFaux": [
+    "Il traverse Florence.",
+    "Il coule au nord.",
+    "Il traverse Vérone."
+   ],
+   "orale": "Rome s’est développée au bord du Tibre.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-269",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel fleuve traverse Florence ?",
+   "bonne": "L’Arno",
+   "faux": [
+    "Le Tibre",
+    "Le Pô",
+    "Le Rhône"
+   ],
+   "explFaux": [
+    "Il traverse Rome.",
+    "Il passe à Turin.",
+    "Il est en France et en Suisse."
+   ],
+   "orale": "Le Ponte Vecchio enjambe l’Arno.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-270",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel pays partage la péninsule Ibérique avec l’Espagne ?",
+   "bonne": "Le Portugal",
+   "faux": [
+    "L’Italie",
+    "La Grèce",
+    "La Suisse"
+   ],
+   "explFaux": [
+    "Elle occupe une autre péninsule.",
+    "Elle est dans les Balkans.",
+    "Elle n’a pas de mer."
+   ],
+   "orale": "Andorre et Gibraltar sont aussi dans les environs.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-271",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel pays se trouve au nord des États-Unis ?",
+   "bonne": "Le Canada",
+   "faux": [
+    "Le Mexique",
+    "Cuba",
+    "Le Groenland"
+   ],
+   "explFaux": [
+    "Il est au sud.",
+    "C’est une île au sud-est.",
+    "C’est un territoire sans frontière terrestre avec eux."
+   ],
+   "orale": "La frontière est très longue.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-272",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle île est au sud de l’Italie, près de la pointe de la botte ?",
+   "bonne": "La Sicile",
+   "faux": [
+    "La Corse",
+    "La Sardaigne",
+    "La Crète"
+   ],
+   "explFaux": [
+    "Elle est plus au nord-ouest.",
+    "Elle est à l’ouest.",
+    "Elle est grecque."
+   ],
+   "orale": "La Sicile abrite l’Etna.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-273",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle grande île grecque abrite le palais de Cnossos ?",
+   "bonne": "La Crète",
+   "faux": [
+    "Rhodes",
+    "Chypre",
+    "Santorin"
+   ],
+   "explFaux": [
+    "Elle est connue pour son colosse antique.",
+    "C’est un autre État.",
+    "C’est une petite île volcanique."
+   ],
+   "orale": "Cnossos est lié au Minotaure.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-274",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel pays est traversé par le Nil avant d’arriver à la Méditerranée ?",
+   "bonne": "L’Égypte",
+   "faux": [
+    "La Libye",
+    "La Jordanie",
+    "Le Maroc"
+   ],
+   "explFaux": [
+    "Le Nil n’y coule pas.",
+    "Le Nil n’y coule pas.",
+    "Le Nil n’y coule pas."
+   ],
+   "orale": "Le delta du Nil est au nord de l’Égypte.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-275",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Comment s’appelle la chaîne qui marque une limite entre Europe et Asie en Russie ?",
+   "bonne": "L’Oural",
+   "faux": [
+    "Les Carpates",
+    "Les Balkans",
+    "L’Altaï"
+   ],
+   "explFaux": [
+    "Elles sont en Europe centrale.",
+    "Ils sont en Europe du Sud-Est.",
+    "Il est en Asie centrale."
+   ],
+   "orale": "L’Oural court du nord au sud.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-276",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le fleuve le plus long d’Europe ?",
+   "bonne": "La Volga",
+   "faux": [
+    "Le Danube",
+    "Le Rhin",
+    "La Loire"
+   ],
+   "explFaux": [
+    "Il est deuxième.",
+    "Il est bien plus court.",
+    "Elle est bien plus courte."
+   ],
+   "orale": "La Volga coule en Russie.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-277",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Dans quelle ville se trouve le Parthénon ?",
+   "bonne": "Athènes",
+   "faux": [
+    "Rome",
+    "Sparte",
+    "Istanbul"
+   ],
+   "explFaux": [
+    "Elle a le Colisée.",
+    "Le Parthénon n’y est pas.",
+    "Elle a Sainte-Sophie."
+   ],
+   "orale": "Le Parthénon domine l’Acropole.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-278",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Sur quel continent se trouve le Sénégal ?",
+   "bonne": "L’Afrique",
+   "faux": [
+    "L’Asie",
+    "L’Amérique du Sud",
+    "L’Océanie"
+   ],
+   "explFaux": [
+    "Le Sénégal n’y est pas.",
+    "Il est de l’autre côté de l’Atlantique.",
+    "Il n’y est pas."
+   ],
+   "orale": "Le Sénégal est en Afrique de l’Ouest.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-279",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle mer sépare l’Europe de l’Afrique ?",
+   "bonne": "La Méditerranée",
+   "faux": [
+    "La mer Rouge",
+    "La mer Noire",
+    "La mer Baltique"
+   ],
+   "explFaux": [
+    "Elle sépare l’Afrique de l’Arabie.",
+    "Elle est entre Europe et Asie.",
+    "Elle est au nord de l’Europe."
+   ],
+   "orale": "Elle communique avec l’Atlantique à Gibraltar.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-280",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel pays nordique est surnommé le pays des mille lacs ?",
+   "bonne": "La Finlande",
+   "faux": [
+    "La Norvège",
+    "Le Danemark",
+    "L’Islande"
+   ],
+   "explFaux": [
+    "Elle est connue pour ses fjords.",
+    "Il est connu pour ses îles.",
+    "Elle est connue pour ses volcans."
+   ],
+   "orale": "La Finlande compte bien plus de mille lacs.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-281",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la capitale de la Serbie ?",
+   "bonne": "Belgrade",
+   "faux": [
+    "Novi Sad",
+    "Sarajevo",
+    "Skopje"
+   ],
+   "explFaux": [
+    "C’est la deuxième ville.",
+    "Capitale de la Bosnie-Herzégovine.",
+    "Capitale de la Macédoine du Nord."
+   ],
+   "orale": "Belgrade est au confluent de la Save et du Danube.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-282",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle est la capitale de l’Albanie ?",
+   "bonne": "Tirana",
+   "faux": [
+    "Durrës",
+    "Pristina",
+    "Podgorica"
+   ],
+   "explFaux": [
+    "C’est le grand port.",
+    "Capitale du Kosovo.",
+    "Capitale du Monténégro."
+   ],
+   "orale": "Tirana a des façades très colorées.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-283",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle est la capitale de l’Estonie ?",
+   "bonne": "Tallinn",
+   "faux": [
+    "Tartu",
+    "Riga",
+    "Vilnius"
+   ],
+   "explFaux": [
+    "C’est la ville universitaire.",
+    "Capitale de la Lettonie.",
+    "Capitale de la Lituanie."
+   ],
+   "orale": "La vieille ville de Tallinn est médiévale.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-284",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle est la capitale de la Lituanie ?",
+   "bonne": "Vilnius",
+   "faux": [
+    "Kaunas",
+    "Riga",
+    "Minsk"
+   ],
+   "explFaux": [
+    "C’est la deuxième ville.",
+    "Capitale de la Lettonie.",
+    "Capitale de la Biélorussie."
+   ],
+   "orale": "Vilnius est la plus au sud des capitales baltes.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-285",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Sur quelle île indonésienne se trouve la ville de Jakarta ?",
+   "bonne": "Java",
+   "faux": [
+    "Bornéo",
+    "Sumatra",
+    "Bali"
+   ],
+   "explFaux": [
+    "La future capitale Nusantara y est construite.",
+    "Jakarta n’y est pas.",
+    "C’est une île plus à l’est."
+   ],
+   "orale": "Jakarta est sur l’île de Java.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-286",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la capitale du Liban ?",
+   "bonne": "Beyrouth",
+   "faux": [
+    "Tripoli",
+    "Damas",
+    "Amman"
+   ],
+   "explFaux": [
+    "C’est une ville du nord du Liban, pas la capitale.",
+    "Capitale de la Syrie.",
+    "Capitale de la Jordanie."
+   ],
+   "orale": "Beyrouth est au bord de la Méditerranée.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-287",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la capitale de l’Irak ?",
+   "bonne": "Bagdad",
+   "faux": [
+    "Bassorah",
+    "Mossoul",
+    "Téhéran"
+   ],
+   "explFaux": [
+    "C’est le grand port du sud.",
+    "C’est une ville du nord.",
+    "Capitale de l’Iran."
+   ],
+   "orale": "Bagdad est traversée par le Tigre.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-288",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la capitale de l’Arabie saoudite ?",
+   "bonne": "Riyad",
+   "faux": [
+    "La Mecque",
+    "Djeddah",
+    "Médine"
+   ],
+   "explFaux": [
+    "C’est la ville sainte.",
+    "C’est le grand port.",
+    "C’est une ville sainte."
+   ],
+   "orale": "Riyad est au centre du pays.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-289",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la capitale du Venezuela ?",
+   "bonne": "Caracas",
+   "faux": [
+    "Maracaibo",
+    "Valencia",
+    "Bogota"
+   ],
+   "explFaux": [
+    "C’est la ville pétrolière.",
+    "C’est une grande ville.",
+    "Capitale de la Colombie."
+   ],
+   "orale": "Caracas est dans une vallée près de la mer.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-290",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle est la capitale du Nigeria ?",
+   "bonne": "Abuja",
+   "faux": [
+    "Lagos",
+    "Kano",
+    "Accra"
+   ],
+   "explFaux": [
+    "C’est la plus grande ville et l’ancienne capitale.",
+    "C’est une ville du nord.",
+    "Capitale du Ghana."
+   ],
+   "orale": "Abuja est au centre du pays.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-291",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel pays a la plus grande population d’Afrique ?",
+   "bonne": "Le Nigeria",
+   "faux": [
+    "L’Égypte",
+    "L’Éthiopie",
+    "L’Afrique du Sud"
+   ],
+   "explFaux": [
+    "Elle est moins peuplée.",
+    "Elle est moins peuplée.",
+    "Elle est bien moins peuplée."
+   ],
+   "orale": "Le Nigeria dépasse 200 millions d’habitants.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-292",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le point le plus bas des terres émergées ?",
+   "bonne": "Les rives de la mer Morte",
+   "faux": [
+    "La vallée de la Mort",
+    "La dépression de Qattara",
+    "La Camargue"
+   ],
+   "explFaux": [
+    "Elle est moins basse.",
+    "Elle est moins basse.",
+    "Elle est proche du niveau de la mer."
+   ],
+   "orale": "La mer Morte est à plus de 400 mètres sous la mer.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-293",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la fosse océanique la plus profonde ?",
+   "bonne": "La fosse des Mariannes",
+   "faux": [
+    "La fosse de Porto Rico",
+    "La fosse de Java",
+    "La fosse des Tonga"
+   ],
+   "explFaux": [
+    "C’est la plus profonde de l’Atlantique.",
+    "Elle est dans l’océan Indien.",
+    "Elle est deuxième."
+   ],
+   "orale": "Elle approche 11 000 mètres.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-294",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle ligne imaginaire sert d’origine aux longitudes ?",
+   "bonne": "Le méridien de Greenwich",
+   "faux": [
+    "L’équateur",
+    "La ligne de changement de date",
+    "Le tropique du Capricorne"
+   ],
+   "explFaux": [
+    "Il sert aux latitudes.",
+    "Elle est à l’opposé environ.",
+    "C’est une latitude."
+   ],
+   "orale": "Il passe près de Londres.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-295",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Dans quel pays se trouve le Grand Canyon ?",
+   "bonne": "Les États-Unis",
+   "faux": [
+    "Le Mexique",
+    "Le Canada",
+    "L’Australie"
+   ],
+   "explFaux": [
+    "Il a ses propres canyons.",
+    "Il n’y est pas.",
+    "Il n’y est pas."
+   ],
+   "orale": "Le Colorado l’a creusé.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-296",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel pays est formé d’un archipel de plus de 17 000 îles ?",
+   "bonne": "L’Indonésie",
+   "faux": [
+    "Le Japon",
+    "La Grèce",
+    "Cuba"
+   ],
+   "explFaux": [
+    "Il en compte aussi beaucoup, mais ce chiffre est celui d’un autre pays.",
+    "Elle en compte bien moins.",
+    "C’est une grande île avec des îlots."
+   ],
+   "orale": "L’Indonésie s’étend sur des milliers de kilomètres.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-297",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle grande baie borde le Canada au nord-est, fermée par des détroits ?",
+   "bonne": "La baie d’Hudson",
+   "faux": [
+    "Le golfe du Mexique",
+    "La baie du Bengale",
+    "Le golfe de Gascogne"
+   ],
+   "explFaux": [
+    "Il est au sud des États-Unis.",
+    "Elle est dans l’océan Indien.",
+    "Il est entre France et Espagne."
+   ],
+   "orale": "Elle gèle en grande partie l’hiver.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-298",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel golfe borde la côte atlantique entre la France et l’Espagne ?",
+   "bonne": "Le golfe de Gascogne",
+   "faux": [
+    "Le golfe du Lion",
+    "Le golfe de Gênes",
+    "Le golfe Persique"
+   ],
+   "explFaux": [
+    "Il est en Méditerranée.",
+    "Il est en Italie.",
+    "Il est au Moyen-Orient."
+   ],
+   "orale": "Les anglophones l’appellent baie de Biscaye.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-299",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le plus grand lac d’Afrique par sa superficie ?",
+   "bonne": "Le lac Victoria",
+   "faux": [
+    "Le lac Tanganyika",
+    "Le lac Malawi",
+    "Le lac Tchad"
+   ],
+   "explFaux": [
+    "Il est plus profond mais moins étendu.",
+    "Il est plus petit.",
+    "Il s’est beaucoup réduit."
+   ],
+   "orale": "Le Victoria touche trois pays.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-300",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel petit pays est enclavé entre la France et l’Espagne ?",
+   "bonne": "Andorre",
+   "faux": [
+    "Monaco",
+    "Saint-Marin",
+    "Le Liechtenstein"
+   ],
+   "explFaux": [
+    "Il est sur la Côte d’Azur.",
+    "Il est en Italie.",
+    "Il est entre Suisse et Autriche."
+   ],
+   "orale": "Andorre est dans les Pyrénées.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-301",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 3,
+   "question": "Quelle est la capitale de la Bosnie-Herzégovine ?",
+   "bonne": "Sarajevo",
+   "faux": [
+    "Mostar",
+    "Banja Luka",
+    "Zagreb"
+   ],
+   "explFaux": [
+    "Elle est célèbre pour son vieux pont.",
+    "C’est la deuxième ville.",
+    "Capitale de la Croatie."
+   ],
+   "orale": "Sarajevo a accueilli les Jeux d’hiver de 1984.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-302",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 3,
+   "question": "Quelle est la capitale de la Géorgie ?",
+   "bonne": "Tbilissi",
+   "faux": [
+    "Erevan",
+    "Bakou",
+    "Batoumi"
+   ],
+   "explFaux": [
+    "Capitale de l’Arménie.",
+    "Capitale de l’Azerbaïdjan.",
+    "C’est une ville côtière."
+   ],
+   "orale": "Tbilissi est connue pour ses bains.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-303",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 3,
+   "question": "Quelle est la capitale de l’Arménie ?",
+   "bonne": "Erevan",
+   "faux": [
+    "Tbilissi",
+    "Bakou",
+    "Gyumri"
+   ],
+   "explFaux": [
+    "Capitale de la Géorgie.",
+    "Capitale de l’Azerbaïdjan.",
+    "C’est la deuxième ville."
+   ],
+   "orale": "Par temps clair, on y voit le mont Ararat.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-304",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 3,
+   "question": "Quelle est la capitale de l’Azerbaïdjan ?",
+   "bonne": "Bakou",
+   "faux": [
+    "Gandja",
+    "Erevan",
+    "Achgabat"
+   ],
+   "explFaux": [
+    "C’est une autre grande ville.",
+    "Capitale de l’Arménie.",
+    "Capitale du Turkménistan."
+   ],
+   "orale": "Bakou est au bord de la Caspienne.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-305",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 3,
+   "question": "Quelle est la capitale du Qatar ?",
+   "bonne": "Doha",
+   "faux": [
+    "Abou Dhabi",
+    "Manama",
+    "Mascate"
+   ],
+   "explFaux": [
+    "Capitale des Émirats.",
+    "Capitale de Bahreïn.",
+    "Capitale d’Oman."
+   ],
+   "orale": "Doha a accueilli des matchs du Mondial 2022.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-306",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 3,
+   "question": "Quelle est la capitale du Pakistan ?",
+   "bonne": "Islamabad",
+   "faux": [
+    "Karachi",
+    "Lahore",
+    "Kaboul"
+   ],
+   "explFaux": [
+    "C’est la plus grande ville.",
+    "C’est une ville culturelle.",
+    "Capitale de l’Afghanistan."
+   ],
+   "orale": "Islamabad a été construite dans les années 1960.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-307",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 3,
+   "question": "Quelle est la capitale du Bangladesh ?",
+   "bonne": "Dacca",
+   "faux": [
+    "Chittagong",
+    "Calcutta",
+    "Colombo"
+   ],
+   "explFaux": [
+    "C’est le grand port.",
+    "Elle est en Inde.",
+    "Ville du Sri Lanka."
+   ],
+   "orale": "Dacca est très densément peuplée.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-308",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la capitale de la Malaisie ?",
+   "bonne": "Kuala Lumpur",
+   "faux": [
+    "Singapour",
+    "George Town",
+    "Bangkok"
+   ],
+   "explFaux": [
+    "C’est un État distinct.",
+    "Ville de l’île de Penang.",
+    "Capitale de la Thaïlande."
+   ],
+   "orale": "Les tours Petronas y sont célèbres.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-309",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 3,
+   "question": "Quelle est la capitale du Guatemala ?",
+   "bonne": "Guatemala",
+   "faux": [
+    "Antigua",
+    "Tegucigalpa",
+    "Managua"
+   ],
+   "explFaux": [
+    "C’est une ancienne capitale.",
+    "Capitale du Honduras.",
+    "Capitale du Nicaragua."
+   ],
+   "orale": "La ville porte le nom du pays.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-310",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 3,
+   "question": "Quelle est la capitale du Costa Rica ?",
+   "bonne": "San José",
+   "faux": [
+    "San Juan",
+    "San Salvador",
+    "Panama"
+   ],
+   "explFaux": [
+    "Capitale de Porto Rico.",
+    "Capitale du Salvador.",
+    "Capitale du Panama."
+   ],
+   "orale": "San José est dans une vallée centrale.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-311",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 3,
+   "question": "Quelle est la capitale de la Jamaïque ?",
+   "bonne": "Kingston",
+   "faux": [
+    "Montego Bay",
+    "Nassau",
+    "Bridgetown"
+   ],
+   "explFaux": [
+    "C’est une ville touristique.",
+    "Capitale des Bahamas.",
+    "Capitale de la Barbade."
+   ],
+   "orale": "Kingston est la ville du reggae.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-312",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quel pays partage l’île d’Hispaniola avec la République dominicaine ?",
+   "bonne": "Haïti",
+   "faux": [
+    "Cuba",
+    "La Jamaïque",
+    "Porto Rico"
+   ],
+   "explFaux": [
+    "C’est une autre île.",
+    "C’est une autre île.",
+    "C’est une autre île."
+   ],
+   "orale": "L’île est divisée en deux États.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-313",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 3,
+   "question": "Quelle est la capitale de la République démocratique du Congo ?",
+   "bonne": "Kinshasa",
+   "faux": [
+    "Brazzaville",
+    "Lubumbashi",
+    "Luanda"
+   ],
+   "explFaux": [
+    "C’est la capitale de la République du Congo.",
+    "C’est une grande ville du sud.",
+    "Capitale de l’Angola."
+   ],
+   "orale": "Kinshasa fait face à Brazzaville.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-314",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 3,
+   "question": "Quelle est la capitale de Madagascar ?",
+   "bonne": "Antananarivo",
+   "faux": [
+    "Toamasina",
+    "Port-Louis",
+    "Moroni"
+   ],
+   "explFaux": [
+    "C’est le grand port.",
+    "Capitale de Maurice.",
+    "Capitale des Comores."
+   ],
+   "orale": "On l’appelle souvent Tana.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-315",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 3,
+   "question": "Quelle est la capitale du Mali ?",
+   "bonne": "Bamako",
+   "faux": [
+    "Tombouctou",
+    "Niamey",
+    "Ouagadougou"
+   ],
+   "explFaux": [
+    "C’est une ville historique.",
+    "Capitale du Niger.",
+    "Capitale du Burkina Faso."
+   ],
+   "orale": "Bamako est sur le fleuve Niger.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-316",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 3,
+   "question": "Quelle est la capitale de l’Angola ?",
+   "bonne": "Luanda",
+   "faux": [
+    "Huambo",
+    "Maputo",
+    "Windhoek"
+   ],
+   "explFaux": [
+    "C’est une ville de l’intérieur.",
+    "Capitale du Mozambique.",
+    "Capitale de la Namibie."
+   ],
+   "orale": "Luanda est un port atlantique.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-317",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 3,
+   "question": "Quelle est la capitale de la Namibie ?",
+   "bonne": "Windhoek",
+   "faux": [
+    "Swakopmund",
+    "Gaborone",
+    "Harare"
+   ],
+   "explFaux": [
+    "C’est une ville côtière.",
+    "Capitale du Botswana.",
+    "Capitale du Zimbabwe."
+   ],
+   "orale": "La Namibie a un passé colonial allemand.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-318",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quel détroit relie la mer Noire à la mer de Marmara ?",
+   "bonne": "Le Bosphore",
+   "faux": [
+    "Les Dardanelles",
+    "Le détroit d’Ormuz",
+    "Le détroit de Kertch"
+   ],
+   "explFaux": [
+    "Elles relient Marmara à l’Égée.",
+    "Il est dans le Golfe.",
+    "Il relie la mer d’Azov."
+   ],
+   "orale": "Istanbul le borde.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-319",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quel détroit à l’entrée du golfe Persique est stratégique pour le pétrole ?",
+   "bonne": "Le détroit d’Ormuz",
+   "faux": [
+    "Le détroit de Bab-el-Mandeb",
+    "Le détroit de Malacca",
+    "Le détroit de Gibraltar"
+   ],
+   "explFaux": [
+    "Il est à l’entrée de la mer Rouge.",
+    "Il est en Asie du Sud-Est.",
+    "Il est à l’entrée de la Méditerranée."
+   ],
+   "orale": "Il borde l’Iran et Oman.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-320",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quelle région polaire est un continent recouvert de glace ?",
+   "bonne": "L’Antarctique",
+   "faux": [
+    "L’Arctique",
+    "Le Groenland",
+    "La Sibérie"
+   ],
+   "explFaux": [
+    "C’est surtout un océan couvert de banquise.",
+    "C’est une île.",
+    "C’est une région d’Asie."
+   ],
+   "orale": "L’Antarctique entoure le pôle Sud.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-321",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la préfecture du Cantal ?",
+   "bonne": "Aurillac",
+   "faux": [
+    "Saint-Flour",
+    "Mauriac",
+    "Tulle"
+   ],
+   "explFaux": [
+    "C’est une sous-préfecture.",
+    "C’est une sous-préfecture.",
+    "Préfecture de la Corrèze."
+   ],
+   "orale": "Aurillac est connue pour son festival de rue.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-322",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la préfecture de la Haute-Marne ?",
+   "bonne": "Chaumont",
+   "faux": [
+    "Saint-Dizier",
+    "Langres",
+    "Bar-le-Duc"
+   ],
+   "explFaux": [
+    "C’est la ville la plus peuplée.",
+    "C’est une ville fortifiée.",
+    "Préfecture de la Meuse."
+   ],
+   "orale": "Chaumont a un célèbre viaduc.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-323",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la préfecture de l’Aisne ?",
+   "bonne": "Laon",
+   "faux": [
+    "Saint-Quentin",
+    "Soissons",
+    "Beauvais"
+   ],
+   "explFaux": [
+    "C’est la plus grande ville.",
+    "C’est une sous-préfecture.",
+    "Préfecture de l’Oise."
+   ],
+   "orale": "Laon est perchée sur une butte.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-324",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la préfecture de la Meurthe-et-Moselle ?",
+   "bonne": "Nancy",
+   "faux": [
+    "Metz",
+    "Lunéville",
+    "Toul"
+   ],
+   "explFaux": [
+    "Préfecture de la Moselle.",
+    "C’est une sous-préfecture.",
+    "C’est une sous-préfecture."
+   ],
+   "orale": "La place Stanislas est à Nancy.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-325",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la préfecture du Gers ?",
+   "bonne": "Auch",
+   "faux": [
+    "Condom",
+    "Mirande",
+    "Agen"
+   ],
+   "explFaux": [
+    "C’est une sous-préfecture.",
+    "C’est une sous-préfecture.",
+    "Préfecture du Lot-et-Garonne."
+   ],
+   "orale": "D’Artagnan a sa statue à Auch.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-326",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la préfecture du Lot ?",
+   "bonne": "Cahors",
+   "faux": [
+    "Figeac",
+    "Gourdon",
+    "Montauban"
+   ],
+   "explFaux": [
+    "C’est une sous-préfecture.",
+    "C’est une sous-préfecture.",
+    "Préfecture du Tarn-et-Garonne."
+   ],
+   "orale": "Le pont Valentré est à Cahors.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-327",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la préfecture de l’Ariège ?",
+   "bonne": "Foix",
+   "faux": [
+    "Pamiers",
+    "Saint-Girons",
+    "Tarbes"
+   ],
+   "explFaux": [
+    "C’est la ville la plus peuplée.",
+    "C’est une sous-préfecture.",
+    "Préfecture des Hautes-Pyrénées."
+   ],
+   "orale": "Le château de Foix domine la ville.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-328",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quel département porte le numéro 29 ?",
+   "bonne": "Le Finistère",
+   "faux": [
+    "Les Côtes-d’Armor",
+    "Le Morbihan",
+    "L’Ille-et-Vilaine"
+   ],
+   "explFaux": [
+    "C’est le 22.",
+    "C’est le 56.",
+    "C’est le 35."
+   ],
+   "orale": "Le Finistère est à la pointe de la Bretagne.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-329",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quel département porte le numéro 13 ?",
+   "bonne": "Les Bouches-du-Rhône",
+   "faux": [
+    "Le Var",
+    "Le Vaucluse",
+    "Le Gard"
+   ],
+   "explFaux": [
+    "C’est le 83.",
+    "C’est le 84.",
+    "C’est le 30."
+   ],
+   "orale": "Marseille est sa préfecture.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-330",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le point culminant des Vosges ?",
+   "bonne": "Le Grand Ballon",
+   "faux": [
+    "Le Hohneck",
+    "Le Ballon d’Alsace",
+    "Le Donon"
+   ],
+   "explFaux": [
+    "Il est un peu plus bas.",
+    "Il est plus bas.",
+    "Il est plus bas."
+   ],
+   "orale": "Il dépasse 1 400 mètres.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-331",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quel sommet des Pyrénées françaises est entièrement en France et culmine près de 3 300 m ?",
+   "bonne": "Le Vignemale",
+   "faux": [
+    "L’Aneto",
+    "Le Canigou",
+    "Le pic du Midi de Bigorre"
+   ],
+   "explFaux": [
+    "Il est en Espagne.",
+    "Il est bien moins haut.",
+    "Il est moins haut."
+   ],
+   "orale": "La Pique Longue est son sommet.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-332",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quel parc national français abrite des calanques près de Marseille ?",
+   "bonne": "Le parc des Calanques",
+   "faux": [
+    "Le Mercantour",
+    "Port-Cros",
+    "La Vanoise"
+   ],
+   "explFaux": [
+    "Il est dans les Alpes du Sud.",
+    "Il est autour d’îles varoises.",
+    "Elle est en Savoie."
+   ],
+   "orale": "Créé en 2012.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-333",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quel fut le premier parc national créé en France, en 1963 ?",
+   "bonne": "La Vanoise",
+   "faux": [
+    "Les Écrins",
+    "Les Cévennes",
+    "Le Mercantour"
+   ],
+   "explFaux": [
+    "Il date de 1973.",
+    "Il date de 1970.",
+    "Il date de 1979."
+   ],
+   "orale": "Il est en Savoie.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-334",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quel marais de Charente-Maritime et Vendée est surnommé la « Venise verte » ?",
+   "bonne": "Le Marais poitevin",
+   "faux": [
+    "La Brière",
+    "La Sologne",
+    "La Dombes"
+   ],
+   "explFaux": [
+    "Elle est près de Saint-Nazaire.",
+    "C’est une région d’étangs.",
+    "Elle est dans l’Ain."
+   ],
+   "orale": "On s’y promène en barque.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-335",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quelle région d’étangs de l’Ain est réputée pour les oiseaux ?",
+   "bonne": "La Dombes",
+   "faux": [
+    "La Brenne",
+    "La Sologne",
+    "La Camargue"
+   ],
+   "explFaux": [
+    "Elle est dans l’Indre.",
+    "Elle est dans le Loir-et-Cher et environs.",
+    "Elle est au delta du Rhône."
+   ],
+   "orale": "La Dombes compte plus de mille étangs.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-336",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quel delta du sud de la France abrite des flamants roses ?",
+   "bonne": "La Camargue",
+   "faux": [
+    "La Crau",
+    "Le Lauragais",
+    "Le Roussillon"
+   ],
+   "explFaux": [
+    "C’est une plaine caillouteuse.",
+    "C’est une région agricole.",
+    "C’est une plaine du sud-ouest méditerranéen."
+   ],
+   "orale": "Il est formé par le Rhône.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-337",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quel fleuve forme l’estuaire de la Gironde avec la Garonne ?",
+   "bonne": "La Dordogne",
+   "faux": [
+    "La Charente",
+    "L’Adour",
+    "Le Lot"
+   ],
+   "explFaux": [
+    "Elle a son propre estuaire.",
+    "Il se jette à Bayonne.",
+    "C’est un affluent de la Garonne."
+   ],
+   "orale": "Les deux se rejoignent au bec d’Ambès.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-338",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quelle île est la plus grande des îles françaises d’Atlantique ?",
+   "bonne": "Oléron",
+   "faux": [
+    "Ré",
+    "Belle-Île",
+    "Noirmoutier"
+   ],
+   "explFaux": [
+    "Elle est plus petite.",
+    "Elle est plus petite.",
+    "Elle est plus petite."
+   ],
+   "orale": "Oléron est en Charente-Maritime.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-339",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quel archipel français est situé près du Canada ?",
+   "bonne": "Saint-Pierre-et-Miquelon",
+   "faux": [
+    "Wallis-et-Futuna",
+    "Les Kerguelen",
+    "Les Marquises"
+   ],
+   "explFaux": [
+    "Il est dans le Pacifique.",
+    "Elles sont dans l’océan Austral.",
+    "Elles sont en Polynésie."
+   ],
+   "orale": "C’est au sud de Terre-Neuve.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-340",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quel chef-lieu est celui de la Martinique ?",
+   "bonne": "Fort-de-France",
+   "faux": [
+    "Pointe-à-Pitre",
+    "Basse-Terre",
+    "Cayenne"
+   ],
+   "explFaux": [
+    "C’est la grande ville de Guadeloupe.",
+    "Préfecture de la Guadeloupe.",
+    "Chef-lieu de la Guyane."
+   ],
+   "orale": "Fort-de-France a une grande baie.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-341",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 1,
+   "question": "Quelle ville de la Creuse est célèbre pour ses tapisseries ?",
+   "bonne": "Aubusson",
+   "faux": [
+    "Bayeux",
+    "Beauvais",
+    "Guéret"
+   ],
+   "explFaux": [
+    "Elle est en Normandie, avec sa célèbre broderie.",
+    "Elle a une manufacture, mais dans l’Oise.",
+    "C’est la préfecture de la Creuse."
+   ],
+   "orale": "La tapisserie d’Aubusson est réputée.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-342",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 1,
+   "question": "Quelle ville est célèbre pour ses couteaux dans le Puy-de-Dôme ?",
+   "bonne": "Thiers",
+   "faux": [
+    "Vichy",
+    "Ambert",
+    "Riom"
+   ],
+   "explFaux": [
+    "Elle est connue pour ses eaux.",
+    "Elle est connue pour sa fourme.",
+    "Elle n’est pas la capitale du couteau."
+   ],
+   "orale": "Thiers forge des lames depuis des siècles.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-343",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quelle ville d’Aveyron est associée à un couteau avec une abeille ?",
+   "bonne": "Laguiole",
+   "faux": [
+    "Roquefort",
+    "Millau",
+    "Conques"
+   ],
+   "explFaux": [
+    "On l’associe au fromage.",
+    "On l’associe aux gants et au viaduc.",
+    "On l’associe à son abbatiale."
+   ],
+   "orale": "Le village donne son nom au couteau.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-344",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 1,
+   "question": "Quel village aveyronnais est célèbre pour son fromage affiné en caves ?",
+   "bonne": "Roquefort",
+   "faux": [
+    "Laguiole",
+    "Cantal",
+    "Saint-Nectaire"
+   ],
+   "explFaux": [
+    "On y produit une tomme.",
+    "C’est un département.",
+    "Il est en Auvergne."
+   ],
+   "orale": "Le roquefort est au lait de brebis.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-345",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 1,
+   "question": "Quelle ville est célèbre pour ses santons avec la foire de décembre ?",
+   "bonne": "Marseille",
+   "faux": [
+    "Bordeaux",
+    "Brest",
+    "Amiens"
+   ],
+   "explFaux": [
+    "Ce n’est pas sa tradition.",
+    "Ce n’est pas sa tradition.",
+    "Ce n’est pas sa tradition."
+   ],
+   "orale": "La foire aux santons est ancienne.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-346",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 1,
+   "question": "Pour quel produit la ville vosgienne de Gérardmer est-elle connue ?",
+   "bonne": "Le linge de maison",
+   "faux": [
+    "La porcelaine",
+    "La dentelle",
+    "Les parfums"
+   ],
+   "explFaux": [
+    "Ce n’est pas sa spécialité.",
+    "Ce n’est pas sa spécialité.",
+    "Ce n’est pas sa spécialité."
+   ],
+   "orale": "Gérardmer est connue pour son linge et son lac.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-347",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quelle ville normande est célèbre pour ses tripes ?",
+   "bonne": "Caen",
+   "faux": [
+    "Rouen",
+    "Vire",
+    "Honfleur"
+   ],
+   "explFaux": [
+    "Elle est connue pour son canard.",
+    "Elle est surtout connue pour l’andouille.",
+    "Elle est connue pour son port."
+   ],
+   "orale": "Les tripes à la mode de Caen.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-348",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 1,
+   "question": "Quelle ville du Sud-Ouest est connue pour son jambon ?",
+   "bonne": "Bayonne",
+   "faux": [
+    "Toulouse",
+    "Castelnaudary",
+    "Agen"
+   ],
+   "explFaux": [
+    "Elle est connue pour la saucisse.",
+    "Elle est connue pour le cassoulet.",
+    "Elle est connue pour les pruneaux."
+   ],
+   "orale": "Le jambon de Bayonne est réputé.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-349",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 1,
+   "question": "Quelle ville est célèbre pour son cassoulet, entre Toulouse et Carcassonne ?",
+   "bonne": "Castelnaudary",
+   "faux": [
+    "Albi",
+    "Pamiers",
+    "Moissac"
+   ],
+   "explFaux": [
+    "Elle n’est pas sur ce trajet.",
+    "Elle est en Ariège.",
+    "Elle est connue pour son chasselas."
+   ],
+   "orale": "On y sert le cassoulet en cassole.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-350",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 1,
+   "question": "Quelle cité fortifiée de l’Aude a de doubles remparts ?",
+   "bonne": "Carcassonne",
+   "faux": [
+    "Aigues-Mortes",
+    "Provins",
+    "Saint-Malo"
+   ],
+   "explFaux": [
+    "Elle est dans le Gard.",
+    "Elle est en Seine-et-Marne.",
+    "Elle est en Bretagne."
+   ],
+   "orale": "La cité est classée à l’Unesco.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-351",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quelle ville du Gard vit saint Louis partir pour la croisade ?",
+   "bonne": "Aigues-Mortes",
+   "faux": [
+    "Nîmes",
+    "Beaucaire",
+    "Sommières"
+   ],
+   "explFaux": [
+    "Elle n’est pas le port de départ.",
+    "Elle est connue pour sa foire.",
+    "Elle n’est pas un port."
+   ],
+   "orale": "Ses remparts sont bien conservés.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-352",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quel rocher sacré du Lot accroche ses sanctuaires à la falaise ?",
+   "bonne": "Rocamadour",
+   "faux": [
+    "Cordes-sur-Ciel",
+    "Domme",
+    "Les Baux"
+   ],
+   "explFaux": [
+    "Elle est dans le Tarn.",
+    "Elle est en Dordogne.",
+    "Ils sont en Provence."
+   ],
+   "orale": "Rocamadour est un lieu de pèlerinage.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-353",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 1,
+   "question": "Quelle abbaye perchée sur un îlot attire des foules en Normandie ?",
+   "bonne": "Le Mont-Saint-Michel",
+   "faux": [
+    "Jumièges",
+    "Fontevraud",
+    "Sénanque"
+   ],
+   "explFaux": [
+    "Elle est au bord de la Seine, en ruines.",
+    "Elle est en Anjou.",
+    "Elle est dans la lavande en Provence."
+   ],
+   "orale": "Les grandes marées l’entourent d’eau.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-354",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quelle abbaye de Provence est célèbre avec ses champs de lavande ?",
+   "bonne": "Sénanque",
+   "faux": [
+    "Fontenay",
+    "Cluny",
+    "Royaumont"
+   ],
+   "explFaux": [
+    "Elle est en Bourgogne.",
+    "Elle est en Bourgogne.",
+    "Elle est dans le Val-d’Oise."
+   ],
+   "orale": "Elle est près de Gordes.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-355",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quelle colline de Bourgogne porte une basilique sur le chemin de Compostelle ?",
+   "bonne": "Vézelay",
+   "faux": [
+    "Solutré",
+    "Sion-Vaudémont",
+    "Fourvière"
+   ],
+   "explFaux": [
+    "C’est une roche célèbre pour la préhistoire.",
+    "Elle est en Lorraine.",
+    "Elle est à Lyon."
+   ],
+   "orale": "La basilique Sainte-Madeleine y domine.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-356",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quelle ville est le point de départ célèbre de la voie du Puy vers Compostelle ?",
+   "bonne": "Le Puy-en-Velay",
+   "faux": [
+    "Arles",
+    "Tours",
+    "Vézelay"
+   ],
+   "explFaux": [
+    "C’est une autre voie.",
+    "C’est une autre voie.",
+    "C’est une autre voie."
+   ],
+   "orale": "La voie du Puy est très fréquentée.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-357",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quel gouffre du Lot se visite en barque sur une rivière souterraine ?",
+   "bonne": "Le gouffre de Padirac",
+   "faux": [
+    "L’aven Armand",
+    "Les grottes de Bétharram",
+    "La grotte Chauvet"
+   ],
+   "explFaux": [
+    "Il est en Lozère et sans barque.",
+    "Elles sont dans les Pyrénées.",
+    "On visite sa réplique."
+   ],
+   "orale": "Padirac attire de nombreux visiteurs.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-358",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quelles gorges profondes de Provence ont une eau vert émeraude ?",
+   "bonne": "Les gorges du Verdon",
+   "faux": [
+    "Les gorges de l’Ardèche",
+    "Les gorges du Tarn",
+    "Les gorges de la Loire"
+   ],
+   "explFaux": [
+    "Elles sont connues pour le Pont d’Arc.",
+    "Elles sont en Lozère.",
+    "Elles ne sont pas en Provence."
+   ],
+   "orale": "On les surnomme le grand canyon français.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-359",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quelle arche naturelle enjambe une rivière dans le sud-est ?",
+   "bonne": "Le Pont d’Arc",
+   "faux": [
+    "Le pont du Gard",
+    "L’aiguille d’Étretat",
+    "La roche Percée de Biarritz"
+   ],
+   "explFaux": [
+    "C’est un aqueduc construit.",
+    "C’est un rocher en mer.",
+    "Elle est au bord de l’océan."
+   ],
+   "orale": "Il est à l’entrée des gorges de l’Ardèche.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-GEO-360",
+   "theme": "TH_CLA_GEO",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quelle ville alsacienne a un quartier surnommé la « Petite Venise » ?",
+   "bonne": "Colmar",
+   "faux": [
+    "Mulhouse",
+    "Sélestat",
+    "Haguenau"
+   ],
+   "explFaux": [
+    "Elle n’a pas ce quartier célèbre.",
+    "Elle n’a pas ce quartier.",
+    "Elle n’a pas ce quartier."
+   ],
+   "orale": "Les maisons à colombages bordent la Lauch.",
+   "detail": ""
+  },
+  {
    "id": "CLA-HIS-001",
    "theme": "TH_CLA_HIS",
    "ages": [
@@ -10606,6 +13246,2646 @@ export const BANQUE_CLASSIQUE: Banque = {
    "detail": ""
   },
   {
+   "id": "CLA-HIS-241",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Comment appelle-t-on l’homme qui ferrait les chevaux et travaillait le métal ?",
+   "bonne": "Le forgeron",
+   "faux": [
+    "Le meunier",
+    "Le tisserand",
+    "Le potier"
+   ],
+   "explFaux": [
+    "Il moud le grain.",
+    "Il fabrique du tissu.",
+    "Il travaille l’argile."
+   ],
+   "orale": "Le forgeron chauffait et frappait le métal.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-242",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Qui faisait la farine dans un moulin ?",
+   "bonne": "Le meunier",
+   "faux": [
+    "Le forgeron",
+    "Le berger",
+    "Le menuisier"
+   ],
+   "explFaux": [
+    "Il travaille le fer.",
+    "Il garde les moutons.",
+    "Il travaille le bois."
+   ],
+   "orale": "Le meunier moulait le grain.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-243",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Avec quoi tournait un moulin au bord d’une rivière ?",
+   "bonne": "Avec l’eau",
+   "faux": [
+    "Avec une pile",
+    "Avec de l’essence",
+    "Avec un moteur électrique"
+   ],
+   "explFaux": [
+    "Elle n’existait pas.",
+    "Elle n’était pas utilisée.",
+    "Il n’existait pas."
+   ],
+   "orale": "La roue tournait grâce au courant.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-244",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Comment s’appelle le bateau long des Vikings ?",
+   "bonne": "Le drakkar",
+   "faux": [
+    "Le paquebot",
+    "Le sous-marin",
+    "Le pédalo"
+   ],
+   "explFaux": [
+    "C’est un grand navire moderne.",
+    "Il va sous l’eau.",
+    "C’est un jeu de plage."
+   ],
+   "orale": "Le drakkar avançait à voile et à rames.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-245",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Que construisait-on autour d’une ville pour la protéger ?",
+   "bonne": "Des remparts",
+   "faux": [
+    "Des toboggans",
+    "Des piscines",
+    "Des autoroutes"
+   ],
+   "explFaux": [
+    "Ils servent à jouer.",
+    "Elles ne protègent pas.",
+    "Elles sont modernes."
+   ],
+   "orale": "Les remparts sont de hautes murailles.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-246",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Comment s’appelle une grande église avec un évêque ?",
+   "bonne": "Une cathédrale",
+   "faux": [
+    "Une chaumière",
+    "Une grange",
+    "Une auberge"
+   ],
+   "explFaux": [
+    "C’est une maison au toit de paille.",
+    "Elle abrite les récoltes.",
+    "On y loge les voyageurs."
+   ],
+   "orale": "Les cathédrales sont très grandes.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-247",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "De quoi était fait le toit d’une chaumière ?",
+   "bonne": "De paille",
+   "faux": [
+    "De verre",
+    "De plastique",
+    "D’acier"
+   ],
+   "explFaux": [
+    "Il coûtait trop cher.",
+    "Il n’existait pas.",
+    "Ce n’était pas l’usage."
+   ],
+   "orale": "Le chaume est de la paille séchée.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-248",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Qui apprenait à devenir chevalier en servant un seigneur ?",
+   "bonne": "L’écuyer",
+   "faux": [
+    "Le bouffon",
+    "Le moine",
+    "Le marchand"
+   ],
+   "explFaux": [
+    "Il amusait la cour.",
+    "Il priait au monastère.",
+    "Il vendait des produits."
+   ],
+   "orale": "L’écuyer aidait le chevalier.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-249",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Qui amusait le roi avec des blagues et un bonnet à grelots ?",
+   "bonne": "Le bouffon",
+   "faux": [
+    "Le bourreau",
+    "Le greffier",
+    "Le garde"
+   ],
+   "explFaux": [
+    "Il n’amusait personne.",
+    "Il écrivait des actes.",
+    "Il surveillait."
+   ],
+   "orale": "Le bouffon faisait rire la cour.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-250",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Comment s’appelaient les combats de chevaliers organisés pour le spectacle ?",
+   "bonne": "Des tournois",
+   "faux": [
+    "Des marchés",
+    "Des moissons",
+    "Des carnavals"
+   ],
+   "explFaux": [
+    "On y vend des produits.",
+    "On y récolte.",
+    "On s’y déguise."
+   ],
+   "orale": "Les chevaliers joutaient avec des lances.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-251",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Sur quoi les Égyptiens écrivaient-ils souvent ?",
+   "bonne": "Sur du papyrus",
+   "faux": [
+    "Sur des écrans",
+    "Sur du plastique",
+    "Sur des ardoises électroniques"
+   ],
+   "explFaux": [
+    "Ils n’existaient pas.",
+    "Il n’existait pas.",
+    "Elles sont modernes."
+   ],
+   "orale": "Le papyrus vient d’une plante.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-252",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Comment appelle-t-on un corps conservé de l’Égypte ancienne ?",
+   "bonne": "Une momie",
+   "faux": [
+    "Une statue",
+    "Un fantôme",
+    "Un robot"
+   ],
+   "explFaux": [
+    "Elle est sculptée.",
+    "Il est dans les histoires.",
+    "Il est moderne."
+   ],
+   "orale": "Les momies étaient entourées de bandelettes.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-253",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Quel fleuve faisait vivre l’Égypte ancienne ?",
+   "bonne": "Le Nil",
+   "faux": [
+    "La Seine",
+    "L’Amazone",
+    "La Tamise"
+   ],
+   "explFaux": [
+    "Elle est en France.",
+    "Elle est en Amérique.",
+    "Elle est en Angleterre."
+   ],
+   "orale": "Les crues du Nil fertilisaient la terre.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-254",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Comment s’appelait la grande barrière construite en Chine pour se défendre ?",
+   "bonne": "La Grande Muraille",
+   "faux": [
+    "Le mur de Berlin",
+    "La ligne Maginot",
+    "Le Colisée"
+   ],
+   "explFaux": [
+    "Il était en Allemagne.",
+    "Elle est en France.",
+    "C’est une arène à Rome."
+   ],
+   "orale": "La Grande Muraille est très longue.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-255",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Qu’est-ce que les Romains construisaient pour transporter l’eau ?",
+   "bonne": "Des aqueducs",
+   "faux": [
+    "Des phares",
+    "Des pyramides",
+    "Des igloos"
+   ],
+   "explFaux": [
+    "Ils guident les bateaux.",
+    "Elles sont égyptiennes.",
+    "Ce sont des abris de neige."
+   ],
+   "orale": "Le pont du Gard en faisait partie.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-256",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Comment s’appelle la voiture tirée par des chevaux pour les courses romaines ?",
+   "bonne": "Un char",
+   "faux": [
+    "Un tracteur",
+    "Un wagon",
+    "Une luge"
+   ],
+   "explFaux": [
+    "Il est moderne.",
+    "Il roule sur des rails.",
+    "Elle glisse sur la neige."
+   ],
+   "orale": "Les courses de chars attiraient les foules.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-257",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Qu’utilisaient les chevaliers pour se protéger des coups, au bras ?",
+   "bonne": "Un bouclier",
+   "faux": [
+    "Un oreiller",
+    "Un panier",
+    "Un éventail"
+   ],
+   "explFaux": [
+    "Il ne protège pas au combat.",
+    "Il sert à porter.",
+    "Il fait de l’air."
+   ],
+   "orale": "Le bouclier portait souvent un blason.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-258",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Comment appelle-t-on le dessin qui représente une famille noble sur un bouclier ?",
+   "bonne": "Un blason",
+   "faux": [
+    "Un timbre",
+    "Un badge de super-héros",
+    "Un panneau routier"
+   ],
+   "explFaux": [
+    "Il sert au courrier.",
+    "Il est moderne.",
+    "Il sert à la circulation."
+   ],
+   "orale": "Le blason permettait de se reconnaître.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-259",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 2,
+   "question": "Qui est le géant de l’histoire française, roi à la « barbe fleurie » dans les légendes ?",
+   "bonne": "Charlemagne",
+   "faux": [
+    "Louis XIV",
+    "Napoléon",
+    "Vercingétorix"
+   ],
+   "explFaux": [
+    "Il portait une perruque.",
+    "Il ne portait pas de barbe.",
+    "Il n’avait pas ce surnom."
+   ],
+   "orale": "La légende lui donne une grande barbe.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-260",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 2,
+   "question": "Quel roi voulait que chacun ait la poule au pot ?",
+   "bonne": "Henri IV",
+   "faux": [
+    "Louis XVI",
+    "Clovis",
+    "Saint Louis"
+   ],
+   "explFaux": [
+    "La formule ne lui est pas attribuée.",
+    "La formule ne lui est pas attribuée.",
+    "La formule ne lui est pas attribuée."
+   ],
+   "orale": "C’est une tradition liée à Henri IV.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-261",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "À quelle période les hommes ont-ils commencé l’agriculture ?",
+   "bonne": "Le Néolithique",
+   "faux": [
+    "Le Paléolithique",
+    "Le Moyen Âge",
+    "L’Antiquité"
+   ],
+   "explFaux": [
+    "Les hommes y chassaient et cueillaient.",
+    "L’agriculture existait depuis longtemps.",
+    "Elle commence après."
+   ],
+   "orale": "Au Néolithique, on cultive et on élève.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-262",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quels monuments de pierres dressées date-t-on du Néolithique en Bretagne ?",
+   "bonne": "Les menhirs",
+   "faux": [
+    "Les donjons",
+    "Les aqueducs",
+    "Les beffrois"
+   ],
+   "explFaux": [
+    "Ils sont médiévaux.",
+    "Ils sont romains.",
+    "Ils sont médiévaux."
+   ],
+   "orale": "Menhir signifie pierre longue.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-263",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Comment appelle-t-on une table de pierre préhistorique ?",
+   "bonne": "Un dolmen",
+   "faux": [
+    "Un menhir",
+    "Un obélisque",
+    "Un totem"
+   ],
+   "explFaux": [
+    "C’est une pierre debout.",
+    "Il est égyptien.",
+    "C’est un mât sculpté."
+   ],
+   "orale": "Les dolmens servaient de sépultures.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-264",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel peuple antique a diffusé l’alphabet depuis le Levant ?",
+   "bonne": "Les Phéniciens",
+   "faux": [
+    "Les Vikings",
+    "Les Aztèques",
+    "Les Huns"
+   ],
+   "explFaux": [
+    "Ils sont bien plus tardifs.",
+    "Ils étaient en Amérique.",
+    "Ils n’ont pas diffusé d’alphabet."
+   ],
+   "orale": "L’alphabet grec en dérive.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-265",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle cité grecque est célèbre pour ses guerriers ?",
+   "bonne": "Sparte",
+   "faux": [
+    "Athènes",
+    "Delphes",
+    "Olympie"
+   ],
+   "explFaux": [
+    "Elle est connue pour la démocratie.",
+    "Elle est connue pour son oracle.",
+    "Elle est connue pour les Jeux."
+   ],
+   "orale": "L’éducation spartiate était rude.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-266",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Où est née la démocratie antique la plus célèbre ?",
+   "bonne": "À Athènes",
+   "faux": [
+    "À Sparte",
+    "À Rome",
+    "À Babylone"
+   ],
+   "explFaux": [
+    "Elle avait un autre régime.",
+    "Elle était une république.",
+    "C’était une monarchie."
+   ],
+   "orale": "Les citoyens votaient à l’assemblée.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-267",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Selon la légende, qui fonda Rome ?",
+   "bonne": "Romulus",
+   "faux": [
+    "Jules César",
+    "Hercule",
+    "Ulysse"
+   ],
+   "explFaux": [
+    "Il vécut bien plus tard.",
+    "La légende de Rome ne lui revient pas.",
+    "Il est le héros de l’Odyssée."
+   ],
+   "orale": "Romulus et Rémus furent nourris par une louve.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-268",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle ville d’Afrique du Nord fut la grande rivale de Rome ?",
+   "bonne": "Carthage",
+   "faux": [
+    "Alexandrie",
+    "Athènes",
+    "Sparte"
+   ],
+   "explFaux": [
+    "Elle était en Égypte.",
+    "Elle est en Grèce.",
+    "Elle est en Grèce."
+   ],
+   "orale": "Les guerres puniques les opposèrent.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-269",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Comment s’appelait la ville de Paris à l’époque romaine ?",
+   "bonne": "Lutèce",
+   "faux": [
+    "Lugdunum",
+    "Massilia",
+    "Burdigala"
+   ],
+   "explFaux": [
+    "C’est Lyon.",
+    "C’est Marseille.",
+    "C’est Bordeaux."
+   ],
+   "orale": "Les Parisii vivaient à cet endroit.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-270",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Comment s’appelait Lyon à l’époque romaine ?",
+   "bonne": "Lugdunum",
+   "faux": [
+    "Lutèce",
+    "Tolosa",
+    "Nemausus"
+   ],
+   "explFaux": [
+    "C’est Paris.",
+    "C’est Toulouse.",
+    "C’est Nîmes."
+   ],
+   "orale": "Lyon était la capitale des Gaules.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-271",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel chef des Huns envahit la Gaule au 5e siècle ?",
+   "bonne": "Attila",
+   "faux": [
+    "Gengis Khan",
+    "Alaric",
+    "Tamerlan"
+   ],
+   "explFaux": [
+    "Il vécut au 13e siècle.",
+    "Il dirigeait les Wisigoths.",
+    "Il vécut au 14e siècle."
+   ],
+   "orale": "Attila fut arrêté aux champs Catalauniques.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-272",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel neveu de Charlemagne selon la légende mourut à Roncevaux ?",
+   "bonne": "Roland",
+   "faux": [
+    "Olivier de Clisson",
+    "Lancelot",
+    "Bayard"
+   ],
+   "explFaux": [
+    "Il vécut au 14e siècle.",
+    "C’est un chevalier du roi Arthur.",
+    "Il mourut en 1524."
+   ],
+   "orale": "La « Chanson de Roland » le célèbre.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-273",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel chevalier fut surnommé « sans peur et sans reproche » ?",
+   "bonne": "Bayard",
+   "faux": [
+    "Du Guesclin",
+    "Roland",
+    "Richard"
+   ],
+   "explFaux": [
+    "On le surnommait le Dogue noir.",
+    "Il n’a pas cette formule.",
+    "On le surnommait Cœur de Lion."
+   ],
+   "orale": "Il aurait adoubé François Ier.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-274",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel connétable breton combattit les Anglais sous Charles V ?",
+   "bonne": "Du Guesclin",
+   "faux": [
+    "Bayard",
+    "Jeanne d’Arc",
+    "Surcouf"
+   ],
+   "explFaux": [
+    "Il vécut plus tard.",
+    "Elle n’était pas connétable.",
+    "C’était un corsaire."
+   ],
+   "orale": "Il reconquit de nombreuses places.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-275",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Comment appelle-t-on la période de renouveau artistique aux 15e et 16e siècles ?",
+   "bonne": "La Renaissance",
+   "faux": [
+    "Les Lumières",
+    "Le romantisme",
+    "L’Antiquité"
+   ],
+   "explFaux": [
+    "C’est le 18e siècle.",
+    "C’est le 19e siècle.",
+    "Elle est bien plus ancienne."
+   ],
+   "orale": "Elle partit d’Italie.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-276",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel artiste et savant italien mourut en France en 1519 ?",
+   "bonne": "Léonard de Vinci",
+   "faux": [
+    "Michel-Ange",
+    "Raphaël",
+    "Galilée"
+   ],
+   "explFaux": [
+    "Il mourut à Rome.",
+    "Il mourut à Rome.",
+    "Il mourut en Italie bien plus tard."
+   ],
+   "orale": "François Ier l’avait invité à Amboise.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-277",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Comment appelle-t-on le commerce d’êtres humains entre l’Afrique, l’Europe et les Amériques ?",
+   "bonne": "La traite atlantique",
+   "faux": [
+    "La route de la soie",
+    "La Hanse",
+    "Le troc viking"
+   ],
+   "explFaux": [
+    "Elle relie Asie et Europe.",
+    "C’est une association de marchands du Nord.",
+    "Ce n’est pas cela."
+   ],
+   "orale": "Des millions d’Africains furent déportés.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-278",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel roi donna son nom à la Louisiane ?",
+   "bonne": "Louis XIV",
+   "faux": [
+    "Louis XVI",
+    "Saint Louis",
+    "Louis XIII"
+   ],
+   "explFaux": [
+    "La colonie fut nommée avant sa naissance.",
+    "Elle ne fut pas nommée pour lui.",
+    "Il était mort lors de l’exploration."
+   ],
+   "orale": "Cavelier de La Salle la nomma en 1682.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-279",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel chant devint l’hymne national français ?",
+   "bonne": "La Marseillaise",
+   "faux": [
+    "Le Chant du départ",
+    "La Carmagnole",
+    "L’Internationale"
+   ],
+   "explFaux": [
+    "C’est un autre chant révolutionnaire.",
+    "C’est une chanson révolutionnaire.",
+    "C’est un chant du mouvement ouvrier."
+   ],
+   "orale": "Rouget de Lisle la composa en 1792.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-280",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle machine servit aux exécutions pendant la Révolution ?",
+   "bonne": "La guillotine",
+   "faux": [
+    "La catapulte",
+    "La herse",
+    "La charrue"
+   ],
+   "explFaux": [
+    "C’est une arme de siège.",
+    "C’est une grille de château.",
+    "C’est un outil agricole."
+   ],
+   "orale": "Son nom vient du docteur Guillotin.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-281",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel code de lois babylonien est l’un des plus anciens connus ?",
+   "bonne": "Le code d’Hammurabi",
+   "faux": [
+    "Le code Napoléon",
+    "La loi des Douze Tables",
+    "Le code Justinien"
+   ],
+   "explFaux": [
+    "Il date de 1804.",
+    "Elle est romaine et plus tardive.",
+    "Il date du 6e siècle."
+   ],
+   "orale": "Il est conservé au Louvre.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-282",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle bataille de 490 avant notre ère opposa Athéniens et Perses ?",
+   "bonne": "Marathon",
+   "faux": [
+    "Salamine",
+    "Les Thermopyles",
+    "Platées"
+   ],
+   "explFaux": [
+    "Elle eut lieu dix ans plus tard sur mer.",
+    "Elle eut lieu en 480.",
+    "Elle eut lieu en 479."
+   ],
+   "orale": "La course du marathon s’en inspire.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-283",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qui fut le premier empereur de Rome ?",
+   "bonne": "Auguste",
+   "faux": [
+    "Jules César",
+    "Néron",
+    "Marc Aurèle"
+   ],
+   "explFaux": [
+    "Il ne fut pas empereur.",
+    "Il régna plus tard.",
+    "Il régna au 2e siècle."
+   ],
+   "orale": "Octave reçut le titre d’Auguste en 27 avant notre ère.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-284",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "En quelle année Jules César fut-il assassiné ?",
+   "bonne": "44 avant notre ère",
+   "faux": [
+    "52 avant notre ère",
+    "14 après notre ère",
+    "476"
+   ],
+   "explFaux": [
+    "C’est la bataille d’Alésia.",
+    "C’est la mort d’Auguste.",
+    "C’est la fin de l’Empire d’Occident."
+   ],
+   "orale": "Il fut tué aux ides de mars.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-285",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel événement de 622 marque le début du calendrier musulman ?",
+   "bonne": "L’Hégire",
+   "faux": [
+    "La prise de Jérusalem",
+    "La bataille de Poitiers",
+    "La première croisade"
+   ],
+   "explFaux": [
+    "Elle n’est pas le point de départ.",
+    "Elle est plus tardive.",
+    "Elle date de 1096."
+   ],
+   "orale": "C’est le départ de Mahomet pour Médine.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-286",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel empereur byzantin fit bâtir Sainte-Sophie ?",
+   "bonne": "Justinien",
+   "faux": [
+    "Constantin",
+    "Héraclius",
+    "Charlemagne"
+   ],
+   "explFaux": [
+    "Il fonda Constantinople, mais l’édifice actuel est plus tardif.",
+    "Il régna au 7e siècle.",
+    "Il était empereur en Occident."
+   ],
+   "orale": "L’édifice fut achevé en 537.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-287",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel conquérant mongol fonda un immense empire au 13e siècle ?",
+   "bonne": "Gengis Khan",
+   "faux": [
+    "Attila",
+    "Soliman",
+    "Saladin"
+   ],
+   "explFaux": [
+    "Il vécut au 5e siècle.",
+    "Il était ottoman.",
+    "Il était sultan au 12e siècle."
+   ],
+   "orale": "L’empire s’étendit de la Chine à l’Europe.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-288",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel voyageur vénitien raconta son séjour en Chine au 13e siècle ?",
+   "bonne": "Marco Polo",
+   "faux": [
+    "Christophe Colomb",
+    "Magellan",
+    "Amerigo Vespucci"
+   ],
+   "explFaux": [
+    "Il était génois et plus tardif.",
+    "Il était portugais.",
+    "Il était florentin et plus tardif."
+   ],
+   "orale": "Son livre décrit la cour de Kubilaï Khan.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-289",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel pape lança l’appel à la première croisade en 1095 ?",
+   "bonne": "Urbain II",
+   "faux": [
+    "Grégoire VII",
+    "Innocent III",
+    "Jean-Paul II"
+   ],
+   "explFaux": [
+    "Il mourut en 1085.",
+    "Il fut pape vers 1200.",
+    "Il est du 20e siècle."
+   ],
+   "orale": "L’appel fut lancé à Clermont.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-290",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel sultan reprit Jérusalem en 1187 ?",
+   "bonne": "Saladin",
+   "faux": [
+    "Soliman",
+    "Mehmet II",
+    "Haroun al-Rachid"
+   ],
+   "explFaux": [
+    "Il régna au 16e siècle.",
+    "Il prit Constantinople.",
+    "Il régna vers 800."
+   ],
+   "orale": "Il battit les croisés à Hattin.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-291",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel navigateur portugais atteignit l’Inde par la mer en 1498 ?",
+   "bonne": "Vasco de Gama",
+   "faux": [
+    "Magellan",
+    "Bartolomeu Dias",
+    "Cabral"
+   ],
+   "explFaux": [
+    "Il partit en 1519.",
+    "Il doubla le cap de Bonne-Espérance sans atteindre l’Inde.",
+    "Il atteignit le Brésil puis l’Inde ensuite."
+   ],
+   "orale": "Il contourna l’Afrique.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-292",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel conquistador soumit l’Empire aztèque ?",
+   "bonne": "Cortés",
+   "faux": [
+    "Pizarro",
+    "Colomb",
+    "Balboa"
+   ],
+   "explFaux": [
+    "Il soumit les Incas.",
+    "Il n’a pas conquis le Mexique.",
+    "Il aperçut le Pacifique."
+   ],
+   "orale": "Tenochtitlan tomba en 1521.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-293",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel conquistador soumit l’Empire inca ?",
+   "bonne": "Pizarro",
+   "faux": [
+    "Cortés",
+    "Magellan",
+    "Cartier"
+   ],
+   "explFaux": [
+    "Il conquit le Mexique.",
+    "Il était navigateur.",
+    "Il explora le Canada."
+   ],
+   "orale": "Atahualpa fut capturé en 1532.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-294",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel roi d’Angleterre rompit avec Rome et eut six épouses ?",
+   "bonne": "Henri VIII",
+   "faux": [
+    "Richard III",
+    "George III",
+    "Charles Ier"
+   ],
+   "explFaux": [
+    "Il mourut en 1485.",
+    "Il régna au 18e siècle.",
+    "Il fut exécuté en 1649."
+   ],
+   "orale": "Il fonda l’Église anglicane.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-295",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle reine d’Angleterre vit la défaite de l’Invincible Armada ?",
+   "bonne": "Élisabeth Ire",
+   "faux": [
+    "Marie Tudor",
+    "Victoria",
+    "Anne"
+   ],
+   "explFaux": [
+    "Elle mourut avant.",
+    "Elle régna au 19e siècle.",
+    "Elle régna au début du 18e siècle."
+   ],
+   "orale": "La flotte espagnole échoua en 1588.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-296",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel tsar russe modernisa son pays et fonda Saint-Pétersbourg ?",
+   "bonne": "Pierre le Grand",
+   "faux": [
+    "Ivan le Terrible",
+    "Nicolas II",
+    "Alexandre II"
+   ],
+   "explFaux": [
+    "Il régna au 16e siècle.",
+    "Il fut le dernier tsar.",
+    "Il abolit le servage."
+   ],
+   "orale": "La ville fut fondée en 1703.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-297",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Comment appelle-t-on le mouvement d’idées du 18e siècle avec Voltaire et Diderot ?",
+   "bonne": "Les Lumières",
+   "faux": [
+    "La Renaissance",
+    "La Réforme",
+    "Le romantisme"
+   ],
+   "explFaux": [
+    "Elle précède de deux siècles.",
+    "C’est un mouvement religieux du 16e.",
+    "Il vient après."
+   ],
+   "orale": "L’« Encyclopédie » en est l’emblème.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-298",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle grande transformation débuta en Grande-Bretagne au 18e siècle ?",
+   "bonne": "La révolution industrielle",
+   "faux": [
+    "La révolution agricole du Néolithique",
+    "La révolution numérique",
+    "La Glorieuse Révolution"
+   ],
+   "explFaux": [
+    "Elle est préhistorique.",
+    "Elle est du 20e siècle.",
+    "Elle est politique."
+   ],
+   "orale": "La machine à vapeur y joua un grand rôle.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-299",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel inventeur écossais perfectionna la machine à vapeur ?",
+   "bonne": "James Watt",
+   "faux": [
+    "George Stephenson",
+    "Edison",
+    "Denis Papin"
+   ],
+   "explFaux": [
+    "Il est connu pour la locomotive.",
+    "Il est américain.",
+    "Il fit des essais bien avant et était français."
+   ],
+   "orale": "L’unité de puissance porte son nom.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-300",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel pays vendit la Louisiane aux États-Unis en 1803 ?",
+   "bonne": "La France",
+   "faux": [
+    "L’Espagne",
+    "Le Royaume-Uni",
+    "La Russie"
+   ],
+   "explFaux": [
+    "Elle avait rendu le territoire à la France.",
+    "Il ne la possédait pas.",
+    "Elle vendit l’Alaska."
+   ],
+   "orale": "Bonaparte conclut la vente.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-301",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 3,
+   "question": "Quelle défaite navale française de 1805 assura la maîtrise des mers aux Britanniques ?",
+   "bonne": "Trafalgar",
+   "faux": [
+    "Aboukir",
+    "La Hougue",
+    "Lépante"
+   ],
+   "explFaux": [
+    "Elle date de 1798.",
+    "Elle date de 1692.",
+    "Elle opposa Ottomans et coalition en 1571."
+   ],
+   "orale": "Nelson y mourut.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-302",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "En quelle année la campagne de Russie de Napoléon eut-elle lieu ?",
+   "bonne": "1812",
+   "faux": [
+    "1805",
+    "1809",
+    "1815"
+   ],
+   "explFaux": [
+    "C’est Austerlitz.",
+    "C’est Wagram.",
+    "C’est Waterloo."
+   ],
+   "orale": "La retraite fut désastreuse.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-303",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 3,
+   "question": "Quel libérateur donna son nom à la Bolivie ?",
+   "bonne": "Simón Bolívar",
+   "faux": [
+    "San Martín",
+    "Miranda",
+    "Sucre"
+   ],
+   "explFaux": [
+    "Il libéra l’Argentine, le Chili et le Pérou en partie.",
+    "Il est un précurseur.",
+    "Il donna son nom à une ville."
+   ],
+   "orale": "On l’appelle le Libertador.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-304",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quel pays fut unifié autour de 1861 avec Cavour et Garibaldi ?",
+   "bonne": "L’Italie",
+   "faux": [
+    "L’Allemagne",
+    "La Grèce",
+    "La Belgique"
+   ],
+   "explFaux": [
+    "Son unité date de 1871 avec Bismarck.",
+    "Son indépendance est plus ancienne.",
+    "Elle naquit en 1830."
+   ],
+   "orale": "Victor-Emmanuel II devint roi.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-305",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quel président américain abolit l’esclavage pendant la guerre de Sécession ?",
+   "bonne": "Abraham Lincoln",
+   "faux": [
+    "George Washington",
+    "Ulysses Grant",
+    "Theodore Roosevelt"
+   ],
+   "explFaux": [
+    "Il vécut bien avant.",
+    "Il fut général puis président ensuite.",
+    "Il gouverna vers 1900."
+   ],
+   "orale": "Lincoln fut assassiné en 1865.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-306",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 3,
+   "question": "Quelle ère japonaise, à partir de 1868, lança la modernisation ?",
+   "bonne": "L’ère Meiji",
+   "faux": [
+    "L’ère Edo",
+    "L’ère Showa",
+    "L’ère Heisei"
+   ],
+   "explFaux": [
+    "Elle précède.",
+    "Elle débute en 1926.",
+    "Elle débute en 1989."
+   ],
+   "orale": "L’empereur reprit le pouvoir.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-307",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quelle guerre de 1870 entraîna la chute du Second Empire ?",
+   "bonne": "La guerre franco-prussienne",
+   "faux": [
+    "La guerre de Crimée",
+    "La guerre du Mexique",
+    "La guerre d’Italie"
+   ],
+   "explFaux": [
+    "Elle date des années 1850.",
+    "Elle ne renversa pas le régime.",
+    "Elle date de 1859."
+   ],
+   "orale": "L’empereur fut capturé à Sedan.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-308",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 3,
+   "question": "Qui présidait la République lors de l’Exposition de 1889 et de la tour Eiffel ?",
+   "bonne": "Sadi Carnot",
+   "faux": [
+    "Jules Grévy",
+    "Félix Faure",
+    "Émile Loubet"
+   ],
+   "explFaux": [
+    "Il démissionna en 1887.",
+    "Il fut élu en 1895.",
+    "Il fut élu en 1899."
+   ],
+   "orale": "1889 marquait le centenaire de la Révolution.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-309",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quel paquebot coula en avril 1912 ?",
+   "bonne": "Le Titanic",
+   "faux": [
+    "Le Lusitania",
+    "Le Normandie",
+    "Le France"
+   ],
+   "explFaux": [
+    "Il fut torpillé en 1915.",
+    "Il brûla en 1942.",
+    "Il n’a pas coulé."
+   ],
+   "orale": "Il avait heurté un iceberg.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-310",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quel pays entra dans la Première Guerre mondiale en 1917 aux côtés de l’Entente ?",
+   "bonne": "Les États-Unis",
+   "faux": [
+    "L’Italie",
+    "La Russie",
+    "La Turquie"
+   ],
+   "explFaux": [
+    "Elle entra en 1915.",
+    "Elle en sortit alors.",
+    "Elle était dans l’autre camp."
+   ],
+   "orale": "Leur arrivée pesa sur l’issue.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-311",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 3,
+   "question": "Quel traité de 1918 fit sortir la Russie de la guerre ?",
+   "bonne": "Brest-Litovsk",
+   "faux": [
+    "Sèvres",
+    "Trianon",
+    "Saint-Germain"
+   ],
+   "explFaux": [
+    "Il concernait l’Empire ottoman.",
+    "Il concernait la Hongrie.",
+    "Il concernait l’Autriche."
+   ],
+   "orale": "Les bolcheviks le signèrent.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-312",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quel dirigeant soviétique gouverna de la fin des années 1920 à 1953 ?",
+   "bonne": "Staline",
+   "faux": [
+    "Lénine",
+    "Trotski",
+    "Khrouchtchev"
+   ],
+   "explFaux": [
+    "Il mourut en 1924.",
+    "Il fut écarté.",
+    "Il lui succéda."
+   ],
+   "orale": "Son régime fit des millions de victimes.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-313",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quelle guerre civile ravagea l’Espagne de 1936 à 1939 ?",
+   "bonne": "La guerre d’Espagne",
+   "faux": [
+    "La guerre carliste",
+    "La guerre d’indépendance espagnole",
+    "La guerre hispano-américaine"
+   ],
+   "explFaux": [
+    "Elle date du 19e siècle.",
+    "Elle date de Napoléon.",
+    "Elle date de 1898."
+   ],
+   "orale": "Franco en sortit vainqueur.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-314",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "En quelle année l’Allemagne attaqua-t-elle l’URSS ?",
+   "bonne": "1941",
+   "faux": [
+    "1939",
+    "1943",
+    "1944"
+   ],
+   "explFaux": [
+    "C’est le pacte puis l’invasion de la Pologne.",
+    "C’est la fin de Stalingrad.",
+    "C’est le débarquement."
+   ],
+   "orale": "L’opération fut appelée Barbarossa.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-315",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quelle bataille sur la Volga fut un tournant de la Seconde Guerre mondiale ?",
+   "bonne": "Stalingrad",
+   "faux": [
+    "Koursk",
+    "El-Alamein",
+    "Midway"
+   ],
+   "explFaux": [
+    "C’est une autre bataille de 1943.",
+    "Elle eut lieu en Égypte.",
+    "Elle eut lieu dans le Pacifique."
+   ],
+   "orale": "L’armée allemande capitula début 1943.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-316",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quel tribunal jugea les principaux dirigeants nazis après 1945 ?",
+   "bonne": "Le tribunal de Nuremberg",
+   "faux": [
+    "La Cour de La Haye actuelle",
+    "Le tribunal de Tokyo",
+    "Le tribunal de Versailles"
+   ],
+   "explFaux": [
+    "La Cour pénale internationale date de 2002.",
+    "Il jugea des Japonais.",
+    "Il n’existe pas."
+   ],
+   "orale": "La notion de crime contre l’humanité y fut appliquée.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-317",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quel État fut proclamé en mai 1948 au Proche-Orient ?",
+   "bonne": "Israël",
+   "faux": [
+    "La Jordanie",
+    "Le Liban",
+    "La Syrie"
+   ],
+   "explFaux": [
+    "Son indépendance date de 1946.",
+    "Son indépendance date de 1943.",
+    "Son indépendance date des années 1940 avant."
+   ],
+   "orale": "David Ben Gourion lut la proclamation.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-318",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 3,
+   "question": "Quelle conférence de 1955 réunit les pays d’Asie et d’Afrique ?",
+   "bonne": "Bandung",
+   "faux": [
+    "Brazzaville",
+    "Belgrade",
+    "Berlin"
+   ],
+   "explFaux": [
+    "Elle date de 1944.",
+    "Elle fonda les non-alignés en 1961.",
+    "Elle partagea l’Afrique en 1885."
+   ],
+   "orale": "Elle affirma le tiers-monde.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-319",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quel homme politique ivoirien devint le premier président de son pays ?",
+   "bonne": "Félix Houphouët-Boigny",
+   "faux": [
+    "Léopold Sédar Senghor",
+    "Modibo Keïta",
+    "Sékou Touré"
+   ],
+   "explFaux": [
+    "Il présida le Sénégal.",
+    "Il présida le Mali.",
+    "Il présida la Guinée."
+   ],
+   "orale": "Il gouverna de 1960 à 1993.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-320",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quel poète fut le premier président du Sénégal ?",
+   "bonne": "Léopold Sédar Senghor",
+   "faux": [
+    "Aimé Césaire",
+    "Houphouët-Boigny",
+    "Cheikh Anta Diop"
+   ],
+   "explFaux": [
+    "Il fut maire de Fort-de-France.",
+    "Il présida la Côte d’Ivoire.",
+    "Il était historien."
+   ],
+   "orale": "Il entra à l’Académie française.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-321",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 3,
+   "question": "Quelle bataille de 1346 vit la victoire des Anglais au début de la guerre de Cent Ans ?",
+   "bonne": "Crécy",
+   "faux": [
+    "Castillon",
+    "Patay",
+    "Bouvines"
+   ],
+   "explFaux": [
+    "Elle termina la guerre en 1453.",
+    "C’est une victoire française de 1429.",
+    "Elle date de 1214."
+   ],
+   "orale": "Les archers anglais dominèrent.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-322",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 3,
+   "question": "Quel traité de 1420 désigna le roi d’Angleterre héritier de France ?",
+   "bonne": "Le traité de Troyes",
+   "faux": [
+    "Le traité de Brétigny",
+    "Le traité d’Arras",
+    "Le traité de Picquigny"
+   ],
+   "explFaux": [
+    "Il date de 1360.",
+    "Il date de 1435.",
+    "Il date de 1475."
+   ],
+   "orale": "Le dauphin fut déshérité.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-323",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 3,
+   "question": "Quel roi de France agrandit le royaume face à Charles le Téméraire ?",
+   "bonne": "Louis XI",
+   "faux": [
+    "Charles VII",
+    "Louis XII",
+    "Charles VIII"
+   ],
+   "explFaux": [
+    "Il mourut en 1461.",
+    "Il régna après.",
+    "Il lança les guerres d’Italie."
+   ],
+   "orale": "La Bourgogne revint en partie à la couronne.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-324",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 3,
+   "question": "Quelle reine gouverna pendant la minorité de Charles IX ?",
+   "bonne": "Catherine de Médicis",
+   "faux": [
+    "Marie de Médicis",
+    "Anne d’Autriche",
+    "Blanche de Castille"
+   ],
+   "explFaux": [
+    "Elle gouverna pour Louis XIII.",
+    "Elle gouverna pour Louis XIV.",
+    "Elle gouverna pour Saint Louis."
+   ],
+   "orale": "Elle affronta les guerres de Religion.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-325",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 3,
+   "question": "Qui assassina Henri IV en 1610 ?",
+   "bonne": "Ravaillac",
+   "faux": [
+    "Damiens",
+    "Jacques Clément",
+    "Louvel"
+   ],
+   "explFaux": [
+    "Il frappa Louis XV.",
+    "Il tua Henri III.",
+    "Il tua le duc de Berry."
+   ],
+   "orale": "Le roi fut frappé dans son carrosse.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-326",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 3,
+   "question": "Quel surintendant de Louis XIV fut arrêté en 1661 ?",
+   "bonne": "Fouquet",
+   "faux": [
+    "Colbert",
+    "Louvois",
+    "Le Tellier"
+   ],
+   "explFaux": [
+    "Il lui succéda dans les finances.",
+    "Il était chargé de la guerre.",
+    "Il fut chancelier."
+   ],
+   "orale": "La fête de Vaux-le-Vicomte est restée célèbre.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-327",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 3,
+   "question": "Quel ingénieur fortifia de nombreuses villes sous Louis XIV ?",
+   "bonne": "Vauban",
+   "faux": [
+    "Le Nôtre",
+    "Mansart",
+    "Le Vau"
+   ],
+   "explFaux": [
+    "Il dessinait les jardins.",
+    "Il était architecte de palais.",
+    "Il était architecte."
+   ],
+   "orale": "Plusieurs de ses ouvrages sont à l’Unesco.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-328",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 3,
+   "question": "Quel contrôleur général tenta de libéraliser le commerce des grains sous Louis XVI ?",
+   "bonne": "Turgot",
+   "faux": [
+    "Necker",
+    "Calonne",
+    "Law"
+   ],
+   "explFaux": [
+    "Il mena une autre politique.",
+    "Il vint plus tard.",
+    "Il agit sous la Régence."
+   ],
+   "orale": "Il fut renvoyé en 1776.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-329",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 3,
+   "question": "Quelle nuit d’août 1789 abolit les privilèges ?",
+   "bonne": "La nuit du 4 août",
+   "faux": [
+    "La nuit du 10 août",
+    "La nuit de Varennes",
+    "La nuit du 9 thermidor"
+   ],
+   "explFaux": [
+    "Le 10 août 1792 renversa la monarchie.",
+    "Elle date de juin 1791.",
+    "Elle date de 1794."
+   ],
+   "orale": "L’Assemblée vota dans l’enthousiasme.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-330",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 3,
+   "question": "Où Louis XVI fut-il arrêté lors de sa fuite en 1791 ?",
+   "bonne": "À Varennes",
+   "faux": [
+    "À Valmy",
+    "À Vincennes",
+    "À Versailles"
+   ],
+   "explFaux": [
+    "C’est une bataille de 1792.",
+    "Il n’y fut pas arrêté.",
+    "Il avait quitté Paris."
+   ],
+   "orale": "Il fut ramené à Paris.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-331",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quel roi fut surnommé le « roi citoyen » ?",
+   "bonne": "Louis-Philippe",
+   "faux": [
+    "Charles X",
+    "Louis XVIII",
+    "Louis XVI"
+   ],
+   "explFaux": [
+    "Il défendait l’ancienne monarchie.",
+    "Il n’avait pas ce surnom.",
+    "Il n’avait pas ce surnom."
+   ],
+   "orale": "Il régna de 1830 à 1848.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-332",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 3,
+   "question": "Quel ministre fit voter une grande loi sur l’instruction primaire en 1833 ?",
+   "bonne": "Guizot",
+   "faux": [
+    "Ferry",
+    "Falloux",
+    "Duruy"
+   ],
+   "explFaux": [
+    "Ses lois datent des années 1880.",
+    "Sa loi date de 1850.",
+    "Il agit sous le Second Empire."
+   ],
+   "orale": "Chaque commune devait avoir une école de garçons.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-333",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 3,
+   "question": "Qui fit voter en 1901 la loi sur les associations ?",
+   "bonne": "Waldeck-Rousseau",
+   "faux": [
+    "Combes",
+    "Briand",
+    "Jaurès"
+   ],
+   "explFaux": [
+    "Il l’appliqua avec rigueur ensuite.",
+    "Il porta la loi de 1905.",
+    "Il n’en fut pas l’auteur."
+   ],
+   "orale": "La loi de 1901 reste en vigueur.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-334",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 3,
+   "question": "Quel rapporteur porta la loi de séparation de 1905 ?",
+   "bonne": "Aristide Briand",
+   "faux": [
+    "Jules Ferry",
+    "Émile Combes",
+    "Poincaré"
+   ],
+   "explFaux": [
+    "Il mourut en 1893.",
+    "Il n’était plus au pouvoir lors du vote.",
+    "Il n’en fut pas le rapporteur."
+   ],
+   "orale": "Briand chercha l’apaisement.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-335",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 3,
+   "question": "Quel président de la République fut assassiné à Lyon en 1894 ?",
+   "bonne": "Sadi Carnot",
+   "faux": [
+    "Paul Doumer",
+    "Félix Faure",
+    "Jean Casimir-Perier"
+   ],
+   "explFaux": [
+    "Il fut tué en 1932 à Paris.",
+    "Il mourut à l’Élysée en 1899.",
+    "Il démissionna en 1895."
+   ],
+   "orale": "Un anarchiste le poignarda.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-336",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 3,
+   "question": "Quel ministre organisa la Sécurité sociale en 1945 avec Pierre Laroque ?",
+   "bonne": "Ambroise Croizat",
+   "faux": [
+    "Léon Blum",
+    "Jean Zay",
+    "Pierre Mendès France"
+   ],
+   "explFaux": [
+    "Il dirigea le Front populaire.",
+    "Il était mort en 1944.",
+    "Il s’occupait d’économie."
+   ],
+   "orale": "Les ordonnances datent d’octobre 1945.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-337",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 3,
+   "question": "Quel accord de juin 1936 augmenta les salaires et reconnut les droits syndicaux ?",
+   "bonne": "Les accords Matignon",
+   "faux": [
+    "Les accords de Grenelle",
+    "Les accords de Munich",
+    "Les accords d’Évian"
+   ],
+   "explFaux": [
+    "Ils datent de mai 1968.",
+    "Ils concernent les Sudètes en 1938.",
+    "Ils concernent l’Algérie."
+   ],
+   "orale": "Ils furent signés sous le Front populaire.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-338",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 3,
+   "question": "Quel projet européen l’Assemblée française rejeta-t-elle en 1954 ?",
+   "bonne": "La communauté de défense",
+   "faux": [
+    "La CECA",
+    "Le Marché commun",
+    "L’euro"
+   ],
+   "explFaux": [
+    "Elle avait été ratifiée.",
+    "Il fut adopté en 1957.",
+    "Il est bien plus tardif."
+   ],
+   "orale": "On l’appelait la CED.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-339",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quel référendum français de 1962 instaura l’élection du président au suffrage universel direct ?",
+   "bonne": "Celui d’octobre 1962",
+   "faux": [
+    "Celui de 1958",
+    "Celui de 1969",
+    "Celui de 1972"
+   ],
+   "explFaux": [
+    "Il approuva la Constitution.",
+    "Il entraîna le départ de de Gaulle.",
+    "Il portait sur l’Europe."
+   ],
+   "orale": "La première élection eut lieu en 1965.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-340",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Qui affronta de Gaulle au second tour de 1965 ?",
+   "bonne": "François Mitterrand",
+   "faux": [
+    "Jean Lecanuet",
+    "Georges Pompidou",
+    "Gaston Defferre"
+   ],
+   "explFaux": [
+    "Il fut éliminé au premier tour.",
+    "Il ne se présentait pas.",
+    "Il n’était pas candidat au final."
+   ],
+   "orale": "De Gaulle l’emporta.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-341",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quel président du Conseil fit distribuer du lait dans les écoles en 1954 ?",
+   "bonne": "Pierre Mendès France",
+   "faux": [
+    "Guy Mollet",
+    "Antoine Pinay",
+    "Joseph Laniel"
+   ],
+   "explFaux": [
+    "Il gouverna en 1956.",
+    "Il est lié au franc.",
+    "Il le précéda."
+   ],
+   "orale": "La mesure marqua les écoliers.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-342",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "En 1956, à combien de semaines les congés payés sont-ils passés ?",
+   "bonne": "Trois semaines",
+   "faux": [
+    "Deux semaines",
+    "Quatre semaines",
+    "Cinq semaines"
+   ],
+   "explFaux": [
+    "C’était avant 1956.",
+    "Elle vint en 1969.",
+    "Elle vint en 1982."
+   ],
+   "orale": "La troisième semaine date de 1956.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-343",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "En quelle année la cinquième semaine de congés payés fut-elle instaurée ?",
+   "bonne": "1982",
+   "faux": [
+    "1936",
+    "1969",
+    "1998"
+   ],
+   "explFaux": [
+    "C’est la création des deux semaines.",
+    "C’est la quatrième semaine.",
+    "C’est la loi sur les 35 heures."
+   ],
+   "orale": "Elle accompagna les 39 heures.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-344",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quelle loi de 1965 permit aux femmes mariées de travailler sans l’accord du mari ?",
+   "bonne": "La réforme des régimes matrimoniaux",
+   "faux": [
+    "La loi Veil",
+    "La loi Roudy",
+    "La loi Neuwirth"
+   ],
+   "explFaux": [
+    "Elle concerne l’IVG.",
+    "Elle date de 1983.",
+    "Elle concerne la contraception."
+   ],
+   "orale": "Elles purent aussi ouvrir un compte librement.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-345",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quelle loi de 1967 autorisa la contraception ?",
+   "bonne": "La loi Neuwirth",
+   "faux": [
+    "La loi Veil",
+    "La loi Badinter",
+    "La loi Evin"
+   ],
+   "explFaux": [
+    "Elle concerne l’IVG.",
+    "Elle abolit la peine de mort.",
+    "Elle vise le tabac."
+   ],
+   "orale": "Lucien Neuwirth la défendit.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-346",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quel ministre donna son nom à la loi de 1991 sur le tabac et l’alcool ?",
+   "bonne": "Claude Évin",
+   "faux": [
+    "Bernard Kouchner",
+    "Simone Veil",
+    "Jack Lang"
+   ],
+   "explFaux": [
+    "Il est lié à l’humanitaire.",
+    "Elle porta une première loi antitabac en 1976.",
+    "Il était à la Culture."
+   ],
+   "orale": "La publicité fut très encadrée.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-347",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "En quelle année Jack Lang lança-t-il la Fête de la musique ?",
+   "bonne": "1982",
+   "faux": [
+    "1968",
+    "1989",
+    "1975"
+   ],
+   "explFaux": [
+    "Elle n’existait pas.",
+    "C’est le bicentenaire.",
+    "Elle n’existait pas."
+   ],
+   "orale": "Elle a lieu chaque 21 juin.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-348",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quel anniversaire la France célébra-t-elle en 1989 ?",
+   "bonne": "Le bicentenaire de la Révolution",
+   "faux": [
+    "Le centenaire de 1914",
+    "Les mille ans de Clovis",
+    "Le centenaire de Napoléon"
+   ],
+   "explFaux": [
+    "Il fut célébré en 2014.",
+    "Ce n’est pas le cas.",
+    "Ce n’est pas l’événement."
+   ],
+   "orale": "Un grand défilé eut lieu à Paris.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-349",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quel monument moderne fut inauguré à la Défense en 1989 ?",
+   "bonne": "La Grande Arche",
+   "faux": [
+    "La pyramide du Louvre seulement",
+    "Le Centre Pompidou",
+    "La tour Montparnasse"
+   ],
+   "explFaux": [
+    "Elle est au Louvre.",
+    "Il date de 1977.",
+    "Elle date de 1973."
+   ],
+   "orale": "Elle prolonge l’axe historique.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-350",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quel pont ouvert en 1995 franchit l’estuaire de la Seine ?",
+   "bonne": "Le pont de Normandie",
+   "faux": [
+    "Le pont de Tancarville",
+    "Le viaduc de Millau",
+    "Le pont de l’île de Ré"
+   ],
+   "explFaux": [
+    "Il date de 1959.",
+    "Il franchit le Tarn.",
+    "Il date de 1988."
+   ],
+   "orale": "Il relie Le Havre à Honfleur.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-351",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quelle monnaie a remplacé le franc en 2002 ?",
+   "bonne": "L’euro",
+   "faux": [
+    "L’écu",
+    "Le nouveau franc",
+    "La livre"
+   ],
+   "explFaux": [
+    "Il ne fut pas une monnaie en circulation.",
+    "Il date de 1960.",
+    "Ce n’est pas une monnaie française actuelle."
+   ],
+   "orale": "1 euro valait 6,55957 francs.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-352",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quel pape visita la France à Lourdes en 2004 ?",
+   "bonne": "Jean-Paul II",
+   "faux": [
+    "Benoît XVI",
+    "François",
+    "Paul VI"
+   ],
+   "explFaux": [
+    "Il vint à Lourdes en 2008.",
+    "Il fut élu en 2013.",
+    "Il mourut en 1978."
+   ],
+   "orale": "Ce fut l’un de ses derniers voyages.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-353",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quel fut le premier secrétaire général de l’ONU ?",
+   "bonne": "Trygve Lie",
+   "faux": [
+    "Dag Hammarskjöld",
+    "U Thant",
+    "Kofi Annan"
+   ],
+   "explFaux": [
+    "Il fut le deuxième.",
+    "Il fut le troisième.",
+    "Il fut bien plus tardif."
+   ],
+   "orale": "Il était norvégien.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-354",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quel pont aérien ravitailla une ville en 1948-1949 ?",
+   "bonne": "Celui de Berlin",
+   "faux": [
+    "Celui de Sarajevo",
+    "Celui de Budapest",
+    "Celui de Saïgon"
+   ],
+   "explFaux": [
+    "Il date des années 1990.",
+    "Il n’y en eut pas ainsi.",
+    "Il n’est pas ce cas."
+   ],
+   "orale": "Les Soviétiques bloquaient les routes.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-355",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quelle guerre en Asie dura de 1950 à 1953 ?",
+   "bonne": "La guerre de Corée",
+   "faux": [
+    "La guerre du Vietnam",
+    "La guerre d’Indochine",
+    "La guerre sino-japonaise"
+   ],
+   "explFaux": [
+    "Elle est plus tardive pour les Américains.",
+    "Elle commença en 1946.",
+    "Elle est antérieure."
+   ],
+   "orale": "La péninsule reste divisée.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-356",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quel dirigeant soviétique dénonça les crimes de Staline en 1956 ?",
+   "bonne": "Khrouchtchev",
+   "faux": [
+    "Brejnev",
+    "Molotov",
+    "Gorbatchev"
+   ],
+   "explFaux": [
+    "Il vint ensuite.",
+    "Il était proche de Staline.",
+    "Il arriva en 1985."
+   ],
+   "orale": "Le rapport fut présenté au congrès du parti.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-357",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quelle reine d’Iran, épouse du shah, était très suivie par la presse dans les années 1950 ?",
+   "bonne": "Soraya",
+   "faux": [
+    "Farah Diba",
+    "Fawzia",
+    "Noor"
+   ],
+   "explFaux": [
+    "Son mariage date de 1959.",
+    "Elle fut la première épouse dans les années 1940.",
+    "Elle fut reine de Jordanie."
+   ],
+   "orale": "Son divorce émut les lecteurs.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-358",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quel roi du Maroc régna de 1961 à 1999 ?",
+   "bonne": "Hassan II",
+   "faux": [
+    "Mohammed V",
+    "Mohammed VI",
+    "Youssef"
+   ],
+   "explFaux": [
+    "Il mourut en 1961.",
+    "Il règne depuis 1999.",
+    "Il régna au début du siècle."
+   ],
+   "orale": "Il succéda à son père.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-359",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quelle première ministre indienne fut assassinée en 1984 ?",
+   "bonne": "Indira Gandhi",
+   "faux": [
+    "Benazir Bhutto",
+    "Golda Meir",
+    "Sirimavo Bandaranaike"
+   ],
+   "explFaux": [
+    "Elle était pakistanaise, tuée en 2007.",
+    "Elle dirigea Israël.",
+    "Elle dirigea le Sri Lanka."
+   ],
+   "orale": "Elle était la fille de Nehru.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-HIS-360",
+   "theme": "TH_CLA_HIS",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quel président égyptien signa la paix avec Israël et fut assassiné en 1981 ?",
+   "bonne": "Sadate",
+   "faux": [
+    "Nasser",
+    "Moubarak",
+    "Néguib"
+   ],
+   "explFaux": [
+    "Il mourut en 1970.",
+    "Il lui succéda.",
+    "Il fut le premier président."
+   ],
+   "orale": "Il avait reçu le Nobel de la paix.",
+   "detail": ""
+  },
+  {
    "id": "CLA-SCI-001",
    "theme": "TH_CLA_SCI",
    "ages": [
@@ -15883,6 +21163,2646 @@ export const BANQUE_CLASSIQUE: Banque = {
     "C’est un magazine de la mer."
    ],
    "orale": "Leur camion-laboratoire est célèbre.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-241",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Quel gros animal gris a une corne sur le nez ?",
+   "bonne": "Le rhinocéros",
+   "faux": [
+    "Le loup",
+    "Le singe",
+    "Le phoque"
+   ],
+   "explFaux": [
+    "Il n’a pas de corne.",
+    "Il n’a pas de corne.",
+    "Il n’a pas de corne."
+   ],
+   "orale": "Certains rhinocéros ont même deux cornes.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-242",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Quel animal est noir et blanc avec des rayures ?",
+   "bonne": "Le zèbre",
+   "faux": [
+    "Le panda",
+    "La vache",
+    "Le dalmatien"
+   ],
+   "explFaux": [
+    "Il a des taches, pas des rayures.",
+    "Elle a des taches.",
+    "Il a des points."
+   ],
+   "orale": "Chaque zèbre a ses propres rayures.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-243",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Comment s’appelle le petit du chat ?",
+   "bonne": "Le chaton",
+   "faux": [
+    "Le chiot",
+    "Le caneton",
+    "Le porcelet"
+   ],
+   "explFaux": [
+    "C’est le petit du chien.",
+    "C’est le petit du canard.",
+    "C’est le petit du cochon."
+   ],
+   "orale": "La chatte a une portée de chatons.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-244",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le petit du mouton ?",
+   "bonne": "L’agneau",
+   "faux": [
+    "Le veau",
+    "Le chevreau",
+    "Le lapereau"
+   ],
+   "explFaux": [
+    "C’est le petit de la vache.",
+    "C’est le petit de la chèvre.",
+    "C’est le petit du lapin."
+   ],
+   "orale": "L’agneau suit la brebis.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-245",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Quel animal donne la laine ?",
+   "bonne": "Le mouton",
+   "faux": [
+    "La poule",
+    "Le poisson",
+    "La grenouille"
+   ],
+   "explFaux": [
+    "Elle donne des œufs.",
+    "Il a des écailles.",
+    "Elle a la peau lisse."
+   ],
+   "orale": "On tond le mouton pour avoir la laine.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-246",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Qu’est-ce que la poule couve ?",
+   "bonne": "Ses œufs",
+   "faux": [
+    "Des cailloux",
+    "Des pommes",
+    "Du foin"
+   ],
+   "explFaux": [
+    "Ils n’éclosent pas.",
+    "Elles n’éclosent pas.",
+    "Il sert au nid."
+   ],
+   "orale": "Les poussins sortent des œufs.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-247",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Avec quoi l’oiseau vole-t-il ?",
+   "bonne": "Ses ailes",
+   "faux": [
+    "Ses nageoires",
+    "Ses cornes",
+    "Ses moustaches"
+   ],
+   "explFaux": [
+    "Ce sont les poissons.",
+    "Elles ne servent pas à voler.",
+    "Elles ne servent pas à voler."
+   ],
+   "orale": "Les ailes portent l’oiseau.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-248",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Avec quoi le poisson nage-t-il ?",
+   "bonne": "Ses nageoires",
+   "faux": [
+    "Ses ailes",
+    "Ses pattes",
+    "Ses oreilles"
+   ],
+   "explFaux": [
+    "Il n’en a pas.",
+    "Il n’en a pas.",
+    "Elles ne servent pas à nager."
+   ],
+   "orale": "Les nageoires le font avancer et tourner.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-249",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Quel animal dort tout l’hiver ?",
+   "bonne": "La marmotte",
+   "faux": [
+    "Le cheval",
+    "La poule",
+    "Le chien"
+   ],
+   "explFaux": [
+    "Il reste éveillé.",
+    "Elle reste active.",
+    "Il reste actif."
+   ],
+   "orale": "La marmotte hiberne.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-250",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Quel animal fait son nid dans les arbres et pond des œufs ?",
+   "bonne": "L’oiseau",
+   "faux": [
+    "Le chien",
+    "Le lapin",
+    "La vache"
+   ],
+   "explFaux": [
+    "Il ne pond pas.",
+    "Il ne pond pas.",
+    "Elle ne pond pas."
+   ],
+   "orale": "Beaucoup d’oiseaux construisent un nid.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-251",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "D’où vient la carotte que l’on mange ?",
+   "bonne": "De la terre",
+   "faux": [
+    "D’un arbre",
+    "De la mer",
+    "D’une vache"
+   ],
+   "explFaux": [
+    "Elle n’est pas un fruit d’arbre.",
+    "Elle n’y pousse pas.",
+    "C’est une plante."
+   ],
+   "orale": "La carotte est une racine.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-252",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Quel fruit jaune pousse en grappes sur les bananiers ?",
+   "bonne": "La banane",
+   "faux": [
+    "La fraise",
+    "La poire",
+    "La prune"
+   ],
+   "explFaux": [
+    "Elle est rouge et pousse près du sol.",
+    "Elle pousse sur un poirier.",
+    "Elle pousse sur un prunier."
+   ],
+   "orale": "On appelle la grappe un régime.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-253",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Avec quoi goûte-t-on les aliments ?",
+   "bonne": "La langue",
+   "faux": [
+    "Les coudes",
+    "Les cheveux",
+    "Les pieds"
+   ],
+   "explFaux": [
+    "Ils ne goûtent pas.",
+    "Ils ne goûtent pas.",
+    "Ils ne goûtent pas."
+   ],
+   "orale": "La langue porte les papilles.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-254",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Combien de sens cite-t-on en général ?",
+   "bonne": "Cinq",
+   "faux": [
+    "Deux",
+    "Dix",
+    "Un"
+   ],
+   "explFaux": [
+    "Il y en a davantage.",
+    "Ce n’est pas le chiffre classique.",
+    "Il y en a plusieurs."
+   ],
+   "orale": "Vue, ouïe, odorat, goût et toucher.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-255",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Que faut-il brosser après les repas ?",
+   "bonne": "Les dents",
+   "faux": [
+    "Les ongles des autres",
+    "Le plafond",
+    "Les murs"
+   ],
+   "explFaux": [
+    "Ce n’est pas l’hygiène des repas.",
+    "Aucun rapport.",
+    "Aucun rapport."
+   ],
+   "orale": "Le brossage protège des caries.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-256",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Que faire avant de manger pour éviter les microbes ?",
+   "bonne": "Se laver les mains",
+   "faux": [
+    "Toucher la terre",
+    "Caresser le chien",
+    "Se frotter les yeux"
+   ],
+   "explFaux": [
+    "On se salit.",
+    "On se salit les mains.",
+    "Cela transmet des microbes."
+   ],
+   "orale": "Le savon aide à enlever les microbes.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-257",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 2,
+   "question": "Quel animal a une poche pour porter son petit ?",
+   "bonne": "Le kangourou",
+   "faux": [
+    "Le lapin",
+    "Le renard",
+    "Le cerf"
+   ],
+   "explFaux": [
+    "Il n’a pas de poche.",
+    "Il n’a pas de poche.",
+    "Il n’a pas de poche."
+   ],
+   "orale": "Le petit grandit dans la poche.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-258",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 2,
+   "question": "Que voit-on après la pluie quand le soleil brille ?",
+   "bonne": "Un arc-en-ciel",
+   "faux": [
+    "Une éclipse",
+    "Une étoile filante",
+    "Un volcan"
+   ],
+   "explFaux": [
+    "C’est un astre caché.",
+    "On la voit la nuit.",
+    "Il n’a pas de rapport."
+   ],
+   "orale": "La lumière se décompose dans les gouttes.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-259",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 2,
+   "question": "Quel animal est connu pour fabriquer des monticules et des galeries dans les jardins ?",
+   "bonne": "La taupe",
+   "faux": [
+    "Le moineau",
+    "L’écureuil",
+    "La carpe"
+   ],
+   "explFaux": [
+    "Il vit dans les airs.",
+    "Il vit dans les arbres.",
+    "Elle vit dans l’eau."
+   ],
+   "orale": "La taupe creuse sous la terre.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-260",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 2,
+   "question": "Quel petit animal roux cache des noisettes ?",
+   "bonne": "L’écureuil",
+   "faux": [
+    "La taupe",
+    "Le crapaud",
+    "La chouette"
+   ],
+   "explFaux": [
+    "Elle vit sous terre.",
+    "Il mange des insectes.",
+    "Elle chasse la nuit."
+   ],
+   "orale": "Il fait des réserves pour l’hiver.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-261",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le nom de l’os qui protège le cerveau ?",
+   "bonne": "Le crâne",
+   "faux": [
+    "La clavicule",
+    "Le sternum",
+    "Le bassin"
+   ],
+   "explFaux": [
+    "Elle est à l’épaule.",
+    "Il est au milieu de la poitrine.",
+    "Il est aux hanches."
+   ],
+   "orale": "Le crâne est une boîte solide.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-262",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Comment appelle-t-on l’ensemble des os du dos ?",
+   "bonne": "La colonne vertébrale",
+   "faux": [
+    "La cage thoracique",
+    "Le bassin",
+    "L’omoplate"
+   ],
+   "explFaux": [
+    "Elle entoure les poumons.",
+    "Il est aux hanches.",
+    "C’est un os de l’épaule."
+   ],
+   "orale": "Elle est faite de vertèbres.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-263",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel muscle sous les poumons nous aide à respirer ?",
+   "bonne": "Le diaphragme",
+   "faux": [
+    "Le biceps",
+    "Le mollet",
+    "Le trapèze"
+   ],
+   "explFaux": [
+    "Il plie le bras.",
+    "Il aide à marcher.",
+    "Il bouge les épaules."
+   ],
+   "orale": "Il descend à l’inspiration.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-264",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel tube conduit l’air vers les poumons ?",
+   "bonne": "La trachée",
+   "faux": [
+    "L’œsophage",
+    "L’intestin",
+    "La veine cave"
+   ],
+   "explFaux": [
+    "Il conduit les aliments.",
+    "Il sert à digérer.",
+    "Elle conduit le sang."
+   ],
+   "orale": "La trachée se divise en deux bronches.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-265",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu’est-ce qu’une éclipse de Soleil ?",
+   "bonne": "La Lune cache le Soleil",
+   "faux": [
+    "La Terre cache le Soleil à la Lune",
+    "Le Soleil s’éteint",
+    "Un nuage géant"
+   ],
+   "explFaux": [
+    "C’est une éclipse de Lune.",
+    "Il continue de briller.",
+    "Ce n’est pas une éclipse."
+   ],
+   "orale": "Il ne faut jamais la regarder sans protection.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-266",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le nom d’un groupe d’étoiles formant une figure ?",
+   "bonne": "Une constellation",
+   "faux": [
+    "Une galaxie",
+    "Une comète",
+    "Une nébuleuse"
+   ],
+   "explFaux": [
+    "Elle contient des milliards d’étoiles.",
+    "C’est un corps glacé.",
+    "C’est un nuage de gaz et de poussière."
+   ],
+   "orale": "La Grande Ourse est célèbre.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-267",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle étoile aide à trouver le nord dans l’hémisphère Nord ?",
+   "bonne": "L’étoile Polaire",
+   "faux": [
+    "Sirius",
+    "Véga",
+    "Vénus"
+   ],
+   "explFaux": [
+    "C’est l’étoile la plus brillante la nuit.",
+    "Elle n’indique pas le nord actuellement.",
+    "C’est une planète."
+   ],
+   "orale": "Elle reste presque immobile dans le ciel.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-268",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel état de la matière n’a ni forme ni volume propre ?",
+   "bonne": "Le gaz",
+   "faux": [
+    "Le solide",
+    "Le liquide",
+    "Le cristal"
+   ],
+   "explFaux": [
+    "Il a une forme.",
+    "Il a un volume.",
+    "C’est un solide."
+   ],
+   "orale": "Un gaz occupe tout l’espace disponible.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-269",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu’est-ce qu’un volcan éteint ?",
+   "bonne": "Un volcan qui n’est plus actif depuis très longtemps",
+   "faux": [
+    "Un volcan sous la pluie",
+    "Un volcan la nuit",
+    "Un volcan de glace fondue"
+   ],
+   "explFaux": [
+    "La pluie ne l’éteint pas.",
+    "L’heure ne compte pas.",
+    "Ce n’est pas le sens."
+   ],
+   "orale": "Les volcans d’Auvergne sont surtout au repos.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-270",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Comment appelle-t-on un tremblement de terre ?",
+   "bonne": "Un séisme",
+   "faux": [
+    "Un cyclone",
+    "Une avalanche",
+    "Une marée"
+   ],
+   "explFaux": [
+    "C’est une tempête.",
+    "C’est de la neige qui dévale.",
+    "C’est le mouvement de la mer."
+   ],
+   "orale": "Les plaques de la Terre bougent.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-271",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle grosse vague peut suivre un séisme sous la mer ?",
+   "bonne": "Un tsunami",
+   "faux": [
+    "Une marée ordinaire",
+    "Une houle",
+    "Un typhon"
+   ],
+   "explFaux": [
+    "Elle suit la Lune.",
+    "Elle est créée par le vent.",
+    "C’est un cyclone."
+   ],
+   "orale": "Il faut monter vers les hauteurs.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-272",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "De quoi sont faits les nuages ?",
+   "bonne": "De gouttelettes d’eau ou de cristaux de glace",
+   "faux": [
+    "De coton",
+    "De fumée d’usine seulement",
+    "De sable"
+   ],
+   "explFaux": [
+    "C’est une image.",
+    "La plupart sont naturels.",
+    "Ce n’est pas leur composition."
+   ],
+   "orale": "Ils se forment quand la vapeur se condense.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-273",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Comment appelle-t-on les animaux qui mangent de tout ?",
+   "bonne": "Des omnivores",
+   "faux": [
+    "Des herbivores",
+    "Des carnivores",
+    "Des granivores"
+   ],
+   "explFaux": [
+    "Ils mangent des plantes.",
+    "Ils mangent de la viande.",
+    "Ils mangent des graines."
+   ],
+   "orale": "L’homme et le cochon sont omnivores.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-274",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel animal est un reptile ?",
+   "bonne": "Le lézard",
+   "faux": [
+    "La salamandre",
+    "La grenouille",
+    "La chauve-souris"
+   ],
+   "explFaux": [
+    "C’est un amphibien.",
+    "C’est un amphibien.",
+    "C’est un mammifère."
+   ],
+   "orale": "Le lézard a des écailles.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-275",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu’est-ce que la pollinisation ?",
+   "bonne": "Le transport du pollen d’une fleur à une autre",
+   "faux": [
+    "La chute des feuilles",
+    "La germination d’une graine",
+    "La fabrication du miel seulement"
+   ],
+   "explFaux": [
+    "C’est la défoliation.",
+    "C’est une autre étape.",
+    "C’est le travail ultérieur des abeilles."
+   ],
+   "orale": "Abeilles et vent y participent.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-276",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Que faut-il à une graine pour germer ?",
+   "bonne": "De l’eau, de l’air et une température adaptée",
+   "faux": [
+    "Du sucre en poudre",
+    "Une musique",
+    "Une grande obscurité glacée"
+   ],
+   "explFaux": [
+    "Ce n’est pas nécessaire.",
+    "Elle n’en a pas besoin.",
+    "Le froid la bloque souvent."
+   ],
+   "orale": "La graine a ses réserves.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-277",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel gaz sort quand on ouvre une boisson pétillante ?",
+   "bonne": "Le dioxyde de carbone",
+   "faux": [
+    "L’hélium",
+    "L’ozone",
+    "Le butane"
+   ],
+   "explFaux": [
+    "Il n’est pas utilisé pour cela.",
+    "Il n’est pas utilisé pour cela.",
+    "C’est un combustible."
+   ],
+   "orale": "Les bulles sont du CO2.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-278",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Comment appelle-t-on la fonte d’un solide en liquide ?",
+   "bonne": "La fusion",
+   "faux": [
+    "La fission",
+    "La solidification",
+    "L’évaporation"
+   ],
+   "explFaux": [
+    "Elle casse des noyaux.",
+    "C’est l’inverse.",
+    "Elle mène au gaz."
+   ],
+   "orale": "La glace fond à 0 degré.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-279",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle planète est la plus éloignée du Soleil ?",
+   "bonne": "Neptune",
+   "faux": [
+    "Uranus",
+    "Saturne",
+    "Jupiter"
+   ],
+   "explFaux": [
+    "Elle est la septième.",
+    "Elle est la sixième.",
+    "Elle est la cinquième."
+   ],
+   "orale": "Neptune met environ 165 ans à faire un tour.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-280",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel organe broie les aliments avec ses sucs avant l’intestin ?",
+   "bonne": "L’estomac",
+   "faux": [
+    "Le poumon",
+    "Le cœur",
+    "La vessie"
+   ],
+   "explFaux": [
+    "Il sert à respirer.",
+    "Il pompe le sang.",
+    "Elle stocke l’urine."
+   ],
+   "orale": "L’estomac brasse les aliments.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-281",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le symbole chimique de l’argent ?",
+   "bonne": "Ag",
+   "faux": [
+    "Ar",
+    "Au",
+    "At"
+   ],
+   "explFaux": [
+    "C’est l’argon.",
+    "C’est l’or.",
+    "C’est l’astate."
+   ],
+   "orale": "Ag vient du latin argentum.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-282",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le symbole chimique du cuivre ?",
+   "bonne": "Cu",
+   "faux": [
+    "Co",
+    "Cr",
+    "C"
+   ],
+   "explFaux": [
+    "C’est le cobalt.",
+    "C’est le chrome.",
+    "C’est le carbone."
+   ],
+   "orale": "Cu vient du latin cuprum.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-283",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le symbole chimique du plomb ?",
+   "bonne": "Pb",
+   "faux": [
+    "Pl",
+    "Po",
+    "P"
+   ],
+   "explFaux": [
+    "Ce symbole n’existe pas.",
+    "C’est le polonium.",
+    "C’est le phosphore."
+   ],
+   "orale": "Pb vient du latin plumbum.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-284",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Combien de protons possède un atome d’oxygène ?",
+   "bonne": "8",
+   "faux": [
+    "6",
+    "16",
+    "2"
+   ],
+   "explFaux": [
+    "C’est le carbone.",
+    "C’est sa masse atomique courante.",
+    "C’est l’hélium."
+   ],
+   "orale": "Le numéro atomique de l’oxygène est 8.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-285",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle particule du noyau n’a pas de charge ?",
+   "bonne": "Le neutron",
+   "faux": [
+    "Le proton",
+    "L’électron",
+    "Le positon"
+   ],
+   "explFaux": [
+    "Il est positif.",
+    "Il n’est pas dans le noyau.",
+    "Il est positif."
+   ],
+   "orale": "Protons et neutrons forment le noyau.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-286",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle unité mesure la puissance électrique ?",
+   "bonne": "Le watt",
+   "faux": [
+    "Le volt",
+    "L’ampère",
+    "L’ohm"
+   ],
+   "explFaux": [
+    "Il mesure la tension.",
+    "Il mesure l’intensité.",
+    "Il mesure la résistance."
+   ],
+   "orale": "Une ampoule LED consomme peu de watts.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-287",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle unité mesure l’énergie dans le système international ?",
+   "bonne": "Le joule",
+   "faux": [
+    "Le newton",
+    "Le pascal",
+    "Le hertz"
+   ],
+   "explFaux": [
+    "C’est une force.",
+    "C’est une pression.",
+    "C’est une fréquence."
+   ],
+   "orale": "La calorie est une autre unité.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-288",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Que mesure le hertz ?",
+   "bonne": "La fréquence",
+   "faux": [
+    "La distance",
+    "La masse",
+    "La température"
+   ],
+   "explFaux": [
+    "Elle se mesure en mètres.",
+    "Elle se mesure en kilogrammes.",
+    "Elle se mesure en kelvins ou degrés."
+   ],
+   "orale": "Un hertz correspond à un cycle par seconde.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-289",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel type de reproduction utilise deux cellules sexuelles ?",
+   "bonne": "La reproduction sexuée",
+   "faux": [
+    "Le bouturage",
+    "La division bactérienne",
+    "Le clonage naturel"
+   ],
+   "explFaux": [
+    "Une partie de plante redonne un individu.",
+    "Une cellule se coupe en deux.",
+    "Il produit des copies."
+   ],
+   "orale": "La fécondation unit les deux cellules.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-290",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Comment appelle-t-on la première cellule issue de la fécondation ?",
+   "bonne": "La cellule-œuf",
+   "faux": [
+    "L’ovule",
+    "Le spermatozoïde",
+    "La spore"
+   ],
+   "explFaux": [
+    "Il est avant la fécondation.",
+    "Il est avant la fécondation.",
+    "C’est une cellule de reproduction particulière."
+   ],
+   "orale": "On l’appelle aussi zygote.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-291",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel organe permet les échanges entre la mère et le fœtus ?",
+   "bonne": "Le placenta",
+   "faux": [
+    "L’utérus seul",
+    "L’ovaire",
+    "La vessie"
+   ],
+   "explFaux": [
+    "Il abrite le fœtus.",
+    "Il produit les ovules.",
+    "Elle contient l’urine."
+   ],
+   "orale": "Le cordon relie le fœtus au placenta.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-292",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu’est-ce qu’un antibiotique combat ?",
+   "bonne": "Les bactéries",
+   "faux": [
+    "Les virus",
+    "La fatigue",
+    "La douleur"
+   ],
+   "explFaux": [
+    "Il n’agit pas sur eux.",
+    "Ce n’est pas un reconstituant.",
+    "C’est le rôle des antalgiques."
+   ],
+   "orale": "Un mauvais usage favorise les résistances.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-293",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelles cellules fabriquent les anticorps ?",
+   "bonne": "Les lymphocytes B",
+   "faux": [
+    "Les globules rouges",
+    "Les plaquettes",
+    "Les neurones"
+   ],
+   "explFaux": [
+    "Ils transportent l’oxygène.",
+    "Elles aident à coaguler.",
+    "Ils transmettent des signaux."
+   ],
+   "orale": "Ils gardent la mémoire des agresseurs.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-294",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le principe d’un vaccin ?",
+   "bonne": "Entraîner le système immunitaire",
+   "faux": [
+    "Remplacer le sang",
+    "Tuer directement les bactéries comme un antibiotique",
+    "Faire baisser la fièvre"
+   ],
+   "explFaux": [
+    "Il ne fait pas cela.",
+    "Il agit autrement.",
+    "C’est un autre médicament."
+   ],
+   "orale": "Le corps apprend à reconnaître le microbe.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-295",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel scientifique est associé aux lois de l’hérédité avec des petits pois ?",
+   "bonne": "Gregor Mendel",
+   "faux": [
+    "Darwin",
+    "Pasteur",
+    "Watson"
+   ],
+   "explFaux": [
+    "Il travailla sur l’évolution.",
+    "Il travailla sur les microbes.",
+    "Il est lié à la structure de l’ADN."
+   ],
+   "orale": "Mendel était moine.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-296",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la forme de la molécule d’ADN ?",
+   "bonne": "Une double hélice",
+   "faux": [
+    "Une sphère",
+    "Un cube",
+    "Une simple ligne droite"
+   ],
+   "explFaux": [
+    "Elle n’est pas ronde.",
+    "Ce n’est pas sa forme.",
+    "Elle est enroulée en deux brins."
+   ],
+   "orale": "La structure fut décrite en 1953.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-297",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle plaque de la Terre porte la France métropolitaine ?",
+   "bonne": "La plaque eurasienne",
+   "faux": [
+    "La plaque africaine",
+    "La plaque pacifique",
+    "La plaque nord-américaine"
+   ],
+   "explFaux": [
+    "Elle porte l’Afrique.",
+    "Elle est sous l’océan Pacifique.",
+    "Elle porte l’Amérique du Nord."
+   ],
+   "orale": "Les plaques bougent de quelques centimètres par an.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-298",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Comment appelle-t-on la couche de la Terre entre la croûte et le noyau ?",
+   "bonne": "Le manteau",
+   "faux": [
+    "L’atmosphère",
+    "L’hydrosphère",
+    "La stratosphère"
+   ],
+   "explFaux": [
+    "C’est l’air autour.",
+    "C’est l’eau.",
+    "C’est une couche de l’air."
+   ],
+   "orale": "Le manteau est épais de près de 2 900 km.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-299",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel phénomène permet à un bateau de flotter ?",
+   "bonne": "La poussée d’Archimède",
+   "faux": [
+    "La gravité seule",
+    "Le magnétisme",
+    "La friction"
+   ],
+   "explFaux": [
+    "Elle tire vers le bas.",
+    "Il n’intervient pas.",
+    "Elle freine."
+   ],
+   "orale": "L’eau pousse vers le haut.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-300",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Que devient un son dans le vide ?",
+   "bonne": "Il ne se propage pas",
+   "faux": [
+    "Il va plus vite",
+    "Il devient lumière",
+    "Il est amplifié"
+   ],
+   "explFaux": [
+    "Il lui faut un milieu.",
+    "Ce n’est pas possible ainsi.",
+    "Il n’y a rien pour le transmettre."
+   ],
+   "orale": "Le son a besoin de matière.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-301",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Comment appelle-t-on les gaz qui retiennent la chaleur autour de la Terre ?",
+   "bonne": "Les gaz à effet de serre",
+   "faux": [
+    "Les gaz rares",
+    "Les gaz parfaits",
+    "Les gaz naturels"
+   ],
+   "explFaux": [
+    "Ils sont peu réactifs.",
+    "C’est un modèle physique.",
+    "C’est un combustible."
+   ],
+   "orale": "L’effet de serre naturel rend la Terre habitable.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-302",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quelle unité compare les émissions de différents gaz à effet de serre ?",
+   "bonne": "L’équivalent CO2",
+   "faux": [
+    "Le kilowatt",
+    "Le décibel",
+    "Le becquerel"
+   ],
+   "explFaux": [
+    "C’est une puissance.",
+    "Il mesure le son.",
+    "Il mesure la radioactivité."
+   ],
+   "orale": "On écrit souvent tonnes équivalent CO2.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-303",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quel rayonnement cause les coups de soleil ?",
+   "bonne": "Les ultraviolets",
+   "faux": [
+    "Les infrarouges",
+    "Les ondes radio",
+    "La lumière verte"
+   ],
+   "explFaux": [
+    "Ils réchauffent.",
+    "Elles ne brûlent pas la peau au soleil.",
+    "Elle ne cause pas les coups de soleil."
+   ],
+   "orale": "La crème et l’ombre protègent.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-304",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quel gaz radioactif naturel peut s’accumuler dans les maisons ?",
+   "bonne": "Le radon",
+   "faux": [
+    "Le néon",
+    "L’argon",
+    "L’hélium"
+   ],
+   "explFaux": [
+    "Il n’est pas radioactif.",
+    "Il n’est pas le gaz concerné.",
+    "Il n’est pas radioactif."
+   ],
+   "orale": "Aérer et mesurer limite le risque.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-305",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Que mesure le becquerel ?",
+   "bonne": "L’activité radioactive",
+   "faux": [
+    "La dose de bruit",
+    "La tension",
+    "La luminosité"
+   ],
+   "explFaux": [
+    "C’est le décibel.",
+    "C’est le volt.",
+    "C’est le lux ou la candela."
+   ],
+   "orale": "Un becquerel vaut une désintégration par seconde.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-306",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quelle technologie d’imagerie utilise un fort champ magnétique ?",
+   "bonne": "L’IRM",
+   "faux": [
+    "La radiographie",
+    "Le scanner",
+    "L’échographie"
+   ],
+   "explFaux": [
+    "Elle utilise des rayons X.",
+    "Il utilise des rayons X.",
+    "Elle utilise des ultrasons."
+   ],
+   "orale": "L’IRM n’utilise pas de rayons X.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-307",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quelle imagerie utilise des ultrasons ?",
+   "bonne": "L’échographie",
+   "faux": [
+    "L’IRM",
+    "Le scanner",
+    "La radiographie"
+   ],
+   "explFaux": [
+    "Elle utilise des champs magnétiques.",
+    "Il utilise des rayons X.",
+    "Elle utilise des rayons X."
+   ],
+   "orale": "Elle sert à suivre la grossesse.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-308",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Qu’est-ce qu’une cellule souche ?",
+   "bonne": "Une cellule capable de se spécialiser",
+   "faux": [
+    "Une cellule morte",
+    "Une bactérie",
+    "Un virus"
+   ],
+   "explFaux": [
+    "Elle ne se divise plus.",
+    "C’est un organisme.",
+    "Ce n’est pas une cellule."
+   ],
+   "orale": "Elles renouvellent certains tissus.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-309",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quelle entreprise américaine a fait atterrir et réutilisé des premiers étages de fusées orbitales dès les années 2010 ?",
+   "bonne": "SpaceX",
+   "faux": [
+    "Arianespace",
+    "Roscosmos",
+    "La NASA avec Saturn V"
+   ],
+   "explFaux": [
+    "Ariane 6 n’est pas réutilisable.",
+    "Ses Soyouz ne sont pas réutilisés.",
+    "Ces fusées étaient perdues."
+   ],
+   "orale": "La Falcon 9 revient se poser.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-310",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le nom de la station spatiale habitée internationale ?",
+   "bonne": "L’ISS",
+   "faux": [
+    "Mir",
+    "Skylab",
+    "Tiangong"
+   ],
+   "explFaux": [
+    "Elle a été détruite en 2001.",
+    "Elle est retombée en 1979.",
+    "C’est la station chinoise."
+   ],
+   "orale": "Elle tourne autour de la Terre en 90 minutes environ.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-311",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 3,
+   "question": "Qu’a réalisé la mission Artemis II en 2026 ?",
+   "bonne": "Un survol habité de la Lune",
+   "faux": [
+    "Un atterrissage sur Mars",
+    "Un atterrissage lunaire habité",
+    "Un voyage vers Vénus"
+   ],
+   "explFaux": [
+    "Aucun humain n’y est allé.",
+    "Il est prévu plus tard.",
+    "Ce n’est pas le programme."
+   ],
+   "orale": "Quatre astronautes ont contourné la Lune.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-312",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quel métal est au cœur de la plupart des batteries de téléphone ?",
+   "bonne": "Le lithium",
+   "faux": [
+    "Le mercure",
+    "L’uranium",
+    "L’étain"
+   ],
+   "explFaux": [
+    "Il n’est pas utilisé ainsi.",
+    "Il sert au nucléaire.",
+    "Il sert surtout aux soudures."
+   ],
+   "orale": "On parle de batteries lithium-ion.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-313",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Que désigne le terme « semi-conducteur » utilisé dans les puces ?",
+   "bonne": "Un matériau à la conduction contrôlable comme le silicium",
+   "faux": [
+    "Un câble coupé en deux",
+    "Un isolant parfait",
+    "Un métal liquide"
+   ],
+   "explFaux": [
+    "Ce n’est pas le sens.",
+    "Il ne laisse pas passer le courant.",
+    "Ce n’est pas le sens."
+   ],
+   "orale": "Le silicium est le plus courant.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-314",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quelle unité binaire vaut 0 ou 1 ?",
+   "bonne": "Le bit",
+   "faux": [
+    "L’octet",
+    "Le pixel",
+    "Le hertz"
+   ],
+   "explFaux": [
+    "Il regroupe huit bits.",
+    "C’est un point d’image.",
+    "C’est une fréquence."
+   ],
+   "orale": "C’est la plus petite information.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-315",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Combien de bits compte un octet ?",
+   "bonne": "8",
+   "faux": [
+    "2",
+    "10",
+    "16"
+   ],
+   "explFaux": [
+    "Il en faut plus.",
+    "Le système est binaire.",
+    "Cela fait deux octets."
+   ],
+   "orale": "Un octet peut coder 256 valeurs.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-316",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Qui est souvent considérée comme l’auteure du premier programme informatique ?",
+   "bonne": "Ada Lovelace",
+   "faux": [
+    "Grace Hopper",
+    "Margaret Hamilton",
+    "Hedy Lamarr"
+   ],
+   "explFaux": [
+    "Elle créa des compilateurs bien plus tard.",
+    "Elle travailla sur Apollo.",
+    "Elle est liée à l’étalement de spectre."
+   ],
+   "orale": "Elle écrivit sur la machine de Babbage.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-317",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quel mathématicien britannique aida à décrypter Enigma ?",
+   "bonne": "Alan Turing",
+   "faux": [
+    "John von Neumann",
+    "Claude Shannon",
+    "Charles Babbage"
+   ],
+   "explFaux": [
+    "Il travailla aux États-Unis sur d’autres sujets.",
+    "Il fonda la théorie de l’information.",
+    "Il vécut au 19e siècle."
+   ],
+   "orale": "Turing est un père de l’informatique.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-318",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quelle branche de l’informatique apprend à partir d’exemples ?",
+   "bonne": "L’apprentissage automatique",
+   "faux": [
+    "La compression",
+    "Le chiffrement",
+    "La virtualisation"
+   ],
+   "explFaux": [
+    "Elle réduit la taille.",
+    "Il protège les données.",
+    "Elle simule des machines."
+   ],
+   "orale": "On entraîne un modèle sur des données.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-319",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quelle technologie protège les messages en les rendant illisibles aux tiers ?",
+   "bonne": "Le chiffrement",
+   "faux": [
+    "La compression",
+    "L’indexation",
+    "La sauvegarde"
+   ],
+   "explFaux": [
+    "Elle réduit la taille.",
+    "Elle classe.",
+    "Elle copie."
+   ],
+   "orale": "Seul le destinataire a la clé.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-320",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le nom des débris laissés en orbite ?",
+   "bonne": "Les débris spatiaux",
+   "faux": [
+    "Les météorites",
+    "Les comètes",
+    "Les aurores"
+   ],
+   "explFaux": [
+    "Elles sont naturelles et tombées au sol.",
+    "Elles sont naturelles.",
+    "C’est un phénomène lumineux."
+   ],
+   "orale": "Ils menacent les satellites.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-321",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quelle vitamine est surtout liée à la coagulation du sang ?",
+   "bonne": "La vitamine K",
+   "faux": [
+    "La vitamine C",
+    "La vitamine D",
+    "La vitamine A"
+   ],
+   "explFaux": [
+    "Elle aide notamment au collagène.",
+    "Elle concerne le calcium.",
+    "Elle concerne notamment la vision."
+   ],
+   "orale": "Les légumes verts en apportent.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-322",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quel minéral entre dans l’hémoglobine ?",
+   "bonne": "Le fer",
+   "faux": [
+    "Le calcium",
+    "Le zinc",
+    "L’iode"
+   ],
+   "explFaux": [
+    "Il est surtout dans les os.",
+    "Il n’est pas au centre de l’hémoglobine.",
+    "Il sert à la thyroïde."
+   ],
+   "orale": "Un manque de fer peut causer une anémie.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-323",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quel oligo-élément est nécessaire à la thyroïde ?",
+   "bonne": "L’iode",
+   "faux": [
+    "Le fluor",
+    "Le fer",
+    "Le chrome"
+   ],
+   "explFaux": [
+    "Il concerne surtout les dents.",
+    "Il concerne le sang surtout.",
+    "Il n’est pas le composant des hormones thyroïdiennes."
+   ],
+   "orale": "Le sel iodé aide à en apporter.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-324",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "La tension artérielle se mesure en millimètres de quel métal ?",
+   "bonne": "Mercure",
+   "faux": [
+    "Plomb",
+    "Fer",
+    "Argent"
+   ],
+   "explFaux": [
+    "Ce n’est pas l’unité.",
+    "Ce n’est pas l’unité.",
+    "Ce n’est pas l’unité."
+   ],
+   "orale": "12/8 correspond à 120 sur 80 millimètres de mercure.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-325",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quel arbre fournit l’écorce dont on a tiré un précurseur de l’aspirine ?",
+   "bonne": "Le saule",
+   "faux": [
+    "Le chêne",
+    "Le pin",
+    "Le tilleul"
+   ],
+   "explFaux": [
+    "Il donne des tanins.",
+    "Il donne de la résine.",
+    "Il sert en tisane."
+   ],
+   "orale": "La salicine vient du saule.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-326",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "De quelle plante vient la digitaline ?",
+   "bonne": "La digitale",
+   "faux": [
+    "La belladone",
+    "Le pavot",
+    "La pervenche de Madagascar"
+   ],
+   "explFaux": [
+    "Elle donne l’atropine.",
+    "Il donne la morphine.",
+    "Elle donne des anticancéreux."
+   ],
+   "orale": "La plante est très toxique.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-327",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quelle famille de plantes fixe l’azote de l’air grâce à des bactéries ?",
+   "bonne": "Les légumineuses",
+   "faux": [
+    "Les graminées",
+    "Les rosacées",
+    "Les cactées"
+   ],
+   "explFaux": [
+    "La plupart ne le font pas ainsi.",
+    "Ce n’est pas leur particularité.",
+    "Ce n’est pas leur particularité."
+   ],
+   "orale": "Trèfle, pois et luzerne enrichissent le sol.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-328",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Qu’est-ce qu’un lichen ?",
+   "bonne": "Une association d’un champignon et d’une algue ou cyanobactérie",
+   "faux": [
+    "Une mousse",
+    "Une fougère",
+    "Un insecte"
+   ],
+   "explFaux": [
+    "C’est un végétal différent.",
+    "C’est une plante à spores.",
+    "Ce n’est pas un animal."
+   ],
+   "orale": "Ils renseignent sur la qualité de l’air.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-329",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quel animal est le plus proche cousin vivant de l’homme avec le bonobo ?",
+   "bonne": "Le chimpanzé",
+   "faux": [
+    "Le gorille",
+    "L’orang-outan",
+    "Le gibbon"
+   ],
+   "explFaux": [
+    "Il est un peu plus éloigné.",
+    "Il est plus éloigné.",
+    "Il est plus éloigné."
+   ],
+   "orale": "Nous partageons un ancêtre commun.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-330",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le plus grand reptile vivant ?",
+   "bonne": "Le crocodile marin",
+   "faux": [
+    "Le dragon de Komodo",
+    "Le python réticulé",
+    "La tortue luth"
+   ],
+   "explFaux": [
+    "C’est le plus grand lézard.",
+    "Il est long mais moins lourd.",
+    "Elle est plus légère qu’un grand mâle crocodile."
+   ],
+   "orale": "Il peut dépasser six mètres.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-331",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quel oiseau a la plus grande envergure ?",
+   "bonne": "L’albatros hurleur",
+   "faux": [
+    "Le condor des Andes",
+    "L’aigle royal",
+    "La cigogne"
+   ],
+   "explFaux": [
+    "Son envergure est un peu moindre.",
+    "Elle est bien moindre.",
+    "Elle est bien moindre."
+   ],
+   "orale": "Elle peut dépasser trois mètres.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-332",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quel animal pratique l’écholocation en mer ?",
+   "bonne": "Le dauphin",
+   "faux": [
+    "Le requin",
+    "La tortue",
+    "La méduse"
+   ],
+   "explFaux": [
+    "Il utilise d’autres sens.",
+    "Elle ne le fait pas.",
+    "Elle ne le fait pas."
+   ],
+   "orale": "Il écoute l’écho de ses clics.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-333",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Qui a donné son nom à la loi reliant pression et volume d’un gaz, en France avec Boyle ?",
+   "bonne": "Mariotte",
+   "faux": [
+    "Pascal",
+    "Gay-Lussac",
+    "Avogadro"
+   ],
+   "explFaux": [
+    "La pression porte son nom.",
+    "Sa loi concerne la température.",
+    "Sa loi concerne les molécules."
+   ],
+   "orale": "On parle de loi de Boyle-Mariotte.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-334",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quel savant danois mesura que la lumière a une vitesse finie au 17e siècle ?",
+   "bonne": "Rømer",
+   "faux": [
+    "Tycho Brahe",
+    "Bohr",
+    "Ørsted"
+   ],
+   "explFaux": [
+    "Il mourut en 1601.",
+    "Il est du 20e siècle.",
+    "Il étudia l’électromagnétisme."
+   ],
+   "orale": "Il observa les lunes de Jupiter.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-335",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quel physicien formula les équations de l’électromagnétisme ?",
+   "bonne": "Maxwell",
+   "faux": [
+    "Faraday",
+    "Ohm",
+    "Coulomb"
+   ],
+   "explFaux": [
+    "Il découvrit l’induction expérimentalement.",
+    "Il étudia la résistance.",
+    "Il étudia les charges."
+   ],
+   "orale": "Elles unissent électricité et magnétisme.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-336",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quel principe d’incertitude porte le nom d’un physicien allemand ?",
+   "bonne": "Heisenberg",
+   "faux": [
+    "Planck",
+    "Schrödinger",
+    "Born"
+   ],
+   "explFaux": [
+    "Il introduisit les quanta.",
+    "Son équation décrit la fonction d’onde.",
+    "Il proposa l’interprétation probabiliste."
+   ],
+   "orale": "On ne peut tout connaître avec précision à la fois.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-337",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quelle femme contribua à la découverte de la structure de l’ADN par ses clichés ?",
+   "bonne": "Rosalind Franklin",
+   "faux": [
+    "Marie Curie",
+    "Lise Meitner",
+    "Barbara McClintock"
+   ],
+   "explFaux": [
+    "Elle travailla sur la radioactivité.",
+    "Elle expliqua la fission.",
+    "Elle étudia les gènes mobiles."
+   ],
+   "orale": "La photo 51 est célèbre.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-338",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quelle mathématicienne allemande a un théorème fondamental reliant symétries et conservation ?",
+   "bonne": "Emmy Noether",
+   "faux": [
+    "Sophie Germain",
+    "Maryam Mirzakhani",
+    "Sofia Kovalevskaïa"
+   ],
+   "explFaux": [
+    "Elle était française.",
+    "Elle était iranienne et plus tardive.",
+    "Elle était russe."
+   ],
+   "orale": "Son théorème est central en physique.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-339",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Qui fut la première femme à recevoir la médaille Fields ?",
+   "bonne": "Maryam Mirzakhani",
+   "faux": [
+    "Maryna Viazovska",
+    "Emmy Noether",
+    "Ingrid Daubechies"
+   ],
+   "explFaux": [
+    "Elle fut la deuxième.",
+    "La médaille ne lui fut pas donnée.",
+    "Elle n’a pas eu cette médaille."
+   ],
+   "orale": "Elle la reçut en 2014.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-340",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quelle substance, découverte dans le foie, est la réserve de sucre ?",
+   "bonne": "Le glycogène",
+   "faux": [
+    "Le cholestérol",
+    "L’urée",
+    "La bilirubine"
+   ],
+   "explFaux": [
+    "C’est un lipide.",
+    "C’est un déchet.",
+    "C’est un pigment."
+   ],
+   "orale": "Le foie et les muscles en stockent.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-341",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 1,
+   "question": "Quelle plante aux feuilles piquantes et boules rouges décore Noël ?",
+   "bonne": "Le houx",
+   "faux": [
+    "Le gui",
+    "Le lierre",
+    "Le buis"
+   ],
+   "explFaux": [
+    "Ses boules sont blanches.",
+    "Il a des baies noires.",
+    "Il n’a pas ces boules rouges."
+   ],
+   "orale": "Attention, ses baies sont toxiques.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-342",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 1,
+   "question": "Quelle plante à boules blanches accroche-t-on au Nouvel An ?",
+   "bonne": "Le gui",
+   "faux": [
+    "Le houx",
+    "Le muguet",
+    "La bruyère"
+   ],
+   "explFaux": [
+    "Ses boules sont rouges.",
+    "On l’offre le 1er mai.",
+    "Elle n’a pas ces boules."
+   ],
+   "orale": "On s’embrasse sous le gui.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-343",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 1,
+   "question": "Quel oiseau à gorge rouge est familier des jardins en hiver ?",
+   "bonne": "Le rouge-gorge",
+   "faux": [
+    "La mésange bleue",
+    "Le merle",
+    "La pie"
+   ],
+   "explFaux": [
+    "Elle a surtout du bleu et du jaune.",
+    "Il est noir.",
+    "Elle est noire et blanche."
+   ],
+   "orale": "Il suit souvent le jardinier.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-344",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 1,
+   "question": "Quel oiseau noir au bec jaune chante au printemps ?",
+   "bonne": "Le merle",
+   "faux": [
+    "Le corbeau",
+    "L’étourneau seul",
+    "La corneille"
+   ],
+   "explFaux": [
+    "Son bec est noir.",
+    "Son plumage est tacheté.",
+    "Son bec est noir."
+   ],
+   "orale": "La femelle est brune.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-345",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 1,
+   "question": "Quelle fleur jaune annonce la fin de l’hiver dans les prés ?",
+   "bonne": "La jonquille",
+   "faux": [
+    "Le coquelicot",
+    "Le bleuet",
+    "La rose"
+   ],
+   "explFaux": [
+    "Il fleurit vers l’été.",
+    "Il fleurit en été.",
+    "Elle fleurit plus tard."
+   ],
+   "orale": "On en cueille en mars.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-346",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 1,
+   "question": "Quelle fleur rouge pousse dans les champs de blé ?",
+   "bonne": "Le coquelicot",
+   "faux": [
+    "Le bleuet",
+    "La marguerite",
+    "La violette"
+   ],
+   "explFaux": [
+    "Il est bleu.",
+    "Elle est blanche.",
+    "Elle est violette."
+   ],
+   "orale": "Ses pétales sont fragiles.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-347",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quelle herbe aromatique sert au pistou ?",
+   "bonne": "Le basilic",
+   "faux": [
+    "La ciboulette",
+    "Le romarin",
+    "La sauge"
+   ],
+   "explFaux": [
+    "Elle sert dans d’autres plats.",
+    "Il parfume les grillades.",
+    "Elle parfume d’autres mets."
+   ],
+   "orale": "Le pistou mêle basilic, ail et huile d’olive.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-348",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quelle épice en forme d’étoile donne un goût d’anis au pastis ?",
+   "bonne": "L’anis étoilé",
+   "faux": [
+    "Le clou de girofle",
+    "La cannelle",
+    "La muscade"
+   ],
+   "explFaux": [
+    "Il a une forme de petit clou.",
+    "C’est une écorce.",
+    "C’est une graine ronde."
+   ],
+   "orale": "La réglisse complète souvent le goût.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-349",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quelle maladie des articulations touche beaucoup de personnes âgées ?",
+   "bonne": "L’arthrose",
+   "faux": [
+    "L’asthme",
+    "L’eczéma",
+    "La sinusite"
+   ],
+   "explFaux": [
+    "Il touche la respiration.",
+    "Il touche la peau.",
+    "Elle touche les sinus."
+   ],
+   "orale": "L’usure du cartilage cause des douleurs.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-350",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quelle baisse de l’audition vient souvent avec l’âge ?",
+   "bonne": "La presbyacousie",
+   "faux": [
+    "La presbytie",
+    "La myopie",
+    "L’arythmie"
+   ],
+   "explFaux": [
+    "Elle concerne la vue de près.",
+    "Elle concerne la vue de loin.",
+    "Elle concerne le cœur."
+   ],
+   "orale": "Un bilan auditif aide à la détecter.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-351",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Comment appelle-t-on la difficulté à voir de près avec l’âge ?",
+   "bonne": "La presbytie",
+   "faux": [
+    "La myopie",
+    "Le daltonisme",
+    "La presbyacousie"
+   ],
+   "explFaux": [
+    "On voit mal de loin.",
+    "Il touche les couleurs.",
+    "Elle concerne l’ouïe."
+   ],
+   "orale": "Les lunettes de lecture aident.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-352",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quelle maladie de l’œil liée souvent à la pression abîme le nerf optique ?",
+   "bonne": "Le glaucome",
+   "faux": [
+    "La cataracte",
+    "La conjonctivite",
+    "L’orgelet"
+   ],
+   "explFaux": [
+    "Elle opacifie le cristallin.",
+    "C’est une inflammation de surface.",
+    "C’est un bouton de la paupière."
+   ],
+   "orale": "Un dépistage régulier est utile.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-353",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Que désigne l’AVC ?",
+   "bonne": "Un accident vasculaire cérébral",
+   "faux": [
+    "Une maladie des os",
+    "Une allergie",
+    "Une infection de la peau"
+   ],
+   "explFaux": [
+    "Ce n’est pas cela.",
+    "Ce n’est pas cela.",
+    "Ce n’est pas cela."
+   ],
+   "orale": "Bouche déformée ou bras faible : appeler le 15 sans attendre.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-354",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 1,
+   "question": "Quel numéro appelle-t-on pour le SAMU en France ?",
+   "bonne": "Le 15",
+   "faux": [
+    "Le 17",
+    "Le 18",
+    "Le 36 15"
+   ],
+   "explFaux": [
+    "C’est la police.",
+    "Ce sont les pompiers.",
+    "C’était le Minitel."
+   ],
+   "orale": "Le 112 marche aussi en Europe.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-355",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 1,
+   "question": "Quel numéro d’urgence fonctionne partout dans l’Union européenne ?",
+   "bonne": "Le 112",
+   "faux": [
+    "Le 911",
+    "Le 999",
+    "Le 12"
+   ],
+   "explFaux": [
+    "C’est aux États-Unis.",
+    "C’est au Royaume-Uni notamment.",
+    "C’était les renseignements."
+   ],
+   "orale": "Il est gratuit.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-356",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quelle planète appelle-t-on l’étoile du Berger ?",
+   "bonne": "Vénus",
+   "faux": [
+    "Mars",
+    "Jupiter",
+    "Sirius"
+   ],
+   "explFaux": [
+    "Elle est rougeâtre.",
+    "Elle est brillante mais n’a pas ce surnom.",
+    "C’est une étoile."
+   ],
+   "orale": "Elle brille au crépuscule ou à l’aube.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-357",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quelle pluie d’étoiles filantes observe-t-on en août ?",
+   "bonne": "Les Perséides",
+   "faux": [
+    "Les Géminides",
+    "Les Léonides",
+    "Les Quadrantides"
+   ],
+   "explFaux": [
+    "Elles ont lieu en décembre.",
+    "Elles ont lieu en novembre.",
+    "Elles ont lieu en janvier."
+   ],
+   "orale": "On les appelle aussi les larmes de saint Laurent.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-358",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quel insecte chante l’été dans le Midi ?",
+   "bonne": "La cigale",
+   "faux": [
+    "La coccinelle",
+    "Le bourdon",
+    "La libellule"
+   ],
+   "explFaux": [
+    "Elle ne chante pas.",
+    "Il bourdonne.",
+    "Elle ne chante pas."
+   ],
+   "orale": "Seul le mâle chante.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-359",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quelle chenille en procession est urticante dans les pins ?",
+   "bonne": "La processionnaire du pin",
+   "faux": [
+    "Le ver à soie",
+    "La piéride du chou",
+    "La chenille du machaon"
+   ],
+   "explFaux": [
+    "Il vit sur le mûrier.",
+    "Elle vit sur les choux.",
+    "Elle vit sur les ombellifères."
+   ],
+   "orale": "Il ne faut pas la toucher.",
+   "detail": ""
+  },
+  {
+   "id": "CLA-SCI-360",
+   "theme": "TH_CLA_SCI",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 2,
+   "question": "Quel serpent venimeux peut-on rencontrer en France ?",
+   "bonne": "La vipère",
+   "faux": [
+    "La couleuvre à collier",
+    "L’orvet",
+    "Le python"
+   ],
+   "explFaux": [
+    "Elle n’est pas dangereuse.",
+    "C’est un lézard sans pattes.",
+    "Il n’est pas sauvage chez nous."
+   ],
+   "orale": "En cas de morsure, appeler le 15.",
    "detail": ""
   },
   {
