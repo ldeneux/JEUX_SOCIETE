@@ -5,7 +5,7 @@ import type { Tranche } from './config';
 import type { EtatTr } from './etat';
 import { cibles, courant, joueurDe } from './regles';
 
-export interface JoueurTrVue { id: string; pseudo: string; ia: boolean; courant: boolean; tranche: Tranche | null; bonnes: number; posees: number; valides: number; parTheme: Record<string, number>; attendu: boolean }
+export interface JoueurTrVue { id: string; pseudo: string; ia: boolean; courant: boolean; tranche: Tranche | null; bonnes: number; posees: number; valides: number; parTheme: Record<string, number>; gemmes: string[]; attendu: boolean }
 export interface ThemeVue { id: string; nom: string; emoji?: string; couleur?: string; image?: string }
 export interface RevelationVue {
   bonne: number; reponse: number | null; correct: boolean; orale: string; detail: string; expl: string[]; image?: string;
@@ -40,7 +40,7 @@ export function infos(d: EtatTr): InfosTr {
     courantId: cour, restant: restants[d.phase] ?? 0,
     joueurs: d.joueurs.map((j) => ({
       id: j.id, pseudo: j.pseudo, ia: j.ia, courant: j.id === cour, tranche: j.tranche, bonnes: j.bonnes, posees: j.posees,
-      valides: j.valides.length, parTheme: j.parTheme, attendu: attendusA.includes(j.id),
+      valides: j.valides.length, parTheme: j.parTheme, gemmes: j.valides, attendu: attendusA.includes(j.id),
     })),
     theme: themeCourant ? themeVue(themeCourant) : null,
     propositions: d.propositions.map((id) => b.themes.find((t) => t.id === id)).filter((t): t is ThemeTr => !!t).map(themeVue),

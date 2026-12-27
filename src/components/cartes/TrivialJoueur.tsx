@@ -4,10 +4,10 @@ import type { VueJoueur } from '@/lib/jeux/contract';
 import { appeler } from '@/lib/client/api';
 import { LIBELLE_TRANCHE, TRANCHES } from '@/lib/jeux/trivial/config';
 import type { DonneesTrivialJoueur } from '@/lib/jeux/trivial/vues';
-import { categoriesDe } from '@/lib/jeux/trivial/editions';
 import css from './cartes.module.css';
 import { useDecompte } from './decompte';
 import tr from './trivial.module.css';
+import { PanneauCouronne } from './CouronneGemmes';
 
 /** Écran joueur du Quiz : tranche d'âge, choix du thème, quatre grosses réponses à son tour, puis la révélation. */
 export function TrivialJoueur({ code, vue, version }: { code: string; vue: VueJoueur; version: number }) {
@@ -32,11 +32,16 @@ export function TrivialJoueur({ code, vue, version }: { code: string; vue: VueJo
   const moiJ = u.joueurs.find((j) => j.id === m.id)!;
   const rev = u.revelation;
   const th = u.theme;
+  const neuve = rev?.correct && m.monTour && th && moiJ.parTheme[th.id] === u.objectif ? th.id : null;
   const message = fin ? (u.fin!.vainqueurs.includes(m.id) ? 'Tu as gagné !' : 'Partie terminée')
     : u.phase === 'age' ? (m.tranche ? 'Merci ! On attend les autres…' : 'Choisis ta tranche d’âge : tes questions seront à ta portée.')
     : u.phase === 'theme' ? (m.monTour ? 'À toi : choisis un thème.' : `${cour?.pseudo ?? '…'} choisit un thème`)
     : u.phase === 'question' ? (m.monTour ? 'À toi : choisis ta réponse.' : `Au tour de ${cour?.pseudo ?? '…'} : écoute la question.`)
     : rev ? (rev.correct ? 'Bonne réponse !' : rev.reponse === null ? 'Temps écoulé' : 'Pas cette fois') : '';
+
+  // Ma couronne : une gemme par thème validé. Pendant la question, elle passe sous les réponses pour les garder à l'écran
+  const couronne = <PanneauCouronne themes={u.themes} joueur={moiJ} objectif={u.objectif} partsRequises={u.partsRequises} neuve={neuve} titre="Ma couronne" compact />;
+  const enQuestion = u.phase === 'question' && !fin;
 
   return (
     <div className={css.racine}>
@@ -57,8 +62,7 @@ export function TrivialJoueur({ code, vue, version }: { code: string; vue: VueJo
             ))}
           </div>
         )}
-        {/* Les 6 catégories de l'édition, avec leurs couleurs */}
-        <div className={tr.categories}>{categoriesDe(u.edition).map((c) => <span key={c.nom} style={{ background: c.couleur }}>{c.nom}</span>)}</div>
+        {!enQuestion && couronne}
 
         <div className={css.message} role="status">{message}</div>
         {erreur && <div className={css.erreur} role="alert">{erreur}</div>}
@@ -119,6 +123,8 @@ export function TrivialJoueur({ code, vue, version }: { code: string; vue: VueJo
         {rev && m.monTour && !fin && (
           <div className={css.actions}><button type="button" className={`${css.bouton} ${css.or}`} disabled={envoi} onClick={() => void envoyer('suite', true)}>Question suivante</button></div>
         )}
+
+        {enQuestion && couronne}
 
         <div className={css.journal}>{u.journal.slice(0, 3).map((l) => <div key={l.n}>{l.texte}</div>)}</div>
       </div>

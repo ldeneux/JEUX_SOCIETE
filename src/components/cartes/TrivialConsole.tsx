@@ -6,6 +6,7 @@ import type { InfosTr } from '@/lib/jeux/trivial/vues';
 import css from './cartes.module.css';
 import { useDecompte } from './decompte';
 import tr from './trivial.module.css';
+import { Couronne, PanneauCouronne } from './CouronneGemmes';
 
 /** Console du Quiz : la question en grand (lue à voix haute), les joueurs et leur avancée, la révélation avec l'explication. Jamais la bonne réponse avant la révélation. */
 export function TrivialConsole({ vue }: { vue: VueConsole; secondes?: number | null }) {
@@ -16,6 +17,9 @@ export function TrivialConsole({ vue }: { vue: VueConsole; secondes?: number | n
   const cour = u.joueurs.find((j) => j.courant);
   const rev = u.revelation;
   const th = u.theme;
+  // Gemme tout juste obtenue : la bonne réponse vient d'atteindre l'objectif du thème
+  const neuve = rev?.correct && th && cour && cour.parTheme[th.id] === u.objectif ? th.id : null;
+  const avecCouronne = !!cour && u.phase !== 'age';
 
   return (
     <div className={css.racine}>
@@ -26,12 +30,14 @@ export function TrivialConsole({ vue }: { vue: VueConsole; secondes?: number | n
           {u.phase !== 'age' && !u.fin && <span className={`${css.timer}${reste < 10 && u.phase === 'question' ? ` ${css.urgent}` : ''}`}>⏱ {Math.ceil(reste)} s{cour ? ` · ${cour.pseudo}` : ''}</span>}
         </div>
 
-        <div style={{ display: 'grid', gap: '1rem', alignContent: 'start', maxWidth: 1100, width: '100%', margin: '0 auto' }}>
+        <div className={avecCouronne ? tr.plateau : tr.seul}>
+        <div style={{ display: 'grid', gap: '1rem', alignContent: 'start', minWidth: 0 }}>
           <div className={tr.joueursQ}>
             {u.joueurs.map((j) => (
               <div key={j.id} className={`${tr.joueurQ}${j.courant ? ` ${tr.courant}` : ''}`}>
                 <b>{j.ia ? '🤖 ' : ''}{j.pseudo}{j.courant ? ' ◀' : ''}</b>
                 <small>{j.tranche ? LIBELLE_TRANCHE[j.tranche].split(' · ')[0] : '…'} · {j.bonnes} ✓ · {j.valides}/{u.partsRequises} thème{u.partsRequises > 1 ? 's' : ''}</small>
+                <Couronne themes={u.themes} joueur={j} largeur={96} />
               </div>
             ))}
           </div>
@@ -85,6 +91,8 @@ export function TrivialConsole({ vue }: { vue: VueConsole; secondes?: number | n
               {rev.detail && <div className={tr.plus}>{rev.detail}</div>}
             </div>
           )}
+        </div>
+        {avecCouronne && <PanneauCouronne themes={u.themes} joueur={cour} objectif={u.objectif} partsRequises={u.partsRequises} neuve={neuve} titre={`La couronne de ${cour.pseudo}`} />}
         </div>
 
         <div className={css.consoleBas}>
