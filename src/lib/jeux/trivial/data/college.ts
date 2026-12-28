@@ -16706,6 +16706,2766 @@ export const BANQUE_COLLEGE: Banque = {
    "orale": "Souvent dans un registre polémique.",
    "detail": "Édition Collège (3E) — Français (3e - Brevet)",
    "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-5E-001",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Combien font (-3) + (-5) ?",
+   "bonne": "-8",
+   "faux": [
+    "8",
+    "-2",
+    "2"
+   ],
+   "explFaux": [
+    "Signe faux.",
+    "Différence.",
+    "Signe faux."
+   ],
+   "orale": "On additionne deux nombres négatifs : le résultat est négatif.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-002",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Combien font 7 + (-4) ?",
+   "bonne": "3",
+   "faux": [
+    "-3",
+    "11",
+    "-11"
+   ],
+   "explFaux": [
+    "Signe faux.",
+    "Somme.",
+    "Somme négative."
+   ],
+   "orale": "7 est plus grand que 4 en distance à zéro, le résultat est positif.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-003",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Combien font (-6) + 6 ?",
+   "bonne": "0",
+   "faux": [
+    "12",
+    "-12",
+    "6"
+   ],
+   "explFaux": [
+    "Double.",
+    "Double négatif.",
+    "Faux."
+   ],
+   "orale": "Deux nombres opposés ont une somme nulle.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-004",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est l'opposé de 12 ?",
+   "bonne": "-12",
+   "faux": [
+    "1/12",
+    "0",
+    "24"
+   ],
+   "explFaux": [
+    "C'est l'inverse.",
+    "Nul.",
+    "Double."
+   ],
+   "orale": "On change simplement le signe.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-005",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est l'opposé de -8 ?",
+   "bonne": "8",
+   "faux": [
+    "-8",
+    "0",
+    "1/8"
+   ],
+   "explFaux": [
+    "Inchangé.",
+    "Nul.",
+    "Inverse."
+   ],
+   "orale": "L'opposé d'un négatif est positif.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-006",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Dans un calcul sans parenthèses, quelle opération est prioritaire ?",
+   "bonne": "La multiplication",
+   "faux": [
+    "L'addition",
+    "La soustraction",
+    "Aucune"
+   ],
+   "explFaux": [
+    "Secondaire.",
+    "Secondaire.",
+    "Faux."
+   ],
+   "orale": "Multiplication et division passent avant addition et soustraction.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-007",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Combien font 2 + 3 × 4 ?",
+   "bonne": "14",
+   "faux": [
+    "20",
+    "24",
+    "9"
+   ],
+   "explFaux": [
+    "(2+3)×4.",
+    "2×3×4.",
+    "2+3+4."
+   ],
+   "orale": "On calcule d'abord 3 × 4 = 12, puis 2 + 12 = 14.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-008",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Combien font (2 + 3) × 4 ?",
+   "bonne": "20",
+   "faux": [
+    "14",
+    "24",
+    "10"
+   ],
+   "explFaux": [
+    "Sans parenthèses.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Les parenthèses sont prioritaires : 5 × 4 = 20.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-009",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Combien font 10 - 2 × 3 ?",
+   "bonne": "4",
+   "faux": [
+    "24",
+    "8",
+    "16"
+   ],
+   "explFaux": [
+    "(10-2)×3.",
+    "10-2.",
+    "10+6."
+   ],
+   "orale": "D'abord 2 × 3 = 6, puis 10 - 6 = 4.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-010",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Combien vaut la somme des angles d'un triangle ?",
+   "bonne": "180°",
+   "faux": [
+    "90°",
+    "360°",
+    "100°"
+   ],
+   "explFaux": [
+    "Un angle droit.",
+    "Quadrilatère.",
+    "Faux."
+   ],
+   "orale": "Propriété fondamentale valable pour tous les triangles.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-011",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Combien mesure chaque angle d'un triangle équilatéral ?",
+   "bonne": "60°",
+   "faux": [
+    "45°",
+    "90°",
+    "30°"
+   ],
+   "explFaux": [
+    "Triangle rectangle isocèle.",
+    "Angle droit.",
+    "Trop petit."
+   ],
+   "orale": "180° ÷ 3 = 60°.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-012",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Si un triangle a deux angles de 50°, combien mesure le troisième ?",
+   "bonne": "80°",
+   "faux": [
+    "100°",
+    "50°",
+    "130°"
+   ],
+   "explFaux": [
+    "Somme des deux.",
+    "Faux.",
+    "180 - 50."
+   ],
+   "orale": "180 - (50 + 50) = 80°.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-013",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Combien font 1/3 + 1/3 ?",
+   "bonne": "2/3",
+   "faux": [
+    "2/6",
+    "1/6",
+    "1"
+   ],
+   "explFaux": [
+    "Erreur sur dénominateur.",
+    "Faux.",
+    "3/3."
+   ],
+   "orale": "Même dénominateur : on additionne les numérateurs.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-014",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Combien font 5/7 - 2/7 ?",
+   "bonne": "3/7",
+   "faux": [
+    "3/0",
+    "7/7",
+    "2/7"
+   ],
+   "explFaux": [
+    "Impossible.",
+    "1.",
+    "Faux."
+   ],
+   "orale": "On soustrait les numérateurs : 5 - 2 = 3.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-015",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle fraction est égale à 1/2 ?",
+   "bonne": "2/4",
+   "faux": [
+    "1/4",
+    "2/3",
+    "3/4"
+   ],
+   "explFaux": [
+    "Un quart.",
+    "Deux tiers.",
+    "Trois quarts."
+   ],
+   "orale": "On multiplie haut et bas par 2.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-016",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Combien font 2 × 3/5 ?",
+   "bonne": "6/5",
+   "faux": [
+    "6/10",
+    "5/5",
+    "2/15"
+   ],
+   "explFaux": [
+    "Dénominateur multiplié à tort.",
+    "1.",
+    "Faux."
+   ],
+   "orale": "On multiplie uniquement le numérateur par 2.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-017",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le périmètre d'un triangle de côtés 4 cm, 5 cm et 6 cm ?",
+   "bonne": "15 cm",
+   "faux": [
+    "12 cm",
+    "20 cm",
+    "30 cm"
+   ],
+   "explFaux": [
+    "Erreur.",
+    "Erreur.",
+    "Produit."
+   ],
+   "orale": "4 + 5 + 6 = 15 cm.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-018",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle est l'aire d'un rectangle de 7 cm sur 5 cm ?",
+   "bonne": "35 cm²",
+   "faux": [
+    "24 cm²",
+    "12 cm²",
+    "70 cm²"
+   ],
+   "explFaux": [
+    "Périmètre.",
+    "Somme.",
+    "Double."
+   ],
+   "orale": "Longueur × largeur = 7 × 5 = 35 cm².",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-019",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Combien de côtés a un parallélogramme ?",
+   "bonne": "4",
+   "faux": [
+    "3",
+    "5",
+    "6"
+   ],
+   "explFaux": [
+    "Triangle.",
+    "Pentagone.",
+    "Hexagone."
+   ],
+   "orale": "C'est un quadrilatère particulier.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-020",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Dans un parallélogramme, les côtés opposés sont :",
+   "bonne": "Parallèles et de même longueur",
+   "faux": [
+    "Perpendiculaires",
+    "Inégaux",
+    "Courbes"
+   ],
+   "explFaux": [
+    "Rectangle/carré.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Propriété caractéristique du parallélogramme.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-021",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Un parallélogramme qui a un angle droit est :",
+   "bonne": "Un rectangle",
+   "faux": [
+    "Un trapèze",
+    "Un triangle",
+    "Un pentagone"
+   ],
+   "explFaux": [
+    "Faux.",
+    "3 côtés.",
+    "5 côtés."
+   ],
+   "orale": "Ses quatre angles sont alors droits.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-022",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Un parallélogramme qui a ses 4 côtés de même longueur est :",
+   "bonne": "Un losange",
+   "faux": [
+    "Un rectangle",
+    "Un trapèze",
+    "Un cercle"
+   ],
+   "explFaux": [
+    "Côtés opposés égaux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "S'il a en plus un angle droit, c'est un carré.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-023",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est l'effectif total de la série : 2, 4, 4, 7, 9 ?",
+   "bonne": "5",
+   "faux": [
+    "26",
+    "4",
+    "9"
+   ],
+   "explFaux": [
+    "Somme.",
+    "Valeur répétée.",
+    "Maximum."
+   ],
+   "orale": "Il y a 5 valeurs dans la série.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-024",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Dans un repère, comment appelle-t-on l'axe horizontal ?",
+   "bonne": "L'axe des abscisses",
+   "faux": [
+    "L'axe des ordonnées",
+    "L'axe vertical",
+    "L'origine"
+   ],
+   "explFaux": [
+    "Axe vertical.",
+    "Axe vertical.",
+    "Point (0;0)."
+   ],
+   "orale": "L'abscisse (x) se lit horizontalement.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-025",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Dans un repère, comment appelle-t-on l'axe vertical ?",
+   "bonne": "L'axe des ordonnées",
+   "faux": [
+    "L'axe des abscisses",
+    "L'axe horizontal",
+    "L'origine"
+   ],
+   "explFaux": [
+    "Horizontal.",
+    "Horizontal.",
+    "Point (0;0)."
+   ],
+   "orale": "L'ordonnée (y) se lit verticalement.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-026",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le résultat de 5a + 3a ?",
+   "bonne": "8a",
+   "faux": [
+    "8a²",
+    "15a",
+    "2a"
+   ],
+   "explFaux": [
+    "Erreur sur l'exposant.",
+    "Produit.",
+    "Soustraction."
+   ],
+   "orale": "On additionne les coefficients : 5 + 3 = 8.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-027",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Si x = 4, combien vaut x + 6 ?",
+   "bonne": "10",
+   "faux": [
+    "24",
+    "2",
+    "46"
+   ],
+   "explFaux": [
+    "4 × 6.",
+    "6 - 4.",
+    "Concaténation."
+   ],
+   "orale": "4 + 6 = 10.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-028",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Si x = 3, combien vaut 5x ?",
+   "bonne": "15",
+   "faux": [
+    "8",
+    "53",
+    "2"
+   ],
+   "explFaux": [
+    "5 + 3.",
+    "Concaténation.",
+    "5 - 3."
+   ],
+   "orale": "5x signifie 5 × x = 5 × 3 = 15.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-029",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le plus grand nombre entre -2 et -7 ?",
+   "bonne": "-2",
+   "faux": [
+    "-7",
+    "Égaux",
+    "Impossible"
+   ],
+   "explFaux": [
+    "Plus petit.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "-2 est plus proche de 0 sur la droite graduée.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-030",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Combien font 100 % d'un nombre ?",
+   "bonne": "Le nombre entier",
+   "faux": [
+    "La moitié",
+    "Le quart",
+    "Le double"
+   ],
+   "explFaux": [
+    "50 %.",
+    "25 %.",
+    "200 %."
+   ],
+   "orale": "100/100 = 1.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-031",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Combien font 10 % de 90 ?",
+   "bonne": "9",
+   "faux": [
+    "90",
+    "0,9",
+    "18"
+   ],
+   "explFaux": [
+    "100 %.",
+    "1 %.",
+    "20 %."
+   ],
+   "orale": "Prendre 10 % revient à diviser par 10.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-032",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel solide possède deux bases circulaires parallèles ?",
+   "bonne": "Un cylindre",
+   "faux": [
+    "Un cône",
+    "Un cube",
+    "Une pyramide"
+   ],
+   "explFaux": [
+    "Une seule base.",
+    "Bases carrées.",
+    "Une seule base."
+   ],
+   "orale": "Cylindre de révolution.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-033",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le double de -4 ?",
+   "bonne": "-8",
+   "faux": [
+    "8",
+    "-2",
+    "0"
+   ],
+   "explFaux": [
+    "Signe faux.",
+    "Moitié.",
+    "Faux."
+   ],
+   "orale": "2 × (-4) = -8.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-034",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Combien font 18 ÷ 3 + 2 ?",
+   "bonne": "8",
+   "faux": [
+    "3,6",
+    "12",
+    "5"
+   ],
+   "explFaux": [
+    "18 ÷ 5.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "D'abord 18 ÷ 3 = 6, puis 6 + 2 = 8.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-035",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel nombre est un multiple de 6 ?",
+   "bonne": "24",
+   "faux": [
+    "14",
+    "20",
+    "16"
+   ],
+   "explFaux": [
+    "Pas divisible par 6.",
+    "Pas divisible par 6.",
+    "Pas divisible par 6."
+   ],
+   "orale": "6 × 4 = 24.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-036",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel nombre est un diviseur de 20 ?",
+   "bonne": "5",
+   "faux": [
+    "6",
+    "8",
+    "12"
+   ],
+   "explFaux": [
+    "Reste 2.",
+    "Reste 4.",
+    "Reste 8."
+   ],
+   "orale": "20 ÷ 5 = 4.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-037",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle est la moitié de 3/4 ?",
+   "bonne": "3/8",
+   "faux": [
+    "3/2",
+    "1/4",
+    "6/8"
+   ],
+   "explFaux": [
+    "Double.",
+    "Faux.",
+    "Égal à 3/4."
+   ],
+   "orale": "On divise par 2 en multipliant le dénominateur par 2.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-038",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Combien de degrés mesure un angle plat ?",
+   "bonne": "180°",
+   "faux": [
+    "90°",
+    "360°",
+    "45°"
+   ],
+   "explFaux": [
+    "Droit.",
+    "Tour complet.",
+    "Demi-droit."
+   ],
+   "orale": "Correspond à deux angles droits.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-039",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Dans la symétrie centrale, la figure tourne d'un demi-tour autour d'un :",
+   "bonne": "Point (centre)",
+   "faux": [
+    "Axe (droite)",
+    "Plan",
+    "Cercle"
+   ],
+   "explFaux": [
+    "Symétrie axiale.",
+    "3D.",
+    "Faux."
+   ],
+   "orale": "Rotation de 180° autour d'un point.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-040",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Combien font 0,5 + 1/2 ?",
+   "bonne": "1",
+   "faux": [
+    "0,7",
+    "1/4",
+    "2"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Moitié.",
+    "Double."
+   ],
+   "orale": "0,5 = 1/2, donc 0,5 + 0,5 = 1.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-041",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Combien font (-8) - (-3) ?",
+   "bonne": "-5",
+   "faux": [
+    "-11",
+    "5",
+    "11"
+   ],
+   "explFaux": [
+    "Addition.",
+    "Signe faux.",
+    "Signe faux."
+   ],
+   "orale": "Soustraire -3 revient à ajouter +3 : -8 + 3 = -5.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-042",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Combien font 4 - 9 ?",
+   "bonne": "-5",
+   "faux": [
+    "5",
+    "13",
+    "-13"
+   ],
+   "explFaux": [
+    "Signe faux.",
+    "Somme.",
+    "Somme négative."
+   ],
+   "orale": "9 - 4 = 5, et comme 4 < 9 le résultat est négatif.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-043",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Combien font (-12) + 7 - (-2) ?",
+   "bonne": "-3",
+   "faux": [
+    "-7",
+    "3",
+    "-17"
+   ],
+   "explFaux": [
+    "Oubli du -(-2).",
+    "Signe faux.",
+    "Faux."
+   ],
+   "orale": "-12 + 7 = -5, puis -5 + 2 = -3.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-044",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Combien font 20 - (6 + 4 × 2) ?",
+   "bonne": "6",
+   "faux": [
+    "0",
+    "12",
+    "10"
+   ],
+   "explFaux": [
+    "10×2.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Dans la parenthèse : 6 + 8 = 14 ; puis 20 - 14 = 6.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-045",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Combien font 1/4 + 3/8 ?",
+   "bonne": "5/8",
+   "faux": [
+    "4/12",
+    "4/8",
+    "1/2"
+   ],
+   "explFaux": [
+    "Erreur.",
+    "2/8 + 2/8.",
+    "4/8."
+   ],
+   "orale": "1/4 = 2/8 ; 2/8 + 3/8 = 5/8.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-046",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Combien font 2/3 + 1/6 ?",
+   "bonne": "5/6",
+   "faux": [
+    "3/9",
+    "3/6",
+    "1/2"
+   ],
+   "explFaux": [
+    "Erreur.",
+    "1/2.",
+    "3/6."
+   ],
+   "orale": "2/3 = 4/6 ; 4/6 + 1/6 = 5/6.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-047",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Combien font 7/10 - 2/5 ?",
+   "bonne": "3/10",
+   "faux": [
+    "5/5",
+    "5/10",
+    "1/2"
+   ],
+   "explFaux": [
+    "1.",
+    "1/2.",
+    "5/10."
+   ],
+   "orale": "2/5 = 4/10 ; 7/10 - 4/10 = 3/10.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-048",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le résultat de 5/6 × 3/5 ?",
+   "bonne": "1/2",
+   "faux": [
+    "15/11",
+    "8/11",
+    "3/2"
+   ],
+   "explFaux": [
+    "Erreur.",
+    "Somme.",
+    "Inversé."
+   ],
+   "orale": "Simplification par 5 → 3/6 = 1/2.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-049",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel nombre est premier parmi les suivants ?",
+   "bonne": "23",
+   "faux": [
+    "21",
+    "25",
+    "27"
+   ],
+   "explFaux": [
+    "3×7.",
+    "5×5.",
+    "3×9."
+   ],
+   "orale": "23 n'a que 1 et 23 comme diviseurs.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-050",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la décomposition en facteurs premiers de 12 ?",
+   "bonne": "2² × 3",
+   "faux": [
+    "4 × 3",
+    "2 × 6",
+    "1 × 12"
+   ],
+   "explFaux": [
+    "4 n'est pas premier.",
+    "6 n'est pas premier.",
+    "1 n'est pas premier."
+   ],
+   "orale": "2 et 3 sont premiers.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-051",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Développe : 3(x + 4).",
+   "bonne": "3x + 12",
+   "faux": [
+    "3x + 4",
+    "3x + 7",
+    "x + 12"
+   ],
+   "explFaux": [
+    "Oubli de 3×4.",
+    "3+4.",
+    "Oubli de 3×x."
+   ],
+   "orale": "Distributivité simple : 3×x + 3×4.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-052",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Développe : 5(2x - 1).",
+   "bonne": "10x - 5",
+   "faux": [
+    "10x - 1",
+    "7x - 5",
+    "10x + 5"
+   ],
+   "explFaux": [
+    "Oubli sur -1.",
+    "5+2.",
+    "Signe faux."
+   ],
+   "orale": "5×2x - 5×1 = 10x - 5.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-053",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Factorise : 6x + 9.",
+   "bonne": "3(2x + 3)",
+   "faux": [
+    "3(2x + 9)",
+    "6(x + 3)",
+    "9(x + 1)"
+   ],
+   "explFaux": [
+    "Oubli de diviser 9.",
+    "6 ne divise pas 9.",
+    "9 ne divise pas 6."
+   ],
+   "orale": "Facteur commun 3.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-054",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Si x = -2, combien vaut 3x + 10 ?",
+   "bonne": "4",
+   "faux": [
+    "16",
+    "-4",
+    "14"
+   ],
+   "explFaux": [
+    "Oubli du signe.",
+    "Signe faux.",
+    "Faux."
+   ],
+   "orale": "3 × (-2) + 10 = -6 + 10 = 4.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-055",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Dans un triangle rectangle, un angle aigu mesure 35°. Combien mesure l'autre ?",
+   "bonne": "55°",
+   "faux": [
+    "65°",
+    "45°",
+    "90°"
+   ],
+   "explFaux": [
+    "Erreur.",
+    "Erreur.",
+    "Angle droit."
+   ],
+   "orale": "90° - 35° = 55°.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-056",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Un triangle de côtés 3 cm, 4 cm et 8 cm peut-il exister ?",
+   "bonne": "Non (inégalité triangulaire)",
+   "faux": [
+    "Oui",
+    "Seulement s'il est rectangle",
+    "Seulement s'il est isocèle"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "3 + 4 = 7 < 8 : le triangle est impossible.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-057",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le volume d'un prisme droit d'aire de base 10 cm² et de hauteur 6 cm ?",
+   "bonne": "60 cm³",
+   "faux": [
+    "16 cm³",
+    "30 cm³",
+    "20 cm³"
+   ],
+   "explFaux": [
+    "Somme.",
+    "Divisé par 2.",
+    "Faux."
+   ],
+   "orale": "Volume = Aire de base × hauteur.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-058",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le volume d'un cylindre de rayon 2 cm et hauteur 5 cm ?",
+   "bonne": "20π cm³",
+   "faux": [
+    "10π cm³",
+    "40π cm³",
+    "4π cm³"
+   ],
+   "explFaux": [
+    "Périmètre×h.",
+    "Double.",
+    "Base seule."
+   ],
+   "orale": "V = π × r² × h = π × 4 × 5 = 20π.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-059",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est l'effectif de la valeur 5 dans la série : 2, 5, 3, 5, 8, 5 ?",
+   "bonne": "3",
+   "faux": [
+    "6",
+    "15",
+    "5"
+   ],
+   "explFaux": [
+    "Effectif total.",
+    "Somme.",
+    "Valeur."
+   ],
+   "orale": "Le nombre 5 apparaît 3 fois.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-060",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la fréquence (en %) de 12 élèves sur une classe de 24 ?",
+   "bonne": "50 %",
+   "faux": [
+    "25 %",
+    "12 %",
+    "40 %"
+   ],
+   "explFaux": [
+    "Quart.",
+    "Nombre brut.",
+    "Faux."
+   ],
+   "orale": "12/24 = 0,5 = 50 %.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-061",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Un objet passe de 50 € à 60 €. Quel est le pourcentage d'augmentation ?",
+   "bonne": "20 %",
+   "faux": [
+    "10 %",
+    "15 %",
+    "25 %"
+   ],
+   "explFaux": [
+    "Montant brut.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "+10 € sur 50 € = 10/50 = 20 %.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-062",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est l'aire d'un parallélogramme de base 9 cm et hauteur 4 cm ?",
+   "bonne": "36 cm²",
+   "faux": [
+    "13 cm²",
+    "18 cm²",
+    "26 cm²"
+   ],
+   "explFaux": [
+    "Somme.",
+    "Divisé par 2.",
+    "Périmètre."
+   ],
+   "orale": "Base × hauteur = 9 × 4 = 36 cm².",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-063",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Dans un parallélogramme ABCD, les diagonales [AC] et [BD] :",
+   "bonne": "Se coupent en leur milieu",
+   "faux": [
+    "Sont toujours perpendiculaires",
+    "Sont toujours égales",
+    "Ne se coupent pas"
+   ],
+   "explFaux": [
+    "Losange.",
+    "Rectangle.",
+    "Faux."
+   ],
+   "orale": "Propriété caractéristique du parallélogramme.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-064",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Que vaut le périmètre d'un losange de côté 6,5 cm ?",
+   "bonne": "26 cm",
+   "faux": [
+    "13 cm",
+    "42,25 cm",
+    "19,5 cm"
+   ],
+   "explFaux": [
+    "2 côtés.",
+    "Aire approchée.",
+    "3 côtés."
+   ],
+   "orale": "4 × 6,5 = 26 cm.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-065",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la conversion de 1,2 h en minutes ?",
+   "bonne": "72 min",
+   "faux": [
+    "120 min",
+    "80 min",
+    "62 min"
+   ],
+   "explFaux": [
+    "Base 100 fausse.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "1 h = 60 min et 0,2 h = 12 min → 72 min.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-066",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Si une voiture roule à 90 km/h pendant 2 h 30, quelle distance parcourt-elle ?",
+   "bonne": "225 km",
+   "faux": [
+    "180 km",
+    "207 km",
+    "270 km"
+   ],
+   "explFaux": [
+    "2 h.",
+    "Base 100 fausse.",
+    "3 h."
+   ],
+   "orale": "90 × 2,5 = 225 km.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-067",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Combien font (-1) + (-1) + (-1) + (-1) ?",
+   "bonne": "-4",
+   "faux": [
+    "4",
+    "0",
+    "-1"
+   ],
+   "explFaux": [
+    "Signe faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Quatre fois -1 donne -4.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-068",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la moyenne de 8, 12, 14 et 18 ?",
+   "bonne": "13",
+   "faux": [
+    "12",
+    "14",
+    "13,5"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "(8+12+14+18) ÷ 4 = 52 ÷ 4 = 13.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-069",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la médiane de la série ordonnée : 3, 7, 9, 15, 21 ?",
+   "bonne": "9",
+   "faux": [
+    "7",
+    "11",
+    "15"
+   ],
+   "explFaux": [
+    "2e.",
+    "Moyenne.",
+    "4e."
+   ],
+   "orale": "C'est la 3e valeur sur 5.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-070",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Une échelle 1/50 000 signifie que 1 cm sur le plan représente :",
+   "bonne": "500 m",
+   "faux": [
+    "50 m",
+    "5 km",
+    "5 000 m"
+   ],
+   "explFaux": [
+    "5 000 cm.",
+    "500 000 cm.",
+    "5 km."
+   ],
+   "orale": "50 000 cm = 500 m.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-071",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Un angle de 140° est un angle :",
+   "bonne": "Obtus",
+   "faux": [
+    "Aigu",
+    "Droit",
+    "Plat"
+   ],
+   "explFaux": [
+    "< 90°.",
+    "90°.",
+    "180°."
+   ],
+   "orale": "Compris entre 90° et 180°.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-072",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Deux angles dont la somme vaut 90° sont appelés :",
+   "bonne": "Complémentaires",
+   "faux": [
+    "Supplémentaires",
+    "Opposés",
+    "Alternes"
+   ],
+   "explFaux": [
+    "Somme = 180°.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Définition des angles complémentaires.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-073",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Deux angles dont la somme vaut 180° sont appelés :",
+   "bonne": "Supplémentaires",
+   "faux": [
+    "Complémentaires",
+    "Aigus",
+    "Égaux"
+   ],
+   "explFaux": [
+    "Somme = 90°.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Définition des angles supplémentaires.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-074",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le résultat de 3/4 ÷ 1/2 ?",
+   "bonne": "3/2",
+   "faux": [
+    "3/8",
+    "1/2",
+    "6/8"
+   ],
+   "explFaux": [
+    "Produit.",
+    "Faux.",
+    "3/4."
+   ],
+   "orale": "Diviser par 1/2 revient à multiplier par 2.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-075",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est l'opposé de 3x - 2 ?",
+   "bonne": "-3x + 2",
+   "faux": [
+    "-3x - 2",
+    "3x + 2",
+    "2 - 3x (identique)"
+   ],
+   "explFaux": [
+    "Oubli sur -2.",
+    "Oubli sur 3x.",
+    "Formule équivalente."
+   ],
+   "orale": "On change le signe de chaque terme.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-076",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Combien de faces a un prisme droit à base triangulaire ?",
+   "bonne": "5",
+   "faux": [
+    "4",
+    "6",
+    "3"
+   ],
+   "explFaux": [
+    "Tétraèdre.",
+    "Cube/pavé.",
+    "Faux."
+   ],
+   "orale": "2 bases triangulaires + 3 faces latérales.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-077",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Combien d'arêtes a une pyramide à base carrée ?",
+   "bonne": "8",
+   "faux": [
+    "4",
+    "5",
+    "6"
+   ],
+   "explFaux": [
+    "Base seule.",
+    "Sommets/faces.",
+    "Faux."
+   ],
+   "orale": "4 à la base + 4 latérales.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-078",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le résultat de 12 - 2 × (5 - 2) ?",
+   "bonne": "6",
+   "faux": [
+    "30",
+    "0",
+    "8"
+   ],
+   "explFaux": [
+    "10 × 3.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "12 - 2 × 3 = 12 - 6 = 6.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-079",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Dans un triangle isocèle en A, si l'angle en A vaut 40°, combien vaut l'angle en B ?",
+   "bonne": "70°",
+   "faux": [
+    "40°",
+    "140°",
+    "100°"
+   ],
+   "explFaux": [
+    "Sommet.",
+    "Manque ÷ 2.",
+    "Faux."
+   ],
+   "orale": "(180° - 40°) ÷ 2 = 70°.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-080",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle fraction représente 0,05 ?",
+   "bonne": "1/20",
+   "faux": [
+    "1/5",
+    "1/50",
+    "1/10"
+   ],
+   "explFaux": [
+    "0,2.",
+    "0,02.",
+    "0,1."
+   ],
+   "orale": "5/100 = 1/20.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-081",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Calcule : (-2) + 3 × (-4).",
+   "bonne": "-14",
+   "faux": [
+    "4",
+    "-20",
+    "10"
+   ],
+   "explFaux": [
+    "(-2+3)×(-4).",
+    "Faux.",
+    "Signe faux."
+   ],
+   "orale": "D'abord 3 × (-4) = -12, puis -2 - 12 = -14.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-082",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Calcule : 15 - [4 - (2 - 7)].",
+   "bonne": "6",
+   "faux": [
+    "14",
+    "16",
+    "24"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "2-7 = -5 ; 4-(-5) = 9 ; 15-9 = 6.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-083",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Simplifie l'expression : 3x + 2 - (x - 5).",
+   "bonne": "2x + 7",
+   "faux": [
+    "2x - 3",
+    "4x + 7",
+    "2x - 7"
+   ],
+   "explFaux": [
+    "Oubli du -(-5).",
+    "Faux.",
+    "Signe."
+   ],
+   "orale": "3x + 2 - x + 5 = 2x + 7.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-084",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Développe et réduis : 2(x + 3) + 3(x - 1).",
+   "bonne": "5x + 3",
+   "faux": [
+    "5x + 9",
+    "5x + 5",
+    "6x + 3"
+   ],
+   "explFaux": [
+    "Signe sur -3.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "2x+6 + 3x-3 = 5x+3.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-085",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Résous : 4x - 3 = 17.",
+   "bonne": "5",
+   "faux": [
+    "3,5",
+    "14",
+    "20"
+   ],
+   "explFaux": [
+    "Soustraction au lieu d'addition.",
+    "Faux.",
+    "4x."
+   ],
+   "orale": "4x = 20 donc x = 5.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-086",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle est la probabilité de tirer un roi dans un jeu de 32 cartes ?",
+   "bonne": "1/8",
+   "faux": [
+    "1/4",
+    "1/32",
+    "1/16"
+   ],
+   "explFaux": [
+    "Couleur.",
+    "Un seul roi.",
+    "2 rois."
+   ],
+   "orale": "4 rois sur 32 cartes = 4/32 = 1/8.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-087",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle est la probabilité de ne pas obtenir 6 avec un dé équilibré ?",
+   "bonne": "5/6",
+   "faux": [
+    "1/6",
+    "1/2",
+    "4/6"
+   ],
+   "explFaux": [
+    "Obtenir 6.",
+    "Pair.",
+    "Faux."
+   ],
+   "orale": "1 - 1/6 = 5/6.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-088",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Deux angles alternes-internes formés par deux droites parallèles et une sécante sont :",
+   "bonne": "De même mesure",
+   "faux": [
+    "Complémentaires",
+    "Supplémentaires",
+    "Droits"
+   ],
+   "explFaux": [
+    "90°.",
+    "180°.",
+    "Pas toujours."
+   ],
+   "orale": "Propriété fondamentale des parallèles.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-089",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le PPCM de 6 et 8 ?",
+   "bonne": "24",
+   "faux": [
+    "48",
+    "12",
+    "16"
+   ],
+   "explFaux": [
+    "Produit simple.",
+    "Pas mult. de 8.",
+    "Pas mult. de 6."
+   ],
+   "orale": "Multiples de 6 : 6, 12, 18, 24 ; de 8 : 8, 16, 24.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-090",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle est la décomposition en facteurs premiers de 60 ?",
+   "bonne": "2² × 3 × 5",
+   "faux": [
+    "4 × 3 × 5",
+    "2 × 3 × 10",
+    "6 × 10"
+   ],
+   "explFaux": [
+    "4 non premier.",
+    "10 non premier.",
+    "Non premiers."
+   ],
+   "orale": "60 = 4 × 15 = 2² × 3 × 5.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-091",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Calcule : 2/3 + 5/6 - 1/2.",
+   "bonne": "1",
+   "faux": [
+    "6/11",
+    "4/6",
+    "1/2"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "4/6 + 5/6 - 3/6 = 6/6 = 1.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-092",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Si un rectangle est agrandi par un rapport 2, son aire est multipliée par :",
+   "bonne": "4",
+   "faux": [
+    "2",
+    "6",
+    "8"
+   ],
+   "explFaux": [
+    "Périmètre.",
+    "Faux.",
+    "Volume."
+   ],
+   "orale": "L'aire est multipliée par k² = 2² = 4.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-093",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Si un cube est agrandi par un rapport 3, son volume est multiplié par :",
+   "bonne": "27",
+   "faux": [
+    "3",
+    "9",
+    "18"
+   ],
+   "explFaux": [
+    "Longueur.",
+    "Aire.",
+    "Faux."
+   ],
+   "orale": "Le volume est multiplié par k³ = 3³ = 27.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-094",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Un cycliste parcourt 45 km en 1 h 30. Quelle est sa vitesse moyenne ?",
+   "bonne": "30 km/h",
+   "faux": [
+    "67,5 km/h",
+    "45 km/h",
+    "25 km/h"
+   ],
+   "explFaux": [
+    "45 × 1,5.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "45 ÷ 1,5 = 30 km/h.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-095",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Dans la formule de volume V = (π × r² × h) / 3, il s'agit :",
+   "bonne": "D'un cône",
+   "faux": [
+    "D'un cylindre",
+    "D'une sphère",
+    "D'un cube"
+   ],
+   "explFaux": [
+    "Sans ÷ 3.",
+    "4/3 π r³.",
+    "a³."
+   ],
+   "orale": "Un tiers du cylindre de même base et hauteur.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-096",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Combien font 10 % d'augmentation suivis de 10 % de baisse sur 100 € ?",
+   "bonne": "99 €",
+   "faux": [
+    "100 €",
+    "90 €",
+    "101 €"
+   ],
+   "explFaux": [
+    "Piège classique !",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "100 → 110 € → 110 - 11 = 99 €.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-097",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Calcule : (-5) × 4 + 2 × (-3).",
+   "bonne": "-26",
+   "faux": [
+    "-14",
+    "26",
+    "-11"
+   ],
+   "explFaux": [
+    "Signe faux.",
+    "Signe faux.",
+    "Faux."
+   ],
+   "orale": "-20 + (-6) = -26.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-098",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le périmètre d'un secteur d'un quart de cercle de rayon 4 cm (avec les 2 rayons) ?",
+   "bonne": "2π + 8 cm",
+   "faux": [
+    "2π cm",
+    "4π + 8 cm",
+    "4π cm"
+   ],
+   "explFaux": [
+    "Arc seul.",
+    "Demi-cercle.",
+    "Demi-arc."
+   ],
+   "orale": "Arc = (2π×4)/4 = 2π, plus 2 rayons (4+4=8).",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-099",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Sur un diagramme circulaire, 25 % correspond à un angle de :",
+   "bonne": "90°",
+   "faux": [
+    "180°",
+    "45°",
+    "60°"
+   ],
+   "explFaux": [
+    "50 %.",
+    "12,5 %.",
+    "1/6."
+   ],
+   "orale": "25 % de 360° = 360 ÷ 4 = 90°.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-100",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Sur un diagramme circulaire, 10 % correspond à un angle de :",
+   "bonne": "36°",
+   "faux": [
+    "10°",
+    "18°",
+    "72°"
+   ],
+   "explFaux": [
+    "Confusion % et °.",
+    "5 %.",
+    "20 %."
+   ],
+   "orale": "10 % de 360° = 36°.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-101",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est l'effectif cumulé croissant de la 3e classe si les effectifs sont 4, 7, 5 ?",
+   "bonne": "16",
+   "faux": [
+    "5",
+    "11",
+    "12"
+   ],
+   "explFaux": [
+    "Effectif brut.",
+    "2 premières classes.",
+    "Faux."
+   ],
+   "orale": "4 + 7 + 5 = 16.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-102",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle est la moyenne pondérée de 10 (coeff 2) et 15 (coeff 3) ?",
+   "bonne": "13",
+   "faux": [
+    "12,5",
+    "14",
+    "12"
+   ],
+   "explFaux": [
+    "Sans coeff.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "(20 + 45) ÷ 5 = 65 ÷ 5 = 13.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-103",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Si a = -3 et b = 2, combien vaut a² - b ?",
+   "bonne": "7",
+   "faux": [
+    "-11",
+    "-7",
+    "11"
+   ],
+   "explFaux": [
+    "-(3²)-2.",
+    "Faux.",
+    "9+2."
+   ],
+   "orale": "(-3)² - 2 = 9 - 2 = 7.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-104",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Résous l'équation : 2(x + 3) = 14.",
+   "bonne": "4",
+   "faux": [
+    "5,5",
+    "7",
+    "11"
+   ],
+   "explFaux": [
+    "Oubli de 2×3.",
+    "14÷2.",
+    "14-3."
+   ],
+   "orale": "x + 3 = 7 donc x = 4.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-105",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel nombre décimal est exactement égal à 7/8 ?",
+   "bonne": "0,875",
+   "faux": [
+    "0,78",
+    "0,85",
+    "0,825"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "7 ÷ 8 = 0,875.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-106",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le résultat de 1 - (1/3 + 1/4) ?",
+   "bonne": "5/12",
+   "faux": [
+    "7/12",
+    "1/12",
+    "1/2"
+   ],
+   "explFaux": [
+    "Somme des deux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "1/3 + 1/4 = 7/12 ; 1 - 7/12 = 5/12.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-107",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Un triangle ABC est tel que Â = 2×B̂ et Ĉ = 3×B̂. Que vaut B̂ ?",
+   "bonne": "30°",
+   "faux": [
+    "60°",
+    "90°",
+    "45°"
+   ],
+   "explFaux": [
+    "Â.",
+    "Ĉ.",
+    "Faux."
+   ],
+   "orale": "B̂ + 2B̂ + 3B̂ = 6B̂ = 180° → B̂ = 30°.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-108",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le nombre de diagonales d'un pentagone ?",
+   "bonne": "5",
+   "faux": [
+    "4",
+    "6",
+    "10"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Sans ÷2."
+   ],
+   "orale": "n(n-3)/2 = 5×2/2 = 5.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-109",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Dans un losange, l'aire vaut (D × d) / 2. Si D = 8 cm et d = 6 cm, A = ?",
+   "bonne": "24 cm²",
+   "faux": [
+    "48 cm²",
+    "14 cm²",
+    "28 cm²"
+   ],
+   "explFaux": [
+    "Oubli ÷2.",
+    "Somme.",
+    "2×14."
+   ],
+   "orale": "(8 × 6) ÷ 2 = 24 cm².",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-110",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Une réduction de 30 % suivie d'un prix de 70 € correspond à un prix initial de :",
+   "bonne": "100 €",
+   "faux": [
+    "91 €",
+    "130 €",
+    "105 €"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "0,70 × P = 70 → P = 100 €.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-111",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle est la conversion de 3,5 m³ en litres ?",
+   "bonne": "3 500 L",
+   "faux": [
+    "350 L",
+    "35 L",
+    "35 000 L"
+   ],
+   "explFaux": [
+    "Trop petit.",
+    "Trop petit.",
+    "Trop grand."
+   ],
+   "orale": "1 m³ = 1 000 L.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-112",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Combien font 1,5 h en secondes ?",
+   "bonne": "5 400 s",
+   "faux": [
+    "3 600 s",
+    "900 s",
+    "4 500 s"
+   ],
+   "explFaux": [
+    "1 h.",
+    "15 min.",
+    "Faux."
+   ],
+   "orale": "1,5 × 3 600 = 5 400 s.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-113",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le plus petit nombre entier positif divisible par 2, 3, 4 et 5 ?",
+   "bonne": "60",
+   "faux": [
+    "30",
+    "120",
+    "40"
+   ],
+   "explFaux": [
+    "Pas par 4.",
+    "Pas le plus petit.",
+    "Pas par 3."
+   ],
+   "orale": "PPCM(2,3,4,5) = 60.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-114",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Dans un repère, quel est le milieu du segment reliant A(2 ; 4) et B(6 ; 10) ?",
+   "bonne": "(4 ; 7)",
+   "faux": [
+    "(8 ; 14)",
+    "(2 ; 3)",
+    "(4 ; 6)"
+   ],
+   "explFaux": [
+    "Somme.",
+    "Différence.",
+    "Faux."
+   ],
+   "orale": "((2+6)/2 ; (4+10)/2) = (4 ; 7).",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-115",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Un triangle de côtés 5 cm, 5 cm et 6 cm a un périmètre de :",
+   "bonne": "16 cm",
+   "faux": [
+    "11 cm",
+    "15 cm",
+    "30 cm"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Produit."
+   ],
+   "orale": "5 + 5 + 6 = 16 cm.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-116",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Que vaut 20 % de 50 % de 200 ?",
+   "bonne": "20",
+   "faux": [
+    "10",
+    "40",
+    "50"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "50 % de 200 = 100 ; 20 % de 100 = 20.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-117",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Si 5 ouvriers peignent un mur en 6 heures, combien de temps mettront 10 ouvriers ?",
+   "bonne": "3 heures",
+   "faux": [
+    "12 heures",
+    "6 heures",
+    "2 heures"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Proportionnalité inverse : 2 fois plus d'ouvriers = 2 fois moins de temps.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-118",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Combien de minutes séparent 13 h 45 et 16 h 10 ?",
+   "bonne": "145 min",
+   "faux": [
+    "125 min",
+    "135 min",
+    "165 min"
+   ],
+   "explFaux": [
+    "Erreur.",
+    "Erreur.",
+    "Erreur."
+   ],
+   "orale": "2 h 25 min = 120 + 25 = 145 min.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-119",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le résultat de 100 - 2 × (3 + 4 × 5) ?",
+   "bonne": "54",
+   "faux": [
+    "30",
+    "70",
+    "64"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "4×5=20 ; 3+20=23 ; 2×23=46 ; 100-46=54.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-5E-120",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle fraction est exactement comprise entre 1/3 et 1/2 ?",
+   "bonne": "5/12",
+   "faux": [
+    "1/4",
+    "2/3",
+    "3/4"
+   ],
+   "explFaux": [
+    "< 1/3.",
+    "> 1/2.",
+    "> 1/2."
+   ],
+   "orale": "1/3 = 4/12, 1/2 = 6/12, donc 5/12 est juste au milieu.",
+   "detail": "Édition Collège (5E) — Mathématiques (5e)",
+   "niveau": "5ème"
   }
  ]
 };
