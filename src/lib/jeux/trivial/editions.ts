@@ -23,7 +23,7 @@ export const EDITIONS_TR: { code: string; nom: string; categories: string[]; cou
   { code: 'natation', nom: 'Natation', categories: ['Les autres disciplines aquatiques', 'Champions français', 'Jeux olympiques et records', 'Légendes internationales', 'Les nages et la technique', 'Règles, sécurité et culture'], couleurs: ['#22c55e', '#ec4899', '#a855f7', '#facc15', '#3b82f6', '#f97316'] },
   { code: 'eco-planete', nom: 'Éco Planète', categories: ['Océans et eau douce', 'Faune menacée', 'Flore et forêts', 'Climat et énergies', 'Éco-gestes et recyclage', 'Acteurs et dates de l’écologie'], couleurs: ['#3b82f6', '#ec4899', '#facc15', '#b45309', '#22c55e', '#f97316'] },
   { code: 'primaire', nom: 'Les Incollables · Primaire', categories: [] },
-  { code: 'college', nom: 'Les Incollables · Collège', categories: ['Français', 'Mathématiques', 'Histoire-Géographie', 'Sciences', 'EMC / Éducation civique', 'Anglais', 'Espagnol', 'Arts & Histoire des arts', 'Culture générale Bonus'], couleurs: ['#eab308', '#8b5cf6', '#3b82f6', '#22c55e', '#ec4899', '#ef4444', '#f97316', '#a16207', '#14b8a6'] },
+  { code: 'college', nom: 'Les Incollables · Collège', categories: ['Français', 'Mathématiques', 'Histoire-Géo & EMC', 'Sciences', 'Langues vivantes', 'Arts & Culture générale'], couleurs: ['#eab308', '#a855f7', '#3b82f6', '#22c55e', '#ec4899', '#f97316'] },
   { code: 'lycee', nom: 'Les Incollables · Lycée', categories: [] },
 ];
 /** Les 6 catégories (nom + couleur) d'une édition. */

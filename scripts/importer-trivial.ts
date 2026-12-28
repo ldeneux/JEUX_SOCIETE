@@ -26,6 +26,12 @@ async function main() {
   // Les lots Incollables notent la classe (CP…TLE) au lieu de la tranche d'âge du jeu
   const CLASSES: Record<string, string[]> = { CP: ['ENF'], CE1: ['ENF'], CE2: ['ENF'], CM1: ['ENF'], CM2: ['ENF', 'PREADO'], '6E': ['PREADO'], '5E': ['PREADO'], '4E': ['PREADO', 'ADO'], '3E': ['ADO'], '2DE': ['ADO'], '1RE': ['ADO'], TLE: ['ADO'], COL: ['PREADO', 'ADO'], LYC: ['ADO'] };
   const NIVEAUX: Record<string, string> = { CP: 'CP', CE1: 'CE1', CE2: 'CE2', CM1: 'CM1', CM2: 'CM2', '6E': '6ème', '5E': '5ème', '4E': '4ème', '3E': '3ème', '2DE': 'Seconde', '1RE': 'Première', TLE: 'Terminale', COL: 'Collège', LYC: 'Lycée' };
+  // Collège : les thèmes des classeurs sont regroupés en 6 (une couronne de 6 joyaux)
+  const LANGUES = { code: 'LV', nom: 'Langues vivantes', emoji: '💬', couleur: '#ec4899' };
+  const ARTS = { code: 'CUL', nom: 'Arts & Culture générale', emoji: '🎨', couleur: '#f97316' };
+  const HISTOIRE = { code: 'HGO', nom: 'Histoire-Géo & EMC', emoji: '🗺️', couleur: '#3b82f6' };
+  const REGROUPES: Record<string, ThemeTr & { code: string }> = Object.fromEntries(
+    Object.entries({ HGO: HISTOIRE, EMC: HISTOIRE, ANG: LANGUES, ESP: LANGUES, ART: ARTS, CG: ARTS }).map(([c, t]) => [`COL-${c}`, { ...t, id: `TH_COL_${t.code}` }]));
   let edition = { id: 'ED_CLA', nom: 'Classique' };
   let constante = 'CLASSIQUE';
 
@@ -41,7 +47,9 @@ async function main() {
     for (const r of lire('Questions')) {
       if (valides && r.statut !== 'valide') continue;
       const [ed, code] = r.question_id.split('-');
-      const themeId = `TH_${ed}_${code}`;
+      const groupe = REGROUPES[`${ed}-${code}`];
+      const themeId = groupe?.id ?? `TH_${ed}_${code}`;
+      if (groupe) themes.set(themeId, { id: groupe.id, nom: groupe.nom, emoji: groupe.emoji, couleur: groupe.couleur });
       if (!themes.has(themeId)) {
         const t = th.get(code);
         themes.set(themeId, { id: themeId, nom: (t?.nom || code).replace(/\s*\((cp|ce1|ce2|cm1|cm2|6e|5e|4e|3e|2de|1re|terminale|collège|lycée)[^)]*\)$/i, ''), emoji: t?.emoji || '🎲', couleur: t?.couleur || '#d4af5a' });
