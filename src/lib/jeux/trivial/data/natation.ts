@@ -8,12 +8,6 @@ export const BANQUE_NATATION: Banque = {
  },
  "themes": [
   {
-   "id": "TH_NAT_NAG",
-   "nom": "Les nages et la technique",
-   "emoji": "🏊",
-   "couleur": "#3b82f6"
-  },
-  {
    "id": "TH_NAT_CHF",
    "nom": "Champions français",
    "emoji": "🇫🇷",
@@ -24,2649 +18,15 @@ export const BANQUE_NATATION: Banque = {
    "nom": "Légendes internationales",
    "emoji": "👑",
    "couleur": "#facc15"
+  },
+  {
+   "id": "TH_NAT_NAG",
+   "nom": "Les nages et la technique",
+   "emoji": "🏊",
+   "couleur": "#3b82f6"
   }
  ],
  "questions": [
-  {
-   "id": "NAT-NAG-001",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "ENF"
-   ],
-   "difficulte": 1,
-   "question": "Dans quelle nage avance-t-on allongé sur le dos ?",
-   "bonne": "Le dos crawlé",
-   "faux": [
-    "La brasse",
-    "Le papillon",
-    "Le crawl"
-   ],
-   "explFaux": [
-    "La brasse se nage sur le ventre.",
-    "Le papillon se nage sur le ventre.",
-    "Le crawl se nage sur le ventre."
-   ],
-   "orale": "On regarde le plafond en battant des jambes.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-002",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "ENF"
-   ],
-   "difficulte": 1,
-   "question": "Quelle nage ressemble aux mouvements d’une grenouille ?",
-   "bonne": "La brasse",
-   "faux": [
-    "Le crawl",
-    "Le dos crawlé",
-    "Le papillon"
-   ],
-   "explFaux": [
-    "En crawl, les jambes battent l’une après l’autre.",
-    "En dos, les jambes battent aussi en alternance.",
-    "En papillon, les jambes ondulent ensemble."
-   ],
-   "orale": "Les jambes se plient puis poussent, comme une grenouille.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-003",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "ENF"
-   ],
-   "difficulte": 1,
-   "question": "Quelle nage porte le nom d’un insecte ?",
-   "bonne": "Le papillon",
-   "faux": [
-    "La brasse",
-    "Le crawl",
-    "Le dos crawlé"
-   ],
-   "explFaux": [
-    "La brasse ne désigne pas un insecte.",
-    "Crawl vient d’un mot anglais signifiant ramper.",
-    "Le dos désigne une partie du corps."
-   ],
-   "orale": "Les deux bras passent ensemble au-dessus de l’eau, comme des ailes.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-004",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "ENF"
-   ],
-   "difficulte": 1,
-   "question": "Avec quoi protège-t-on ses yeux sous l’eau ?",
-   "bonne": "Des lunettes de natation",
-   "faux": [
-    "Un bonnet",
-    "Des palmes",
-    "Une planche"
-   ],
-   "explFaux": [
-    "Le bonnet couvre les cheveux.",
-    "Les palmes se mettent aux pieds.",
-    "La planche aide à flotter."
-   ],
-   "orale": "Elles empêchent l’eau d’entrer dans les yeux.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-005",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "ENF"
-   ],
-   "difficulte": 1,
-   "question": "Que met-on souvent sur ses cheveux à la piscine ?",
-   "bonne": "Un bonnet de bain",
-   "faux": [
-    "Un casque de vélo",
-    "Un chapeau de paille",
-    "Une cagoule en laine"
-   ],
-   "explFaux": [
-    "Le casque protège à vélo.",
-    "Le chapeau sert contre le soleil.",
-    "La laine s’alourdirait dans l’eau."
-   ],
-   "orale": "Il garde les cheveux en place.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-006",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "ENF"
-   ],
-   "difficulte": 1,
-   "question": "Que tient-on dans les mains pour travailler les jambes ?",
-   "bonne": "Une planche",
-   "faux": [
-    "Un tuba",
-    "Un plot",
-    "Une ligne d’eau"
-   ],
-   "explFaux": [
-    "Le tuba sert à respirer.",
-    "Le plot est l’endroit d’où l’on plonge.",
-    "La ligne d’eau sépare les couloirs."
-   ],
-   "orale": "La planche soutient les bras pendant qu’on bat des pieds.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-007",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "ENF"
-   ],
-   "difficulte": 1,
-   "question": "Que font les jambes en crawl ?",
-   "bonne": "Des battements alternés",
-   "faux": [
-    "Un ciseau de grenouille",
-    "Des sauts joints",
-    "Elles restent immobiles"
-   ],
-   "explFaux": [
-    "Ce mouvement est celui de la brasse.",
-    "On ne saute pas en nageant.",
-    "Les jambes aident à rester à plat et à avancer."
-   ],
-   "orale": "Une jambe monte pendant que l’autre descend.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-008",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "ENF"
-   ],
-   "difficulte": 1,
-   "question": "Comment respire-t-on quand on nage ?",
-   "bonne": "On inspire hors de l’eau",
-   "faux": [
-    "On inspire sous l’eau",
-    "On ne respire jamais",
-    "On respire avec les pieds"
-   ],
-   "explFaux": [
-    "Sous l’eau, on avalerait de l’eau.",
-    "Le nageur a besoin d’air régulièrement.",
-    "On respire avec la bouche et le nez."
-   ],
-   "orale": "On prend l’air la tête tournée ou levée, puis on souffle dans l’eau.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-009",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "ENF"
-   ],
-   "difficulte": 1,
-   "question": "Que fait-on avec l’air quand le visage est dans l’eau ?",
-   "bonne": "On souffle doucement",
-   "faux": [
-    "On aspire fort",
-    "On avale de l’eau",
-    "On gonfle les joues pour toujours"
-   ],
-   "explFaux": [
-    "Aspirer ferait entrer de l’eau.",
-    "Avaler de l’eau n’aide pas à nager.",
-    "Il faut vider l’air pour en reprendre."
-   ],
-   "orale": "Les bulles montrent que l’on souffle.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-010",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "ENF"
-   ],
-   "difficulte": 1,
-   "question": "Comment appelle-t-on l’entrée dans l’eau la tête la première ?",
-   "bonne": "Un plongeon",
-   "faux": [
-    "Une bombe",
-    "Une glissade sur les pieds",
-    "Un virage"
-   ],
-   "explFaux": [
-    "La bombe se fait recroquevillé.",
-    "Les pieds entrent alors en premier.",
-    "Le virage se fait au bout du bassin."
-   ],
-   "orale": "On entre mains puis tête, là où c’est profond et autorisé.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-011",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "ENF"
-   ],
-   "difficulte": 1,
-   "question": "Comment appelle-t-on le couloir où l’on nage ?",
-   "bonne": "Une ligne d’eau",
-   "faux": [
-    "Une piste de ski",
-    "Un toboggan",
-    "Un vestiaire"
-   ],
-   "explFaux": [
-    "La piste de ski est sur la neige.",
-    "Le toboggan sert à glisser.",
-    "Le vestiaire sert à se changer."
-   ],
-   "orale": "Des flotteurs séparent les couloirs.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-012",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "ENF"
-   ],
-   "difficulte": 1,
-   "question": "Quand on fait l’étoile sur l’eau, que fait-on ?",
-   "bonne": "On flotte bras et jambes écartés",
-   "faux": [
-    "On coule au fond",
-    "On court dans le bassin",
-    "On saute du bord"
-   ],
-   "explFaux": [
-    "L’étoile sert à rester en surface.",
-    "On ne court pas dans l’eau pour faire l’étoile.",
-    "Le saut est une entrée dans l’eau."
-   ],
-   "orale": "Le corps détendu flotte mieux.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-013",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "ENF"
-   ],
-   "difficulte": 1,
-   "question": "Quel objet long et souple aide les débutants à flotter ?",
-   "bonne": "Une frite",
-   "faux": [
-    "Un plot",
-    "Une corde à sauter",
-    "Un sifflet"
-   ],
-   "explFaux": [
-    "Le plot est fixe au bord du bassin.",
-    "La corde ne flotte pas assez.",
-    "Le sifflet sert à donner des signaux."
-   ],
-   "orale": "La frite en mousse soutient le corps.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-014",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "ENF"
-   ],
-   "difficulte": 1,
-   "question": "Que met-on aux pieds pour avancer plus vite à l’entraînement ?",
-   "bonne": "Des palmes",
-   "faux": [
-    "Des bottes",
-    "Des patins",
-    "Des chaussettes"
-   ],
-   "explFaux": [
-    "Les bottes se rempliraient d’eau.",
-    "Les patins servent sur la glace ou le sol.",
-    "Elles ne poussent pas davantage d’eau."
-   ],
-   "orale": "Elles agrandissent la surface qui pousse l’eau.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-015",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "ENF"
-   ],
-   "difficulte": 1,
-   "question": "Que faut-il faire avant d’aller dans le bassin ?",
-   "bonne": "Se doucher",
-   "faux": [
-    "Manger un gâteau dans l’eau",
-    "Garder ses chaussures",
-    "Courir sur le bord"
-   ],
-   "explFaux": [
-    "La nourriture salirait le bassin.",
-    "Les chaussures apportent de la saleté.",
-    "Courir fait glisser."
-   ],
-   "orale": "La douche garde l’eau propre.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-016",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "ENF"
-   ],
-   "difficulte": 1,
-   "question": "Quelle partie du corps tire surtout l’eau en crawl ?",
-   "bonne": "Les bras",
-   "faux": [
-    "Les oreilles",
-    "Le nez",
-    "Les genoux seuls"
-   ],
-   "explFaux": [
-    "Les oreilles ne propulsent pas.",
-    "Le nez sert à souffler.",
-    "Les genoux participent peu à la propulsion."
-   ],
-   "orale": "Chaque bras va chercher l’eau loin devant.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-017",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "ENF"
-   ],
-   "difficulte": 1,
-   "question": "Comment doit être le corps pour bien glisser ?",
-   "bonne": "Allongé et droit",
-   "faux": [
-    "Assis",
-    "Debout",
-    "Roulé en boule"
-   ],
-   "explFaux": [
-    "Assis, on s’enfonce et on freine.",
-    "Debout, on avance très mal.",
-    "En boule, on ne glisse pas vers l’avant."
-   ],
-   "orale": "Un corps allongé rencontre moins de résistance.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-018",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "ENF"
-   ],
-   "difficulte": 1,
-   "question": "Que touche-t-on pour finir une course ?",
-   "bonne": "Le mur",
-   "faux": [
-    "Le plafond",
-    "Le fond",
-    "La chaise du juge"
-   ],
-   "explFaux": [
-    "Le plafond est hors d’atteinte.",
-    "La course se juge au mur.",
-    "La chaise ne fait pas partie de la course."
-   ],
-   "orale": "L’arrivée se fait en touchant le mur du bassin.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-019",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "ENF"
-   ],
-   "difficulte": 1,
-   "question": "Que fait-on au bout du bassin pour repartir ?",
-   "bonne": "Un virage",
-   "faux": [
-    "Un entre-deux",
-    "Un service",
-    "Un drapeau"
-   ],
-   "explFaux": [
-    "C’est un terme de basket.",
-    "C’est un terme de tennis ou de volley.",
-    "Le drapeau ne relance pas le nageur."
-   ],
-   "orale": "On pousse sur le mur avec les pieds.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-020",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "ENF"
-   ],
-   "difficulte": 1,
-   "question": "Où nage-t-on quand on débute et qu’on veut avoir pied ?",
-   "bonne": "Dans le petit bain",
-   "faux": [
-    "Dans la fosse à plongeon",
-    "En pleine mer",
-    "Dans une rivière"
-   ],
-   "explFaux": [
-    "La fosse est très profonde.",
-    "La mer a des vagues et des courants.",
-    "La rivière peut avoir du courant."
-   ],
-   "orale": "L’eau y est peu profonde.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-021",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "PREADO"
-   ],
-   "difficulte": 1,
-   "question": "Combien de nages officielles trouve-t-on dans une épreuve de quatre nages ?",
-   "bonne": "Quatre",
-   "faux": [
-    "Deux",
-    "Trois",
-    "Six"
-   ],
-   "explFaux": [
-    "Deux nages ne suffisent pas au nom.",
-    "Il en manquerait une.",
-    "Il n’y en a pas six."
-   ],
-   "orale": "Papillon, dos, brasse et nage libre.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-022",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "PREADO"
-   ],
-   "difficulte": 1,
-   "question": "Quelle nage choisit-on presque toujours en nage libre ?",
-   "bonne": "Le crawl",
-   "faux": [
-    "La brasse",
-    "Le dos crawlé",
-    "Le papillon"
-   ],
-   "explFaux": [
-    "La brasse est la plus lente des quatre.",
-    "Le dos est moins rapide que le crawl.",
-    "Le papillon fatigue vite et reste plus lent."
-   ],
-   "orale": "C’est la nage la plus rapide.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-023",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "PREADO"
-   ],
-   "difficulte": 2,
-   "question": "Dans quel ordre commence un 4 nages individuel ?",
-   "bonne": "Par le papillon",
-   "faux": [
-    "Par le dos",
-    "Par la brasse",
-    "Par le crawl"
-   ],
-   "explFaux": [
-    "Le dos vient en deuxième.",
-    "La brasse vient en troisième.",
-    "La nage libre termine la course."
-   ],
-   "orale": "L’ordre est papillon, dos, brasse, nage libre.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-024",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "PREADO"
-   ],
-   "difficulte": 2,
-   "question": "Par quelle nage commence un relais 4 nages ?",
-   "bonne": "Le dos",
-   "faux": [
-    "Le papillon",
-    "La brasse",
-    "Le crawl"
-   ],
-   "explFaux": [
-    "Le papillon est le troisième relais.",
-    "La brasse est le deuxième relais.",
-    "Le crawl termine le relais."
-   ],
-   "orale": "Le dos part en premier car le départ se fait dans l’eau.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-025",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "PREADO"
-   ],
-   "difficulte": 1,
-   "question": "Quelle nage impose un départ dans l’eau ?",
-   "bonne": "Le dos",
-   "faux": [
-    "Le crawl",
-    "La brasse",
-    "Le papillon"
-   ],
-   "explFaux": [
-    "En crawl, on plonge du plot.",
-    "En brasse, on plonge du plot.",
-    "En papillon, on plonge du plot."
-   ],
-   "orale": "Le nageur tient les poignées du plot.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-026",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "PREADO"
-   ],
-   "difficulte": 1,
-   "question": "En brasse, comment bougent les bras ?",
-   "bonne": "Ensemble et de façon symétrique",
-   "faux": [
-    "L’un après l’autre",
-    "Un seul bras à la fois",
-    "Ils restent le long du corps"
-   ],
-   "explFaux": [
-    "L’alternance caractérise le crawl et le dos.",
-    "Nager à un bras n’est pas permis en course.",
-    "Les bras participent à la propulsion."
-   ],
-   "orale": "La symétrie est exigée par le règlement.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-027",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "PREADO"
-   ],
-   "difficulte": 2,
-   "question": "Comment doit-on toucher le mur en brasse ?",
-   "bonne": "Des deux mains en même temps",
-   "faux": [
-    "D’une seule main",
-    "Avec la tête",
-    "Avec un pied"
-   ],
-   "explFaux": [
-    "Une main suffit en crawl, pas en brasse.",
-    "La tête ne valide pas l’arrivée.",
-    "Le pied sert au virage en crawl et en dos."
-   ],
-   "orale": "La même règle vaut en papillon.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-028",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "PREADO"
-   ],
-   "difficulte": 1,
-   "question": "Qu’appelle-t-on la culbute ?",
-   "bonne": "Un virage en roulade avant",
-   "faux": [
-    "Un plongeon arrière",
-    "Une respiration",
-    "Un échauffement"
-   ],
-   "explFaux": [
-    "Ce n’est pas une entrée dans l’eau.",
-    "Ce n’est pas une façon de respirer.",
-    "C’est un geste technique de virage."
-   ],
-   "orale": "Le nageur roule puis pousse le mur avec les pieds.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-029",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "PREADO"
-   ],
-   "difficulte": 1,
-   "question": "Quel mouvement de jambes accompagne le papillon ?",
-   "bonne": "L’ondulation",
-   "faux": [
-    "Le ciseau de brasse",
-    "Le pédalage",
-    "Le battement alterné"
-   ],
-   "explFaux": [
-    "Le ciseau de brasse n’est pas permis en papillon.",
-    "Le pédalage sert à rester sur place.",
-    "Le battement alterné est celui du crawl."
-   ],
-   "orale": "Les deux jambes bougent ensemble comme une queue de dauphin.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-030",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "PREADO"
-   ],
-   "difficulte": 1,
-   "question": "Que désigne la « coulée » ?",
-   "bonne": "La glisse sous l’eau après un départ ou un virage",
-   "faux": [
-    "Une fuite du bassin",
-    "La douche avant la course",
-    "Le temps de repos"
-   ],
-   "explFaux": [
-    "Il ne s’agit pas d’une fuite.",
-    "La douche n’est pas un geste de course.",
-    "Le repos est la récupération."
-   ],
-   "orale": "Le corps gainé garde la vitesse.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-031",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "PREADO"
-   ],
-   "difficulte": 1,
-   "question": "Quel matériel permet de respirer sans tourner la tête ?",
-   "bonne": "Le tuba frontal",
-   "faux": [
-    "Le pull-buoy",
-    "Les plaquettes",
-    "La planche"
-   ],
-   "explFaux": [
-    "Le pull-buoy se place entre les jambes.",
-    "Les plaquettes se mettent aux mains.",
-    "La planche soutient les bras."
-   ],
-   "orale": "Il passe devant le visage.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-032",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "PREADO"
-   ],
-   "difficulte": 1,
-   "question": "Où place-t-on un pull-buoy ?",
-   "bonne": "Entre les cuisses",
-   "faux": [
-    "Sur la tête",
-    "Sous le menton",
-    "Autour du poignet"
-   ],
-   "explFaux": [
-    "Sur la tête, il ne servirait à rien.",
-    "Le menton n’en a pas besoin.",
-    "Au poignet, il gênerait la nage."
-   ],
-   "orale": "Il fait flotter les jambes pour travailler les bras.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-033",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "PREADO"
-   ],
-   "difficulte": 1,
-   "question": "À quoi servent les plaquettes ?",
-   "bonne": "À renforcer le travail des bras",
-   "faux": [
-    "À mesurer la température",
-    "À protéger les yeux",
-    "À boucher les oreilles"
-   ],
-   "explFaux": [
-    "C’est le rôle d’un thermomètre.",
-    "Les lunettes protègent les yeux.",
-    "Des bouchons protègent les oreilles."
-   ],
-   "orale": "Elles augmentent la surface d’appui des mains.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-034",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "PREADO"
-   ],
-   "difficulte": 1,
-   "question": "Quelle longueur a un bassin olympique ?",
-   "bonne": "50 mètres",
-   "faux": [
-    "25 mètres",
-    "33 mètres",
-    "100 mètres"
-   ],
-   "explFaux": [
-    "25 mètres est le petit bassin.",
-    "Cette longueur n’est pas olympique.",
-    "Aucun bassin officiel de course ne mesure 100 mètres."
-   ],
-   "orale": "C’est le grand bassin des Jeux.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-035",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "PREADO"
-   ],
-   "difficulte": 1,
-   "question": "Combien de longueurs font 100 mètres en bassin de 50 mètres ?",
-   "bonne": "Deux",
-   "faux": [
-    "Une",
-    "Quatre",
-    "Dix"
-   ],
-   "explFaux": [
-    "Une longueur ne fait que 50 mètres.",
-    "Quatre longueurs font 200 mètres.",
-    "Dix longueurs font 500 mètres."
-   ],
-   "orale": "Deux fois 50 mètres.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-036",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "PREADO"
-   ],
-   "difficulte": 1,
-   "question": "Que veut dire « nage libre » en compétition ?",
-   "bonne": "On peut choisir sa nage",
-   "faux": [
-    "On peut partir quand on veut",
-    "On peut sortir de son couloir",
-    "On peut s’accrocher aux lignes"
-   ],
-   "explFaux": [
-    "Le départ est donné pour tous.",
-    "Chacun doit rester dans son couloir.",
-    "S’aider des lignes est interdit."
-   ],
-   "orale": "Presque tous choisissent le crawl.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-037",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "PREADO"
-   ],
-   "difficulte": 1,
-   "question": "Quel signal donne le départ d’une course ?",
-   "bonne": "Un signal sonore",
-   "faux": [
-    "Un feu vert de voiture",
-    "Un applaudissement",
-    "Un coup de gong libre"
-   ],
-   "explFaux": [
-    "Les bassins n’utilisent pas ce feu.",
-    "Le public ne donne pas le départ.",
-    "Le départ est géré par le starter."
-   ],
-   "orale": "Il suit le commandement « à vos marques ».",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-038",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "PREADO"
-   ],
-   "difficulte": 1,
-   "question": "Que doit faire le nageur à « à vos marques » ?",
-   "bonne": "Se placer et rester immobile",
-   "faux": [
-    "Plonger aussitôt",
-    "Saluer le public",
-    "Boire de l’eau"
-   ],
-   "explFaux": [
-    "Plonger avant le signal est une faute.",
-    "Le salut se fait avant.",
-    "Ce n’est plus le moment."
-   ],
-   "orale": "L’immobilité évite un faux départ.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-039",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "PREADO"
-   ],
-   "difficulte": 1,
-   "question": "Quelle nage fait lever les deux bras hors de l’eau ensemble ?",
-   "bonne": "Le papillon",
-   "faux": [
-    "La brasse",
-    "Le crawl",
-    "Le dos crawlé"
-   ],
-   "explFaux": [
-    "En brasse, les bras restent surtout dans l’eau.",
-    "En crawl, ils reviennent l’un après l’autre.",
-    "En dos, ils alternent aussi."
-   ],
-   "orale": "Les bras reviennent en même temps par-dessus l’eau.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-040",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "PREADO"
-   ],
-   "difficulte": 1,
-   "question": "Quelle nage permet de garder le visage hors de l’eau en continu ?",
-   "bonne": "Le dos crawlé",
-   "faux": [
-    "Le papillon",
-    "Le crawl",
-    "La brasse de compétition"
-   ],
-   "explFaux": [
-    "Le visage replonge à chaque cycle.",
-    "Le visage est dans l’eau entre les inspirations.",
-    "La tête s’immerge à chaque mouvement."
-   ],
-   "orale": "Sur le dos, la bouche reste à l’air.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-041",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "ADO"
-   ],
-   "difficulte": 2,
-   "question": "Quelle distance maximale peut-on parcourir sous l’eau après un virage en crawl ?",
-   "bonne": "15 mètres",
-   "faux": [
-    "5 mètres",
-    "25 mètres",
-    "La longueur entière"
-   ],
-   "explFaux": [
-    "La limite est plus généreuse.",
-    "La limite est plus courte.",
-    "Le règlement l’interdit."
-   ],
-   "orale": "La tête doit avoir refait surface à 15 mètres.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-042",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "ADO"
-   ],
-   "difficulte": 2,
-   "question": "En brasse, combien de temps la tête peut-elle rester sous l’eau par cycle ?",
-   "bonne": "Elle doit émerger à chaque cycle",
-   "faux": [
-    "Trois cycles de suite",
-    "Toute la longueur",
-    "Elle ne doit jamais s’immerger"
-   ],
-   "explFaux": [
-    "Trois cycles sans émerger sont interdits.",
-    "La brasse sous l’eau n’est pas permise ainsi.",
-    "La tête peut s’immerger entre deux respirations."
-   ],
-   "orale": "Un cycle comprend un mouvement de bras et un de jambes.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-043",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "ADO"
-   ],
-   "difficulte": 2,
-   "question": "Que permet la coulée de brasse au départ ?",
-   "bonne": "Un mouvement de bras complet jusqu’aux cuisses",
-   "faux": [
-    "Dix mouvements de papillon",
-    "Une nage sur le dos",
-    "Un battement de crawl prolongé"
-   ],
-   "explFaux": [
-    "Une seule ondulation est admise.",
-    "La brasse se nage sur le ventre.",
-    "Le battement alterné n’est pas autorisé."
-   ],
-   "orale": "Elle inclut aussi une ondulation et un ciseau.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-044",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "ADO"
-   ],
-   "difficulte": 2,
-   "question": "Que désigne l’amplitude ?",
-   "bonne": "La distance parcourue à chaque cycle de bras",
-   "faux": [
-    "Le nombre de cycles par minute",
-    "La largeur du bassin",
-    "La profondeur de l’eau"
-   ],
-   "explFaux": [
-    "Cela s’appelle la fréquence.",
-    "La largeur ne décrit pas la nage.",
-    "La profondeur ne décrit pas la nage."
-   ],
-   "orale": "Une grande amplitude montre une nage efficace.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-045",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "ADO"
-   ],
-   "difficulte": 2,
-   "question": "Que désigne la fréquence de nage ?",
-   "bonne": "Le nombre de cycles par unité de temps",
-   "faux": [
-    "La distance par cycle",
-    "Le nombre de séances par an",
-    "La température de l’eau"
-   ],
-   "explFaux": [
-    "C’est l’amplitude.",
-    "Cela relève du planning.",
-    "Cela ne mesure pas un geste."
-   ],
-   "orale": "Le nageur l’ajuste selon la distance.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-046",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "ADO"
-   ],
-   "difficulte": 1,
-   "question": "Qu’est-ce que le gainage apporte au nageur ?",
-   "bonne": "Un corps stable et hydrodynamique",
-   "faux": [
-    "Des mains plus grandes",
-    "Une meilleure vue",
-    "Un bassin plus court"
-   ],
-   "explFaux": [
-    "La taille des mains ne change pas.",
-    "Il n’agit pas sur la vision.",
-    "La distance reste la même."
-   ],
-   "orale": "Les muscles profonds gardent l’alignement.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-047",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "ADO"
-   ],
-   "difficulte": 1,
-   "question": "En crawl, quand inspire-t-on ?",
-   "bonne": "En tournant la tête sur le côté",
-   "faux": [
-    "En relevant le buste entier",
-    "La tête au fond",
-    "Uniquement au virage"
-   ],
-   "explFaux": [
-    "Relever le buste freine beaucoup.",
-    "Au fond, il n’y a pas d’air.",
-    "La course impose de respirer en nageant."
-   ],
-   "orale": "La bouche sort dans le creux formé près de la tête.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-048",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "ADO"
-   ],
-   "difficulte": 1,
-   "question": "Qu’appelle-t-on la respiration trois temps ?",
-   "bonne": "Inspirer tous les trois mouvements de bras",
-   "faux": [
-    "Inspirer trois fois de suite",
-    "Nager trois secondes",
-    "Respirer trois fois par longueur"
-   ],
-   "explFaux": [
-    "Trois inspirations d’affilée ne sont pas le principe.",
-    "Le mot temps désigne ici les bras.",
-    "Le rythme suit les bras, pas la longueur."
-   ],
-   "orale": "Elle fait alterner le côté d’inspiration.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-049",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "ADO"
-   ],
-   "difficulte": 1,
-   "question": "Quel est l’intérêt de la culbute en crawl ?",
-   "bonne": "Faire demi-tour plus vite",
-   "faux": [
-    "Se reposer au mur",
-    "Changer de nage",
-    "Respirer longuement"
-   ],
-   "explFaux": [
-    "On ne s’arrête pas pendant la culbute.",
-    "On garde la même nage.",
-    "On souffle pendant la roulade."
-   ],
-   "orale": "La roulade évite de s’arrêter.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-050",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "ADO"
-   ],
-   "difficulte": 2,
-   "question": "En dos, que peut faire le nageur au virage ?",
-   "bonne": "Se retourner sur le ventre juste avant une culbute",
-   "faux": [
-    "Toucher des deux mains obligatoirement",
-    "S’arrêter et s’asseoir",
-    "Nager toute la suite en brasse"
-   ],
-   "explFaux": [
-    "Cette obligation concerne brasse et papillon.",
-    "S’arrêter ainsi n’est pas un virage.",
-    "La course reste une course de dos."
-   ],
-   "orale": "Il doit repartir sur le dos.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-051",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "ADO"
-   ],
-   "difficulte": 1,
-   "question": "En relais, quand le nageur suivant peut-il quitter le plot ?",
-   "bonne": "Quand son équipier touche le mur",
-   "faux": [
-    "Dès que son équipier approche",
-    "Après dix secondes",
-    "Quand il le souhaite"
-   ],
-   "explFaux": [
-    "Partir avant le contact disqualifie.",
-    "Attendre ferait perdre du temps sans règle.",
-    "Le départ dépend de l’arrivée du relayeur."
-   ],
-   "orale": "Ses pieds doivent encore toucher le plot au moment du contact.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-052",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "ADO"
-   ],
-   "difficulte": 2,
-   "question": "Que désigne un « split » ?",
-   "bonne": "Un temps intermédiaire",
-   "faux": [
-    "Un maillot",
-    "Un virage raté",
-    "Un type de plot"
-   ],
-   "explFaux": [
-    "Ce n’est pas un équipement.",
-    "Ce n’est pas une faute.",
-    "Ce n’est pas du matériel."
-   ],
-   "orale": "Il montre l’allure sur chaque portion.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-053",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "ADO"
-   ],
-   "difficulte": 1,
-   "question": "Quelle nage est généralement la plus lente en compétition ?",
-   "bonne": "La brasse",
-   "faux": [
-    "Le crawl",
-    "Le papillon",
-    "Le dos crawlé"
-   ],
-   "explFaux": [
-    "Le crawl est la plus rapide.",
-    "Le papillon est la deuxième plus rapide.",
-    "Le dos est plus rapide que la brasse."
-   ],
-   "orale": "Le retour des bras et jambes freine dans l’eau.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-054",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "ADO"
-   ],
-   "difficulte": 2,
-   "question": "Quelle nage est la deuxième plus rapide sur 100 mètres ?",
-   "bonne": "Le papillon",
-   "faux": [
-    "Le dos crawlé",
-    "La brasse",
-    "La nage indienne"
-   ],
-   "explFaux": [
-    "Le dos est un peu plus lent.",
-    "La brasse est la plus lente.",
-    "Elle n’est pas une épreuve."
-   ],
-   "orale": "Il suit le crawl sur les courtes distances.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-055",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "ADO"
-   ],
-   "difficulte": 1,
-   "question": "Pourquoi les lignes d’eau ont-elles des flotteurs ?",
-   "bonne": "Pour atténuer les vagues",
-   "faux": [
-    "Pour chauffer l’eau",
-    "Pour compter les nageurs",
-    "Pour servir d’appui"
-   ],
-   "explFaux": [
-    "Ils ne produisent pas de chaleur.",
-    "Ils ne comptent rien.",
-    "S’y appuyer est interdit en course."
-   ],
-   "orale": "Moins de remous, c’est une nage plus équitable.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-056",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "ADO"
-   ],
-   "difficulte": 1,
-   "question": "À quoi sert la ligne noire au fond du bassin ?",
-   "bonne": "À nager droit",
-   "faux": [
-    "À marquer la profondeur",
-    "À signaler le départ",
-    "À séparer deux clubs"
-   ],
-   "explFaux": [
-    "La profondeur est indiquée autrement.",
-    "Le départ est sonore.",
-    "Elle marque le milieu d’un couloir."
-   ],
-   "orale": "Le nageur la suit des yeux.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-057",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "ADO"
-   ],
-   "difficulte": 2,
-   "question": "Que signalent les drapeaux tendus au-dessus du bassin ?",
-   "bonne": "L’approche du mur en dos",
-   "faux": [
-    "La victoire",
-    "La température",
-    "Un bassin fermé"
-   ],
-   "explFaux": [
-    "Ils sont là pendant toute la course.",
-    "Ils ne mesurent rien.",
-    "Le bassin est bien ouvert."
-   ],
-   "orale": "Placés à 5 mètres, ils aident à compter les bras.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-058",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "ADO"
-   ],
-   "difficulte": 1,
-   "question": "Qu’est-ce qu’un travail « éducatif » ?",
-   "bonne": "Un exercice qui isole un point technique",
-   "faux": [
-    "Une course officielle",
-    "Un cours en classe",
-    "Une sieste"
-   ],
-   "explFaux": [
-    "Il ne donne pas de classement.",
-    "Il se fait dans l’eau.",
-    "C’est un travail actif."
-   ],
-   "orale": "Il aide à corriger un geste.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-059",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "ADO"
-   ],
-   "difficulte": 2,
-   "question": "Que fait une « godille » ?",
-   "bonne": "De petits mouvements de mains qui créent des appuis",
-   "faux": [
-    "Des battements de pieds très forts",
-    "Un saut du plot",
-    "Une apnée prolongée"
-   ],
-   "explFaux": [
-    "Elle concerne surtout les mains.",
-    "Elle se fait dans l’eau.",
-    "Elle n’oblige pas à bloquer sa respiration."
-   ],
-   "orale": "Elle développe la sensation de l’eau.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-060",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "ADO"
-   ],
-   "difficulte": 1,
-   "question": "Que veut dire nager en « fractionné » ?",
-   "bonne": "Alterner efforts et récupérations",
-   "faux": [
-    "Nager sans jamais s’arrêter",
-    "Nager avec un seul bras",
-    "Changer de piscine"
-   ],
-   "explFaux": [
-    "Cela décrit un effort continu.",
-    "C’est un éducatif.",
-    "Le mot concerne la séance."
-   ],
-   "orale": "C’est une base de l’entraînement.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-061",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "JEUNAD"
-   ],
-   "difficulte": 3,
-   "question": "Que signifie le terme « catch » ou prise d’eau ?",
-   "bonne": "La phase où la main trouve un appui avant de tirer",
-   "faux": [
-    "L’arrivée au mur",
-    "La sortie du bassin",
-    "Le faux départ"
-   ],
-   "explFaux": [
-    "L’arrivée est le toucher.",
-    "La sortie n’est pas une phase de nage.",
-    "C’est une faute de départ."
-   ],
-   "orale": "L’avant-bras se place pour pousser l’eau vers l’arrière.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-062",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "JEUNAD"
-   ],
-   "difficulte": 3,
-   "question": "Quelle position des bras qualifie-t-on de « coude haut » ?",
-   "bonne": "Un coude qui reste au-dessus de la main pendant l’appui",
-   "faux": [
-    "Un coude plaqué au ventre",
-    "Un bras tendu vers le fond",
-    "Un coude hors de l’eau au virage"
-   ],
-   "explFaux": [
-    "Ce geste perdrait l’appui.",
-    "Un bras tendu vers le fond pousse mal.",
-    "La notion concerne la traction."
-   ],
-   "orale": "Elle donne une grande surface de poussée.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-063",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "JEUNAD"
-   ],
-   "difficulte": 2,
-   "question": "Qu’est-ce qu’une nage « en rattrapé » ?",
-   "bonne": "Un bras attend que l’autre le rejoigne devant",
-   "faux": [
-    "Rejoindre un adversaire",
-    "Nager après un faux départ",
-    "Récupérer son bonnet"
-   ],
-   "explFaux": [
-    "Le mot désigne un mouvement, pas un duel.",
-    "Il n’y a pas de lien avec le départ.",
-    "Cela n’a rien à voir avec le matériel."
-   ],
-   "orale": "C’est un éducatif de crawl pour allonger la nage.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-064",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "JEUNAD"
-   ],
-   "difficulte": 2,
-   "question": "Que désigne la phase de « retour » des bras ?",
-   "bonne": "Le trajet du bras vers l’avant après la poussée",
-   "faux": [
-    "Le retour au vestiaire",
-    "Le demi-tour",
-    "La fin de la course"
-   ],
-   "explFaux": [
-    "Elle concerne la nage, pas la sortie.",
-    "Le demi-tour est le virage.",
-    "Elle se répète à chaque cycle."
-   ],
-   "orale": "En crawl, il se fait hors de l’eau.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-065",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "JEUNAD"
-   ],
-   "difficulte": 2,
-   "question": "Qu’appelle-t-on le roulis en crawl ?",
-   "bonne": "La rotation du corps autour de son axe",
-   "faux": [
-    "Les vagues du bassin",
-    "Une roulade au mur",
-    "Le bruit de l’eau"
-   ],
-   "explFaux": [
-    "Les vagues viennent de l’eau.",
-    "La roulade est la culbute.",
-    "Le bruit n’est pas une technique."
-   ],
-   "orale": "Il facilite la respiration et l’allonge.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-066",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "JEUNAD"
-   ],
-   "difficulte": 3,
-   "question": "Quelle technique de jambes de brasse domine aujourd’hui ?",
-   "bonne": "Un ciseau avec pieds tournés vers l’extérieur",
-   "faux": [
-    "Un battement alterné",
-    "Une ondulation continue",
-    "Un pédalage"
-   ],
-   "explFaux": [
-    "C’est la technique du crawl.",
-    "C’est celle du papillon.",
-    "C’est celle du water-polo."
-   ],
-   "orale": "Les pieds en flexion accrochent l’eau.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-067",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "JEUNAD"
-   ],
-   "difficulte": 2,
-   "question": "Quel pédalage permet de rester haut sur place ?",
-   "bonne": "Le rétropédalage",
-   "faux": [
-    "Le battement de dos",
-    "L’ondulation",
-    "La coulée ventrale"
-   ],
-   "explFaux": [
-    "Le battement sert surtout à avancer.",
-    "L’ondulation propulse vers l’avant.",
-    "La coulée est une glisse."
-   ],
-   "orale": "Il est essentiel en water-polo.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-068",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "JEUNAD"
-   ],
-   "difficulte": 3,
-   "question": "Quel départ de dos a changé avec l’ajout d’un appui ?",
-   "bonne": "Le départ avec repose-pieds réglable",
-   "faux": [
-    "Le départ assis sur le plot",
-    "Le départ debout sur la ligne d’eau",
-    "Le départ couru"
-   ],
-   "explFaux": [
-    "Il n’existe pas en compétition.",
-    "Les lignes ne portent pas un nageur.",
-    "On ne court pas sur un bassin."
-   ],
-   "orale": "Un rebord évite de glisser sur le mur.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-069",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "JEUNAD"
-   ],
-   "difficulte": 3,
-   "question": "Quel départ se fait avec un pied en avant et un en arrière ?",
-   "bonne": "Le track start",
-   "faux": [
-    "Le départ arraché des deux pieds",
-    "Le départ en dos",
-    "Le départ de relais lancé"
-   ],
-   "explFaux": [
-    "Les deux pieds y sont au bord.",
-    "Il se fait dans l’eau.",
-    "Ce terme désigne le moment du départ."
-   ],
-   "orale": "La cale arrière du plot aide à pousser.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-070",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "JEUNAD"
-   ],
-   "difficulte": 1,
-   "question": "Que signifie « gagner en hydrodynamisme » ?",
-   "bonne": "Réduire la résistance de l’eau",
-   "faux": [
-    "Augmenter sa masse",
-    "Boire davantage",
-    "Allonger le bassin"
-   ],
-   "explFaux": [
-    "La masse ne réduit pas la traînée.",
-    "Boire n’agit pas sur la forme.",
-    "La distance ne change pas."
-   ],
-   "orale": "La position profilée limite la traînée.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-071",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "JEUNAD"
-   ],
-   "difficulte": 3,
-   "question": "Quel type de séries développe surtout la VO2 max ?",
-   "bonne": "Des efforts intenses répétés",
-   "faux": [
-    "Une sieste active",
-    "Une nage très lente continue",
-    "Des étirements au sec"
-   ],
-   "explFaux": [
-    "Elle ne sollicite pas assez le cœur.",
-    "Elle vise surtout l’endurance ou la récupération.",
-    "Ils n’élèvent pas assez l’effort."
-   ],
-   "orale": "Elles développent la puissance aérobie.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-072",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "JEUNAD"
-   ],
-   "difficulte": 3,
-   "question": "Que désigne le « seuil » à l’entraînement ?",
-   "bonne": "Une allure soutenue proche de l’accumulation de lactate",
-   "faux": [
-    "Le bord du bassin",
-    "La porte du vestiaire",
-    "Le temps minimal de douche"
-   ],
-   "explFaux": [
-    "Il s’agit d’une notion physiologique.",
-    "Le mot n’a pas ce sens ici.",
-    "La douche n’entre pas dans l’allure."
-   ],
-   "orale": "Elle améliore la capacité à tenir l’effort.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-073",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "JEUNAD"
-   ],
-   "difficulte": 2,
-   "question": "Qu’est-ce que l’affûtage ?",
-   "bonne": "La baisse de charge avant un objectif",
-   "faux": [
-    "L’aiguisage des plaquettes",
-    "Une hausse maximale de volume la veille",
-    "L’arrêt complet pendant des mois"
-   ],
-   "explFaux": [
-    "Le terme est figuré.",
-    "Cela fatiguerait le nageur.",
-    "La forme se perdrait."
-   ],
-   "orale": "Il permet d’arriver frais.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-074",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "JEUNAD"
-   ],
-   "difficulte": 2,
-   "question": "Que signifie « negative split » ?",
-   "bonne": "La seconde moitié est plus rapide que la première",
-   "faux": [
-    "Une disqualification",
-    "La première moitié est deux fois plus rapide",
-    "Un temps sous zéro"
-   ],
-   "explFaux": [
-    "Ce n’est pas une sanction.",
-    "C’est l’inverse de l’idée.",
-    "Un chrono ne peut pas être négatif."
-   ],
-   "orale": "C’est une gestion d’allure prudente.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-075",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "JEUNAD"
-   ],
-   "difficulte": 3,
-   "question": "En papillon, combien d’ondulations fait-on souvent par cycle de bras ?",
-   "bonne": "Deux",
-   "faux": [
-    "Zéro",
-    "Cinq",
-    "Huit"
-   ],
-   "explFaux": [
-    "Sans jambes, la nage s’effondre.",
-    "Ce rythme est trop rapide.",
-    "Ce rythme n’est pas tenable."
-   ],
-   "orale": "L’une à l’entrée des mains, l’autre à la poussée.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-076",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "JEUNAD"
-   ],
-   "difficulte": 2,
-   "question": "Que provoque une tête trop relevée en crawl ?",
-   "bonne": "Les jambes s’enfoncent",
-   "faux": [
-    "Les bras s’allongent",
-    "La vitesse double",
-    "Le bassin monte hors de l’eau"
-   ],
-   "explFaux": [
-    "La position de tête n’allonge pas les bras.",
-    "La résistance augmente, on ralentit.",
-    "Le bassin a plutôt tendance à couler."
-   ],
-   "orale": "L’alignement du corps se casse.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-077",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "JEUNAD"
-   ],
-   "difficulte": 2,
-   "question": "Quelle distance d’ondulation sous l’eau est autorisée en papillon après le départ ?",
-   "bonne": "15 mètres au maximum",
-   "faux": [
-    "25 mètres",
-    "35 mètres",
-    "Aucune"
-   ],
-   "explFaux": [
-    "La limite est inférieure.",
-    "La limite est bien inférieure.",
-    "La coulée est permise."
-   ],
-   "orale": "La tête doit ensuite percer la surface.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-078",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "JEUNAD"
-   ],
-   "difficulte": 2,
-   "question": "En crawl, à quoi sert surtout le battement sur les longues distances ?",
-   "bonne": "À équilibrer le corps en économisant l’énergie",
-   "faux": [
-    "À produire toute la vitesse",
-    "À remplacer la respiration",
-    "À freiner"
-   ],
-   "explFaux": [
-    "Les bras dominent la propulsion.",
-    "Il ne fournit pas d’air.",
-    "Il ne sert pas à ralentir."
-   ],
-   "orale": "Les bras assurent l’essentiel de la propulsion.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-079",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "JEUNAD"
-   ],
-   "difficulte": 1,
-   "question": "Qu’est-ce que l’apnée ?",
-   "bonne": "Un arrêt volontaire de la respiration",
-   "faux": [
-    "Une crampe",
-    "Un virage",
-    "Un type de maillot"
-   ],
-   "explFaux": [
-    "La crampe est une contraction musculaire.",
-    "Le virage est un geste de nage.",
-    "Ce n’est pas un équipement."
-   ],
-   "orale": "Elle doit toujours être pratiquée sous surveillance.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-080",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "JEUNAD"
-   ],
-   "difficulte": 2,
-   "question": "Que désigne une nage « hybride » à l’entraînement ?",
-   "bonne": "Des bras d’une nage avec des jambes d’une autre",
-   "faux": [
-    "Une course avec un bateau",
-    "Une nage en combinaison seulement",
-    "Un relais mixte"
-   ],
-   "explFaux": [
-    "Il n’y a pas de bateau.",
-    "La tenue ne définit pas l’exercice.",
-    "Le relais mixte réunit femmes et hommes."
-   ],
-   "orale": "Elle développe la coordination.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-081",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "ADU"
-   ],
-   "difficulte": 2,
-   "question": "Quelle nage a longtemps été enseignée la première en France ?",
-   "bonne": "La brasse",
-   "faux": [
-    "Le papillon",
-    "Le dos crawlé",
-    "Le crawl de compétition"
-   ],
-   "explFaux": [
-    "C’est la plus récente des quatre.",
-    "Il s’apprenait souvent ensuite.",
-    "Il s’est répandu au XXe siècle."
-   ],
-   "orale": "Elle permettait de garder la tête hors de l’eau.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-082",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "ADU"
-   ],
-   "difficulte": 2,
-   "question": "De quelle nage le papillon est-il issu ?",
-   "bonne": "De la brasse",
-   "faux": [
-    "Du dos",
-    "Du water-polo",
-    "Du plongeon"
-   ],
-   "explFaux": [
-    "Le dos n’est pas son origine.",
-    "C’est un sport collectif.",
-    "C’est une discipline à part."
-   ],
-   "orale": "Des brasseurs ont ramené les bras hors de l’eau.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-083",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "ADU"
-   ],
-   "difficulte": 3,
-   "question": "Quand le papillon est-il devenu une nage distincte en compétition ?",
-   "bonne": "Dans les années 1950",
-   "faux": [
-    "Dans les années 1900",
-    "Dans les années 1980",
-    "En 2010"
-   ],
-   "explFaux": [
-    "C’est bien trop tôt.",
-    "Il existait déjà depuis longtemps.",
-    "Il était déjà olympique depuis des décennies."
-   ],
-   "orale": "Il a été séparé de la brasse vers 1953.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-084",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "ADU"
-   ],
-   "difficulte": 3,
-   "question": "Qu’est-ce que le « trudgeon » ?",
-   "bonne": "Une ancienne nage à bras alternés",
-   "faux": [
-    "Un virage moderne",
-    "Un type de plot",
-    "Une faute de brasse"
-   ],
-   "explFaux": [
-    "Le virage moderne est la culbute.",
-    "Ce n’est pas un équipement.",
-    "Ce n’est pas une infraction."
-   ],
-   "orale": "Il précède le crawl.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-085",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "ADU"
-   ],
-   "difficulte": 2,
-   "question": "La nage indienne se fait surtout…",
-   "bonne": "Sur le côté avec un ciseau de jambes",
-   "faux": [
-    "Sur le dos en battant",
-    "En ondulant sous l’eau",
-    "Debout sur place"
-   ],
-   "explFaux": [
-    "C’est le dos crawlé.",
-    "C’est la coulée.",
-    "C’est le rétropédalage."
-   ],
-   "orale": "Elle est économique et utile en sauvetage.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-086",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "ADU"
-   ],
-   "difficulte": 2,
-   "question": "Quelle nage sert souvent à remorquer une personne en sauvetage ?",
-   "bonne": "La nage sur le dos avec jambes de brasse",
-   "faux": [
-    "Le papillon",
-    "Le crawl rapide tête dans l’eau",
-    "La coulée ventrale"
-   ],
-   "explFaux": [
-    "Les deux bras sont occupés.",
-    "Il ne permet pas de tenir la personne.",
-    "La glisse ne permet pas de remorquer."
-   ],
-   "orale": "Elle laisse les bras libres pour tenir la personne.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-087",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "ADU"
-   ],
-   "difficulte": 2,
-   "question": "Que sollicite beaucoup la brasse nagée tête toujours hors de l’eau ?",
-   "bonne": "La nuque",
-   "faux": [
-    "Les chevilles seulement",
-    "Les oreilles",
-    "Les cheveux"
-   ],
-   "explFaux": [
-    "Elles travaillent dans toute brasse.",
-    "Elles ne sont pas des muscles sollicités.",
-    "Ils ne travaillent pas."
-   ],
-   "orale": "Le cou reste en extension et se fatigue.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-088",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "ADU"
-   ],
-   "difficulte": 1,
-   "question": "Quel est le bon réflexe face à une crampe au mollet ?",
-   "bonne": "Se mettre sur le dos et étirer doucement",
-   "faux": [
-    "Nager plus vite",
-    "Retenir sa respiration au fond",
-    "Sauter du plot"
-   ],
-   "explFaux": [
-    "L’effort peut aggraver la douleur.",
-    "Cela met en danger.",
-    "Ce n’est pas un soin."
-   ],
-   "orale": "On appelle de l’aide si nécessaire.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-089",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "ADU"
-   ],
-   "difficulte": 1,
-   "question": "Pourquoi souffler longuement sous l’eau ?",
-   "bonne": "Pour inspirer rapidement ensuite",
-   "faux": [
-    "Pour couler",
-    "Pour chauffer l’eau",
-    "Pour parler au juge"
-   ],
-   "explFaux": [
-    "Le but est de nager, pas de couler.",
-    "L’air expiré ne chauffe pas le bassin.",
-    "On ne communique pas ainsi."
-   ],
-   "orale": "Les poumons vidés se remplissent vite.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-090",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "ADU"
-   ],
-   "difficulte": 2,
-   "question": "Quel défaut le « ciseau » de travers représente-t-il en brasse ?",
-   "bonne": "Des jambes non symétriques",
-   "faux": [
-    "Une bonne coulée",
-    "Une arrivée correcte",
-    "Une culbute"
-   ],
-   "explFaux": [
-    "La coulée est une glisse profilée.",
-    "L’arrivée se juge aux mains.",
-    "La brasse ne s’y prête pas."
-   ],
-   "orale": "Le règlement exige la symétrie.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-091",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "ADU"
-   ],
-   "difficulte": 2,
-   "question": "Quelle nage sollicite le plus les épaules et les reins à la fois ?",
-   "bonne": "Le papillon",
-   "faux": [
-    "La brasse douce",
-    "La nage sur le dos détendue",
-    "La godille"
-   ],
-   "explFaux": [
-    "Elle reste modérée.",
-    "Elle est plutôt douce.",
-    "C’est un petit travail de mains."
-   ],
-   "orale": "Le retour simultané des bras demande de la force.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-092",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "ADU"
-   ],
-   "difficulte": 2,
-   "question": "Pour un mal de dos, quelle nage est souvent proposée, sur avis médical ?",
-   "bonne": "Le dos crawlé",
-   "faux": [
-    "Le papillon",
-    "La brasse tête relevée",
-    "Le plongeon"
-   ],
-   "explFaux": [
-    "Il cambre fortement le dos.",
-    "Elle accentue la cambrure.",
-    "Il n’est pas une nage."
-   ],
-   "orale": "La position allongée ménage souvent la colonne.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-093",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "ADU"
-   ],
-   "difficulte": 1,
-   "question": "Que désigne l’aquabike ?",
-   "bonne": "Du vélo immergé",
-   "faux": [
-    "Une nage avec un bateau",
-    "Un plongeon à vélo",
-    "Un relais cycliste"
-   ],
-   "explFaux": [
-    "Il n’y a pas de bateau.",
-    "Ce n’est pas une acrobatie.",
-    "Ce n’est pas une course."
-   ],
-   "orale": "C’est une activité de forme en piscine.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-094",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "ADU"
-   ],
-   "difficulte": 1,
-   "question": "Quelle activité est une gymnastique dans l’eau ?",
-   "bonne": "L’aquagym",
-   "faux": [
-    "L’aviron",
-    "Le surf",
-    "La voile"
-   ],
-   "explFaux": [
-    "Il se pratique dans un bateau.",
-    "Il se pratique sur les vagues.",
-    "Elle utilise le vent."
-   ],
-   "orale": "L’eau allège le corps.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-095",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "ADU"
-   ],
-   "difficulte": 3,
-   "question": "Quelle température est typique d’un bassin de compétition ?",
-   "bonne": "Entre 25 et 28 °C",
-   "faux": [
-    "Entre 10 et 12 °C",
-    "Entre 35 et 38 °C",
-    "Exactement 45 °C"
-   ],
-   "explFaux": [
-    "Ce serait de l’eau froide.",
-    "Ce serait un bain chaud.",
-    "Ce serait dangereux."
-   ],
-   "orale": "L’eau doit rester fraîche pour l’effort.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-096",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "ADU"
-   ],
-   "difficulte": 3,
-   "question": "Que désigne un bassin « rapide » ?",
-   "bonne": "Un bassin qui limite les remous",
-   "faux": [
-    "Un bassin avec courant favorable",
-    "Un bassin plus court que déclaré",
-    "Un bassin sans lignes"
-   ],
-   "explFaux": [
-    "Un courant fausserait la course.",
-    "La longueur est contrôlée.",
-    "Les lignes sont obligatoires."
-   ],
-   "orale": "Profondeur et goulottes absorbent les vagues.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-097",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "ADU"
-   ],
-   "difficulte": 2,
-   "question": "Quel accessoire relie le nageur à un point fixe ?",
-   "bonne": "L’élastique de nage",
-   "faux": [
-    "Le pull-buoy",
-    "La planche",
-    "Le bonnet"
-   ],
-   "explFaux": [
-    "Il fait flotter les jambes.",
-    "Elle soutient les bras.",
-    "Il couvre la tête."
-   ],
-   "orale": "Il permet de nager presque sur place.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-098",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "ADU"
-   ],
-   "difficulte": 2,
-   "question": "À quoi sert un parachute de natation ?",
-   "bonne": "À ajouter de la résistance",
-   "faux": [
-    "À sauter du plongeoir",
-    "À flotter en mer",
-    "À se sécher"
-   ],
-   "explFaux": [
-    "Il se traîne dans l’eau.",
-    "Ce n’est pas un équipement de sécurité.",
-    "Ce n’est pas une serviette."
-   ],
-   "orale": "Il renforce la puissance.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-099",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "ADU"
-   ],
-   "difficulte": 1,
-   "question": "Que signifie « nager en aisance » ?",
-   "bonne": "Nager détendu sans chercher la vitesse",
-   "faux": [
-    "Nager au maximum",
-    "Nager avec un gilet",
-    "Nager hors des couloirs"
-   ],
-   "explFaux": [
-    "Cela décrit un sprint.",
-    "Ce n’est pas le sens.",
-    "Le terme concerne l’allure."
-   ],
-   "orale": "On travaille le relâchement.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-100",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "ADU"
-   ],
-   "difficulte": 2,
-   "question": "Quel signe indique souvent une bonne position en dos ?",
-   "bonne": "Les hanches près de la surface",
-   "faux": [
-    "Le menton sur la poitrine",
-    "Les genoux très sortis de l’eau",
-    "Les fesses au fond"
-   ],
-   "explFaux": [
-    "La tête trop relevée fait couler le bassin.",
-    "Des genoux sortis montrent un pédalage.",
-    "La résistance serait forte."
-   ],
-   "orale": "Le corps reste allongé et plat.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-101",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "SEN"
-   ],
-   "difficulte": 1,
-   "question": "Quelle nage apprenait-on souvent en premier autrefois ?",
-   "bonne": "La brasse",
-   "faux": [
-    "Le papillon",
-    "Le dos papillon",
-    "La culbute"
-   ],
-   "explFaux": [
-    "Il était trop difficile pour débuter.",
-    "Cette nage n’est pas un enseignement courant.",
-    "C’est un virage et non une nage."
-   ],
-   "orale": "La tête hors de l’eau rassurait les débutants.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-102",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "SEN"
-   ],
-   "difficulte": 1,
-   "question": "Avec quoi soutenait-on parfois l’élève pour apprendre ?",
-   "bonne": "Une perche et une ceinture",
-   "faux": [
-    "Un ventilateur",
-    "Une échelle de pompiers",
-    "Un parapluie"
-   ],
-   "explFaux": [
-    "Il ne soutient personne.",
-    "Elle ne sert pas à la leçon.",
-    "Il ne porte pas dans l’eau."
-   ],
-   "orale": "Le maître-nageur tenait l’élève depuis le bord.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-103",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "SEN"
-   ],
-   "difficulte": 1,
-   "question": "Quelle nage les anciens appelaient souvent « la planche » ?",
-   "bonne": "La flottaison sur le dos",
-   "faux": [
-    "Le plongeon",
-    "Le sprint",
-    "La brasse coulée"
-   ],
-   "explFaux": [
-    "C’est une entrée dans l’eau.",
-    "C’est un effort rapide.",
-    "C’est une forme de brasse."
-   ],
-   "orale": "On reste allongé presque sans bouger.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-104",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "SEN"
-   ],
-   "difficulte": 1,
-   "question": "Qu’appelait-on « faire la coulée » après un plongeon ?",
-   "bonne": "Glisser sous l’eau sans bouger",
-   "faux": [
-    "Sortir de l’eau",
-    "Se rincer",
-    "Nager sur place"
-   ],
-   "explFaux": [
-    "La course commence à peine.",
-    "Cela n’a pas ce sens.",
-    "Sur place, on ne glisse pas."
-   ],
-   "orale": "Le corps tendu profite de l’élan.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-105",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "SEN"
-   ],
-   "difficulte": 1,
-   "question": "Quelle nage se fait tête haute en faisant de petits mouvements de bras sous la poitrine ?",
-   "bonne": "La nage du petit chien",
-   "faux": [
-    "Le papillon",
-    "Le dos crawlé",
-    "Le crawl de course"
-   ],
-   "explFaux": [
-    "Les bras sortent largement de l’eau.",
-    "On est alors sur le dos.",
-    "La tête y reste dans l’eau."
-   ],
-   "orale": "C’est souvent le premier déplacement des enfants.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-106",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "SEN"
-   ],
-   "difficulte": 1,
-   "question": "Quel maillot les messieurs portaient-ils souvent dans les années 1960 ?",
-   "bonne": "Un slip de bain",
-   "faux": [
-    "Une combinaison intégrale en polyuréthane",
-    "Un costume de plongée",
-    "Une veste"
-   ],
-   "explFaux": [
-    "Elles sont apparues bien plus tard.",
-    "Il sert à la plongée.",
-    "On ne nage pas en veste."
-   ],
-   "orale": "Il laissait les jambes libres.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-107",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "SEN"
-   ],
-   "difficulte": 1,
-   "question": "Quel objet en liège aidait à flotter ?",
-   "bonne": "La ceinture de liège",
-   "faux": [
-    "Le plomb",
-    "La pierre ponce taillée",
-    "La cloche"
-   ],
-   "explFaux": [
-    "Le plomb fait couler.",
-    "Ce n’était pas l’aide habituelle.",
-    "Elle ne flotte pas."
-   ],
-   "orale": "Le liège est très léger.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-108",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "SEN"
-   ],
-   "difficulte": 1,
-   "question": "Comment s’appelait souvent le professeur à la piscine ?",
-   "bonne": "Le maître-nageur",
-   "faux": [
-    "Le garde champêtre",
-    "Le chef de gare",
-    "Le facteur"
-   ],
-   "explFaux": [
-    "Il veillait sur la commune.",
-    "Il gérait les trains.",
-    "Il portait le courrier."
-   ],
-   "orale": "Il enseignait et surveillait.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-109",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "SEN"
-   ],
-   "difficulte": 1,
-   "question": "Que délivrait-on à un enfant qui avait réussi à nager une distance ?",
-   "bonne": "Un brevet de natation",
-   "faux": [
-    "Un permis de conduire",
-    "Un passeport",
-    "Un certificat d’études"
-   ],
-   "explFaux": [
-    "Il concerne la route.",
-    "Il sert à voyager.",
-    "Il concernait l’école."
-   ],
-   "orale": "Il faisait la fierté des familles.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-110",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "SEN"
-   ],
-   "difficulte": 1,
-   "question": "Où se baignait-on souvent avant les piscines municipales ?",
-   "bonne": "Dans les rivières et les lacs",
-   "faux": [
-    "Dans les fontaines publiques seulement",
-    "Dans les caves",
-    "Dans les puits"
-   ],
-   "explFaux": [
-    "Elles n’étaient pas faites pour nager.",
-    "On n’y nage pas.",
-    "C’était dangereux et impossible."
-   ],
-   "orale": "Des baignades étaient aménagées au bord de l’eau.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-111",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "SEN"
-   ],
-   "difficulte": 3,
-   "question": "Quel bassin flottant parisien sur la Seine était célèbre : la piscine… ?",
-   "bonne": "Deligny",
-   "faux": [
-    "Molitor flottante",
-    "Pontoise",
-    "Georges-Vallerey"
-   ],
-   "explFaux": [
-    "Molitor est bâtie sur la terre ferme.",
-    "C’est une piscine couverte en dur.",
-    "C’est la piscine des Tourelles."
-   ],
-   "orale": "Elle a coulé en 1993.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-112",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "SEN"
-   ],
-   "difficulte": 3,
-   "question": "Quelle piscine Art déco parisienne a ouvert en 1929 ?",
-   "bonne": "Molitor",
-   "faux": [
-    "Deligny",
-    "L’aquarium du Trocadéro",
-    "La Samaritaine"
-   ],
-   "explFaux": [
-    "Elle est bien plus ancienne.",
-    "Ce n’est pas une piscine.",
-    "C’est un grand magasin."
-   ],
-   "orale": "Johnny Weissmuller l’inaugura.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-113",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "SEN"
-   ],
-   "difficulte": 1,
-   "question": "Quelle nage permet de discuter en nageant tranquillement ?",
-   "bonne": "La brasse tête hors de l’eau",
-   "faux": [
-    "Le papillon",
-    "Le crawl avec culbutes",
-    "La coulée"
-   ],
-   "explFaux": [
-    "Il demande trop d’effort.",
-    "La tête est souvent sous l’eau.",
-    "On est alors immergé."
-   ],
-   "orale": "La bouche reste à l’air.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-114",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "SEN"
-   ],
-   "difficulte": 1,
-   "question": "Quelle activité douce permet de travailler les articulations ?",
-   "bonne": "La natation tranquille",
-   "faux": [
-    "Le saut à la perche",
-    "La boxe",
-    "Le sprint sur bitume"
-   ],
-   "explFaux": [
-    "Les chocs y sont importants.",
-    "Ce sport comporte des coups.",
-    "Les impacts sont forts."
-   ],
-   "orale": "L’eau porte une partie du poids.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-115",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "SEN"
-   ],
-   "difficulte": 1,
-   "question": "Que faut-il faire si l’on se sent fatigué dans l’eau ?",
-   "bonne": "Regagner le bord ou signaler",
-   "faux": [
-    "Continuer jusqu’à l’épuisement",
-    "Plonger au fond",
-    "Nager vers le large"
-   ],
-   "explFaux": [
-    "C’est dangereux.",
-    "Cela aggraverait le risque.",
-    "On s’éloignerait des secours."
-   ],
-   "orale": "La sécurité passe avant la distance.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-116",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "SEN"
-   ],
-   "difficulte": 1,
-   "question": "Quelle précaution prendre par forte chaleur avant d’entrer dans l’eau froide ?",
-   "bonne": "Entrer progressivement",
-   "faux": [
-    "Plonger d’un coup",
-    "Courir puis sauter",
-    "Manger un gros repas"
-   ],
-   "explFaux": [
-    "Le choc thermique est un risque.",
-    "L’effort ajoute au risque.",
-    "Ce n’est pas une protection."
-   ],
-   "orale": "On se mouille la nuque et le corps.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-117",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "SEN"
-   ],
-   "difficulte": 1,
-   "question": "Qui surveille la baignade dans une piscine ?",
-   "bonne": "Le maître-nageur sauveteur",
-   "faux": [
-    "Le caissier",
-    "Le jardinier",
-    "Le livreur"
-   ],
-   "explFaux": [
-    "Il vend les entrées.",
-    "Il entretient les plantes.",
-    "Il apporte des colis."
-   ],
-   "orale": "Il intervient en cas de danger.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-118",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "SEN"
-   ],
-   "difficulte": 1,
-   "question": "Quel nom portait le petit carnet ou insigne des progrès à la piscine ?",
-   "bonne": "Un diplôme ou brevet",
-   "faux": [
-    "Une contravention",
-    "Une facture",
-    "Un bulletin météo"
-   ],
-   "explFaux": [
-    "C’est une amende.",
-    "C’est un paiement.",
-    "Il donne le temps qu’il fait."
-   ],
-   "orale": "Il marquait les étapes réussies.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-119",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "SEN"
-   ],
-   "difficulte": 1,
-   "question": "Quelle partie du corps souffle les bulles ?",
-   "bonne": "La bouche et le nez",
-   "faux": [
-    "Les oreilles",
-    "Les pieds",
-    "Les coudes"
-   ],
-   "explFaux": [
-    "Elles ne servent pas à respirer.",
-    "Ils battent l’eau.",
-    "Ils aident à tirer l’eau."
-   ],
-   "orale": "L’air sort des poumons par ces voies.",
-   "detail": ""
-  },
-  {
-   "id": "NAT-NAG-120",
-   "theme": "TH_NAT_NAG",
-   "ages": [
-    "SEN"
-   ],
-   "difficulte": 1,
-   "question": "Que mettait-on parfois obligatoirement sur la tête dans les piscines ?",
-   "bonne": "Un bonnet",
-   "faux": [
-    "Un béret",
-    "Un casque lourd",
-    "Un foulard de soie"
-   ],
-   "explFaux": [
-    "Il n’est pas fait pour l’eau.",
-    "Il ferait couler.",
-    "Il n’est pas prévu pour nager."
-   ],
-   "orale": "Il protégeait la filtration des cheveux.",
-   "detail": ""
-  },
   {
    "id": "NAT-CHF-001",
    "theme": "TH_NAT_CHF",
@@ -7945,6 +5305,2646 @@ export const BANQUE_NATATION: Banque = {
     "Ce n’est pas un spectacle aquatique."
    ],
    "orale": "Ses chorégraphies annonçaient la natation artistique.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-001",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Dans quelle nage avance-t-on allongé sur le dos ?",
+   "bonne": "Le dos crawlé",
+   "faux": [
+    "La brasse",
+    "Le papillon",
+    "Le crawl"
+   ],
+   "explFaux": [
+    "La brasse se nage sur le ventre.",
+    "Le papillon se nage sur le ventre.",
+    "Le crawl se nage sur le ventre."
+   ],
+   "orale": "On regarde le plafond en battant des jambes.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-002",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Quelle nage ressemble aux mouvements d’une grenouille ?",
+   "bonne": "La brasse",
+   "faux": [
+    "Le crawl",
+    "Le dos crawlé",
+    "Le papillon"
+   ],
+   "explFaux": [
+    "En crawl, les jambes battent l’une après l’autre.",
+    "En dos, les jambes battent aussi en alternance.",
+    "En papillon, les jambes ondulent ensemble."
+   ],
+   "orale": "Les jambes se plient puis poussent, comme une grenouille.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-003",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Quelle nage porte le nom d’un insecte ?",
+   "bonne": "Le papillon",
+   "faux": [
+    "La brasse",
+    "Le crawl",
+    "Le dos crawlé"
+   ],
+   "explFaux": [
+    "La brasse ne désigne pas un insecte.",
+    "Crawl vient d’un mot anglais signifiant ramper.",
+    "Le dos désigne une partie du corps."
+   ],
+   "orale": "Les deux bras passent ensemble au-dessus de l’eau, comme des ailes.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-004",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Avec quoi protège-t-on ses yeux sous l’eau ?",
+   "bonne": "Des lunettes de natation",
+   "faux": [
+    "Un bonnet",
+    "Des palmes",
+    "Une planche"
+   ],
+   "explFaux": [
+    "Le bonnet couvre les cheveux.",
+    "Les palmes se mettent aux pieds.",
+    "La planche aide à flotter."
+   ],
+   "orale": "Elles empêchent l’eau d’entrer dans les yeux.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-005",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Que met-on souvent sur ses cheveux à la piscine ?",
+   "bonne": "Un bonnet de bain",
+   "faux": [
+    "Un casque de vélo",
+    "Un chapeau de paille",
+    "Une cagoule en laine"
+   ],
+   "explFaux": [
+    "Le casque protège à vélo.",
+    "Le chapeau sert contre le soleil.",
+    "La laine s’alourdirait dans l’eau."
+   ],
+   "orale": "Il garde les cheveux en place.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-006",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Que tient-on dans les mains pour travailler les jambes ?",
+   "bonne": "Une planche",
+   "faux": [
+    "Un tuba",
+    "Un plot",
+    "Une ligne d’eau"
+   ],
+   "explFaux": [
+    "Le tuba sert à respirer.",
+    "Le plot est l’endroit d’où l’on plonge.",
+    "La ligne d’eau sépare les couloirs."
+   ],
+   "orale": "La planche soutient les bras pendant qu’on bat des pieds.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-007",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Que font les jambes en crawl ?",
+   "bonne": "Des battements alternés",
+   "faux": [
+    "Un ciseau de grenouille",
+    "Des sauts joints",
+    "Elles restent immobiles"
+   ],
+   "explFaux": [
+    "Ce mouvement est celui de la brasse.",
+    "On ne saute pas en nageant.",
+    "Les jambes aident à rester à plat et à avancer."
+   ],
+   "orale": "Une jambe monte pendant que l’autre descend.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-008",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Comment respire-t-on quand on nage ?",
+   "bonne": "On inspire hors de l’eau",
+   "faux": [
+    "On inspire sous l’eau",
+    "On ne respire jamais",
+    "On respire avec les pieds"
+   ],
+   "explFaux": [
+    "Sous l’eau, on avalerait de l’eau.",
+    "Le nageur a besoin d’air régulièrement.",
+    "On respire avec la bouche et le nez."
+   ],
+   "orale": "On prend l’air la tête tournée ou levée, puis on souffle dans l’eau.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-009",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Que fait-on avec l’air quand le visage est dans l’eau ?",
+   "bonne": "On souffle doucement",
+   "faux": [
+    "On aspire fort",
+    "On avale de l’eau",
+    "On gonfle les joues pour toujours"
+   ],
+   "explFaux": [
+    "Aspirer ferait entrer de l’eau.",
+    "Avaler de l’eau n’aide pas à nager.",
+    "Il faut vider l’air pour en reprendre."
+   ],
+   "orale": "Les bulles montrent que l’on souffle.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-010",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Comment appelle-t-on l’entrée dans l’eau la tête la première ?",
+   "bonne": "Un plongeon",
+   "faux": [
+    "Une bombe",
+    "Une glissade sur les pieds",
+    "Un virage"
+   ],
+   "explFaux": [
+    "La bombe se fait recroquevillé.",
+    "Les pieds entrent alors en premier.",
+    "Le virage se fait au bout du bassin."
+   ],
+   "orale": "On entre mains puis tête, là où c’est profond et autorisé.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-011",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Comment appelle-t-on le couloir où l’on nage ?",
+   "bonne": "Une ligne d’eau",
+   "faux": [
+    "Une piste de ski",
+    "Un toboggan",
+    "Un vestiaire"
+   ],
+   "explFaux": [
+    "La piste de ski est sur la neige.",
+    "Le toboggan sert à glisser.",
+    "Le vestiaire sert à se changer."
+   ],
+   "orale": "Des flotteurs séparent les couloirs.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-012",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Quand on fait l’étoile sur l’eau, que fait-on ?",
+   "bonne": "On flotte bras et jambes écartés",
+   "faux": [
+    "On coule au fond",
+    "On court dans le bassin",
+    "On saute du bord"
+   ],
+   "explFaux": [
+    "L’étoile sert à rester en surface.",
+    "On ne court pas dans l’eau pour faire l’étoile.",
+    "Le saut est une entrée dans l’eau."
+   ],
+   "orale": "Le corps détendu flotte mieux.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-013",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Quel objet long et souple aide les débutants à flotter ?",
+   "bonne": "Une frite",
+   "faux": [
+    "Un plot",
+    "Une corde à sauter",
+    "Un sifflet"
+   ],
+   "explFaux": [
+    "Le plot est fixe au bord du bassin.",
+    "La corde ne flotte pas assez.",
+    "Le sifflet sert à donner des signaux."
+   ],
+   "orale": "La frite en mousse soutient le corps.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-014",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Que met-on aux pieds pour avancer plus vite à l’entraînement ?",
+   "bonne": "Des palmes",
+   "faux": [
+    "Des bottes",
+    "Des patins",
+    "Des chaussettes"
+   ],
+   "explFaux": [
+    "Les bottes se rempliraient d’eau.",
+    "Les patins servent sur la glace ou le sol.",
+    "Elles ne poussent pas davantage d’eau."
+   ],
+   "orale": "Elles agrandissent la surface qui pousse l’eau.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-015",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Que faut-il faire avant d’aller dans le bassin ?",
+   "bonne": "Se doucher",
+   "faux": [
+    "Manger un gâteau dans l’eau",
+    "Garder ses chaussures",
+    "Courir sur le bord"
+   ],
+   "explFaux": [
+    "La nourriture salirait le bassin.",
+    "Les chaussures apportent de la saleté.",
+    "Courir fait glisser."
+   ],
+   "orale": "La douche garde l’eau propre.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-016",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Quelle partie du corps tire surtout l’eau en crawl ?",
+   "bonne": "Les bras",
+   "faux": [
+    "Les oreilles",
+    "Le nez",
+    "Les genoux seuls"
+   ],
+   "explFaux": [
+    "Les oreilles ne propulsent pas.",
+    "Le nez sert à souffler.",
+    "Les genoux participent peu à la propulsion."
+   ],
+   "orale": "Chaque bras va chercher l’eau loin devant.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-017",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Comment doit être le corps pour bien glisser ?",
+   "bonne": "Allongé et droit",
+   "faux": [
+    "Assis",
+    "Debout",
+    "Roulé en boule"
+   ],
+   "explFaux": [
+    "Assis, on s’enfonce et on freine.",
+    "Debout, on avance très mal.",
+    "En boule, on ne glisse pas vers l’avant."
+   ],
+   "orale": "Un corps allongé rencontre moins de résistance.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-018",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Que touche-t-on pour finir une course ?",
+   "bonne": "Le mur",
+   "faux": [
+    "Le plafond",
+    "Le fond",
+    "La chaise du juge"
+   ],
+   "explFaux": [
+    "Le plafond est hors d’atteinte.",
+    "La course se juge au mur.",
+    "La chaise ne fait pas partie de la course."
+   ],
+   "orale": "L’arrivée se fait en touchant le mur du bassin.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-019",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Que fait-on au bout du bassin pour repartir ?",
+   "bonne": "Un virage",
+   "faux": [
+    "Un entre-deux",
+    "Un service",
+    "Un drapeau"
+   ],
+   "explFaux": [
+    "C’est un terme de basket.",
+    "C’est un terme de tennis ou de volley.",
+    "Le drapeau ne relance pas le nageur."
+   ],
+   "orale": "On pousse sur le mur avec les pieds.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-020",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "ENF"
+   ],
+   "difficulte": 1,
+   "question": "Où nage-t-on quand on débute et qu’on veut avoir pied ?",
+   "bonne": "Dans le petit bain",
+   "faux": [
+    "Dans la fosse à plongeon",
+    "En pleine mer",
+    "Dans une rivière"
+   ],
+   "explFaux": [
+    "La fosse est très profonde.",
+    "La mer a des vagues et des courants.",
+    "La rivière peut avoir du courant."
+   ],
+   "orale": "L’eau y est peu profonde.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-021",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Combien de nages officielles trouve-t-on dans une épreuve de quatre nages ?",
+   "bonne": "Quatre",
+   "faux": [
+    "Deux",
+    "Trois",
+    "Six"
+   ],
+   "explFaux": [
+    "Deux nages ne suffisent pas au nom.",
+    "Il en manquerait une.",
+    "Il n’y en a pas six."
+   ],
+   "orale": "Papillon, dos, brasse et nage libre.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-022",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle nage choisit-on presque toujours en nage libre ?",
+   "bonne": "Le crawl",
+   "faux": [
+    "La brasse",
+    "Le dos crawlé",
+    "Le papillon"
+   ],
+   "explFaux": [
+    "La brasse est la plus lente des quatre.",
+    "Le dos est moins rapide que le crawl.",
+    "Le papillon fatigue vite et reste plus lent."
+   ],
+   "orale": "C’est la nage la plus rapide.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-023",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Dans quel ordre commence un 4 nages individuel ?",
+   "bonne": "Par le papillon",
+   "faux": [
+    "Par le dos",
+    "Par la brasse",
+    "Par le crawl"
+   ],
+   "explFaux": [
+    "Le dos vient en deuxième.",
+    "La brasse vient en troisième.",
+    "La nage libre termine la course."
+   ],
+   "orale": "L’ordre est papillon, dos, brasse, nage libre.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-024",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Par quelle nage commence un relais 4 nages ?",
+   "bonne": "Le dos",
+   "faux": [
+    "Le papillon",
+    "La brasse",
+    "Le crawl"
+   ],
+   "explFaux": [
+    "Le papillon est le troisième relais.",
+    "La brasse est le deuxième relais.",
+    "Le crawl termine le relais."
+   ],
+   "orale": "Le dos part en premier car le départ se fait dans l’eau.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-025",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle nage impose un départ dans l’eau ?",
+   "bonne": "Le dos",
+   "faux": [
+    "Le crawl",
+    "La brasse",
+    "Le papillon"
+   ],
+   "explFaux": [
+    "En crawl, on plonge du plot.",
+    "En brasse, on plonge du plot.",
+    "En papillon, on plonge du plot."
+   ],
+   "orale": "Le nageur tient les poignées du plot.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-026",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "En brasse, comment bougent les bras ?",
+   "bonne": "Ensemble et de façon symétrique",
+   "faux": [
+    "L’un après l’autre",
+    "Un seul bras à la fois",
+    "Ils restent le long du corps"
+   ],
+   "explFaux": [
+    "L’alternance caractérise le crawl et le dos.",
+    "Nager à un bras n’est pas permis en course.",
+    "Les bras participent à la propulsion."
+   ],
+   "orale": "La symétrie est exigée par le règlement.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-027",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Comment doit-on toucher le mur en brasse ?",
+   "bonne": "Des deux mains en même temps",
+   "faux": [
+    "D’une seule main",
+    "Avec la tête",
+    "Avec un pied"
+   ],
+   "explFaux": [
+    "Une main suffit en crawl, pas en brasse.",
+    "La tête ne valide pas l’arrivée.",
+    "Le pied sert au virage en crawl et en dos."
+   ],
+   "orale": "La même règle vaut en papillon.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-028",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Qu’appelle-t-on la culbute ?",
+   "bonne": "Un virage en roulade avant",
+   "faux": [
+    "Un plongeon arrière",
+    "Une respiration",
+    "Un échauffement"
+   ],
+   "explFaux": [
+    "Ce n’est pas une entrée dans l’eau.",
+    "Ce n’est pas une façon de respirer.",
+    "C’est un geste technique de virage."
+   ],
+   "orale": "Le nageur roule puis pousse le mur avec les pieds.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-029",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel mouvement de jambes accompagne le papillon ?",
+   "bonne": "L’ondulation",
+   "faux": [
+    "Le ciseau de brasse",
+    "Le pédalage",
+    "Le battement alterné"
+   ],
+   "explFaux": [
+    "Le ciseau de brasse n’est pas permis en papillon.",
+    "Le pédalage sert à rester sur place.",
+    "Le battement alterné est celui du crawl."
+   ],
+   "orale": "Les deux jambes bougent ensemble comme une queue de dauphin.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-030",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Que désigne la « coulée » ?",
+   "bonne": "La glisse sous l’eau après un départ ou un virage",
+   "faux": [
+    "Une fuite du bassin",
+    "La douche avant la course",
+    "Le temps de repos"
+   ],
+   "explFaux": [
+    "Il ne s’agit pas d’une fuite.",
+    "La douche n’est pas un geste de course.",
+    "Le repos est la récupération."
+   ],
+   "orale": "Le corps gainé garde la vitesse.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-031",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel matériel permet de respirer sans tourner la tête ?",
+   "bonne": "Le tuba frontal",
+   "faux": [
+    "Le pull-buoy",
+    "Les plaquettes",
+    "La planche"
+   ],
+   "explFaux": [
+    "Le pull-buoy se place entre les jambes.",
+    "Les plaquettes se mettent aux mains.",
+    "La planche soutient les bras."
+   ],
+   "orale": "Il passe devant le visage.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-032",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Où place-t-on un pull-buoy ?",
+   "bonne": "Entre les cuisses",
+   "faux": [
+    "Sur la tête",
+    "Sous le menton",
+    "Autour du poignet"
+   ],
+   "explFaux": [
+    "Sur la tête, il ne servirait à rien.",
+    "Le menton n’en a pas besoin.",
+    "Au poignet, il gênerait la nage."
+   ],
+   "orale": "Il fait flotter les jambes pour travailler les bras.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-033",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "À quoi servent les plaquettes ?",
+   "bonne": "À renforcer le travail des bras",
+   "faux": [
+    "À mesurer la température",
+    "À protéger les yeux",
+    "À boucher les oreilles"
+   ],
+   "explFaux": [
+    "C’est le rôle d’un thermomètre.",
+    "Les lunettes protègent les yeux.",
+    "Des bouchons protègent les oreilles."
+   ],
+   "orale": "Elles augmentent la surface d’appui des mains.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-034",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle longueur a un bassin olympique ?",
+   "bonne": "50 mètres",
+   "faux": [
+    "25 mètres",
+    "33 mètres",
+    "100 mètres"
+   ],
+   "explFaux": [
+    "25 mètres est le petit bassin.",
+    "Cette longueur n’est pas olympique.",
+    "Aucun bassin officiel de course ne mesure 100 mètres."
+   ],
+   "orale": "C’est le grand bassin des Jeux.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-035",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Combien de longueurs font 100 mètres en bassin de 50 mètres ?",
+   "bonne": "Deux",
+   "faux": [
+    "Une",
+    "Quatre",
+    "Dix"
+   ],
+   "explFaux": [
+    "Une longueur ne fait que 50 mètres.",
+    "Quatre longueurs font 200 mètres.",
+    "Dix longueurs font 500 mètres."
+   ],
+   "orale": "Deux fois 50 mètres.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-036",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Que veut dire « nage libre » en compétition ?",
+   "bonne": "On peut choisir sa nage",
+   "faux": [
+    "On peut partir quand on veut",
+    "On peut sortir de son couloir",
+    "On peut s’accrocher aux lignes"
+   ],
+   "explFaux": [
+    "Le départ est donné pour tous.",
+    "Chacun doit rester dans son couloir.",
+    "S’aider des lignes est interdit."
+   ],
+   "orale": "Presque tous choisissent le crawl.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-037",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel signal donne le départ d’une course ?",
+   "bonne": "Un signal sonore",
+   "faux": [
+    "Un feu vert de voiture",
+    "Un applaudissement",
+    "Un coup de gong libre"
+   ],
+   "explFaux": [
+    "Les bassins n’utilisent pas ce feu.",
+    "Le public ne donne pas le départ.",
+    "Le départ est géré par le starter."
+   ],
+   "orale": "Il suit le commandement « à vos marques ».",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-038",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Que doit faire le nageur à « à vos marques » ?",
+   "bonne": "Se placer et rester immobile",
+   "faux": [
+    "Plonger aussitôt",
+    "Saluer le public",
+    "Boire de l’eau"
+   ],
+   "explFaux": [
+    "Plonger avant le signal est une faute.",
+    "Le salut se fait avant.",
+    "Ce n’est plus le moment."
+   ],
+   "orale": "L’immobilité évite un faux départ.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-039",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle nage fait lever les deux bras hors de l’eau ensemble ?",
+   "bonne": "Le papillon",
+   "faux": [
+    "La brasse",
+    "Le crawl",
+    "Le dos crawlé"
+   ],
+   "explFaux": [
+    "En brasse, les bras restent surtout dans l’eau.",
+    "En crawl, ils reviennent l’un après l’autre.",
+    "En dos, ils alternent aussi."
+   ],
+   "orale": "Les bras reviennent en même temps par-dessus l’eau.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-040",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle nage permet de garder le visage hors de l’eau en continu ?",
+   "bonne": "Le dos crawlé",
+   "faux": [
+    "Le papillon",
+    "Le crawl",
+    "La brasse de compétition"
+   ],
+   "explFaux": [
+    "Le visage replonge à chaque cycle.",
+    "Le visage est dans l’eau entre les inspirations.",
+    "La tête s’immerge à chaque mouvement."
+   ],
+   "orale": "Sur le dos, la bouche reste à l’air.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-041",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle distance maximale peut-on parcourir sous l’eau après un virage en crawl ?",
+   "bonne": "15 mètres",
+   "faux": [
+    "5 mètres",
+    "25 mètres",
+    "La longueur entière"
+   ],
+   "explFaux": [
+    "La limite est plus généreuse.",
+    "La limite est plus courte.",
+    "Le règlement l’interdit."
+   ],
+   "orale": "La tête doit avoir refait surface à 15 mètres.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-042",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "En brasse, combien de temps la tête peut-elle rester sous l’eau par cycle ?",
+   "bonne": "Elle doit émerger à chaque cycle",
+   "faux": [
+    "Trois cycles de suite",
+    "Toute la longueur",
+    "Elle ne doit jamais s’immerger"
+   ],
+   "explFaux": [
+    "Trois cycles sans émerger sont interdits.",
+    "La brasse sous l’eau n’est pas permise ainsi.",
+    "La tête peut s’immerger entre deux respirations."
+   ],
+   "orale": "Un cycle comprend un mouvement de bras et un de jambes.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-043",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Que permet la coulée de brasse au départ ?",
+   "bonne": "Un mouvement de bras complet jusqu’aux cuisses",
+   "faux": [
+    "Dix mouvements de papillon",
+    "Une nage sur le dos",
+    "Un battement de crawl prolongé"
+   ],
+   "explFaux": [
+    "Une seule ondulation est admise.",
+    "La brasse se nage sur le ventre.",
+    "Le battement alterné n’est pas autorisé."
+   ],
+   "orale": "Elle inclut aussi une ondulation et un ciseau.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-044",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Que désigne l’amplitude ?",
+   "bonne": "La distance parcourue à chaque cycle de bras",
+   "faux": [
+    "Le nombre de cycles par minute",
+    "La largeur du bassin",
+    "La profondeur de l’eau"
+   ],
+   "explFaux": [
+    "Cela s’appelle la fréquence.",
+    "La largeur ne décrit pas la nage.",
+    "La profondeur ne décrit pas la nage."
+   ],
+   "orale": "Une grande amplitude montre une nage efficace.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-045",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Que désigne la fréquence de nage ?",
+   "bonne": "Le nombre de cycles par unité de temps",
+   "faux": [
+    "La distance par cycle",
+    "Le nombre de séances par an",
+    "La température de l’eau"
+   ],
+   "explFaux": [
+    "C’est l’amplitude.",
+    "Cela relève du planning.",
+    "Cela ne mesure pas un geste."
+   ],
+   "orale": "Le nageur l’ajuste selon la distance.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-046",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Qu’est-ce que le gainage apporte au nageur ?",
+   "bonne": "Un corps stable et hydrodynamique",
+   "faux": [
+    "Des mains plus grandes",
+    "Une meilleure vue",
+    "Un bassin plus court"
+   ],
+   "explFaux": [
+    "La taille des mains ne change pas.",
+    "Il n’agit pas sur la vision.",
+    "La distance reste la même."
+   ],
+   "orale": "Les muscles profonds gardent l’alignement.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-047",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "En crawl, quand inspire-t-on ?",
+   "bonne": "En tournant la tête sur le côté",
+   "faux": [
+    "En relevant le buste entier",
+    "La tête au fond",
+    "Uniquement au virage"
+   ],
+   "explFaux": [
+    "Relever le buste freine beaucoup.",
+    "Au fond, il n’y a pas d’air.",
+    "La course impose de respirer en nageant."
+   ],
+   "orale": "La bouche sort dans le creux formé près de la tête.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-048",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Qu’appelle-t-on la respiration trois temps ?",
+   "bonne": "Inspirer tous les trois mouvements de bras",
+   "faux": [
+    "Inspirer trois fois de suite",
+    "Nager trois secondes",
+    "Respirer trois fois par longueur"
+   ],
+   "explFaux": [
+    "Trois inspirations d’affilée ne sont pas le principe.",
+    "Le mot temps désigne ici les bras.",
+    "Le rythme suit les bras, pas la longueur."
+   ],
+   "orale": "Elle fait alterner le côté d’inspiration.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-049",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est l’intérêt de la culbute en crawl ?",
+   "bonne": "Faire demi-tour plus vite",
+   "faux": [
+    "Se reposer au mur",
+    "Changer de nage",
+    "Respirer longuement"
+   ],
+   "explFaux": [
+    "On ne s’arrête pas pendant la culbute.",
+    "On garde la même nage.",
+    "On souffle pendant la roulade."
+   ],
+   "orale": "La roulade évite de s’arrêter.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-050",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "En dos, que peut faire le nageur au virage ?",
+   "bonne": "Se retourner sur le ventre juste avant une culbute",
+   "faux": [
+    "Toucher des deux mains obligatoirement",
+    "S’arrêter et s’asseoir",
+    "Nager toute la suite en brasse"
+   ],
+   "explFaux": [
+    "Cette obligation concerne brasse et papillon.",
+    "S’arrêter ainsi n’est pas un virage.",
+    "La course reste une course de dos."
+   ],
+   "orale": "Il doit repartir sur le dos.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-051",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "En relais, quand le nageur suivant peut-il quitter le plot ?",
+   "bonne": "Quand son équipier touche le mur",
+   "faux": [
+    "Dès que son équipier approche",
+    "Après dix secondes",
+    "Quand il le souhaite"
+   ],
+   "explFaux": [
+    "Partir avant le contact disqualifie.",
+    "Attendre ferait perdre du temps sans règle.",
+    "Le départ dépend de l’arrivée du relayeur."
+   ],
+   "orale": "Ses pieds doivent encore toucher le plot au moment du contact.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-052",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Que désigne un « split » ?",
+   "bonne": "Un temps intermédiaire",
+   "faux": [
+    "Un maillot",
+    "Un virage raté",
+    "Un type de plot"
+   ],
+   "explFaux": [
+    "Ce n’est pas un équipement.",
+    "Ce n’est pas une faute.",
+    "Ce n’est pas du matériel."
+   ],
+   "orale": "Il montre l’allure sur chaque portion.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-053",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle nage est généralement la plus lente en compétition ?",
+   "bonne": "La brasse",
+   "faux": [
+    "Le crawl",
+    "Le papillon",
+    "Le dos crawlé"
+   ],
+   "explFaux": [
+    "Le crawl est la plus rapide.",
+    "Le papillon est la deuxième plus rapide.",
+    "Le dos est plus rapide que la brasse."
+   ],
+   "orale": "Le retour des bras et jambes freine dans l’eau.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-054",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle nage est la deuxième plus rapide sur 100 mètres ?",
+   "bonne": "Le papillon",
+   "faux": [
+    "Le dos crawlé",
+    "La brasse",
+    "La nage indienne"
+   ],
+   "explFaux": [
+    "Le dos est un peu plus lent.",
+    "La brasse est la plus lente.",
+    "Elle n’est pas une épreuve."
+   ],
+   "orale": "Il suit le crawl sur les courtes distances.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-055",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Pourquoi les lignes d’eau ont-elles des flotteurs ?",
+   "bonne": "Pour atténuer les vagues",
+   "faux": [
+    "Pour chauffer l’eau",
+    "Pour compter les nageurs",
+    "Pour servir d’appui"
+   ],
+   "explFaux": [
+    "Ils ne produisent pas de chaleur.",
+    "Ils ne comptent rien.",
+    "S’y appuyer est interdit en course."
+   ],
+   "orale": "Moins de remous, c’est une nage plus équitable.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-056",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "À quoi sert la ligne noire au fond du bassin ?",
+   "bonne": "À nager droit",
+   "faux": [
+    "À marquer la profondeur",
+    "À signaler le départ",
+    "À séparer deux clubs"
+   ],
+   "explFaux": [
+    "La profondeur est indiquée autrement.",
+    "Le départ est sonore.",
+    "Elle marque le milieu d’un couloir."
+   ],
+   "orale": "Le nageur la suit des yeux.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-057",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Que signalent les drapeaux tendus au-dessus du bassin ?",
+   "bonne": "L’approche du mur en dos",
+   "faux": [
+    "La victoire",
+    "La température",
+    "Un bassin fermé"
+   ],
+   "explFaux": [
+    "Ils sont là pendant toute la course.",
+    "Ils ne mesurent rien.",
+    "Le bassin est bien ouvert."
+   ],
+   "orale": "Placés à 5 mètres, ils aident à compter les bras.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-058",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Qu’est-ce qu’un travail « éducatif » ?",
+   "bonne": "Un exercice qui isole un point technique",
+   "faux": [
+    "Une course officielle",
+    "Un cours en classe",
+    "Une sieste"
+   ],
+   "explFaux": [
+    "Il ne donne pas de classement.",
+    "Il se fait dans l’eau.",
+    "C’est un travail actif."
+   ],
+   "orale": "Il aide à corriger un geste.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-059",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Que fait une « godille » ?",
+   "bonne": "De petits mouvements de mains qui créent des appuis",
+   "faux": [
+    "Des battements de pieds très forts",
+    "Un saut du plot",
+    "Une apnée prolongée"
+   ],
+   "explFaux": [
+    "Elle concerne surtout les mains.",
+    "Elle se fait dans l’eau.",
+    "Elle n’oblige pas à bloquer sa respiration."
+   ],
+   "orale": "Elle développe la sensation de l’eau.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-060",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Que veut dire nager en « fractionné » ?",
+   "bonne": "Alterner efforts et récupérations",
+   "faux": [
+    "Nager sans jamais s’arrêter",
+    "Nager avec un seul bras",
+    "Changer de piscine"
+   ],
+   "explFaux": [
+    "Cela décrit un effort continu.",
+    "C’est un éducatif.",
+    "Le mot concerne la séance."
+   ],
+   "orale": "C’est une base de l’entraînement.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-061",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 3,
+   "question": "Que signifie le terme « catch » ou prise d’eau ?",
+   "bonne": "La phase où la main trouve un appui avant de tirer",
+   "faux": [
+    "L’arrivée au mur",
+    "La sortie du bassin",
+    "Le faux départ"
+   ],
+   "explFaux": [
+    "L’arrivée est le toucher.",
+    "La sortie n’est pas une phase de nage.",
+    "C’est une faute de départ."
+   ],
+   "orale": "L’avant-bras se place pour pousser l’eau vers l’arrière.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-062",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 3,
+   "question": "Quelle position des bras qualifie-t-on de « coude haut » ?",
+   "bonne": "Un coude qui reste au-dessus de la main pendant l’appui",
+   "faux": [
+    "Un coude plaqué au ventre",
+    "Un bras tendu vers le fond",
+    "Un coude hors de l’eau au virage"
+   ],
+   "explFaux": [
+    "Ce geste perdrait l’appui.",
+    "Un bras tendu vers le fond pousse mal.",
+    "La notion concerne la traction."
+   ],
+   "orale": "Elle donne une grande surface de poussée.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-063",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Qu’est-ce qu’une nage « en rattrapé » ?",
+   "bonne": "Un bras attend que l’autre le rejoigne devant",
+   "faux": [
+    "Rejoindre un adversaire",
+    "Nager après un faux départ",
+    "Récupérer son bonnet"
+   ],
+   "explFaux": [
+    "Le mot désigne un mouvement, pas un duel.",
+    "Il n’y a pas de lien avec le départ.",
+    "Cela n’a rien à voir avec le matériel."
+   ],
+   "orale": "C’est un éducatif de crawl pour allonger la nage.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-064",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Que désigne la phase de « retour » des bras ?",
+   "bonne": "Le trajet du bras vers l’avant après la poussée",
+   "faux": [
+    "Le retour au vestiaire",
+    "Le demi-tour",
+    "La fin de la course"
+   ],
+   "explFaux": [
+    "Elle concerne la nage, pas la sortie.",
+    "Le demi-tour est le virage.",
+    "Elle se répète à chaque cycle."
+   ],
+   "orale": "En crawl, il se fait hors de l’eau.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-065",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Qu’appelle-t-on le roulis en crawl ?",
+   "bonne": "La rotation du corps autour de son axe",
+   "faux": [
+    "Les vagues du bassin",
+    "Une roulade au mur",
+    "Le bruit de l’eau"
+   ],
+   "explFaux": [
+    "Les vagues viennent de l’eau.",
+    "La roulade est la culbute.",
+    "Le bruit n’est pas une technique."
+   ],
+   "orale": "Il facilite la respiration et l’allonge.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-066",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 3,
+   "question": "Quelle technique de jambes de brasse domine aujourd’hui ?",
+   "bonne": "Un ciseau avec pieds tournés vers l’extérieur",
+   "faux": [
+    "Un battement alterné",
+    "Une ondulation continue",
+    "Un pédalage"
+   ],
+   "explFaux": [
+    "C’est la technique du crawl.",
+    "C’est celle du papillon.",
+    "C’est celle du water-polo."
+   ],
+   "orale": "Les pieds en flexion accrochent l’eau.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-067",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quel pédalage permet de rester haut sur place ?",
+   "bonne": "Le rétropédalage",
+   "faux": [
+    "Le battement de dos",
+    "L’ondulation",
+    "La coulée ventrale"
+   ],
+   "explFaux": [
+    "Le battement sert surtout à avancer.",
+    "L’ondulation propulse vers l’avant.",
+    "La coulée est une glisse."
+   ],
+   "orale": "Il est essentiel en water-polo.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-068",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 3,
+   "question": "Quel départ de dos a changé avec l’ajout d’un appui ?",
+   "bonne": "Le départ avec repose-pieds réglable",
+   "faux": [
+    "Le départ assis sur le plot",
+    "Le départ debout sur la ligne d’eau",
+    "Le départ couru"
+   ],
+   "explFaux": [
+    "Il n’existe pas en compétition.",
+    "Les lignes ne portent pas un nageur.",
+    "On ne court pas sur un bassin."
+   ],
+   "orale": "Un rebord évite de glisser sur le mur.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-069",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 3,
+   "question": "Quel départ se fait avec un pied en avant et un en arrière ?",
+   "bonne": "Le track start",
+   "faux": [
+    "Le départ arraché des deux pieds",
+    "Le départ en dos",
+    "Le départ de relais lancé"
+   ],
+   "explFaux": [
+    "Les deux pieds y sont au bord.",
+    "Il se fait dans l’eau.",
+    "Ce terme désigne le moment du départ."
+   ],
+   "orale": "La cale arrière du plot aide à pousser.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-070",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 1,
+   "question": "Que signifie « gagner en hydrodynamisme » ?",
+   "bonne": "Réduire la résistance de l’eau",
+   "faux": [
+    "Augmenter sa masse",
+    "Boire davantage",
+    "Allonger le bassin"
+   ],
+   "explFaux": [
+    "La masse ne réduit pas la traînée.",
+    "Boire n’agit pas sur la forme.",
+    "La distance ne change pas."
+   ],
+   "orale": "La position profilée limite la traînée.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-071",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 3,
+   "question": "Quel type de séries développe surtout la VO2 max ?",
+   "bonne": "Des efforts intenses répétés",
+   "faux": [
+    "Une sieste active",
+    "Une nage très lente continue",
+    "Des étirements au sec"
+   ],
+   "explFaux": [
+    "Elle ne sollicite pas assez le cœur.",
+    "Elle vise surtout l’endurance ou la récupération.",
+    "Ils n’élèvent pas assez l’effort."
+   ],
+   "orale": "Elles développent la puissance aérobie.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-072",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 3,
+   "question": "Que désigne le « seuil » à l’entraînement ?",
+   "bonne": "Une allure soutenue proche de l’accumulation de lactate",
+   "faux": [
+    "Le bord du bassin",
+    "La porte du vestiaire",
+    "Le temps minimal de douche"
+   ],
+   "explFaux": [
+    "Il s’agit d’une notion physiologique.",
+    "Le mot n’a pas ce sens ici.",
+    "La douche n’entre pas dans l’allure."
+   ],
+   "orale": "Elle améliore la capacité à tenir l’effort.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-073",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Qu’est-ce que l’affûtage ?",
+   "bonne": "La baisse de charge avant un objectif",
+   "faux": [
+    "L’aiguisage des plaquettes",
+    "Une hausse maximale de volume la veille",
+    "L’arrêt complet pendant des mois"
+   ],
+   "explFaux": [
+    "Le terme est figuré.",
+    "Cela fatiguerait le nageur.",
+    "La forme se perdrait."
+   ],
+   "orale": "Il permet d’arriver frais.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-074",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Que signifie « negative split » ?",
+   "bonne": "La seconde moitié est plus rapide que la première",
+   "faux": [
+    "Une disqualification",
+    "La première moitié est deux fois plus rapide",
+    "Un temps sous zéro"
+   ],
+   "explFaux": [
+    "Ce n’est pas une sanction.",
+    "C’est l’inverse de l’idée.",
+    "Un chrono ne peut pas être négatif."
+   ],
+   "orale": "C’est une gestion d’allure prudente.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-075",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 3,
+   "question": "En papillon, combien d’ondulations fait-on souvent par cycle de bras ?",
+   "bonne": "Deux",
+   "faux": [
+    "Zéro",
+    "Cinq",
+    "Huit"
+   ],
+   "explFaux": [
+    "Sans jambes, la nage s’effondre.",
+    "Ce rythme est trop rapide.",
+    "Ce rythme n’est pas tenable."
+   ],
+   "orale": "L’une à l’entrée des mains, l’autre à la poussée.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-076",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Que provoque une tête trop relevée en crawl ?",
+   "bonne": "Les jambes s’enfoncent",
+   "faux": [
+    "Les bras s’allongent",
+    "La vitesse double",
+    "Le bassin monte hors de l’eau"
+   ],
+   "explFaux": [
+    "La position de tête n’allonge pas les bras.",
+    "La résistance augmente, on ralentit.",
+    "Le bassin a plutôt tendance à couler."
+   ],
+   "orale": "L’alignement du corps se casse.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-077",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Quelle distance d’ondulation sous l’eau est autorisée en papillon après le départ ?",
+   "bonne": "15 mètres au maximum",
+   "faux": [
+    "25 mètres",
+    "35 mètres",
+    "Aucune"
+   ],
+   "explFaux": [
+    "La limite est inférieure.",
+    "La limite est bien inférieure.",
+    "La coulée est permise."
+   ],
+   "orale": "La tête doit ensuite percer la surface.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-078",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "En crawl, à quoi sert surtout le battement sur les longues distances ?",
+   "bonne": "À équilibrer le corps en économisant l’énergie",
+   "faux": [
+    "À produire toute la vitesse",
+    "À remplacer la respiration",
+    "À freiner"
+   ],
+   "explFaux": [
+    "Les bras dominent la propulsion.",
+    "Il ne fournit pas d’air.",
+    "Il ne sert pas à ralentir."
+   ],
+   "orale": "Les bras assurent l’essentiel de la propulsion.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-079",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 1,
+   "question": "Qu’est-ce que l’apnée ?",
+   "bonne": "Un arrêt volontaire de la respiration",
+   "faux": [
+    "Une crampe",
+    "Un virage",
+    "Un type de maillot"
+   ],
+   "explFaux": [
+    "La crampe est une contraction musculaire.",
+    "Le virage est un geste de nage.",
+    "Ce n’est pas un équipement."
+   ],
+   "orale": "Elle doit toujours être pratiquée sous surveillance.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-080",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "JEUNAD"
+   ],
+   "difficulte": 2,
+   "question": "Que désigne une nage « hybride » à l’entraînement ?",
+   "bonne": "Des bras d’une nage avec des jambes d’une autre",
+   "faux": [
+    "Une course avec un bateau",
+    "Une nage en combinaison seulement",
+    "Un relais mixte"
+   ],
+   "explFaux": [
+    "Il n’y a pas de bateau.",
+    "La tenue ne définit pas l’exercice.",
+    "Le relais mixte réunit femmes et hommes."
+   ],
+   "orale": "Elle développe la coordination.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-081",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quelle nage a longtemps été enseignée la première en France ?",
+   "bonne": "La brasse",
+   "faux": [
+    "Le papillon",
+    "Le dos crawlé",
+    "Le crawl de compétition"
+   ],
+   "explFaux": [
+    "C’est la plus récente des quatre.",
+    "Il s’apprenait souvent ensuite.",
+    "Il s’est répandu au XXe siècle."
+   ],
+   "orale": "Elle permettait de garder la tête hors de l’eau.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-082",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "De quelle nage le papillon est-il issu ?",
+   "bonne": "De la brasse",
+   "faux": [
+    "Du dos",
+    "Du water-polo",
+    "Du plongeon"
+   ],
+   "explFaux": [
+    "Le dos n’est pas son origine.",
+    "C’est un sport collectif.",
+    "C’est une discipline à part."
+   ],
+   "orale": "Des brasseurs ont ramené les bras hors de l’eau.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-083",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 3,
+   "question": "Quand le papillon est-il devenu une nage distincte en compétition ?",
+   "bonne": "Dans les années 1950",
+   "faux": [
+    "Dans les années 1900",
+    "Dans les années 1980",
+    "En 2010"
+   ],
+   "explFaux": [
+    "C’est bien trop tôt.",
+    "Il existait déjà depuis longtemps.",
+    "Il était déjà olympique depuis des décennies."
+   ],
+   "orale": "Il a été séparé de la brasse vers 1953.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-084",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 3,
+   "question": "Qu’est-ce que le « trudgeon » ?",
+   "bonne": "Une ancienne nage à bras alternés",
+   "faux": [
+    "Un virage moderne",
+    "Un type de plot",
+    "Une faute de brasse"
+   ],
+   "explFaux": [
+    "Le virage moderne est la culbute.",
+    "Ce n’est pas un équipement.",
+    "Ce n’est pas une infraction."
+   ],
+   "orale": "Il précède le crawl.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-085",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "La nage indienne se fait surtout…",
+   "bonne": "Sur le côté avec un ciseau de jambes",
+   "faux": [
+    "Sur le dos en battant",
+    "En ondulant sous l’eau",
+    "Debout sur place"
+   ],
+   "explFaux": [
+    "C’est le dos crawlé.",
+    "C’est la coulée.",
+    "C’est le rétropédalage."
+   ],
+   "orale": "Elle est économique et utile en sauvetage.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-086",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quelle nage sert souvent à remorquer une personne en sauvetage ?",
+   "bonne": "La nage sur le dos avec jambes de brasse",
+   "faux": [
+    "Le papillon",
+    "Le crawl rapide tête dans l’eau",
+    "La coulée ventrale"
+   ],
+   "explFaux": [
+    "Les deux bras sont occupés.",
+    "Il ne permet pas de tenir la personne.",
+    "La glisse ne permet pas de remorquer."
+   ],
+   "orale": "Elle laisse les bras libres pour tenir la personne.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-087",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Que sollicite beaucoup la brasse nagée tête toujours hors de l’eau ?",
+   "bonne": "La nuque",
+   "faux": [
+    "Les chevilles seulement",
+    "Les oreilles",
+    "Les cheveux"
+   ],
+   "explFaux": [
+    "Elles travaillent dans toute brasse.",
+    "Elles ne sont pas des muscles sollicités.",
+    "Ils ne travaillent pas."
+   ],
+   "orale": "Le cou reste en extension et se fatigue.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-088",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le bon réflexe face à une crampe au mollet ?",
+   "bonne": "Se mettre sur le dos et étirer doucement",
+   "faux": [
+    "Nager plus vite",
+    "Retenir sa respiration au fond",
+    "Sauter du plot"
+   ],
+   "explFaux": [
+    "L’effort peut aggraver la douleur.",
+    "Cela met en danger.",
+    "Ce n’est pas un soin."
+   ],
+   "orale": "On appelle de l’aide si nécessaire.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-089",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 1,
+   "question": "Pourquoi souffler longuement sous l’eau ?",
+   "bonne": "Pour inspirer rapidement ensuite",
+   "faux": [
+    "Pour couler",
+    "Pour chauffer l’eau",
+    "Pour parler au juge"
+   ],
+   "explFaux": [
+    "Le but est de nager, pas de couler.",
+    "L’air expiré ne chauffe pas le bassin.",
+    "On ne communique pas ainsi."
+   ],
+   "orale": "Les poumons vidés se remplissent vite.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-090",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quel défaut le « ciseau » de travers représente-t-il en brasse ?",
+   "bonne": "Des jambes non symétriques",
+   "faux": [
+    "Une bonne coulée",
+    "Une arrivée correcte",
+    "Une culbute"
+   ],
+   "explFaux": [
+    "La coulée est une glisse profilée.",
+    "L’arrivée se juge aux mains.",
+    "La brasse ne s’y prête pas."
+   ],
+   "orale": "Le règlement exige la symétrie.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-091",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quelle nage sollicite le plus les épaules et les reins à la fois ?",
+   "bonne": "Le papillon",
+   "faux": [
+    "La brasse douce",
+    "La nage sur le dos détendue",
+    "La godille"
+   ],
+   "explFaux": [
+    "Elle reste modérée.",
+    "Elle est plutôt douce.",
+    "C’est un petit travail de mains."
+   ],
+   "orale": "Le retour simultané des bras demande de la force.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-092",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Pour un mal de dos, quelle nage est souvent proposée, sur avis médical ?",
+   "bonne": "Le dos crawlé",
+   "faux": [
+    "Le papillon",
+    "La brasse tête relevée",
+    "Le plongeon"
+   ],
+   "explFaux": [
+    "Il cambre fortement le dos.",
+    "Elle accentue la cambrure.",
+    "Il n’est pas une nage."
+   ],
+   "orale": "La position allongée ménage souvent la colonne.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-093",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 1,
+   "question": "Que désigne l’aquabike ?",
+   "bonne": "Du vélo immergé",
+   "faux": [
+    "Une nage avec un bateau",
+    "Un plongeon à vélo",
+    "Un relais cycliste"
+   ],
+   "explFaux": [
+    "Il n’y a pas de bateau.",
+    "Ce n’est pas une acrobatie.",
+    "Ce n’est pas une course."
+   ],
+   "orale": "C’est une activité de forme en piscine.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-094",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 1,
+   "question": "Quelle activité est une gymnastique dans l’eau ?",
+   "bonne": "L’aquagym",
+   "faux": [
+    "L’aviron",
+    "Le surf",
+    "La voile"
+   ],
+   "explFaux": [
+    "Il se pratique dans un bateau.",
+    "Il se pratique sur les vagues.",
+    "Elle utilise le vent."
+   ],
+   "orale": "L’eau allège le corps.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-095",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 3,
+   "question": "Quelle température est typique d’un bassin de compétition ?",
+   "bonne": "Entre 25 et 28 °C",
+   "faux": [
+    "Entre 10 et 12 °C",
+    "Entre 35 et 38 °C",
+    "Exactement 45 °C"
+   ],
+   "explFaux": [
+    "Ce serait de l’eau froide.",
+    "Ce serait un bain chaud.",
+    "Ce serait dangereux."
+   ],
+   "orale": "L’eau doit rester fraîche pour l’effort.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-096",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 3,
+   "question": "Que désigne un bassin « rapide » ?",
+   "bonne": "Un bassin qui limite les remous",
+   "faux": [
+    "Un bassin avec courant favorable",
+    "Un bassin plus court que déclaré",
+    "Un bassin sans lignes"
+   ],
+   "explFaux": [
+    "Un courant fausserait la course.",
+    "La longueur est contrôlée.",
+    "Les lignes sont obligatoires."
+   ],
+   "orale": "Profondeur et goulottes absorbent les vagues.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-097",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quel accessoire relie le nageur à un point fixe ?",
+   "bonne": "L’élastique de nage",
+   "faux": [
+    "Le pull-buoy",
+    "La planche",
+    "Le bonnet"
+   ],
+   "explFaux": [
+    "Il fait flotter les jambes.",
+    "Elle soutient les bras.",
+    "Il couvre la tête."
+   ],
+   "orale": "Il permet de nager presque sur place.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-098",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "À quoi sert un parachute de natation ?",
+   "bonne": "À ajouter de la résistance",
+   "faux": [
+    "À sauter du plongeoir",
+    "À flotter en mer",
+    "À se sécher"
+   ],
+   "explFaux": [
+    "Il se traîne dans l’eau.",
+    "Ce n’est pas un équipement de sécurité.",
+    "Ce n’est pas une serviette."
+   ],
+   "orale": "Il renforce la puissance.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-099",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 1,
+   "question": "Que signifie « nager en aisance » ?",
+   "bonne": "Nager détendu sans chercher la vitesse",
+   "faux": [
+    "Nager au maximum",
+    "Nager avec un gilet",
+    "Nager hors des couloirs"
+   ],
+   "explFaux": [
+    "Cela décrit un sprint.",
+    "Ce n’est pas le sens.",
+    "Le terme concerne l’allure."
+   ],
+   "orale": "On travaille le relâchement.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-100",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "ADU"
+   ],
+   "difficulte": 2,
+   "question": "Quel signe indique souvent une bonne position en dos ?",
+   "bonne": "Les hanches près de la surface",
+   "faux": [
+    "Le menton sur la poitrine",
+    "Les genoux très sortis de l’eau",
+    "Les fesses au fond"
+   ],
+   "explFaux": [
+    "La tête trop relevée fait couler le bassin.",
+    "Des genoux sortis montrent un pédalage.",
+    "La résistance serait forte."
+   ],
+   "orale": "Le corps reste allongé et plat.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-101",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 1,
+   "question": "Quelle nage apprenait-on souvent en premier autrefois ?",
+   "bonne": "La brasse",
+   "faux": [
+    "Le papillon",
+    "Le dos papillon",
+    "La culbute"
+   ],
+   "explFaux": [
+    "Il était trop difficile pour débuter.",
+    "Cette nage n’est pas un enseignement courant.",
+    "C’est un virage et non une nage."
+   ],
+   "orale": "La tête hors de l’eau rassurait les débutants.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-102",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 1,
+   "question": "Avec quoi soutenait-on parfois l’élève pour apprendre ?",
+   "bonne": "Une perche et une ceinture",
+   "faux": [
+    "Un ventilateur",
+    "Une échelle de pompiers",
+    "Un parapluie"
+   ],
+   "explFaux": [
+    "Il ne soutient personne.",
+    "Elle ne sert pas à la leçon.",
+    "Il ne porte pas dans l’eau."
+   ],
+   "orale": "Le maître-nageur tenait l’élève depuis le bord.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-103",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 1,
+   "question": "Quelle nage les anciens appelaient souvent « la planche » ?",
+   "bonne": "La flottaison sur le dos",
+   "faux": [
+    "Le plongeon",
+    "Le sprint",
+    "La brasse coulée"
+   ],
+   "explFaux": [
+    "C’est une entrée dans l’eau.",
+    "C’est un effort rapide.",
+    "C’est une forme de brasse."
+   ],
+   "orale": "On reste allongé presque sans bouger.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-104",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 1,
+   "question": "Qu’appelait-on « faire la coulée » après un plongeon ?",
+   "bonne": "Glisser sous l’eau sans bouger",
+   "faux": [
+    "Sortir de l’eau",
+    "Se rincer",
+    "Nager sur place"
+   ],
+   "explFaux": [
+    "La course commence à peine.",
+    "Cela n’a pas ce sens.",
+    "Sur place, on ne glisse pas."
+   ],
+   "orale": "Le corps tendu profite de l’élan.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-105",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 1,
+   "question": "Quelle nage se fait tête haute en faisant de petits mouvements de bras sous la poitrine ?",
+   "bonne": "La nage du petit chien",
+   "faux": [
+    "Le papillon",
+    "Le dos crawlé",
+    "Le crawl de course"
+   ],
+   "explFaux": [
+    "Les bras sortent largement de l’eau.",
+    "On est alors sur le dos.",
+    "La tête y reste dans l’eau."
+   ],
+   "orale": "C’est souvent le premier déplacement des enfants.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-106",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 1,
+   "question": "Quel maillot les messieurs portaient-ils souvent dans les années 1960 ?",
+   "bonne": "Un slip de bain",
+   "faux": [
+    "Une combinaison intégrale en polyuréthane",
+    "Un costume de plongée",
+    "Une veste"
+   ],
+   "explFaux": [
+    "Elles sont apparues bien plus tard.",
+    "Il sert à la plongée.",
+    "On ne nage pas en veste."
+   ],
+   "orale": "Il laissait les jambes libres.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-107",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 1,
+   "question": "Quel objet en liège aidait à flotter ?",
+   "bonne": "La ceinture de liège",
+   "faux": [
+    "Le plomb",
+    "La pierre ponce taillée",
+    "La cloche"
+   ],
+   "explFaux": [
+    "Le plomb fait couler.",
+    "Ce n’était pas l’aide habituelle.",
+    "Elle ne flotte pas."
+   ],
+   "orale": "Le liège est très léger.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-108",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 1,
+   "question": "Comment s’appelait souvent le professeur à la piscine ?",
+   "bonne": "Le maître-nageur",
+   "faux": [
+    "Le garde champêtre",
+    "Le chef de gare",
+    "Le facteur"
+   ],
+   "explFaux": [
+    "Il veillait sur la commune.",
+    "Il gérait les trains.",
+    "Il portait le courrier."
+   ],
+   "orale": "Il enseignait et surveillait.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-109",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 1,
+   "question": "Que délivrait-on à un enfant qui avait réussi à nager une distance ?",
+   "bonne": "Un brevet de natation",
+   "faux": [
+    "Un permis de conduire",
+    "Un passeport",
+    "Un certificat d’études"
+   ],
+   "explFaux": [
+    "Il concerne la route.",
+    "Il sert à voyager.",
+    "Il concernait l’école."
+   ],
+   "orale": "Il faisait la fierté des familles.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-110",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 1,
+   "question": "Où se baignait-on souvent avant les piscines municipales ?",
+   "bonne": "Dans les rivières et les lacs",
+   "faux": [
+    "Dans les fontaines publiques seulement",
+    "Dans les caves",
+    "Dans les puits"
+   ],
+   "explFaux": [
+    "Elles n’étaient pas faites pour nager.",
+    "On n’y nage pas.",
+    "C’était dangereux et impossible."
+   ],
+   "orale": "Des baignades étaient aménagées au bord de l’eau.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-111",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 3,
+   "question": "Quel bassin flottant parisien sur la Seine était célèbre : la piscine… ?",
+   "bonne": "Deligny",
+   "faux": [
+    "Molitor flottante",
+    "Pontoise",
+    "Georges-Vallerey"
+   ],
+   "explFaux": [
+    "Molitor est bâtie sur la terre ferme.",
+    "C’est une piscine couverte en dur.",
+    "C’est la piscine des Tourelles."
+   ],
+   "orale": "Elle a coulé en 1993.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-112",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 3,
+   "question": "Quelle piscine Art déco parisienne a ouvert en 1929 ?",
+   "bonne": "Molitor",
+   "faux": [
+    "Deligny",
+    "L’aquarium du Trocadéro",
+    "La Samaritaine"
+   ],
+   "explFaux": [
+    "Elle est bien plus ancienne.",
+    "Ce n’est pas une piscine.",
+    "C’est un grand magasin."
+   ],
+   "orale": "Johnny Weissmuller l’inaugura.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-113",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 1,
+   "question": "Quelle nage permet de discuter en nageant tranquillement ?",
+   "bonne": "La brasse tête hors de l’eau",
+   "faux": [
+    "Le papillon",
+    "Le crawl avec culbutes",
+    "La coulée"
+   ],
+   "explFaux": [
+    "Il demande trop d’effort.",
+    "La tête est souvent sous l’eau.",
+    "On est alors immergé."
+   ],
+   "orale": "La bouche reste à l’air.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-114",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 1,
+   "question": "Quelle activité douce permet de travailler les articulations ?",
+   "bonne": "La natation tranquille",
+   "faux": [
+    "Le saut à la perche",
+    "La boxe",
+    "Le sprint sur bitume"
+   ],
+   "explFaux": [
+    "Les chocs y sont importants.",
+    "Ce sport comporte des coups.",
+    "Les impacts sont forts."
+   ],
+   "orale": "L’eau porte une partie du poids.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-115",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 1,
+   "question": "Que faut-il faire si l’on se sent fatigué dans l’eau ?",
+   "bonne": "Regagner le bord ou signaler",
+   "faux": [
+    "Continuer jusqu’à l’épuisement",
+    "Plonger au fond",
+    "Nager vers le large"
+   ],
+   "explFaux": [
+    "C’est dangereux.",
+    "Cela aggraverait le risque.",
+    "On s’éloignerait des secours."
+   ],
+   "orale": "La sécurité passe avant la distance.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-116",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 1,
+   "question": "Quelle précaution prendre par forte chaleur avant d’entrer dans l’eau froide ?",
+   "bonne": "Entrer progressivement",
+   "faux": [
+    "Plonger d’un coup",
+    "Courir puis sauter",
+    "Manger un gros repas"
+   ],
+   "explFaux": [
+    "Le choc thermique est un risque.",
+    "L’effort ajoute au risque.",
+    "Ce n’est pas une protection."
+   ],
+   "orale": "On se mouille la nuque et le corps.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-117",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 1,
+   "question": "Qui surveille la baignade dans une piscine ?",
+   "bonne": "Le maître-nageur sauveteur",
+   "faux": [
+    "Le caissier",
+    "Le jardinier",
+    "Le livreur"
+   ],
+   "explFaux": [
+    "Il vend les entrées.",
+    "Il entretient les plantes.",
+    "Il apporte des colis."
+   ],
+   "orale": "Il intervient en cas de danger.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-118",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 1,
+   "question": "Quel nom portait le petit carnet ou insigne des progrès à la piscine ?",
+   "bonne": "Un diplôme ou brevet",
+   "faux": [
+    "Une contravention",
+    "Une facture",
+    "Un bulletin météo"
+   ],
+   "explFaux": [
+    "C’est une amende.",
+    "C’est un paiement.",
+    "Il donne le temps qu’il fait."
+   ],
+   "orale": "Il marquait les étapes réussies.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-119",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 1,
+   "question": "Quelle partie du corps souffle les bulles ?",
+   "bonne": "La bouche et le nez",
+   "faux": [
+    "Les oreilles",
+    "Les pieds",
+    "Les coudes"
+   ],
+   "explFaux": [
+    "Elles ne servent pas à respirer.",
+    "Ils battent l’eau.",
+    "Ils aident à tirer l’eau."
+   ],
+   "orale": "L’air sort des poumons par ces voies.",
+   "detail": ""
+  },
+  {
+   "id": "NAT-NAG-120",
+   "theme": "TH_NAT_NAG",
+   "ages": [
+    "SEN"
+   ],
+   "difficulte": 1,
+   "question": "Que mettait-on parfois obligatoirement sur la tête dans les piscines ?",
+   "bonne": "Un bonnet",
+   "faux": [
+    "Un béret",
+    "Un casque lourd",
+    "Un foulard de soie"
+   ],
+   "explFaux": [
+    "Il n’est pas fait pour l’eau.",
+    "Il ferait couler.",
+    "Il n’est pas prévu pour nager."
+   ],
+   "orale": "Il protégeait la filtration des cheveux.",
    "detail": ""
   }
  ]
