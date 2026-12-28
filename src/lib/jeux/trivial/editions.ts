@@ -1,4 +1,4 @@
-/** Éditions du menu déroulant de la console (grisées tant qu'elles n'ont pas de questions) et leurs 6 catégories. */
+/** Éditions du menu déroulant de la console (grisées tant qu'elles n'ont pas de questions) et leurs catégories. */
 // Les 6 couleurs du camembert, toujours dans le même ordre
 export const COULEURS_TR = ['#3b82f6', '#ec4899', '#facc15', '#a855f7', '#22c55e', '#f97316'];
 export const EDITIONS_TR: { code: string; nom: string; categories: string[]; couleurs?: string[] }[] = [
@@ -23,7 +23,7 @@ export const EDITIONS_TR: { code: string; nom: string; categories: string[]; cou
   { code: 'natation', nom: 'Natation', categories: ['Les nages et la technique', 'Champions français', 'Légendes internationales'], couleurs: ['#3b82f6', '#ec4899', '#facc15'] },
   { code: 'eco-planete', nom: 'Éco Planète', categories: ['Océans et eau douce', 'Faune menacée', 'Flore et forêts', 'Climat et énergies', 'Éco-gestes et recyclage', 'Acteurs et dates de l’écologie'], couleurs: ['#3b82f6', '#ec4899', '#facc15', '#b45309', '#22c55e', '#f97316'] },
   { code: 'primaire', nom: 'Les Incollables · Primaire', categories: [] },
-  { code: 'college', nom: 'Les Incollables · Collège', categories: ['Français', 'Mathématiques', 'Histoire-Géographie'], couleurs: ['#eab308', '#8b5cf6', '#3b82f6'] },
+  { code: 'college', nom: 'Les Incollables · Collège', categories: ['Français', 'Mathématiques', 'Histoire-Géographie', 'Sciences', 'EMC / Éducation civique', 'Anglais', 'Espagnol', 'Arts & Histoire des arts', 'Culture générale Bonus'], couleurs: ['#eab308', '#8b5cf6', '#3b82f6', '#22c55e', '#ec4899', '#ef4444', '#f97316', '#a16207', '#14b8a6'] },
   { code: 'lycee', nom: 'Les Incollables · Lycée', categories: [] },
 ];
 /** Les 6 catégories (nom + couleur) d'une édition. */

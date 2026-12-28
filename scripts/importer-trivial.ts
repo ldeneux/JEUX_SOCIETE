@@ -24,8 +24,8 @@ async function main() {
   // Nom de l'édition et nom de la constante générée, d'après le début des identifiants (BAS-NBA-001 -> BAS)
   const EDITIONS: Record<string, [string, string]> = { CLA: ['Classique', 'CLASSIQUE'], BAS: ['Basketball', 'BASKET'], ECO: ['Éco Planète', 'ECO_PLANETE'], NOE: ['Noël', 'NOEL'], NAT: ['Natation', 'NATATION'], COL: ['Collège', 'COLLEGE'], LYC: ['Lycée', 'LYCEE'], PRI: ['Primaire', 'PRIMAIRE'] };
   // Les lots Incollables notent la classe (CP…TLE) au lieu de la tranche d'âge du jeu
-  const CLASSES: Record<string, string[]> = { CP: ['ENF'], CE1: ['ENF'], CE2: ['ENF'], CM1: ['ENF'], CM2: ['ENF', 'PREADO'], '6E': ['PREADO'], '5E': ['PREADO'], '4E': ['PREADO', 'ADO'], '3E': ['ADO'], '2DE': ['ADO'], '1RE': ['ADO'], TLE: ['ADO'] };
-  const NIVEAUX: Record<string, string> = { CP: 'CP', CE1: 'CE1', CE2: 'CE2', CM1: 'CM1', CM2: 'CM2', '6E': '6ème', '5E': '5ème', '4E': '4ème', '3E': '3ème', '2DE': 'Seconde', '1RE': 'Première', TLE: 'Terminale' };
+  const CLASSES: Record<string, string[]> = { CP: ['ENF'], CE1: ['ENF'], CE2: ['ENF'], CM1: ['ENF'], CM2: ['ENF', 'PREADO'], '6E': ['PREADO'], '5E': ['PREADO'], '4E': ['PREADO', 'ADO'], '3E': ['ADO'], '2DE': ['ADO'], '1RE': ['ADO'], TLE: ['ADO'], COL: ['PREADO', 'ADO'], LYC: ['ADO'] };
+  const NIVEAUX: Record<string, string> = { CP: 'CP', CE1: 'CE1', CE2: 'CE2', CM1: 'CM1', CM2: 'CM2', '6E': '6ème', '5E': '5ème', '4E': '4ème', '3E': '3ème', '2DE': 'Seconde', '1RE': 'Première', TLE: 'Terminale', COL: 'Collège', LYC: 'Lycée' };
   let edition = { id: 'ED_CLA', nom: 'Classique' };
   let constante = 'CLASSIQUE';
 
@@ -44,7 +44,7 @@ async function main() {
       const themeId = `TH_${ed}_${code}`;
       if (!themes.has(themeId)) {
         const t = th.get(code);
-        themes.set(themeId, { id: themeId, nom: (t?.nom || code).replace(/\s*\((cp|ce1|ce2|cm1|cm2|6e|5e|4e|3e|2de|1re|terminale)[^)]*\)$/, ''), emoji: t?.emoji || '🎲', couleur: t?.couleur || '#d4af5a' });
+        themes.set(themeId, { id: themeId, nom: (t?.nom || code).replace(/\s*\((cp|ce1|ce2|cm1|cm2|6e|5e|4e|3e|2de|1re|terminale|collège|lycée)[^)]*\)$/i, ''), emoji: t?.emoji || '🎲', couleur: t?.couleur || '#d4af5a' });
       }
       if (r.edition_id) edition = { id: r.edition_id, nom: EDITIONS[ed]?.[0] ?? ed };
       constante = EDITIONS[ed]?.[1] ?? ed;
@@ -66,7 +66,11 @@ async function main() {
   const banque: Banque = { edition, themes: [...themes.values()], questions };
   const err = validerBanque(banque);
   if (err.length) { console.error(`${err.length} anomalie(s) :\n- ${err.join('\n- ')}`); process.exit(1); }
-  process.stdout.write(`/** Banque de questions de l’édition ${edition.nom} (générée par scripts/importer-trivial.ts depuis les classeurs Excel : ne pas modifier à la main). */\nimport type { Banque } from '../banque';\n\nexport const BANQUE_${constante}: Banque = ${JSON.stringify(banque, null, 1)};\n`);
+  // Questions découpées en paquets : au-delà d'environ 2 000 d'un bloc, TypeScript échoue (TS2590)
+  const paquets: string[] = [];
+  for (let k = 0; k < questions.length; k += 500) paquets.push(`const Q${paquets.length + 1}: QuestionTr[] = ${JSON.stringify(questions.slice(k, k + 500), null, 1)};\n`);
+  const liste = paquets.map((_, k) => `...Q${k + 1}`).join(', ');
+  process.stdout.write(`/** Banque de questions de l’édition ${edition.nom} (générée par scripts/importer-trivial.ts depuis les classeurs Excel : ne pas modifier à la main). */\nimport type { Banque, QuestionTr } from '../banque';\n\n${paquets.join('\n')}\nexport const BANQUE_${constante}: Banque = {\n edition: ${JSON.stringify(banque.edition)},\n themes: ${JSON.stringify(banque.themes)},\n questions: [${liste}],\n};\n`);
   console.error(`${questions.length} questions, ${themes.size} thème(s).`);
 }
 main().catch((e) => { console.error(e); process.exit(1); });
