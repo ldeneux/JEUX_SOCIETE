@@ -5,7 +5,7 @@ import { Nav } from '@/components/Nav';
 import { appeler, session } from '@/lib/client/api';
 import { sb } from '@/lib/client/supabase';
 import { CompteurIA } from '@/components/CompteurIA';
-import { MenuEditions } from '@/components/MenuEditions';
+import { MenuEditions, type Categorie } from '@/components/MenuEditions';
 import { BoutonRegles } from '@/components/regles';
 import { jeuxAvecRegles, type CodeJeu } from '@/components/regles/decks';
 import { useAdulteSecret } from '@/lib/client/adulte';
@@ -14,7 +14,7 @@ interface Manifeste {
   code: string; nom: string; description: string; statut: string;
   joueurs: { min: number; max: number };
   modes: { code: string; nom: string; description: string }[];
-  options: { code: string; type: 'booleen' | 'nombre' | 'choix'; libelle: string; defaut: any; min?: number; max?: number; preselections?: { valeur: number; libelle: string }[]; choix?: { valeur: string; libelle: string; image?: string; desactive?: boolean; categories?: { nom: string; couleur: string }[] }[]; reserveAdulte?: boolean }[];
+  options: { code: string; type: 'booleen' | 'nombre' | 'choix'; libelle: string; defaut: any; min?: number; max?: number; preselections?: { valeur: number; libelle: string }[]; choix?: { valeur: string; libelle: string; image?: string; desactive?: boolean; categories?: Categorie[] }[]; reserveAdulte?: boolean }[];
   /** Sous-jeu d'une famille (ex. La Tour des As : UNO, Poker…). */
   famille?: { code: string; nom: string; description: string };
 }

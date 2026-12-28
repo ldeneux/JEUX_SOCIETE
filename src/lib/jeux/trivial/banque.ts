@@ -2,7 +2,7 @@
  * BANQUE DE QUESTIONS : thèmes + questions d'une édition. Les données vivent dans data/*.ts (générées depuis le classeur Excel).
  * Une question porte la bonne réponse et trois mauvaises, chacune avec sa ligne d'explication ; l'ordre des choix est mélangé à chaque tirage.
  */
-import { TRANCHES, type Tranche } from './config';
+import { LIBELLE_TRANCHE, TRANCHES, type Tranche } from './config';
 import { BANQUE_CLASSIQUE } from './data/classique';
 import { BANQUE_BASKET } from './data/basket';
 import { BANQUE_ECO_PLANETE } from './data/eco-planete';
@@ -43,6 +43,22 @@ export const banqueParDefaut = (): Banque => BANQUE_CLASSIQUE;
 export const BANQUES: Record<string, Banque> = { classique: BANQUE_CLASSIQUE, basket: BANQUE_BASKET, 'eco-planete': BANQUE_ECO_PLANETE, noel: BANQUE_NOEL, natation: BANQUE_NATATION, college: BANQUE_COLLEGE };
 /** Une édition n'est jouable que si sa banque contient au moins une question. */
 export const editionJouable = (code: string): boolean => !!BANQUES[code]?.questions.length;
+
+const CLASSES_SCOLAIRES = ['CP', 'CE1', 'CE2', 'CM1', 'CM2', '6ème', '5ème', '4ème', '3ème', 'Seconde', 'Première', 'Terminale'];
+/** Nombre de questions d'un thème, par classe (Incollables) ou par tranche d'âge principale : chaque question compte une fois. */
+export function repartitionTheme(code: string, nomTheme: string): { total: number; detail: { libelle: string; n: number }[] } | undefined {
+  const b = BANQUES[code];
+  const theme = b?.themes.find((t) => t.nom === nomTheme);
+  if (!b || !theme) return undefined;
+  const questions = b.questions.filter((q) => q.theme === theme.id);
+  const n = new Map<string, number>();
+  for (const q of questions) {
+    const cle = q.niveau ?? LIBELLE_TRANCHE[q.ages[0]].split(' · ')[0];
+    n.set(cle, (n.get(cle) ?? 0) + 1);
+  }
+  const ordre = [...CLASSES_SCOLAIRES, ...TRANCHES.map((t) => LIBELLE_TRANCHE[t].split(' · ')[0])];
+  return { total: questions.length, detail: [...n].map(([libelle, nb]) => ({ libelle, n: nb })).sort((x, y) => ordre.indexOf(x.libelle) - ordre.indexOf(y.libelle)) };
+}
 /** Banque de l'édition choisie ; la classique (ou celle imposée par les tests) sinon. */
 export const banqueDe = (edition?: string): Banque => (edition && edition !== 'classique' && BANQUES[edition]) || active;
 

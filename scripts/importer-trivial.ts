@@ -22,10 +22,10 @@ async function main() {
   const themes = new Map<string, ThemeTr>();
   const questions: QuestionTr[] = [];
   // Nom de l'édition et nom de la constante générée, d'après le début des identifiants (BAS-NBA-001 -> BAS)
-  const EDITIONS: Record<string, [string, string]> = { CLA: ['Classique', 'CLASSIQUE'], BAS: ['Basketball', 'BASKET'], ECO: ['Éco Planète', 'ECO_PLANETE'], NOE: ['Noël', 'NOEL'], NAT: ['Natation', 'NATATION'], COL: ['Collège', 'COLLEGE'], LYC: ['Lycée', 'LYCEE'] };
-  // Les lots Collège et Lycée notent la classe (6E…TLE) au lieu de la tranche d'âge du jeu
-  const CLASSES: Record<string, string[]> = { '6E': ['PREADO'], '5E': ['PREADO'], '4E': ['PREADO', 'ADO'], '3E': ['ADO'], '2DE': ['ADO'], '1RE': ['ADO'], TLE: ['ADO'] };
-  const NIVEAUX: Record<string, string> = { '6E': '6ème', '5E': '5ème', '4E': '4ème', '3E': '3ème', '2DE': 'Seconde', '1RE': 'Première', TLE: 'Terminale' };
+  const EDITIONS: Record<string, [string, string]> = { CLA: ['Classique', 'CLASSIQUE'], BAS: ['Basketball', 'BASKET'], ECO: ['Éco Planète', 'ECO_PLANETE'], NOE: ['Noël', 'NOEL'], NAT: ['Natation', 'NATATION'], COL: ['Collège', 'COLLEGE'], LYC: ['Lycée', 'LYCEE'], PRI: ['Primaire', 'PRIMAIRE'] };
+  // Les lots Incollables notent la classe (CP…TLE) au lieu de la tranche d'âge du jeu
+  const CLASSES: Record<string, string[]> = { CP: ['ENF'], CE1: ['ENF'], CE2: ['ENF'], CM1: ['ENF'], CM2: ['ENF', 'PREADO'], '6E': ['PREADO'], '5E': ['PREADO'], '4E': ['PREADO', 'ADO'], '3E': ['ADO'], '2DE': ['ADO'], '1RE': ['ADO'], TLE: ['ADO'] };
+  const NIVEAUX: Record<string, string> = { CP: 'CP', CE1: 'CE1', CE2: 'CE2', CM1: 'CM1', CM2: 'CM2', '6E': '6ème', '5E': '5ème', '4E': '4ème', '3E': '3ème', '2DE': 'Seconde', '1RE': 'Première', TLE: 'Terminale' };
   let edition = { id: 'ED_CLA', nom: 'Classique' };
   let constante = 'CLASSIQUE';
 
@@ -44,7 +44,7 @@ async function main() {
       const themeId = `TH_${ed}_${code}`;
       if (!themes.has(themeId)) {
         const t = th.get(code);
-        themes.set(themeId, { id: themeId, nom: (t?.nom || code).replace(/\s*\((6e|5e|4e|3e|2de|1re|terminale)[^)]*\)$/, ''), emoji: t?.emoji || '🎲', couleur: t?.couleur || '#d4af5a' });
+        themes.set(themeId, { id: themeId, nom: (t?.nom || code).replace(/\s*\((cp|ce1|ce2|cm1|cm2|6e|5e|4e|3e|2de|1re|terminale)[^)]*\)$/, ''), emoji: t?.emoji || '🎲', couleur: t?.couleur || '#d4af5a' });
       }
       if (r.edition_id) edition = { id: r.edition_id, nom: EDITIONS[ed]?.[0] ?? ed };
       constante = EDITIONS[ed]?.[1] ?? ed;

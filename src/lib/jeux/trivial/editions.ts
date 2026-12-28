@@ -22,6 +22,7 @@ export const EDITIONS_TR: { code: string; nom: string; categories: string[]; cou
   { code: 'basket', nom: 'Basketball', categories: ['Équipe de France M/F', 'NBA et WNBA', 'Clubs français et européens', 'Règles et arbitrage', 'Légendes', 'Culture basket'], couleurs: ['#3b82f6', '#ec4899', '#facc15', '#92400e', '#22c55e', '#f97316'] },
   { code: 'natation', nom: 'Natation', categories: ['Les nages et la technique', 'Champions français', 'Légendes internationales'], couleurs: ['#3b82f6', '#ec4899', '#facc15'] },
   { code: 'eco-planete', nom: 'Éco Planète', categories: ['Océans et eau douce', 'Faune menacée', 'Flore et forêts', 'Climat et énergies', 'Éco-gestes et recyclage', 'Acteurs et dates de l’écologie'], couleurs: ['#3b82f6', '#ec4899', '#facc15', '#b45309', '#22c55e', '#f97316'] },
+  { code: 'primaire', nom: 'Les Incollables · Primaire', categories: [] },
   { code: 'college', nom: 'Les Incollables · Collège', categories: ['Français', 'Mathématiques', 'Histoire-Géographie'], couleurs: ['#eab308', '#8b5cf6', '#3b82f6'] },
   { code: 'lycee', nom: 'Les Incollables · Lycée', categories: [] },
 ];

@@ -2,13 +2,17 @@
 import { useState } from 'react';
 import styles from './MenuEditions.module.css';
 
-export interface ChoixEdition { valeur: string; libelle: string; image?: string; desactive?: boolean; categories?: { nom: string; couleur: string }[] }
+export interface Categorie { nom: string; couleur: string; total?: number; detail?: { libelle: string; n: number }[] }
+export interface ChoixEdition { valeur: string; libelle: string; image?: string; desactive?: boolean; categories?: Categorie[] }
 
 /** Galerie des éditions (6 par ligne) : les éditions sans question sont grisées et non cliquables. */
 export function MenuEditions({ choix, valeur, onChange }: { choix: ChoixEdition[]; valeur: string; onChange: (v: string) => void }) {
   // Les éditions dont l'icône n'existe pas encore affichent un dé à la place
   const [sansImage, setSansImage] = useState<string[]>([]);
   const actuel = choix.find((c) => c.valeur === valeur) ?? choix[0];
+  // Thème dont le détail est ouvert (« édition/thème » : changer d'édition le referme)
+  const [ouvert, setOuvert] = useState('');
+  const theme = actuel?.categories?.find((c) => `${actuel.valeur}/${c.nom}` === ouvert);
   return (
     <div className={styles.menu}>
       <div className={styles.titre}><small>Édition</small> {actuel?.libelle}</div>
@@ -25,7 +29,21 @@ export function MenuEditions({ choix, valeur, onChange }: { choix: ChoixEdition[
           </button>
         ))}
       </div>
-      <span className={styles.categories}>{actuel?.categories?.map((c) => <span key={c.nom} style={{ background: c.couleur }}>{c.nom}</span>)}</span>
+      <div className={styles.categories}>
+        {actuel?.categories?.map((c) => {
+          const cle = `${actuel.valeur}/${c.nom}`;
+          return (
+            <button key={c.nom} type="button" style={{ background: c.couleur }} disabled={!c.detail} aria-expanded={ouvert === cle}
+              onClick={() => setOuvert(ouvert === cle ? '' : cle)}>{c.nom}</button>
+          );
+        })}
+      </div>
+      {theme?.detail && (
+        <div className={styles.detail} style={{ borderColor: theme.couleur }} role="status">
+          <strong>{theme.nom} · {theme.total} questions</strong>
+          <ul>{theme.detail.map((d) => <li key={d.libelle}><span>{d.libelle}</span><b>{d.n}</b></li>)}</ul>
+        </div>
+      )}
     </div>
   );
 }
