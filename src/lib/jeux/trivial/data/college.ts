@@ -24,6 +24,12 @@ export const BANQUE_COLLEGE: Banque = {
    "nom": "Histoire-Géographie",
    "emoji": "🗺️",
    "couleur": "#3b82f6"
+  },
+  {
+   "id": "TH_COL_SCI",
+   "nom": "Sciences",
+   "emoji": "🔬",
+   "couleur": "#10b981"
   }
  ],
  "questions": [
@@ -30746,6 +30752,8286 @@ export const BANQUE_COLLEGE: Banque = {
    "orale": "Outil essentiel de l'aménagement du territoire.",
    "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
    "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-3E-001",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "En quelle année a commencé la Première Guerre mondiale ?",
+   "bonne": "1914",
+   "faux": [
+    "1918",
+    "1939",
+    "1945"
+   ],
+   "explFaux": [
+    "Armistice/fin.",
+    "Seconde Guerre.",
+    "Fin de la Seconde Guerre."
+   ],
+   "orale": "Déclenchée après l'attentat de Sarajevo.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-002",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "En quelle année s'est terminée la Première Guerre mondiale ?",
+   "bonne": "1918",
+   "faux": [
+    "1914",
+    "1939",
+    "1945"
+   ],
+   "explFaux": [
+    "Début.",
+    "Début 2e Guerre.",
+    "Fin 2e Guerre."
+   ],
+   "orale": "Armistice du 11 novembre 1918.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-003",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Comment s'appelle le génocide des Juifs d'Europe pendant la Seconde Guerre mondiale ?",
+   "bonne": "La Shoah",
+   "faux": [
+    "La Grande Terreur",
+    "La Commune",
+    "L'Apartheid"
+   ],
+   "explFaux": [
+    "URSS.",
+    "1871.",
+    "Afrique du Sud."
+   ],
+   "orale": "Environ 6 millions de victimes exterminées par le régime nazi.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-004",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel discours de 1940 lance la Résistance française depuis Londres ?",
+   "bonne": "L'appel du 18 Juin (de Gaulle)",
+   "faux": [
+    "Le discours de Verdun",
+    "Le discours de Lorient",
+    "L'appel de Montoire"
+   ],
+   "explFaux": [
+    "1916.",
+    "Faux.",
+    "Collaboration."
+   ],
+   "orale": "Diffusé sur les ondes de la BBC.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-005",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel régime collaborait avec l'Allemagne nazie en France de 1940 à 1944 ?",
+   "bonne": "Le régime de Vichy",
+   "faux": [
+    "La IIIe République",
+    "La IVe République",
+    "La Ve République"
+   ],
+   "explFaux": [
+    "Avant 1940.",
+    "Après 1946.",
+    "Depuis 1958."
+   ],
+   "orale": "Dirigé par le maréchal Pétain.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-006",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "En quelle année a eu lieu le débarquement allié en Normandie (D-Day) ?",
+   "bonne": "1944",
+   "faux": [
+    "1940",
+    "1942",
+    "1945"
+   ],
+   "explFaux": [
+    "Occupation.",
+    "Stalingrad.",
+    "Capitulation."
+   ],
+   "orale": "6 juin 1944, étape décisive de la libération de l'Europe.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-007",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "En quelle année la Seconde Guerre mondiale s'est-elle achevée ?",
+   "bonne": "1945",
+   "faux": [
+    "1939",
+    "1944",
+    "1918"
+   ],
+   "explFaux": [
+    "Début.",
+    "Débarquement.",
+    "1re Guerre."
+   ],
+   "orale": "Capitulation de l'Allemagne en mai, puis du Japon en septembre.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-008",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel mur séparait Berlin-Est et Berlin-Ouest de 1961 à 1989 ?",
+   "bonne": "Le mur de Berlin",
+   "faux": [
+    "Le mur de l'Atlantique",
+    "Le mur d'Hadrien",
+    "La ligne Maginot"
+   ],
+   "explFaux": [
+    "Fortifications nazies.",
+    "Antiquité.",
+    "1939-1940."
+   ],
+   "orale": "Symbole de la guerre froide et de la division de l'Europe.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-009",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "En quelle année est tombé le mur de Berlin ?",
+   "bonne": "1989",
+   "faux": [
+    "1961",
+    "1945",
+    "1991"
+   ],
+   "explFaux": [
+    "Construction.",
+    "Fin 2e Guerre.",
+    "Dislocation de l'URSS."
+   ],
+   "orale": "9 novembre 1989.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-010",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelles étaient les deux superpuissances opposées pendant la guerre froide ?",
+   "bonne": "Les États-Unis et l'URSS",
+   "faux": [
+    "La France et l'Allemagne",
+    "La Chine et le Japon",
+    "Le Royaume-Uni et l'Italie"
+   ],
+   "explFaux": [
+    "Alliés européens.",
+    "Asie.",
+    "Alliés."
+   ],
+   "orale": "Bloc capitaliste contre bloc communiste.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-011",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel traité a fondé la Ve République en France en 1958 ? (Non, le texte)",
+   "bonne": "La Constitution de 1958",
+   "faux": [
+    "La Charte de l'ONU",
+    "Le traité de Rome",
+    "La loi de 1905"
+   ],
+   "explFaux": [
+    "Paix mondiale.",
+    "CEE.",
+    "Laïcité."
+   ],
+   "orale": "Portée par le général de Gaulle.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-012",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel traité de 1957 a créé la Communauté économique européenne (CEE) ?",
+   "bonne": "Le traité de Rome",
+   "faux": [
+    "Le traité de Versailles",
+    "Le traité de Maastricht",
+    "Le traité de Westphalie"
+   ],
+   "explFaux": [
+    "1919.",
+    "1992.",
+    "1648."
+   ],
+   "orale": "Six pays fondateurs dont la France et l'Allemagne.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-013",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le président de la République française élu en 1958 ?",
+   "bonne": "Charles de Gaulle",
+   "faux": [
+    "François Mitterrand",
+    "Georges Pompidou",
+    "Valéry Giscard d'Estaing"
+   ],
+   "explFaux": [
+    "1981.",
+    "1969.",
+    "1974."
+   ],
+   "orale": "Premier président de la Ve République.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-014",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel événement marque la fin de la guerre d'Algérie en 1962 ?",
+   "bonne": "Les accords d'Évian",
+   "faux": [
+    "L'armistice de Rethondes",
+    "Le traité de Versailles",
+    "L'appel du 18 Juin"
+   ],
+   "explFaux": [
+    "1918.",
+    "1919.",
+    "1940."
+   ],
+   "orale": "Indépendance de l'Algérie.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-015",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "En quelle année la peine de mort a-t-elle été abolie en France ?",
+   "bonne": "1981",
+   "faux": [
+    "1968",
+    "1945",
+    "1992"
+   ],
+   "explFaux": [
+    "Mai 68.",
+    "Libération.",
+    "Maastricht."
+   ],
+   "orale": "Sous la présidence de François Mitterrand (Robert Badinter).",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-016",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel type de guerre a été la guerre de 1914-1918 sur le front ouest ?",
+   "bonne": "Une guerre de tranchées / de position",
+   "faux": [
+    "Une guerre éclair motorisée",
+    "Une guerre navale seule",
+    "Une guerre spatiale"
+   ],
+   "explFaux": [
+    "2e Guerre.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Ex. : Verdun et la Somme.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-017",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle bataille de 1916 est restée un symbole de l'horreur des tranchées ?",
+   "bonne": "Verdun",
+   "faux": [
+    "Austerlitz",
+    "Waterloo",
+    "Marignan"
+   ],
+   "explFaux": [
+    "1805.",
+    "1815.",
+    "1515."
+   ],
+   "orale": "Des centaines de milliers de morts et blessés.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-018",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel pays a connu une révolution communiste en 1917 ?",
+   "bonne": "La Russie (devenant l'URSS)",
+   "faux": [
+    "L'Allemagne",
+    "L'Espagne",
+    "Le Brésil"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Menée par Lénine et les bolcheviks.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-019",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle crise économique mondiale débute avec le krach de Wall Street en 1929 ?",
+   "bonne": "La Grande Dépression",
+   "faux": [
+    "Le choc pétrolier",
+    "La crise des subprimes",
+    "La peste noire"
+   ],
+   "explFaux": [
+    "1973.",
+    "2008.",
+    "XIVe."
+   ],
+   "orale": "Chômage massif et montée des régimes autoritaires.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-020",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel dirigeant nazi est arrivé au pouvoir en Allemagne en 1933 ?",
+   "bonne": "Adolf Hitler",
+   "faux": [
+    "Benito Mussolini",
+    "Joseph Staline",
+    "Francisco Franco"
+   ],
+   "explFaux": [
+    "Italie.",
+    "URSS.",
+    "Espagne."
+   ],
+   "orale": "Instauration du IIIe Reich.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-021",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel dirigeant fasciste gouvernait l'Italie dès les années 1920 ?",
+   "bonne": "Benito Mussolini",
+   "faux": [
+    "Adolf Hitler",
+    "Staline",
+    "Churchill"
+   ],
+   "explFaux": [
+    "Allemagne.",
+    "URSS.",
+    "Royaume-Uni."
+   ],
+   "orale": "« Il Duce ».",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-022",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le nom du programme de reconstruction de l'Europe après 1945 financé par les USA ?",
+   "bonne": "Le plan Marshall",
+   "faux": [
+    "Le plan Schuman",
+    "Le pacte de Varsovie",
+    "L'OTAN"
+   ],
+   "explFaux": [
+    "Charbon/acier.",
+    "Alliance militaire Est.",
+    "Alliance militaire Ouest."
+   ],
+   "orale": "Aide économique pour freiner le communisme.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-023",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel organisme international est créé en 1945 pour maintenir la paix ?",
+   "bonne": "L'ONU",
+   "faux": [
+    "La SDN",
+    "L'OMC",
+    "L'UNESCO"
+   ],
+   "explFaux": [
+    "Entre-deux-guerres.",
+    "Commerce.",
+    "Culture."
+   ],
+   "orale": "Succède à la Société des Nations.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-024",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "En géographie, comment appelle-t-on les territoires français situés hors d'Europe ?",
+   "bonne": "Les DROM-COM (Outre-mer)",
+   "faux": [
+    "Les départements métropolitains",
+    "Les régions frontalières",
+    "Les DOM-TOM anciens"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Terme désuet."
+   ],
+   "orale": "Ex. : Guadeloupe, Martinique, Guyane, Réunion, Mayotte.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-025",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le principal pôle urbain et économique de France ?",
+   "bonne": "L'aire urbaine de Paris (Île-de-France)",
+   "faux": [
+    "Bordeaux",
+    "Nantes",
+    "Strasbourg"
+   ],
+   "explFaux": [
+    "Métropole régionale.",
+    "Métropole régionale.",
+    "Capitale européenne."
+   ],
+   "orale": "Concentrant pouvoirs, emplois et infrastructures.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-026",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Qu'est-ce qu'une « aire urbaine » en géographie ?",
+   "bonne": "Une ville-centre et sa zone d'influence (banlieues et couronne périurbaine)",
+   "faux": [
+    "Un parc national",
+    "Un département rural",
+    "Une frontière"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Définition INSEE.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-027",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est l'espace productif français lié aux cultures et à l'élevage ?",
+   "bonne": "L'espace agricole",
+   "faux": [
+    "Le CBD",
+    "Le littoral portuaire",
+    "La technopole"
+   ],
+   "explFaux": [
+    "Affaires.",
+    "Mer.",
+    "High-tech."
+   ],
+   "orale": "Première puissance agricole de l'UE.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-028",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Qu'est-ce qu'une « technopole » ?",
+   "bonne": "Un pôle réunissant recherche, universités et entreprises de haute technologie",
+   "faux": [
+    "Un port de pêche",
+    "Une mine de charbon",
+    "Un marché artisanal"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Ex. : Sophia Antipolis, Saclay.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-029",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle est la monnaie unique utilisée par la majorité des pays de l'UE ?",
+   "bonne": "L'euro",
+   "faux": [
+    "Le franc",
+    "La livre",
+    "Le dollar"
+   ],
+   "explFaux": [
+    "Ancienne monnaie.",
+    "Royaume-Uni.",
+    "USA."
+   ],
+   "orale": "Mise en circulation fiduciaire en 2002.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-030",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Combien d'étoiles figurent sur le drapeau européen ?",
+   "bonne": "12",
+   "faux": [
+    "27",
+    "15",
+    "6"
+   ],
+   "explFaux": [
+    "États membres.",
+    "Faux.",
+    "Fondateurs."
+   ],
+   "orale": "Symbole de perfection et d'unité (et non du nombre d'États).",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-031",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le symbole de la République française représentant la liberté ?",
+   "bonne": "Marianne",
+   "faux": [
+    "Le coq",
+    "L'aigle",
+    "Le lion"
+   ],
+   "explFaux": [
+    "Emblème sportif.",
+    "Empire.",
+    "Royauté."
+   ],
+   "orale": "Coiffée du bonnet phrygien.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-032",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle est la devise de la République française ?",
+   "bonne": "Liberté, Égalité, Fraternité",
+   "faux": [
+    "Travail, Famille, Patrie",
+    "Dieu et mon droit",
+    "E pluribus unum"
+   ],
+   "explFaux": [
+    "Régime de Vichy.",
+    "Royaume-Uni.",
+    "USA."
+   ],
+   "orale": "Inscrite dans la Constitution.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-033",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le rôle principal du Parlement français (Assemblée nationale et Sénat) ?",
+   "bonne": "Voter les lois et contrôler le gouvernement",
+   "faux": [
+    "Rendre la justice",
+    "Commander l'armée",
+    "Frapper la monnaie"
+   ],
+   "explFaux": [
+    "Judiciaire.",
+    "Exécutif.",
+    "Banque centrale."
+   ],
+   "orale": "Pouvoir législatif.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-034",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le rôle du Conseil constitutionnel ?",
+   "bonne": "Vérifier la conformité des lois à la Constitution",
+   "faux": [
+    "Juger les délits",
+    "Collecter les impôts",
+    "Organiser les JO"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Gardien de la Constitution de 1958.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-035",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel texte de 1948 proclame les droits humains à l'échelle mondiale ?",
+   "bonne": "La Déclaration universelle des droits de l'homme (DUDH)",
+   "faux": [
+    "La DDHC",
+    "L'édit de Nantes",
+    "Le Code civil"
+   ],
+   "explFaux": [
+    "1789.",
+    "1598.",
+    "1804."
+   ],
+   "orale": "Adoptée par l'ONU le 10 décembre 1948.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-036",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel leader indien a mené la lutte pacifique pour l'indépendance de l'Inde (1947) ?",
+   "bonne": "Mahatma Gandhi",
+   "faux": [
+    "Nelson Mandela",
+    "Martin Luther King",
+    "Ho Chi Minh"
+   ],
+   "explFaux": [
+    "Afrique du Sud.",
+    "Droits civiques USA.",
+    "Vietnam."
+   ],
+   "orale": "Désobéissance civile et non-violence.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-037",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel leader sud-africain a combattu l'apartheid avant de devenir président ?",
+   "bonne": "Nelson Mandela",
+   "faux": [
+    "Gandhi",
+    "Toussaint Louverture",
+    "Bolívar"
+   ],
+   "explFaux": [
+    "Inde.",
+    "Haïti.",
+    "Amérique latine."
+   ],
+   "orale": "Libéré en 1990, président en 1994.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-038",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel événement de 1968 a marqué la société française par des grèves et manifestations ?",
+   "bonne": "Mai 68",
+   "faux": [
+    "La Commune",
+    "La Fronde",
+    "L'appel du 18 Juin"
+   ],
+   "explFaux": [
+    "1871.",
+    "XVIIe.",
+    "1940."
+   ],
+   "orale": "Revendications sociales, culturelles et étudiantes.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-039",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel traité a créé l'Union européenne en 1992 ?",
+   "bonne": "Le traité de Maastricht",
+   "faux": [
+    "Le traité de Rome",
+    "Le traité de Versailles",
+    "Le traité de Paris"
+   ],
+   "explFaux": [
+    "1957.",
+    "1919.",
+    "1951 (CECA)."
+   ],
+   "orale": "Institue la citoyenneté européenne.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-040",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle ville accueille le siège principal de l'ONU ?",
+   "bonne": "New York",
+   "faux": [
+    "Genève",
+    "Bruxelles",
+    "Paris"
+   ],
+   "explFaux": [
+    "Agence ONU.",
+    "UE.",
+    "UNESCO."
+   ],
+   "orale": "Aux États-Unis.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-041",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel traité de paix de 1919 impose de lourdes sanctions à l'Allemagne ?",
+   "bonne": "Le traité de Versailles",
+   "faux": [
+    "Le traité de Rome",
+    "Le traité de Verdun",
+    "L'armistice de Rethondes"
+   ],
+   "explFaux": [
+    "1957.",
+    "843.",
+    "11 novembre 1918."
+   ],
+   "orale": "Fin officielle de la Première Guerre mondiale avec l'Allemagne.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-042",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce que l'« Union sacrée » en 1914 en France ?",
+   "bonne": "L'union politique et sociale de tous les Français face à la guerre",
+   "faux": [
+    "Une alliance militaire avec l'Italie",
+    "Une fête religieuse",
+    "Un traité commercial"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Suspend temporairement les grèves et oppositions partisanes.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-043",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Comment appelle-t-on le génocide des Arméniens pendant la Première Guerre mondiale ?",
+   "bonne": "Le génocide arménien (1915)",
+   "faux": [
+    "La Shoah",
+    "La Grande Famine",
+    "La Nuit de cristal"
+   ],
+   "explFaux": [
+    "2e Guerre.",
+    "Faux.",
+    "1938."
+   ],
+   "orale": "Commis par l'Empire ottoman.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-044",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel gouvernement de gauche met en place les congés payés et la semaine de 40 heures en 1936 ?",
+   "bonne": "Le Front populaire",
+   "faux": [
+    "Le régime de Vichy",
+    "Le Cartel des gauches",
+    "Le Conseil national de la Résistance"
+   ],
+   "explFaux": [
+    "1940-1944.",
+    "1924.",
+    "1943-1944."
+   ],
+   "orale": "Dirigé par Léon Blum.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-045",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel programme adopté en mars 1944 prépare la France d'après-guerre (Sécurité sociale…)?",
+   "bonne": "Le programme du Conseil national de la Résistance (CNR)",
+   "faux": [
+    "Le plan Marshall",
+    "L'édit de Nantes",
+    "Le traité de Maastricht"
+   ],
+   "explFaux": [
+    "USA.",
+    "XVIe.",
+    "1992."
+   ],
+   "orale": "« Les Jours heureux ».",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-046",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel camp d'extermination nazi a concentré le plus grand nombre de victimes ?",
+   "bonne": "Auschwitz-Birkenau",
+   "faux": [
+    "Buchenwald",
+    "Dachau",
+    "Drancy"
+   ],
+   "explFaux": [
+    "Concentration.",
+    "Concentration.",
+    "Internement en France."
+   ],
+   "orale": "En Pologne occupée.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-047",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce que le « Front de l'Est » pendant la Seconde Guerre mondiale ?",
+   "bonne": "Le théâtre d'affrontement majeur entre l'Allemagne nazie et l'URSS",
+   "faux": [
+    "Le débarquement en Normandie",
+    "La guerre du Pacifique",
+    "La bataille d'Angleterre"
+   ],
+   "explFaux": [
+    "Ouest.",
+    "Asie/Océan.",
+    "Air/GB."
+   ],
+   "orale": "Marqué par Stalingrad (1942-1943) et Koursk.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-048",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce que la « doctrine Truman » (1947) ?",
+   "bonne": "Politique américaine d'endiguement du communisme dans le monde",
+   "faux": [
+    "Plan de décolonisation",
+    "Traité de libre-échange",
+    "Alliance nucléaire franco-allemande"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Fondement idéologique de la guerre froide côté américain.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-049",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce que le « pacte de Varsovie » (1955) ?",
+   "bonne": "Alliance militaire des pays communistes dirigée par l'URSS",
+   "faux": [
+    "Alliance occidentale (OTAN)",
+    "Marché commun européen",
+    "Traité sur le climat"
+   ],
+   "explFaux": [
+    "Ouest.",
+    "Économique.",
+    "Environnement."
+   ],
+   "orale": "Répond à l'entrée de la RFA dans l'OTAN.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-050",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel événement de 1962 porte le monde au bord de la guerre nucléaire ?",
+   "bonne": "La crise des missiles de Cuba",
+   "faux": [
+    "La chute du mur de Berlin",
+    "La guerre de Corée",
+    "L'invasion de l'Afghanistan"
+   ],
+   "explFaux": [
+    "1989.",
+    "1950-1953.",
+    "1979."
+   ],
+   "orale": "Face-à-face entre Kennedy et Khrouchtchev.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-051",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce que le « non-alignement » pendant la guerre froide ?",
+   "bonne": "Refus de s'aligner sur les États-Unis ou l'URSS (ex. conférence de Bandung)",
+   "faux": [
+    "Neutralité suisse",
+    "Entrée dans l'OTAN",
+    "Colonialisme"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Défendu par des pays récemment décolonisés.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-052",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Comment appelle-t-on le régime de ségrégation raciale en Afrique du Sud (1948-1994) ?",
+   "bonne": "L'apartheid",
+   "faux": [
+    "La sécession",
+    "Le protectorat",
+    "La laïcité"
+   ],
+   "explFaux": [
+    "USA XIXe.",
+    "Colonial.",
+    "France."
+   ],
+   "orale": "Aboli sous l'impulsion de Nelson Mandela et Frederik de Klerk.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-053",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce que la « politique de la ville » en France ?",
+   "bonne": "Dispositif visant à réduire les inégalités dans les quartiers en difficulté",
+   "faux": [
+    "Construction d'autoroutes",
+    "Développement du tourisme",
+    "Fiscalité agricole"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Inclut les Quartiers prioritaires de la politique de la ville (QPV).",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-054",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce qu'une « ZAE » ou « zone d'activité économique » ?",
+   "bonne": "Espace aménagé pour accueillir entreprises, logistique et industries",
+   "faux": [
+    "Réserve naturelle",
+    "Parc résidentiel",
+    "Site archéologique"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Structurant pour l'aménagement du territoire.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-055",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est l'intérêt d'un « territoire ultramarin » comme La Réunion pour la France ?",
+   "bonne": "Rayonnement mondial et deuxième ZEE (Zone économique exclusive) mondiale",
+   "faux": [
+    "Climat polaire",
+    "Absence de frontières",
+    "Faible biodiversité"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Enjeux maritimes, scientifiques et géopolitiques.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-056",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce que la « fracture numérique » ?",
+   "bonne": "Inégalité d'accès et d'usage aux technologies numériques et à Internet",
+   "faux": [
+    "Panne de câble sous-marin",
+    "Virus informatique",
+    "Monnaie virtuelle"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Enjeu territorial et social contemporain.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-057",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce que l'« État de droit » ?",
+   "bonne": "Système où tous, y compris les gouvernants, sont soumis à la loi et aux droits fondamentaux",
+   "faux": [
+    "Dictature militaire",
+    "Monarchie absolue",
+    "Absence de justice"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Garanti par l'indépendance des juges.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-058",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la différence entre « citoyenneté » et « nationalité » ?",
+   "bonne": "La nationalité est un lien juridique d'appartenance à l'État ; la citoyenneté inclut les droits politiques",
+   "faux": [
+    "Aucune",
+    "La nationalité est un vote",
+    "L'inverse"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Ex. : citoyenneté européenne.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-059",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel événement de 1945 marque la fin de la guerre dans le Pacifique ?",
+   "bonne": "Les bombardements d'Hiroshima et Nagasaki (et la capitulation du Japon)",
+   "faux": [
+    "Le débarquement en Normandie",
+    "La bataille de Stalingrad",
+    "L'appel du 18 Juin"
+   ],
+   "explFaux": [
+    "Europe.",
+    "URSS.",
+    "1940."
+   ],
+   "orale": "6 et 9 août 1945.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-060",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce que la « rafle du Vél' d'Hiv' » (juillet 1942) ?",
+   "bonne": "Arrestation massive de Juifs à Paris par la police française sous ordre nazi",
+   "faux": [
+    "Manifestation étudiante",
+    "Grève générale",
+    "Libération de Paris"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Preuve de la collaboration de l'État français.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-061",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qui a unifié les mouvements de résistance intérieure en France avant d'être arrêté en 1943 ?",
+   "bonne": "Jean Moulin",
+   "faux": [
+    "Philippe Pétain",
+    "Pierre Laval",
+    "Maurice Thorez"
+   ],
+   "explFaux": [
+    "Vichy.",
+    "Vichy.",
+    "PCF."
+   ],
+   "orale": "Nommé par le général de Gaulle.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-062",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "En quelle année l'URSS a-t-elle officiellement disparu ?",
+   "bonne": "1991",
+   "faux": [
+    "1989",
+    "1979",
+    "1945"
+   ],
+   "explFaux": [
+    "Mur de Berlin.",
+    "Afghanistan.",
+    "Fin 2e Guerre."
+   ],
+   "orale": "Dislocation en 15 États indépendants dont la Russie.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-063",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce que la « décolonisation » ?",
+   "bonne": "Processus par lequel des territoires colonisés accèdent à l'indépendance",
+   "faux": [
+    "Création d'empires",
+    "Construction de ports",
+    "Émigration"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Surtout après 1945 en Asie et en Afrique.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-064",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel conflit de 1954-1962 oppose le FLN à l'armée française ?",
+   "bonne": "La guerre d'Algérie",
+   "faux": [
+    "La guerre d'Indochine",
+    "La guerre de Corée",
+    "La guerre du Golfe"
+   ],
+   "explFaux": [
+    "1946-1954.",
+    "1950-1953.",
+    "1990-1991."
+   ],
+   "orale": "Aboutit à l'indépendance de l'Algérie.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-065",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce que l'« espace Schengen » ?",
+   "bonne": "Zone de libre circulation des personnes entre la plupart des pays européens",
+   "faux": [
+    "Monnaie unique",
+    "Armée européenne",
+    "Cour de justice"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Sans contrôles systématiques aux frontières intérieures.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-066",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le rôle de la « PAC » (Politique agricole commune) ?",
+   "bonne": "Soutenir l'agriculture et la sécurité alimentaire dans l'Union européenne",
+   "faux": [
+    "Gérer les autoroutes",
+    "Financer les universités",
+    "Réguler le cinéma"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Première politique intégrée de la CEE/UE.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-067",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce que la « métropolisation » en France ?",
+   "bonne": "Concentration croissante de la population et des emplois dans les grandes métropoles",
+   "faux": [
+    "Déclin des villes",
+    "Ruralisation",
+    "Désertification"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Interroge l'équilibre avec les territoires ruraux.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-068",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce qu'une « diagonale du vide » (ou de faible densité) en France ?",
+   "bonne": "Axe allant du Nord-Est au Sud-Ouest marqué par des densités plus faibles",
+   "faux": [
+    "Chaîne de volcans",
+    "Autoroute",
+    "Littoral"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Nuancée aujourd'hui par l'attractivité de certains pôles.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-069",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce que la « transition énergétique » ?",
+   "bonne": "Passage d'un système fondé sur les énergies fossiles vers des énergies décarbonées",
+   "faux": [
+    "Changement d'heure",
+    "Baisse des impôts",
+    "Hausse du pétrole"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Enjeu majeur des politiques d'aménagement.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-070",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel scrutin élit le président de la République française ?",
+   "bonne": "Suffrage universel direct à deux tours",
+   "faux": [
+    "Suffrage indirect par les maires",
+    "Tirage au sort",
+    "Vote du Parlement"
+   ],
+   "explFaux": [
+    "Sénat.",
+    "Faux.",
+    "IIIe/IVe Rép."
+   ],
+   "orale": "Instauré par référendum en 1962.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-071",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le mandat du président de la République française depuis 2000 ?",
+   "bonne": "5 ans (quinquennat)",
+   "faux": [
+    "7 ans (septennat)",
+    "4 ans",
+    "6 ans"
+   ],
+   "explFaux": [
+    "Ancien mandat.",
+    "USA.",
+    "Faux."
+   ],
+   "orale": "Réforme approuvée par référendum en 2000.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-072",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le rôle du Premier ministre en France ?",
+   "bonne": "Diriger l'action du gouvernement et déterminer la politique de la nation",
+   "faux": [
+    "Présider le Sénat",
+    "Juger les lois",
+    "Diriger la Banque de France"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Nommé par le président de la République.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-073",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce que la « cohabitation » en politique française ?",
+   "bonne": "Président et majorité parlementaire de bords politiques opposés",
+   "faux": [
+    "Alliance électorale",
+    "Vote blanc",
+    "Référendum"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Ex. : 1986-1988, 1993-1995, 1997-2002.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-074",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce que le « devoir de mémoire » ?",
+   "bonne": "Transmettre l'histoire des crimes du passé pour éviter leur répétition",
+   "faux": [
+    "Oublier les conflits",
+    "Réécrire l'histoire",
+    "Interdire les musées"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Central dans l'enseignement de la Shoah.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-075",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel traité de 1951 crée la CECA (Communauté européenne du charbon et de l'acier) ?",
+   "bonne": "Le traité de Paris",
+   "faux": [
+    "Le traité de Rome",
+    "Le traité de Maastricht",
+    "Le traité de Versailles"
+   ],
+   "explFaux": [
+    "1957.",
+    "1992.",
+    "1919."
+   ],
+   "orale": "Première étape de la construction européenne.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-076",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la capitale administrative de l'Union européenne ?",
+   "bonne": "Bruxelles",
+   "faux": [
+    "Paris",
+    "Berlin",
+    "Rome"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Où siègent notamment la Commission européenne et le Conseil.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-077",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce qu'une « frontière ouverte » / « transfrontalière » ?",
+   "bonne": "Espace où les travailleurs et entreprises circulent quotidiennement de part et d'autre",
+   "faux": [
+    "Ligne de guerre",
+    "Mur infranchissable",
+    "Désert"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Ex. : bassin genevois, Alsace/Allemagne/Suisse.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-078",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce que la « désertification médicale » ?",
+   "bonne": "Manque de médecins et de soins dans certains territoires (ruraux ou urbains)",
+   "faux": [
+    "Absence de pluie",
+    "Fermeture des écoles",
+    "Baisse des retraites"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Enjeu majeur d'égalité territoriale en France.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-079",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel événement de 1938 marque une escalade antisémite majeure en Allemagne nazie ?",
+   "bonne": "La Nuit de cristal",
+   "faux": [
+    "L'incendie du Reichstag",
+    "La conférence de Munich",
+    "L'invasion de la Pologne"
+   ],
+   "explFaux": [
+    "1933.",
+    "1938 (diplomatie).",
+    "1939."
+   ],
+   "orale": "Pogrom du 9-10 novembre 1938.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-080",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le nom de la doctrine militaire allemande de 1939-1940 (« guerre éclair ») ?",
+   "bonne": "La Blitzkrieg",
+   "faux": [
+    "La guerre de tranchées",
+    "La drôle de guerre",
+    "La détente"
+   ],
+   "explFaux": [
+    "14-18.",
+    "Automne 1939.",
+    "Guerre froide."
+   ],
+   "orale": "Combinaison rapide de blindés et d'aviation.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-081",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel accord de 1938 laisse les Sudètes à l'Allemagne nazie au nom de l'apaisement ?",
+   "bonne": "Les accords de Munich",
+   "faux": [
+    "Le pacte germano-soviétique",
+    "Le traité de Versailles",
+    "La charte de l'Atlantique"
+   ],
+   "explFaux": [
+    "Août 1939.",
+    "1919.",
+    "1941."
+   ],
+   "orale": "Signés par la France, le RU, l'Italie et l'Allemagne.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-082",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel pacte d'août 1939 prévoit le partage secret de la Pologne entre l'Allemagne et l'URSS ?",
+   "bonne": "Le pacte germano-soviétique (Molotov-Ribbentrop)",
+   "faux": [
+    "L'axe Rome-Berlin",
+    "Le pacte Briand-Kellogg",
+    "L'OTAN"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "1949."
+   ],
+   "orale": "Surprend les démocraties européennes juste avant le 1er septembre 1939.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-083",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel tribunal juge les principaux dirigeants nazis en 1945-1946 ?",
+   "bonne": "Le tribunal militaire international de Nuremberg",
+   "faux": [
+    "La Cour pénale internationale",
+    "Le Conseil de sécurité",
+    "La Cour de cassation"
+   ],
+   "explFaux": [
+    "Créée en 2002.",
+    "ONU.",
+    "France."
+   ],
+   "orale": "Introduit la notion de crime contre l'humanité.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-084",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce que le « statut des Juifs » adopté par Vichy en octobre 1940 ?",
+   "bonne": "Loi antisémite excluant les Juifs de la fonction publique et de nombreux métiers",
+   "faux": [
+    "Loi sur la laïcité",
+    "Charte du travail",
+    "Décret d'abolition"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Adopté sans contrainte directe d'une loi allemande.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-085",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce que la « Milice » sous le régime de Vichy ?",
+   "bonne": "Organisation paramilitaire collaborationniste luttant contre la Résistance",
+   "faux": [
+    "Syndicat ouvrier",
+    "Armée alliée",
+    "Croix-Rouge"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Créée en 1943, dirigée par Joseph Darnand.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-086",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le nom du décret de février 1943 instaurant le travail forcé en Allemagne ?",
+   "bonne": "Le STO (Service du travail obligatoire)",
+   "faux": [
+    "La loi des 40 heures",
+    "Le code de la route",
+    "Le plan Schuman"
+   ],
+   "explFaux": [
+    "1936.",
+    "Faux.",
+    "1950."
+   ],
+   "orale": "Pousse de nombreux jeunes à entrer dans la Résistance (maquis).",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-087",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle conférence de février 1945 réunit Roosevelt, Churchill et Staline ?",
+   "bonne": "La conférence de Yalta",
+   "faux": [
+    "La conférence de Berlin",
+    "La conférence de Bandung",
+    "La COP21"
+   ],
+   "explFaux": [
+    "1884.",
+    "1955.",
+    "2015."
+   ],
+   "orale": "Prépare l'organisation de l'après-guerre en Europe.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-088",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel concept géopolitique désigne la « coexistence pacifique » puis la « détente » ?",
+   "bonne": "La réduction des tensions directes entre USA et URSS (années 1950-1970)",
+   "faux": [
+    "La fin de l'ONU",
+    "L'unification de l'UE",
+    "La colonisation"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Tout en maintenant la rivalité idéologique et stratégique.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-089",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel dirigeant soviétique lance la « glasnost » (transparence) et la « perestroïka » ?",
+   "bonne": "Mikhaïl Gorbatchev",
+   "faux": [
+    "Joseph Staline",
+    "Nikita Khrouchtchev",
+    "Léonid Brejnev"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Réformes des années 1980 précipitant la fin de l'URSS.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-090",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle loi de 1956 (loi-cadre Defferre) prépare l'autonomie des colonies d'Afrique noire ?",
+   "bonne": "La loi-cadre de 1956",
+   "faux": [
+    "La loi de 1905",
+    "La loi Veil",
+    "La loi Guizot"
+   ],
+   "explFaux": [
+    "Laïcité.",
+    "IVG.",
+    "École."
+   ],
+   "orale": "Étape vers les indépendances de 1960.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-091",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel événement de 1956 marque le déclin de l'influence franco-britannique au Moyen-Orient ?",
+   "bonne": "La crise de Suez",
+   "faux": [
+    "La guerre des Six Jours",
+    "La révolution iranienne",
+    "La chute de Bagdad"
+   ],
+   "explFaux": [
+    "1967.",
+    "1979.",
+    "2003."
+   ],
+   "orale": "Nationalisation du canal par Nasser et intervention militaire avortée.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-092",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le nom du discours de 1947 de Jdanov côté soviétique ?",
+   "bonne": "Doctrine de division du monde en deux camps irréconciliables",
+   "faux": [
+    "Plan d'aide économique",
+    "Traité de paix",
+    "Charte des droits"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Réplique idéologique à la doctrine Truman.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-093",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel article de la Constitution de 1958 permet au président de dissoudre l'Assemblée nationale ?",
+   "bonne": "L'article 12",
+   "faux": [
+    "L'article 49.3",
+    "L'article 89",
+    "L'article 1er"
+   ],
+   "explFaux": [
+    "Engagement de responsabilité.",
+    "Révision constitutionnelle.",
+    "République indivisible."
+   ],
+   "orale": "Outil majeur de l'exécutif de la Ve République.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-094",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel article de la Constitution de 1958 permet l'adoption d'un texte sans vote (sauf motion de censure) ?",
+   "bonne": "L'article 49.3",
+   "faux": [
+    "L'article 12",
+    "L'article 16",
+    "L'article 3"
+   ],
+   "explFaux": [
+    "Dissolution.",
+    "Pouvoirs exceptionnels.",
+    "Souveraineté."
+   ],
+   "orale": "Mécanisme parlementaire sensible de la Ve République.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-095",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce que l'« épuration » à la Libération (1944-1945) ?",
+   "bonne": "Sanctions judiciaires et civiques contre les collaborateurs",
+   "faux": [
+    "Réforme fiscale",
+    "Construction de logements",
+    "Création du franc"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Légale (cours de justice) et, dans certains cas, extrajudiciaire.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-096",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le nom de la bataille aérienne de l'été 1940 remportée par le Royaume-Uni ?",
+   "bonne": "La bataille d'Angleterre",
+   "faux": [
+    "Midway",
+    "El-Alamein",
+    "Koursk"
+   ],
+   "explFaux": [
+    "Pacifique.",
+    "Afrique du Nord.",
+    "URSS."
+   ],
+   "orale": "Empêche l'invasion allemande de la Grande-Bretagne.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-097",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel tournant de 1942-1943 stoppe l'avancée de l'Axe en Afrique du Nord ?",
+   "bonne": "El-Alamein (et le débarquement Torch)",
+   "faux": [
+    "Pearl Harbor",
+    "Hiroshima",
+    "Munich"
+   ],
+   "explFaux": [
+    "Décembre 1941.",
+    "1945.",
+    "1938."
+   ],
+   "orale": "Victoire britannique face à Rommel.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-098",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce que le « pont aérien de Berlin » (1948-1949) ?",
+   "bonne": "Ravitaillement de Berlin-Ouest par les Alliés face au blocus soviétique",
+   "faux": [
+    "Construction d'un métro",
+    "Évacuation de 1940",
+    "Vol spatial"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Première grande crise de la guerre froide.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-099",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle conférence de 1955 réunit 29 pays d'Asie et d'Afrique ?",
+   "bonne": "La conférence de Bandung",
+   "faux": [
+    "La conférence de Yalta",
+    "La conférence de Berlin",
+    "Le congrès de Vienne"
+   ],
+   "explFaux": [
+    "1945.",
+    "1884.",
+    "1815."
+   ],
+   "orale": "Acte fondateur du mouvement des non-alignés.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-100",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le nom du traité de 1995 supprimant les contrôles aux frontières intérieures ?",
+   "bonne": "La convention d'application de l'accord de Schengen",
+   "faux": [
+    "Le traité de Versailles",
+    "Le traité de Verdun",
+    "L'édit de Nantes"
+   ],
+   "explFaux": [
+    "1919.",
+    "843.",
+    "1598."
+   ],
+   "orale": "Entrée en vigueur effective en 1995.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-101",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce que la « subsidiarité » dans l'Union européenne ?",
+   "bonne": "Principe selon lequel l'UE n'agit que si l'action est plus efficace qu'au niveau national",
+   "faux": [
+    "Vote à l'unanimité obligatoire",
+    "Suppression des régions",
+    "Monnaie unique"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Encadre les compétences de l'UE.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-102",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle est la « Zone économique exclusive » (ZEE) d'un État côtier ?",
+   "bonne": "Espace maritime s'étendant jusqu'à 200 milles marins où l'État a des droits économiques",
+   "faux": [
+    "Eau territoriale de 1 km",
+    "Haute mer libre",
+    "Île artificielle"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Donne à la France un domaine maritime immense.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-103",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce que la « métropolisation polarisée » ?",
+   "bonne": "Organisation hiérarchisée des territoires autour de métropoles connectées",
+   "faux": [
+    "Absence de hiérarchie",
+    "Égalité parfaite",
+    "Déclin agricole"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Renforce les enjeux de cohésion territoriale.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-104",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le rôle de l'ANCT (Agence nationale de la cohésion des territoires) ?",
+   "bonne": "Accompagner les collectivités dans leurs projets d'aménagement et de transition",
+   "faux": [
+    "Juger les lois",
+    "Émettre l'euro",
+    "Contrôler les frontières"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Outil de l'État français pour les territoires.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-105",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce que la « ségrégation socio-spatiale » ?",
+   "bonne": "Inégale répartition des groupes sociaux dans l'espace urbain",
+   "faux": [
+    "Mixité parfaite",
+    "Transport gratuit",
+    "Parc naturel"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Visible entre quartiers favorisés et quartiers en difficulté.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-106",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel événement de 1973 et 1979 marque la fin des Trente Glorieuses ?",
+   "bonne": "Les chocs pétroliers",
+   "faux": [
+    "Le krach de 1929",
+    "La chute du mur",
+    "La guerre de Corée"
+   ],
+   "explFaux": [
+    "Avant-guerre.",
+    "1989.",
+    "1950."
+   ],
+   "orale": "Inflation, chômage et ralentissement de la croissance.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-107",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce que les « Trente Glorieuses » ?",
+   "bonne": "Période de forte croissance économique et de modernisation en France (1945-1975)",
+   "faux": [
+    "Règne de Louis XIV",
+    "Première Guerre mondiale",
+    "Restauration"
+   ],
+   "explFaux": [
+    "XVIIe.",
+    "14-18.",
+    "XIXe."
+   ],
+   "orale": "Terme forgé par Jean Fourastié.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-108",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le nom du traité de 1950 proposant la mise en commun du charbon et de l'acier ?",
+   "bonne": "La déclaration Schuman (menant à la CECA)",
+   "faux": [
+    "Le traité de Maastricht",
+    "Le traité de Versailles",
+    "L'accord de Paris"
+   ],
+   "explFaux": [
+    "1992.",
+    "1919.",
+    "2015."
+   ],
+   "orale": "Réconcilier la France et l'Allemagne par l'économie.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-109",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le nom de la résistance armée communiste (FTP-MOI) immortalisée par l'Affiche rouge ?",
+   "bonne": "Francs-tireurs et partisans - Main-d'œuvre immigrée",
+   "faux": [
+    "Armée secrète",
+    "Forces françaises libres",
+    "Milice"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Londres.",
+    "Collaboration."
+   ],
+   "orale": "Groupe Manouchian (panthéonisé en 2024).",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-110",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "En quelle année a eu lieu le référendum sur le quinquennat présidentiel en France ?",
+   "bonne": "2000",
+   "faux": [
+    "1958",
+    "1962",
+    "1981"
+   ],
+   "explFaux": [
+    "Ve République.",
+    "Suffrage universel direct.",
+    "Abolition peine de mort."
+   ],
+   "orale": "Applicable dès l'élection de 2002.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-111",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le nom du mécanisme européen de solidarité financière créé après 2008 ?",
+   "bonne": "Le Mécanisme européen de stabilité (MES)",
+   "faux": [
+    "Le plan Marshall",
+    "Le pacte de Varsovie",
+    "La SDN"
+   ],
+   "explFaux": [
+    "1947.",
+    "1955.",
+    "1919."
+   ],
+   "orale": "Stabilise la zone euro en cas de crise.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-112",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le principe du « contrôle de constitutionnalité a posteriori » (QPC) ?",
+   "bonne": "Permettre à un justiciable de contester une loi déjà promulguée devant le Conseil constitutionnel",
+   "faux": [
+    "Voter une loi par référendum",
+    "Dissoudre l'Assemblée",
+    "Gracier un condamné"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "En vigueur en France depuis 2010.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-113",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel traité de 1963 scelle la réconciliation franco-allemande ?",
+   "bonne": "Le traité de l'Élysée",
+   "faux": [
+    "Le traité de Versailles",
+    "Le traité de Francfort",
+    "Le traité de Rome"
+   ],
+   "explFaux": [
+    "1919.",
+    "1871.",
+    "1957."
+   ],
+   "orale": "Signé par de Gaulle et Adenauer.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-114",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce que l'« espace périphérique » en géographie de la France ?",
+   "bonne": "Territoire éloigné des grands centres décisionnels et économiques",
+   "faux": [
+    "CBD",
+    "Capitale",
+    "Port majeur"
+   ],
+   "explFaux": [
+    "Centre.",
+    "Capitale.",
+    "Moteur."
+   ],
+   "orale": "Nécessite des politiques de désenclavement.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-115",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le sens du mot « désenclavement » ?",
+   "bonne": "Relier un territoire isolé aux grands réseaux de transport et de communication",
+   "faux": [
+    "Fermer une gare",
+    "Construire un mur",
+    "Déboiser"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Ex. : LGV, routes, fibre optique.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-116",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce que la « citoyenneté active » ?",
+   "bonne": "Participation concrète à la vie démocratique (vote, engagement associatif, débat)",
+   "faux": [
+    "Simple possession d'un passeport",
+    "Refus de l'impôt",
+    "Abstention systématique"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Dimension civique au-delà du droit.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-117",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel événement de 1994 marque la fin de l'apartheid en Afrique du Sud ?",
+   "bonne": "Les premières élections multiraciales et l'élection de Nelson Mandela",
+   "faux": [
+    "La création des bantoustans",
+    "Le massacre de Sharpeville",
+    "La guerre des Boers"
+   ],
+   "explFaux": [
+    "Mise en place.",
+    "1960.",
+    "XIXe-XXe."
+   ],
+   "orale": "Naissance de la « nation arc-en-ciel ».",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-118",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle est la différence entre « génocide » et « crime de guerre » ?",
+   "bonne": "Le génocide vise la destruction méthodique d'un groupe (national, ethnique, racial ou religieux)",
+   "faux": [
+    "Aucune",
+    "Le crime de guerre est toujours politique",
+    "L'inverse"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Définition juridique issue de 1948 (ONU).",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-119",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le rôle du Haut-Commissariat des Nations unies pour les réfugiés (HCR) ?",
+   "bonne": "Protéger et assister les réfugiés et déplacés dans le monde",
+   "faux": [
+    "Gérer les taux d'intérêt",
+    "Organiser les élections",
+    "Construire des barrages"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Agence de l'ONU.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-3E-120",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le nom de la doctrine de « containment » (endiguement) formulée par George Kennan ?",
+   "bonne": "Contenir l'expansion soviétique sans déclencher de guerre directe",
+   "faux": [
+    "Envahir l'URSS",
+    "Désarmement total",
+    "Neutralité"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Stratégie centrale des États-Unis pendant la guerre froide.",
+   "detail": "Édition Collège (3E) — Histoire-Géographie (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-5E-001",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quels sont les trois états physiques de l'eau sur Terre ?",
+   "bonne": "Solide, liquide et gazeux",
+   "faux": [
+    "Glace, vapeur et nuage",
+    "Eau, sel et air",
+    "Pluie, neige et grêle"
+   ],
+   "explFaux": [
+    "Formes/phénomènes.",
+    "Mélanges.",
+    "Précipitations."
+   ],
+   "orale": "Exemples : glace, eau liquide, vapeur d'eau.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-002",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Comment appelle-t-on le passage de l'état liquide à l'état solide ?",
+   "bonne": "La solidification",
+   "faux": [
+    "La fusion",
+    "La vaporisation",
+    "La liquéfaction"
+   ],
+   "explFaux": [
+    "Solide → liquide.",
+    "Liquide → gaz.",
+    "Gaz → liquide."
+   ],
+   "orale": "Ex. : l'eau qui gèle à 0 °C.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-003",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Comment appelle-t-on le passage de l'état solide à l'état liquide ?",
+   "bonne": "La fusion",
+   "faux": [
+    "La solidification",
+    "La condensation",
+    "L'évaporation"
+   ],
+   "explFaux": [
+    "Liquide → solide.",
+    "Gaz → solide/liquide.",
+    "Liquide → gaz."
+   ],
+   "orale": "Ex. : la glace qui fond.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-004",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "À quelle température l'eau pure bout-elle sous pression atmosphérique normale ?",
+   "bonne": "100 °C",
+   "faux": [
+    "0 °C",
+    "50 °C",
+    "200 °C"
+   ],
+   "explFaux": [
+    "Fusion/solidification.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Valeur repère en physique-chimie.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-005",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "À quelle température l'eau pure gèle-t-elle sous pression atmosphérique normale ?",
+   "bonne": "0 °C",
+   "faux": [
+    "100 °C",
+    "-10 °C",
+    "4 °C"
+   ],
+   "explFaux": [
+    "Ébullition.",
+    "Eau salée plus bas.",
+    "Densité max."
+   ],
+   "orale": "Valeur repère de solidification/fusion.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-006",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel appareil mesure la température ?",
+   "bonne": "Le thermomètre",
+   "faux": [
+    "La balance",
+    "L'éprouvette graduée",
+    "Le chronomètre"
+   ],
+   "explFaux": [
+    "Masse.",
+    "Volume.",
+    "Durée."
+   ],
+   "orale": "Unité : degré Celsius (°C).",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-007",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel appareil mesure la masse d'un objet ?",
+   "bonne": "La balance",
+   "faux": [
+    "Le thermomètre",
+    "Le voltmètre",
+    "La règle"
+   ],
+   "explFaux": [
+    "Température.",
+    "Tension.",
+    "Longueur."
+   ],
+   "orale": "Unité légale : kilogramme (kg).",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-008",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le constituant principal de l'air (environ 78 %) ?",
+   "bonne": "Le diazote",
+   "faux": [
+    "Le dioxygène",
+    "Le dioxyde de carbone",
+    "L'argon"
+   ],
+   "explFaux": [
+    "≈ 21 %.",
+    "< 0,1 %.",
+    "≈ 0,9 %."
+   ],
+   "orale": "Gaz inerte majoritaire dans l'atmosphère.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-009",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel gaz est indispensable à la respiration des êtres vivants (environ 21 %) ?",
+   "bonne": "Le dioxygène",
+   "faux": [
+    "Le diazote",
+    "Le méthane",
+    "L'hélium"
+   ],
+   "explFaux": [
+    "≈ 78 %.",
+    "Gaz à effet de serre.",
+    "Gaz rare."
+   ],
+   "orale": "Consommé lors de la respiration cellulaire.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-010",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Dans un circuit électrique simple, quel composant fournit l'énergie ?",
+   "bonne": "La pile (ou générateur)",
+   "faux": [
+    "L'interrupteur",
+    "La lampe",
+    "Le fil"
+   ],
+   "explFaux": [
+    "Ouvre/ferme.",
+    "Récepteur.",
+    "Conduit."
+   ],
+   "orale": "Possède deux bornes (+ et -).",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-011",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel composant permet d'ouvrir ou fermer un circuit électrique ?",
+   "bonne": "L'interrupteur",
+   "faux": [
+    "La pile",
+    "La résistance",
+    "La diode"
+   ],
+   "explFaux": [
+    "Générateur.",
+    "Dipôle.",
+    "Sens unique."
+   ],
+   "orale": "Interrupteur ouvert = courant bloqué.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-012",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Qu'est-ce qu'un matériau conducteur d'électricité ?",
+   "bonne": "Un matériau qui laisse passer le courant (ex. cuivre)",
+   "faux": [
+    "Un matériau qui bloque le courant",
+    "Un matériau transparent",
+    "Un matériau magnétique seul"
+   ],
+   "explFaux": [
+    "Isolant.",
+    "Optique.",
+    "Faux."
+   ],
+   "orale": "Les métaux sont de bons conducteurs.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-013",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Qu'est-ce qu'un matériau isolant électrique ?",
+   "bonne": "Un matériau qui ne laisse pas passer le courant (ex. plastique, verre)",
+   "faux": [
+    "Un métal",
+    "Un aimant",
+    "Un générateur"
+   ],
+   "explFaux": [
+    "Conducteur.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Protège contre les électrocutions.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-014",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle est l'unité légale de la tension électrique ?",
+   "bonne": "Le volt (V)",
+   "faux": [
+    "L'ampère (A)",
+    "Le watt (W)",
+    "Le kilogramme (kg)"
+   ],
+   "explFaux": [
+    "Intensité.",
+    "Puissance.",
+    "Masse."
+   ],
+   "orale": "Mesurée avec un voltmètre.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-015",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle est l'unité légale de l'intensité du courant électrique ?",
+   "bonne": "L'ampère (A)",
+   "faux": [
+    "Le volt (V)",
+    "Le litre (L)",
+    "Le degré (°C)"
+   ],
+   "explFaux": [
+    "Tension.",
+    "Volume.",
+    "Température."
+   ],
+   "orale": "Mesurée avec un ampèremètre.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-016",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle est l'unité de mesure de la masse dans le Système international ?",
+   "bonne": "Le kilogramme (kg)",
+   "faux": [
+    "Le litre (L)",
+    "Le mètre (m)",
+    "La seconde (s)"
+   ],
+   "explFaux": [
+    "Volume.",
+    "Longueur.",
+    "Temps."
+   ],
+   "orale": "Masse ≠ volume.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-017",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est l'organe principal de la respiration chez l'humain ?",
+   "bonne": "Les poumons",
+   "faux": [
+    "Le cœur",
+    "L'estomac",
+    "Les reins"
+   ],
+   "explFaux": [
+    "Pompe sanguine.",
+    "Digestion.",
+    "Filtration urinaire."
+   ],
+   "orale": "Lieu des échanges gazeux avec le sang.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-018",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel organe agit comme une pompe pour faire circuler le sang ?",
+   "bonne": "Le cœur",
+   "faux": [
+    "Les poumons",
+    "Le foie",
+    "Le cerveau"
+   ],
+   "explFaux": [
+    "Respiration.",
+    "Métabolisme/bile.",
+    "Commande nerveuse."
+   ],
+   "orale": "Propulse le sang dans les vaisseaux.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-019",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Comment appelle-t-on l'unité de base du vivant ?",
+   "bonne": "La cellule",
+   "faux": [
+    "L'atome",
+    "La molécule",
+    "Le tissu"
+   ],
+   "explFaux": [
+    "Chimie.",
+    "Chimie.",
+    "Ensemble de cellules."
+   ],
+   "orale": "Tout être vivant est formé d'au moins une cellule.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-020",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel organite contient l'ADN dans une cellule eucaryote ?",
+   "bonne": "Le noyau",
+   "faux": [
+    "La membrane",
+    "Le cytoplasme",
+    "La paroi"
+   ],
+   "explFaux": [
+    "Enveloppe.",
+    "Gel interne.",
+    "Végétaux."
+   ],
+   "orale": "Centre de contrôle génétique.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-021",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel processus permet aux plantes vertes de produire de la matière organique avec la lumière ?",
+   "bonne": "La photosynthèse",
+   "faux": [
+    "La digestion",
+    "La fermentation",
+    "La transpiration"
+   ],
+   "explFaux": [
+    "Animaux.",
+    "Anaérobie.",
+    "Évaporation."
+   ],
+   "orale": "Utilise eau, CO₂ et lumière pour libérer du O₂.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-022",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le rôle des racines d'une plante ?",
+   "bonne": "Absorber l'eau et les sels minéraux (et ancrer la plante)",
+   "faux": [
+    "Faire la photosynthèse",
+    "Produire le pollen",
+    "Disséminer les graines"
+   ],
+   "explFaux": [
+    "Feuilles.",
+    "Fleurs.",
+    "Fruits."
+   ],
+   "orale": "Sève brute.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-023",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le rôle principal de l'intestin grêle ?",
+   "bonne": "Absorber les nutriments issus de la digestion dans le sang",
+   "faux": [
+    "Stocker l'urine",
+    "Pomper le sang",
+    "Produire l'oxygène"
+   ],
+   "explFaux": [
+    "Vessie.",
+    "Cœur.",
+    "Poumons."
+   ],
+   "orale": "Passage vers le milieu intérieur.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-024",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel microorganisme est responsable de la fabrication du yaourt ?",
+   "bonne": "Des bactéries (ferments lactiques)",
+   "faux": [
+    "Un virus",
+    "Un moustique",
+    "Un champignon à chapeau"
+   ],
+   "explFaux": [
+    "Pathogène.",
+    "Vecteur.",
+    "Faux."
+   ],
+   "orale": "Transforment le lactose en acide lactique.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-025",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est l'aliment principal source d'énergie rapide ?",
+   "bonne": "Les glucides (sucres)",
+   "faux": [
+    "Les vitamines",
+    "L'eau",
+    "Les minéraux"
+   ],
+   "explFaux": [
+    "Régulateurs.",
+    "Hydratation.",
+    "Régulateurs."
+   ],
+   "orale": "Ex. : féculents, fruits.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-026",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Comment appelle-t-on un mélange homogène ?",
+   "bonne": "Un mélange où l'on ne distingue plus les constituants à l'œil nu",
+   "faux": [
+    "Un mélange de deux solides",
+    "Un gaz pur",
+    "Une roche"
+   ],
+   "explFaux": [
+    "Hétérogène.",
+    "Corps pur.",
+    "Faux."
+   ],
+   "orale": "Ex. : eau sucrée.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-027",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Comment appelle-t-on un mélange hétérogène ?",
+   "bonne": "Un mélange où l'on distingue au moins deux constituants à l'œil nu",
+   "faux": [
+    "De l'eau distillée",
+    "Du dioxygène pur",
+    "Un métal pur"
+   ],
+   "explFaux": [
+    "Homogène.",
+    "Corps pur.",
+    "Corps pur."
+   ],
+   "orale": "Ex. : eau et huile.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-028",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle technique permet de séparer un solide insoluble d'un liquide ?",
+   "bonne": "La filtration",
+   "faux": [
+    "La distillation",
+    "La fusion",
+    "L'électrolyse"
+   ],
+   "explFaux": [
+    "Ébullition/refroidissement.",
+    "Changement d'état.",
+    "Réaction chimique."
+   ],
+   "orale": "Le solide reste sur le filtre (résidu).",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-029",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le nom de la planète la plus proche du Soleil ?",
+   "bonne": "Mercure",
+   "faux": [
+    "Vénus",
+    "Mars",
+    "Terre"
+   ],
+   "explFaux": [
+    "2e.",
+    "4e.",
+    "3e."
+   ],
+   "orale": "Première planète du Système solaire.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-030",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle planète est surnommée la « planète rouge » ?",
+   "bonne": "Mars",
+   "faux": [
+    "Jupiter",
+    "Saturne",
+    "Neptune"
+   ],
+   "explFaux": [
+    "Géante gazeuse.",
+    "Anneaux.",
+    "Géante de glaces."
+   ],
+   "orale": "Couleur due à l'oxyde de fer (rouille).",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-031",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Combien de planètes compte le Système solaire ?",
+   "bonne": "8",
+   "faux": [
+    "9",
+    "7",
+    "10"
+   ],
+   "explFaux": [
+    "Ancien compte.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Pluton est classée planète naine depuis 2006.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-032",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Qu'est-ce qu'une étoile ?",
+   "bonne": "Un astre gazeux lumineux par lui-même (ex. le Soleil)",
+   "faux": [
+    "Une planète rocheuse",
+    "Un satellite naturel",
+    "Une comète"
+   ],
+   "explFaux": [
+    "Planète.",
+    "Lune.",
+    "Glace/poussière."
+   ],
+   "orale": "Produit de la lumière par réactions nucléaires.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-033",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle est la différence entre un « décomposeur » et un « producteur » ?",
+   "bonne": "Le producteur fabrique de la matière organique ; le décomposeur recycle la matière morte",
+   "faux": [
+    "Aucune",
+    "Le décomposeur fait la photosynthèse",
+    "L'inverse"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Ex. : vers de terre, champignons, bactéries.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-034",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le rôle des reins dans l'organisme ?",
+   "bonne": "Filtrer le sang et éliminer les déchets dans l'urine",
+   "faux": [
+    "Digérer les lipides",
+    "Produire l'insuline",
+    "Respirer"
+   ],
+   "explFaux": [
+    "Digestion.",
+    "Pancréas.",
+    "Poumons."
+   ],
+   "orale": "Maintien de l'équilibre hydrique.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-035",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le nom du phénomène où la masse totale se conserve lors d'un mélange ?",
+   "bonne": "Conservation de la masse",
+   "faux": [
+    "Dilatation",
+    "Évaporation",
+    "Sublimation"
+   ],
+   "explFaux": [
+    "Volume.",
+    "Changement d'état.",
+    "Solide → gaz."
+   ],
+   "orale": "Masse(mélange) = somme des masses des constituants.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-036",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Dans un circuit en série, que se passe-t-il si une lampe grille ?",
+   "bonne": "Toutes les autres lampes s'éteignent",
+   "faux": [
+    "Les autres brillent plus fort",
+    "Rien ne change",
+    "La pile explose"
+   ],
+   "explFaux": [
+    "Dérivation.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Le circuit est ouvert.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-037",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Dans un circuit en dérivation (parallèle), si une lampe grille :",
+   "bonne": "Les autres lampes continuent de briller",
+   "faux": [
+    "Tout s'éteint",
+    "Le courant s'inverse",
+    "La pile se vide en 1 s"
+   ],
+   "explFaux": [
+    "Série.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Chaque branche a son propre chemin.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-038",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le nom du nutriment principal pour construire les muscles ?",
+   "bonne": "Les protéines",
+   "faux": [
+    "Les lipides",
+    "L'eau",
+    "Le sel"
+   ],
+   "explFaux": [
+    "Énergie/réserve.",
+    "Hydratation.",
+    "Minéral."
+   ],
+   "orale": "Viande, poisson, œufs, légumineuses.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-039",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle est la différence entre « respiration » et « fermentation » ?",
+   "bonne": "La respiration utilise du dioxygène, la fermentation s'en passe",
+   "faux": [
+    "Aucune",
+    "La fermentation produit du O₂",
+    "L'inverse"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Deux voies de production d'énergie.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-040",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle est l'unité courante du volume d'un liquide au collège ?",
+   "bonne": "Le litre (L)",
+   "faux": [
+    "Le gramme (g)",
+    "Le mètre (m)",
+    "Le volt (V)"
+   ],
+   "explFaux": [
+    "Masse.",
+    "Longueur.",
+    "Tension."
+   ],
+   "orale": "1 L = 1 dm³.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-041",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Pourquoi la masse d'un litre d'eau liquide est-elle environ 1 kg, alors que le volume de glace peut varier ?",
+   "bonne": "L'eau est un corps pur dont la masse volumique change selon l'état",
+   "faux": [
+    "La balance est fausse",
+    "L'air est lourd",
+    "Faux"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "À l'état solide (glace), l'eau occupe un volume plus grand que liquide.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-042",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la masse volumique de l'eau liquide (environ) ?",
+   "bonne": "1 g/cm³ (ou 1 kg/L)",
+   "faux": [
+    "10 g/cm³",
+    "0,1 g/cm³",
+    "5 g/cm³"
+   ],
+   "explFaux": [
+    "Trop dense.",
+    "Trop légère.",
+    "Faux."
+   ],
+   "orale": "ρ = m / V.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-043",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Un objet de masse 200 g et de volume 100 cm³ a une masse volumique de :",
+   "bonne": "2 g/cm³",
+   "faux": [
+    "0,5 g/cm³",
+    "200 g/cm³",
+    "20 g/cm³"
+   ],
+   "explFaux": [
+    "V / m.",
+    "Masse seule.",
+    "Faux."
+   ],
+   "orale": "ρ = 200 / 100 = 2 g/cm³.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-044",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Un objet flotte sur l'eau si sa masse volumique est :",
+   "bonne": "Inférieure à celle de l'eau (< 1 g/cm³)",
+   "faux": [
+    "Supérieure à celle de l'eau",
+    "Égale à 10 g/cm³",
+    "Infinie"
+   ],
+   "explFaux": [
+    "Coule.",
+    "Coule.",
+    "Impossible."
+   ],
+   "orale": "Ex. : bois, glaçon.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-045",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Comment appelle-t-on le passage direct d'un solide à l'état gazeux ?",
+   "bonne": "La sublimation",
+   "faux": [
+    "La condensation",
+    "La fusion",
+    "La liquéfaction"
+   ],
+   "explFaux": [
+    "Gaz → solide/liquide.",
+    "Solide → liquide.",
+    "Gaz → liquide."
+   ],
+   "orale": "Ex. : neige carbonique.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-046",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le rôle de la « décantation » ?",
+   "bonne": "Laisser reposer un mélange hétérogène pour séparer les phases par densité",
+   "faux": [
+    "Chauffer à 100 °C",
+    "Filtrer sur papier",
+    "Dissoudre un sel"
+   ],
+   "explFaux": [
+    "Distillation.",
+    "Filtration.",
+    "Dissolution."
+   ],
+   "orale": "Souvent suivie d'une filtration.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-047",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le rôle d'un « voltmètre » dans un circuit électrique ?",
+   "bonne": "Mesurer la tension aux bornes d'un dipôle (en dérivation)",
+   "faux": [
+    "Mesurer l'intensité (en série)",
+    "Produire du courant",
+    "Protéger le circuit"
+   ],
+   "explFaux": [
+    "Ampèremètre.",
+    "Générateur.",
+    "Fusible."
+   ],
+   "orale": "Se branche toujours en dérivation.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-048",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le rôle d'un « ampèremètre » dans un circuit électrique ?",
+   "bonne": "Mesurer l'intensité du courant (en série)",
+   "faux": [
+    "Mesurer la tension",
+    "Éclairer",
+    "Isoler"
+   ],
+   "explFaux": [
+    "Voltmètre.",
+    "Lampe.",
+    "Isolant."
+   ],
+   "orale": "Se branche en série.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-049",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce qu'un « court-circuit » ?",
+   "bonne": "Connexion directe entre les deux bornes d'un générateur sans dipôle",
+   "faux": [
+    "Circuit ouvert",
+    "Circuit avec deux piles",
+    "Lampe éteinte"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Provoque un échauffement dangereux et un risque d'incendie.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-050",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce qu'une « cellule eucaryote » ?",
+   "bonne": "Une cellule possédant un noyau délimité par une membrane",
+   "faux": [
+    "Une cellule sans ADN",
+    "Un virus",
+    "Un atome"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Pas une cellule.",
+    "Chimie."
+   ],
+   "orale": "Ex. : cellules animales et végétales.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-051",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle structure est présente dans une cellule végétale mais absente d'une cellule animale ?",
+   "bonne": "La paroi cellulosique (et les chloroplastes)",
+   "faux": [
+    "Le noyau",
+    "La membrane plasmique",
+    "Le cytoplasme"
+   ],
+   "explFaux": [
+    "Commun.",
+    "Commun.",
+    "Commun."
+   ],
+   "orale": "Les chloroplastes réalisent la photosynthèse.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-052",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le trajet de la sève élaborée dans une plante ?",
+   "bonne": "Des feuilles vers tous les organes (dont les racines)",
+   "faux": [
+    "Des racines vers les feuilles",
+    "Uniquement dans les fleurs",
+    "Dans l'air"
+   ],
+   "explFaux": [
+    "Sève brute.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Sève brute = racines → feuilles.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-053",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce qu'un « écosystème » ?",
+   "bonne": "L'association d'un milieu (biotope) et des êtres vivants qui l'occupent (biocénose)",
+   "faux": [
+    "Un seul animal",
+    "Une forêt sans arbres",
+    "Un laboratoire"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Interactions permanentes.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-054",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le rôle des « décomposeurs » dans un réseau trophique ?",
+   "bonne": "Transformer la matière organique morte en matière minérale",
+   "faux": [
+    "Chasser les herbivores",
+    "Produire du dioxygène",
+    "Polliniser"
+   ],
+   "explFaux": [
+    "Carnivores.",
+    "Producteurs.",
+    "Insectes."
+   ],
+   "orale": "Bouclent le cycle de la matière.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-055",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Dans un cycle de l'eau, comment appelle-t-on l'eau qui pénètre dans le sol ?",
+   "bonne": "L'infiltration",
+   "faux": [
+    "Le ruissellement",
+    "La précipitation",
+    "La sublimation"
+   ],
+   "explFaux": [
+    "Surface.",
+    "Pluie/neige.",
+    "Solide → gaz."
+   ],
+   "orale": "Alimente les nappes phréatiques.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-056",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est l'effet de la « condensation » atmosphérique ?",
+   "bonne": "Formation de gouttelettes ou cristaux donnant les nuages",
+   "faux": [
+    "Fonte des glaciers",
+    "Absorption par les racines",
+    "Éruption volcanique"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Refroidissement de la vapeur d'eau.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-057",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le rôle de la « bile » produite par le foie ?",
+   "bonne": "Faciliter l'émulsion et la digestion des lipides",
+   "faux": [
+    "Transporter l'oxygène",
+    "Filtrer l'urine",
+    "Contracter les muscles"
+   ],
+   "explFaux": [
+    "Hémoglobine.",
+    "Reins.",
+    "Faux."
+   ],
+   "orale": "Stockée dans la vésicule biliaire.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-058",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce qu'une « maladie infectieuse » ?",
+   "bonne": "Maladie causée par un microorganisme pathogène (bactérie, virus, champignon)",
+   "faux": [
+    "Fracture osseuse",
+    "Myopie",
+    "Carence en fer"
+   ],
+   "explFaux": [
+    "Traumatisme.",
+    "Trouble visuel.",
+    "Carence."
+   ],
+   "orale": "Peut être contagieuse.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-059",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le principal moyen de prévenir la propagation de nombreuses maladies infectieuses ?",
+   "bonne": "L'hygiène (lavage des mains) et la vaccination",
+   "faux": [
+    "Les antibiotiques contre les virus",
+    "L'exposition au soleil",
+    "Le jeûne"
+   ],
+   "explFaux": [
+    "Inefficaces sur virus.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Les antibiotiques n'agissent pas sur les virus.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-060",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la différence entre « poids » et « masse » ?",
+   "bonne": "La masse est invariable (kg) ; le poids est une force qui dépend de la gravité (N)",
+   "faux": [
+    "Aucune",
+    "Le poids est en kg",
+    "La masse dépend de la Lune"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "P = m × g.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-061",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Sur la Lune, la masse d'un astronaute est :",
+   "bonne": "La même que sur Terre",
+   "faux": [
+    "6 fois plus petite",
+    "6 fois plus grande",
+    "Nulle"
+   ],
+   "explFaux": [
+    "Poids.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Seul le poids est environ 6 fois plus faible.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-062",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est l'unité du poids (force) ?",
+   "bonne": "Le newton (N)",
+   "faux": [
+    "Le kilogramme (kg)",
+    "Le joule (J)",
+    "Le pascal (Pa)"
+   ],
+   "explFaux": [
+    "Masse.",
+    "Énergie.",
+    "Pression."
+   ],
+   "orale": "Mesuré avec un dynamomètre.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-063",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le rôle d'un « fusible » dans une installation électrique ?",
+   "bonne": "Couper le circuit en cas de surintensité",
+   "faux": [
+    "Augmenter la tension",
+    "Stocker l'énergie",
+    "Éclairer"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Sécurité contre l'incendie.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-064",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Pourquoi l'eau pure conduit-elle très mal l'électricité ?",
+   "bonne": "Elle contient très peu d'ions libres",
+   "faux": [
+    "Elle est solide",
+    "Elle est gazeuse",
+    "Elle est magnétique"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "L'eau du robinet conduit mieux grâce aux ions dissous.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-065",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le terme scientifique pour « dissoudre du sel dans l'eau » ?",
+   "bonne": "Dissolution (le sel est le soluté, l'eau le solvant)",
+   "faux": [
+    "Fusion",
+    "Vaporisation",
+    "Combustion"
+   ],
+   "explFaux": [
+    "Solide → liquide.",
+    "Liquide → gaz.",
+    "Réaction chimique."
+   ],
+   "orale": "Produit une solution aqueuse.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-066",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la différence entre « dissolution » et « fusion » ?",
+   "bonne": "La dissolution nécessite un solvant ; la fusion est un changement d'état par chauffage",
+   "faux": [
+    "Aucune",
+    "La fusion utilise de l'eau",
+    "L'inverse"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Rigueur de vocabulaire.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-067",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le rôle des « stomates » sur les feuilles ?",
+   "bonne": "Permettre les échanges gazeux (CO₂, O₂, vapeur d'eau)",
+   "faux": [
+    "Fixer la plante au sol",
+    "Fabriquer le bois",
+    "Protéger les graines"
+   ],
+   "explFaux": [
+    "Racines.",
+    "Tronc.",
+    "Fruits."
+   ],
+   "orale": "Micro-pores de l'épiderme foliaire.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-068",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le nom du vaisseau sanguin qui ramène le sang vers le cœur ?",
+   "bonne": "La veine",
+   "faux": [
+    "L'artère",
+    "La trachée",
+    "L'œsophage"
+   ],
+   "explFaux": [
+    "Part du cœur.",
+    "Air.",
+    "Digestion."
+   ],
+   "orale": "Les artères partent du cœur (en général).",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-069",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le nom du vaisseau sanguin qui part du cœur vers les organes ?",
+   "bonne": "L'artère",
+   "faux": [
+    "La veine",
+    "Le nerf",
+    "La bronche"
+   ],
+   "explFaux": [
+    "Vers le cœur.",
+    "Système nerveux.",
+    "Air."
+   ],
+   "orale": "Ex. : l'aorte.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-070",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce qu'une « chaîne alimentaire » ?",
+   "bonne": "Suite d'êtres vivants où chacun mange le précédent",
+   "faux": [
+    "Liste de recettes",
+    "Réseau électrique",
+    "Cycle de l'eau"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Débute généralement par un producteur.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-071",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le rôle de la « couche d'ozone » dans la stratosphère ?",
+   "bonne": "Filtrer une grande partie des rayons ultraviolets (UV) nocifs",
+   "faux": [
+    "Produire du dioxygène",
+    "Créer les marées",
+    "Empêcher la gravité"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Protège la vie sur Terre.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-072",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la principale cause du trou dans la couche d'ozone historique ?",
+   "bonne": "Les CFC (chlorofluorocarbures) et gaz halogénés",
+   "faux": [
+    "Le CO₂ seul",
+    "Les séismes",
+    "Les éoliennes"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Protocole de Montréal (1987).",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-073",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le rôle d'un « microscope optique » ?",
+   "bonne": "Observer des objets microscopiques (cellules) grâce à la lumière",
+   "faux": [
+    "Mesurer la masse",
+    "Peser des gaz",
+    "Enregistrer des sons"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Grossissement typique de ×40 à ×1000.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-074",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la différence entre « mélange » et « corps pur » ?",
+   "bonne": "Un corps pur n'est constitué que d'une seule espèce chimique",
+   "faux": [
+    "Aucune",
+    "Un mélange est toujours pur",
+    "L'inverse"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Ex. : eau distillée = corps pur.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-075",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Pourquoi l'air est-il compressible alors que l'eau liquide est quasi incompressible ?",
+   "bonne": "Les molécules d'un gaz sont très espacées",
+   "faux": [
+    "L'air est plus lourd",
+    "L'eau est un gaz",
+    "Faux"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Modèle particulaire de la matière.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-076",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Dans un diagramme de changements d'état, pendant la fusion de la glace pure, la température :",
+   "bonne": "Reste constante (0 °C)",
+   "faux": [
+    "Monte sans arrêt",
+    "Descend",
+    "Devient négative"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Palier de température tant que le changement d'état n'est pas terminé.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-077",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est l'intérêt de l'« eau distillée » en laboratoire ?",
+   "bonne": "Tester la présence d'eau sans ions ni impuretés",
+   "faux": [
+    "Boire au quotidien",
+    "Éteindre un feu électrique",
+    "Faire pousser des plantes sans engrais"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Très faible conductivité.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-078",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le rôle des « globules rouges » (hématies) ?",
+   "bonne": "Transporter le dioxygène dans le sang",
+   "faux": [
+    "Défendre contre les microbes",
+    "Coaguler le sang",
+    "Digérer"
+   ],
+   "explFaux": [
+    "Globules blancs.",
+    "Plaquettes.",
+    "Faux."
+   ],
+   "orale": "Contiennent l'hémoglobine.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-079",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le rôle des « plaquettes sanguines » ?",
+   "bonne": "Participer à la coagulation (arrêt des saignements)",
+   "faux": [
+    "Transporter l'O₂",
+    "Produire des anticorps",
+    "Filtrer le sang"
+   ],
+   "explFaux": [
+    "Globules rouges.",
+    "Lymphocytes.",
+    "Reins."
+   ],
+   "orale": "Formation du caillot.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-080",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le rôle des « globules blancs » (leucocytes) ?",
+   "bonne": "Défendre l'organisme contre les agents infectieux",
+   "faux": [
+    "Transporter l'O₂",
+    "Fabriquer l'urine",
+    "Conduire l'influx nerveux"
+   ],
+   "explFaux": [
+    "Globules rouges.",
+    "Reins.",
+    "Neurones."
+   ],
+   "orale": "Système immunitaire.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-081",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le bilan global de la respiration cellulaire ?",
+   "bonne": "Glucose + O₂ → CO₂ + H₂O + énergie",
+   "faux": [
+    "CO₂ + H₂O → Glucose + O₂",
+    "Eau → Glace",
+    "Azote → Oxygène"
+   ],
+   "explFaux": [
+    "Photosynthèse.",
+    "Changement d'état.",
+    "Faux."
+   ],
+   "orale": "Dégradation de matière organique pour produire de l'énergie (ATP).",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-082",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le bilan global de la photosynthèse ?",
+   "bonne": "CO₂ + H₂O (+ lumière) → Glucose + O₂",
+   "faux": [
+    "Glucose + O₂ → CO₂ + H₂O",
+    "Sel + Eau → Acide",
+    "Fer + Air → Rouille"
+   ],
+   "explFaux": [
+    "Respiration.",
+    "Faux.",
+    "Oxydation."
+   ],
+   "orale": "Synthèse de matière organique.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-083",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Pourquoi un glaçon flotte-t-il sur l'eau liquide alors que la plupart des solides coulent ?",
+   "bonne": "La glace a une masse volumique inférieure à l'eau liquide (≈ 0,92 g/cm³)",
+   "faux": [
+    "La glace est plus lourde",
+    "L'eau est plus légère",
+    "La gravité est nulle"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Anomalie de dilatation de l'eau liée aux liaisons hydrogène.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-084",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Un récipient contient 250 mL d'eau. On y dissout 10 g de sel. Le volume final est :",
+   "bonne": "Environ 250 mL (légère variation possible), masse = 260 g",
+   "faux": [
+    "500 mL",
+    "100 mL",
+    "250 g"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Conservation de la masse, pas nécessairement additivité stricte des volumes.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-085",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le nom de la propriété d'un gaz d'occuper tout le volume disponible ?",
+   "bonne": "Extensibilité (et compressibilité)",
+   "faux": [
+    "Rigidité",
+    "Incompressibilité",
+    "Solidité"
+   ],
+   "explFaux": [
+    "Solide.",
+    "Liquide.",
+    "Solide."
+   ],
+   "orale": "Modèle particulaire des gaz.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-086",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce qu'une « espèce chimique » ?",
+   "bonne": "Un ensemble d'entités chimiques identiques (molécules, atomes ou ions)",
+   "faux": [
+    "Un animal rare",
+    "Une forêt",
+    "Un mélange"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Définition fondamentale en chimie.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-087",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Comment appelle-t-on l'action de « prélever un échantillon » représentatif d'une eau ?",
+   "bonne": "Échantillonnage / prélèvement",
+   "faux": [
+    "Distillation",
+    "Électrolyse",
+    "Sublimation"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Étape préalable à l'analyse.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-088",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Dans un circuit électrique, que représente le « sens conventionnel du courant » ?",
+   "bonne": "De la borne (+) vers la borne (-) à l'extérieur du générateur",
+   "faux": [
+    "De (-) vers (+)",
+    "Aléatoire",
+    "Identique au sens des électrons"
+   ],
+   "explFaux": [
+    "Sens des électrons.",
+    "Faux.",
+    "Électrons."
+   ],
+   "orale": "Défini avant la découverte de l'électron.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-089",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le sens réel de déplacement des électrons dans un circuit métallique ?",
+   "bonne": "De la borne (-) vers la borne (+)",
+   "faux": [
+    "De (+) vers (-)",
+    "Stationnaire",
+    "Vertical"
+   ],
+   "explFaux": [
+    "Sens conventionnel.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Charge négative attirée par le pôle positif.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-090",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce qu'une « dipôle récepteur » ?",
+   "bonne": "Composant qui reçoit de l'énergie électrique et la convertit (lampe, moteur)",
+   "faux": [
+    "Pile",
+    "Batterie",
+    "Alternateur"
+   ],
+   "explFaux": [
+    "Générateur.",
+    "Générateur.",
+    "Générateur."
+   ],
+   "orale": "S'oppose au générateur.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-091",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce que la « symbiose » (ou mutualisme) ?",
+   "bonne": "Association durable et bénéfique entre deux espèces différentes",
+   "faux": [
+    "Parasitisme mortel",
+    "Compétition",
+    "Prédation"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Ex. : lichens (algue + champignon).",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-092",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce que le « parasitisme » ?",
+   "bonne": "Relation où un organisme (parasite) profite d'un hôte en lui nuisant",
+   "faux": [
+    "Bénéfice mutuel",
+    "Indifférence",
+    "Photosynthèse"
+   ],
+   "explFaux": [
+    "Mutualisme.",
+    "Commensalisme.",
+    "Faux."
+   ],
+   "orale": "Ex. : pou, ténia.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-093",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le rôle des « poils absorbants » des racines ?",
+   "bonne": "Augmenter la surface d'échange pour absorber l'eau et les minéraux",
+   "faux": [
+    "Produire du pollen",
+    "Faire la photosynthèse",
+    "Protéger contre le gel"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Zone pilifère.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-094",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce que le « milieu intérieur » chez l'humain ?",
+   "bonne": "Le sang et la lymphe qui baignent les organes",
+   "faux": [
+    "L'estomac",
+    "Les poumons",
+    "La peau"
+   ],
+   "explFaux": [
+    "Extérieur.",
+    "Extérieur.",
+    "Barrière."
+   ],
+   "orale": "Assure le transport des nutriments et des déchets.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-095",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle est la différence entre « nutriments » et « aliments » ?",
+   "bonne": "Les aliments sont digérés pour donner des nutriments assimilables par le sang",
+   "faux": [
+    "Aucune",
+    "Les nutriments sont des déchets",
+    "L'inverse"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Ex. : glucose, acides aminés, acides gras.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-096",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le rôle de la « fermentation lactique » dans les muscles lors d'un effort intense ?",
+   "bonne": "Produire de l'énergie en l'absence de dioxygène suffisant",
+   "faux": [
+    "Fabriquer de l'alcool",
+    "Refroidir le sang",
+    "Digérer les fibres"
+   ],
+   "explFaux": [
+    "Levures.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Peut s'accompagner d'une sensation de fatigue/courbatures.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-097",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le nom du phénomène de « bioaccumulation » ?",
+   "bonne": "Accumulation progressive de polluants le long de la chaîne alimentaire",
+   "faux": [
+    "Croissance des arbres",
+    "Évaporation",
+    "Condensation"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Les prédateurs au sommet sont les plus exposés.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-098",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle est la masse d'un cube d'eau pure de 10 cm d'arête ?",
+   "bonne": "1 kg",
+   "faux": [
+    "100 g",
+    "10 kg",
+    "1 g"
+   ],
+   "explFaux": [
+    "0,1 L.",
+    "10 L.",
+    "1 cm³."
+   ],
+   "orale": "10 × 10 × 10 = 1 000 cm³ = 1 L ≈ 1 kg.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-099",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Pourquoi la pression atmosphérique diminue-t-elle avec l'altitude ?",
+   "bonne": "La colonne d'air au-dessus est moins haute et moins dense",
+   "faux": [
+    "La température baisse toujours",
+    "La gravité s'inverse",
+    "L'oxygène disparaît totalement"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Influe aussi sur la température d'ébullition de l'eau.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-100",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "En haute montagne, l'eau bout-elle à une température inférieure ou supérieure à 100 °C ?",
+   "bonne": "Inférieure à 100 °C",
+   "faux": [
+    "Supérieure à 100 °C",
+    "Toujours 100 °C",
+    "0 °C"
+   ],
+   "explFaux": [
+    "Autoclave/cocotte.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Car la pression atmosphérique est plus faible.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-101",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le rôle d'une « station d'épuration » ?",
+   "bonne": "Traiter les eaux usées avant leur rejet dans le milieu naturel",
+   "faux": [
+    "Dessaler l'eau de mer",
+    "Produire du pétrole",
+    "Stocker la neige"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Élimine matières organiques, polluants et certains microorganismes.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-102",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce qu'une « eau potable » ?",
+   "bonne": "Eau pouvant être bue sans risque pour la santé (conforme aux normes)",
+   "faux": [
+    "Eau distillée pure",
+    "Eau de pluie brute",
+    "Eau minérale gazeuse"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Contient des minéraux en quantités contrôlées.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-103",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le nom de la méthode consistant à chauffer un liquide puis refroidir ses vapeurs ?",
+   "bonne": "La distillation",
+   "faux": [
+    "La décantation",
+    "La filtration",
+    "La centrifugation"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Permet de séparer des liquides de températures d'ébullition différentes.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-104",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le rôle d'un « réfrigérant à eau » dans un montage de distillation ?",
+   "bonne": "Condenser les vapeurs en liquide",
+   "faux": [
+    "Chauffer le ballon",
+    "Peser le résidu",
+    "Mesurer le pH"
+   ],
+   "explFaux": [
+    "Chauffe-ballon.",
+    "Balance.",
+    "pH-mètre."
+   ],
+   "orale": "Circulation d'eau froide autour du tube.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-105",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Dans un circuit électrique, que signifie la « tension nominale » d'une lampe ?",
+   "bonne": "La tension pour laquelle elle fonctionne normalement (ni sous-tension, ni surtension)",
+   "faux": [
+    "Sa résistance maximale",
+    "Sa couleur",
+    "Son prix"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Ex. : 4,5 V ou 6 V.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-106",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Que se passe-t-il si une lampe de 6 V est branchée sur une pile de 12 V ?",
+   "bonne": "Surtension : risque de griller la lampe",
+   "faux": [
+    "Sous-tension : brille faiblement",
+    "Fonctionnement optimal",
+    "Rien"
+   ],
+   "explFaux": [
+    "Tension < nominale.",
+    "Égalité.",
+    "Faux."
+   ],
+   "orale": "Dépassement de la tension nominale.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-107",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le nom du phénomène par lequel une plante s'oriente vers la lumière ?",
+   "bonne": "Le phototropisme",
+   "faux": [
+    "La géothermie",
+    "La digestion",
+    "La fermentation"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Réponse aux stimuli lumineux.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-108",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce qu'un « organisme unicellulaire » ?",
+   "bonne": "Être vivant formé d'une seule cellule (ex. levure, paramécie)",
+   "faux": [
+    "Animal complexe",
+    "Forêt",
+    "Plante à fleurs"
+   ],
+   "explFaux": [
+    "Pluricellulaire.",
+    "Écosystème.",
+    "Pluricellulaire."
+   ],
+   "orale": "S'oppose aux pluricellulaires.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-109",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce qu'un « facteur abiotique » dans un écosystème ?",
+   "bonne": "Composante non vivante du milieu (température, lumière, eau, sol)",
+   "faux": [
+    "Prédateur",
+    "Décomposeur",
+    "Végétal"
+   ],
+   "explFaux": [
+    "Biotique.",
+    "Biotique.",
+    "Biotique."
+   ],
+   "orale": "S'oppose aux facteurs biotiques (êtres vivants).",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-110",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce qu'un « facteur biotique » ?",
+   "bonne": "Interaction liée aux êtres vivants (prédation, concurrence, pollinisation)",
+   "faux": [
+    "Température",
+    "Pluie",
+    "Altitude"
+   ],
+   "explFaux": [
+    "Abiotique.",
+    "Abiotique.",
+    "Abiotique."
+   ],
+   "orale": "Composante vivante de l'écosystème.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-111",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le rôle du « réseau sanguin pulmonaire » ?",
+   "bonne": "Charger le sang en dioxygène et le débarrasser du dioxyde de carbone",
+   "faux": [
+    "Nourrir les muscles",
+    "Filtrer l'urine",
+    "Digérer"
+   ],
+   "explFaux": [
+    "Grande circulation.",
+    "Reins.",
+    "Intestin."
+   ],
+   "orale": "Petite circulation.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-112",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le rôle de la « grande circulation » (systémique) ?",
+   "bonne": "Distribuer le dioxygène et les nutriments à tous les organes",
+   "faux": [
+    "Échanges aux poumons",
+    "Sécréter la bile",
+    "Respirer"
+   ],
+   "explFaux": [
+    "Petite circulation.",
+    "Foie.",
+    "Poumons."
+   ],
+   "orale": "Du ventricule gauche vers l'aorte puis retour à l'oreillette droite.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-113",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le nom du déchet gazeux rejeté par la respiration cellulaire ?",
+   "bonne": "Le dioxyde de carbone (CO₂)",
+   "faux": [
+    "Le diazote",
+    "L'hélium",
+    "L'argon"
+   ],
+   "explFaux": [
+    "Inerte.",
+    "Gaz rare.",
+    "Gaz rare."
+   ],
+   "orale": "Évacué par les poumons.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-114",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Pourquoi l'eau du robinet est-elle conductrice alors que l'eau déminéralisée ne l'est pas ?",
+   "bonne": "Présence d'ions dissous (sels minéraux)",
+   "faux": [
+    "Température plus haute",
+    "Couleur",
+    "Pression"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Les ions sont des porteurs de charges.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-115",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle est la différence entre « évaporation » et « ébullition » ?",
+   "bonne": "L'évaporation a lieu à la surface à toute température ; l'ébullition est rapide et dans toute la masse",
+   "faux": [
+    "Aucune",
+    "L'ébullition est à 0 °C",
+    "L'inverse"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Distinction physique importante.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-116",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le rôle de la « cuticule » ou cire sur certaines feuilles ?",
+   "bonne": "Limiter la perte d'eau par transpiration",
+   "faux": [
+    "Faire la photosynthèse",
+    "Absorber les minéraux",
+    "Fixer la plante"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Adaptation fréquente en milieu sec.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-117",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le nom de la science qui étudie les êtres vivants et leurs interactions ?",
+   "bonne": "La biologie / SVT",
+   "faux": [
+    "L'astronomie",
+    "La géologie seule",
+    "La mécanique"
+   ],
+   "explFaux": [
+    "Astres.",
+    "Roches.",
+    "Forces."
+   ],
+   "orale": "Sciences de la vie et de la Terre.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-118",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est l'effet d'une « marée noire » sur un écosystème littoral ?",
+   "bonne": "Asphyxie des oiseaux/organismes et pollution durable des côtes",
+   "faux": [
+    "Fertilisation des sols",
+    "Hausse de la biodiversité",
+    "Nettoyage des plages"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Catastrophe écologique majeure.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-119",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le nom du processus permettant de transformer des déchets organiques en engrais naturel ?",
+   "bonne": "Le compostage",
+   "faux": [
+    "La distillation",
+    "La fusion",
+    "L'électrolyse"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Décomposition aérobie par des microorganismes.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-5E-120",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle est la masse d'un litre d'huile végétale (densité ≈ 0,9) ?",
+   "bonne": "Environ 0,9 kg (900 g)",
+   "faux": [
+    "1 kg",
+    "1,5 kg",
+    "0,1 kg"
+   ],
+   "explFaux": [
+    "Eau.",
+    "Métal.",
+    "Trop faible."
+   ],
+   "orale": "Moins dense que l'eau, donc elle flotte.",
+   "detail": "Édition Collège (5E) — Sciences (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-SCI-3E-001",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel type de mouvement correspond à une trajectoire rectiligne et une vitesse constante ?",
+   "bonne": "Mouvement rectiligne uniforme",
+   "faux": [
+    "Mouvement circulaire accéléré",
+    "Mouvement curviligne ralenti",
+    "Mouvement aléatoire"
+   ],
+   "explFaux": [
+    "Vitesse variable.",
+    "Vitesse diminue.",
+    "Pas de loi."
+   ],
+   "orale": "La vitesse ne change pas et la trajectoire est une droite.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-002",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle force maintient les planètes en orbite autour du Soleil ?",
+   "bonne": "La gravitation (attraction gravitationnelle)",
+   "faux": [
+    "Le magnétisme terrestre",
+    "La poussée d'Archimède",
+    "Le frottement de l'air"
+   ],
+   "explFaux": [
+    "Aimants.",
+    "Fluides.",
+    "Vide spatial."
+   ],
+   "orale": "Force attractive à distance entre deux masses.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-003",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle est l'unité de l'énergie dans le Système international ?",
+   "bonne": "Le joule (J)",
+   "faux": [
+    "Le watt (W)",
+    "Le volt (V)",
+    "L'ampère (A)"
+   ],
+   "explFaux": [
+    "Puissance.",
+    "Tension.",
+    "Intensité."
+   ],
+   "orale": "En pratique domestique, on utilise aussi le kilowattheure (kWh).",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-004",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Qu'est-ce qu'une source d'énergie « renouvelable » ?",
+   "bonne": "Une source qui se renouvelle naturellement à l'échelle humaine",
+   "faux": [
+    "Une source gratuite",
+    "Une source sans câble",
+    "Une source nucléaire"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Fissile."
+   ],
+   "orale": "Ex. : solaire, éolien, hydraulique, géothermie.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-005",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le rôle d'un « alternateur » dans une centrale électrique ?",
+   "bonne": "Convertir l'énergie mécanique en énergie électrique",
+   "faux": [
+    "Stocker la chaleur",
+    "Filtrer l'eau",
+    "Mesurer la tension"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Rotation d'une bobine près d'un aimant.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-006",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le nom du phénomène de décomposition des roches et d'évolution des espèces ?",
+   "bonne": "L'évolution biologique (sélection naturelle)",
+   "faux": [
+    "La photosynthèse",
+    "La fusion",
+    "La condensation"
+   ],
+   "explFaux": [
+    "Plantes.",
+    "Chimie.",
+    "Eau."
+   ],
+   "orale": "Théorie fondée sur les mutations et la sélection naturelle.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-007",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le nom de la molécule en double hélice portant l'information génétique ?",
+   "bonne": "L'ADN",
+   "faux": [
+    "Le glucose",
+    "Le cholestérol",
+    "L'hémoglobine"
+   ],
+   "explFaux": [
+    "Sucre.",
+    "Lipide.",
+    "Protéine."
+   ],
+   "orale": "Acide désoxyribonucléique.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-008",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Combien de bases azotées principales composent l'ADN ?",
+   "bonne": "4 (A, T, C, G)",
+   "faux": [
+    "2",
+    "3",
+    "6"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Adénine, thymine, cytosine, guanine.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-009",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Dans un système nerveux, quelle cellule transmet l'influx nerveux ?",
+   "bonne": "Le neurone",
+   "faux": [
+    "Le globule rouge",
+    "La plaquette",
+    "L'ostéocyte"
+   ],
+   "explFaux": [
+    "O₂.",
+    "Coagulation.",
+    "Os."
+   ],
+   "orale": "Cellule nerveuse.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-010",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le rôle du « cerveau » dans la commande du mouvement ?",
+   "bonne": "Recevoir et intégrer les messages sensoriels, élaborer la commande motrice",
+   "faux": [
+    "Pomper le sang",
+    "Digérer",
+    "Filtrer l'urine"
+   ],
+   "explFaux": [
+    "Cœur.",
+    "Tube digestif.",
+    "Reins."
+   ],
+   "orale": "Système nerveux central.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-011",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le nom de la réaction chimique entre un acide et un métal produisant du dihydrogène ?",
+   "bonne": "Réaction acide-métal",
+   "faux": [
+    "Distillation",
+    "Sublimation",
+    "Fusion"
+   ],
+   "explFaux": [
+    "Physique.",
+    "Physique.",
+    "Physique."
+   ],
+   "orale": "Test du dihydrogène : petite détonation à l'approche d'une flamme.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-012",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le test caractéristique du dihydrogène (H₂) ?",
+   "bonne": "Une légère détonation à l'approche d'une flamme",
+   "faux": [
+    "L'eau de chaux se trouble",
+    "Le sulfate de cuivre devient bleu",
+    "Aucune réaction"
+   ],
+   "explFaux": [
+    "CO₂.",
+    "Eau.",
+    "Faux."
+   ],
+   "orale": "Test de la flamme.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-013",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le symbole chimique du fer ?",
+   "bonne": "Fe",
+   "faux": [
+    "Au",
+    "Ag",
+    "Cu"
+   ],
+   "explFaux": [
+    "Or.",
+    "Argent.",
+    "Cuivre."
+   ],
+   "orale": "Métal ferreux.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-014",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le symbole chimique de l'or ?",
+   "bonne": "Au",
+   "faux": [
+    "Ag",
+    "Or",
+    "Fe"
+   ],
+   "explFaux": [
+    "Argent.",
+    "Faux.",
+    "Fer."
+   ],
+   "orale": "Vient du latin aurum.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-015",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le rôle d'un « algorithme » en technologie ?",
+   "bonne": "Suite finie et ordonnée d'instructions pour résoudre un problème",
+   "faux": [
+    "Un composant matériel",
+    "Un câble réseau",
+    "Un écran"
+   ],
+   "explFaux": [
+    "Hardware.",
+    "Réseau.",
+    "Périphérique."
+   ],
+   "orale": "Peut être écrit en langage naturel, Scratch ou Python.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-016",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Qu'est-ce qu'une « variable » en programmation ?",
+   "bonne": "Un espace nommé permettant de stocker une valeur modifiable",
+   "faux": [
+    "Une boucle infinie",
+    "Un bouton physique",
+    "Une image"
+   ],
+   "explFaux": [
+    "Boucle.",
+    "Matériel.",
+    "Média."
+   ],
+   "orale": "Ex. : score, vitesse.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-017",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle est la fonction d'un « capteur » dans un objet connecté ?",
+   "bonne": "Prélever une grandeur physique et la convertir en signal exploitable",
+   "faux": [
+    "Fournir de l'électricité",
+    "Afficher du texte",
+    "Imprimer"
+   ],
+   "explFaux": [
+    "Actionneur.",
+    "Affichage.",
+    "Sortie."
+   ],
+   "orale": "Ex. : capteur de température, de luminosité.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-018",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle est la fonction d'un « actionneur » ?",
+   "bonne": "Réaliser une action physique à partir d'une commande (moteur, vérin)",
+   "faux": [
+    "Mesurer l'humidité",
+    "Stocker des données",
+    "Envoyer un e-mail"
+   ],
+   "explFaux": [
+    "Capteur.",
+    "Mémoire.",
+    "Réseau."
+   ],
+   "orale": "S'oppose au capteur.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-019",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le nom de la connexion sans fil locale la plus courante à la maison ?",
+   "bonne": "Le Wi-Fi",
+   "faux": [
+    "Le câble coaxial",
+    "La fibre optique",
+    "Le VGA"
+   ],
+   "explFaux": [
+    "Filaire.",
+    "Filaire.",
+    "Vidéo."
+   ],
+   "orale": "Réseau local sans fil.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-020",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le rôle d'un « pare-feu » (firewall) ?",
+   "bonne": "Filtrer le trafic réseau pour protéger un système informatique",
+   "faux": [
+    "Refroidir le processeur",
+    "Augmenter la batterie",
+    "Nettoyer l'écran"
+   ],
+   "explFaux": [
+    "Matériel.",
+    "Énergie.",
+    "Entretien."
+   ],
+   "orale": "Sécurité informatique.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-021",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle est la différence entre « internet » et « le Web » ?",
+   "bonne": "Internet est le réseau physique mondial ; le Web est un service de pages liées accessible dessus",
+   "faux": [
+    "Aucune",
+    "Le Web est un câble",
+    "L'inverse"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Distinction classique au Brevet.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-022",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le rôle d'une « chaîne d'énergie » ?",
+   "bonne": "Décrire les conversions d'énergie d'un système (alimenter, convertir, distribuer, transmettre)",
+   "faux": [
+    "Lister les câbles",
+    "Mesurer le poids",
+    "Compter les pixels"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Modèle technologique.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-023",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Dans une voiture électrique, quelle est la conversion principale de la batterie au moteur ?",
+   "bonne": "Énergie chimique → énergie électrique → énergie mécanique",
+   "faux": [
+    "Thermique → nucléaire",
+    "Solaire → chimique",
+    "Lumineuse → sonore"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Chaîne énergétique.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-024",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le nom de la force qui s'oppose au mouvement d'un objet sur une surface ?",
+   "bonne": "La force de frottement",
+   "faux": [
+    "La gravitation",
+    "La tension électrique",
+    "La poussée magnétique"
+   ],
+   "explFaux": [
+    "Attraction à distance.",
+    "Électricité.",
+    "Aimant."
+   ],
+   "orale": "Ralentit l'objet et produit de la chaleur.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-025",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Qu'est-ce qu'une « ressource naturelle » ?",
+   "bonne": "Élément de la Terre utilisé par l'humain (eau, minerais, forêts, énergie)",
+   "faux": [
+    "Un logiciel",
+    "Une monnaie",
+    "Un brevet"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Peut être renouvelable ou non renouvelable.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-026",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est l'intérêt du « recyclage » ?",
+   "bonne": "Réduire l'extraction de matières premières et l'énergie de production",
+   "faux": [
+    "Supprimer tous les déchets",
+    "Créer du pétrole",
+    "Augmenter la pollution"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Économie circulaire.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-027",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le nom du vaccin qui a permis l'éradication mondiale de la variole ?",
+   "bonne": "Le vaccin antivariolique",
+   "faux": [
+    "Le BCG",
+    "Le vaccin contre la grippe",
+    "L'insuline"
+   ],
+   "explFaux": [
+    "Tuberculose.",
+    "Saisonnier.",
+    "Hormone."
+   ],
+   "orale": "Succès majeur de santé publique (1980).",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-028",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel organe produit l'insuline pour réguler la glycémie ?",
+   "bonne": "Le pancréas",
+   "faux": [
+    "Le cœur",
+    "Les poumons",
+    "La rate"
+   ],
+   "explFaux": [
+    "Circulation.",
+    "Respiration.",
+    "Immunité."
+   ],
+   "orale": "Hormone hypoglycémiante.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-029",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le nom de la transmission des caractères d'une génération à l'autre ?",
+   "bonne": "L'hérédité",
+   "faux": [
+    "La digestion",
+    "L'érosion",
+    "La sublimation"
+   ],
+   "explFaux": [
+    "Nutrition.",
+    "Géologie.",
+    "Physique."
+   ],
+   "orale": "Support : l'ADN.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-030",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Qu'est-ce qu'un « organisme OGM » ?",
+   "bonne": "Organisme dont le génome a été modifié par génie génétique",
+   "faux": [
+    "Organisme fossile",
+    "Virus naturel",
+    "Roche"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Objet de débats scientifiques et éthiques.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-031",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le nom du principe de sécurité électrique reliant les carcasses métalliques à la Terre ?",
+   "bonne": "La prise de terre (avec disjoncteur différentiel)",
+   "faux": [
+    "Le fusible seul",
+    "L'interrupteur",
+    "Le variateur"
+   ],
+   "explFaux": [
+    "Insuffisant seul.",
+    "Commande.",
+    "Réglage."
+   ],
+   "orale": "Protège les personnes contre les contacts indirects.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-032",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Que signifie l'acronyme « LED » / « DEL » ?",
+   "bonne": "Diode électroluminescente",
+   "faux": [
+    "Lampe électrique douce",
+    "Ligne d'énergie directe",
+    "Lentille d'éclairage"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Éclairage sobre et durable.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-033",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est l'avantage principal d'une ampoule LED par rapport à une incandescente ?",
+   "bonne": "Meilleur rendement énergétique (moins de chaleur perdue)",
+   "faux": [
+    "Plus chère à l'usage",
+    "Plus fragile",
+    "Sans lumière"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Consomme beaucoup moins pour le même flux lumineux.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-034",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le rôle d'un « protocole » réseau (ex. HTTP/HTTPS) ?",
+   "bonne": "Ensemble de règles permettant la communication entre machines",
+   "faux": [
+    "Un câble",
+    "Un virus",
+    "Un écran"
+   ],
+   "explFaux": [
+    "Matériel.",
+    "Malware.",
+    "Affichage."
+   ],
+   "orale": "HTTPS chiffre les échanges.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-035",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle est la différence entre « sauvegarde » et « archivage » ?",
+   "bonne": "La sauvegarde copie pour restaurer en cas de panne ; l'archivage conserve sur le long terme",
+   "faux": [
+    "Aucune",
+    "L'archivage est un virus",
+    "L'inverse"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Bonne pratique numérique.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-036",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le nom de la force exercée par un ressort étiré ?",
+   "bonne": "Tension / force de rappel élastique",
+   "faux": [
+    "Gravitation",
+    "Pression atmosphérique",
+    "Magnétisme"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Tend à ramener le ressort à sa longueur initiale.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-037",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Dans un mouvement circulaire uniforme, la vitesse est constante mais le vecteur vitesse :",
+   "bonne": "Change de direction en permanence",
+   "faux": [
+    "Est nul",
+    "Est constant en direction",
+    "Augmente"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Rectiligne.",
+    "Accéléré."
+   ],
+   "orale": "La trajectoire est un cercle.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-038",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le nom de la science qui étudie les objets techniques et leur conception ?",
+   "bonne": "La technologie",
+   "faux": [
+    "La botanique",
+    "La météorologie",
+    "L'astronomie"
+   ],
+   "explFaux": [
+    "Plantes.",
+    "Climat.",
+    "Astres."
+   ],
+   "orale": "Répond à des besoins humains sous contraintes.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-039",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Qu'est-ce qu'un « cahier des charges » ?",
+   "bonne": "Document définissant le besoin, les fonctions attendues et les contraintes d'un projet",
+   "faux": [
+    "Facture finale",
+    "Manuel d'entretien",
+    "Publicité"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Base de la conception.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-040",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le rôle d'un « prototype » ?",
+   "bonne": "Modèle d'essai permettant de tester et valider une solution technique",
+   "faux": [
+    "Produit final vendu",
+    "Déchet",
+    "Logiciel espion"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Étape d'itération.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-041",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la formule de la gravitation universelle (relation de proportionnalité) ?",
+   "bonne": "Force proportionnelle aux masses et inversement au carré de la distance",
+   "faux": [
+    "Proportionnelle à la distance",
+    "Indépendante des masses",
+    "Toujours répulsive"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "F = G × m₁ × m₂ / d².",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-042",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Si la distance entre deux astres double, la force gravitationnelle est divisée par :",
+   "bonne": "4",
+   "faux": [
+    "2",
+    "8",
+    "1,5"
+   ],
+   "explFaux": [
+    "Faux.",
+    "1/d³.",
+    "Faux."
+   ],
+   "orale": "1 / d² → 1 / 2² = 1/4.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-043",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le bilan de la réaction entre le fer (Fe) et l'acide chlorhydrique (H⁺ + Cl⁻) ?",
+   "bonne": "Fe + 2 H⁺ → Fe²⁺ + H₂",
+   "faux": [
+    "Fe + H⁺ → Fe + H₂O",
+    "Fe + O₂ → Fe₂O₃",
+    "Fe + Cl₂ → FeCl₃"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Rouille.",
+    "Faux."
+   ],
+   "orale": "Dégagement de dihydrogène et formation d'ions Fe²⁺.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-044",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le nom de l'« complémentarité des bases » dans l'ADN ?",
+   "bonne": "A se lie avec T, et C se lie avec G",
+   "faux": [
+    "A avec C, T avec G",
+    "A avec G, T avec C",
+    "Au hasard"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Permet la réplication fidèle de l'ADN.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-045",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce qu'une « mutation » dans une cellule somatique vs germinale ?",
+   "bonne": "Germinale : transmissible à la descendance ; somatique : non transmissible",
+   "faux": [
+    "Aucune différence",
+    "Somatique toujours transmissible",
+    "L'inverse"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Enjeu évolutif et médical.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-046",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le rôle de la « sélection naturelle » dans l'évolution ?",
+   "bonne": "Favoriser la survie et la reproduction des individus mieux adaptés à un environnement",
+   "faux": [
+    "Créer des mutations dirigées",
+    "Figer les espèces",
+    "Supprimer la génétique"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Agît sur la diversité issue des mutations.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-047",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce qu'un « réflexe myotatique » (ex. réflexe rotulien) ?",
+   "bonne": "Réponse motrice rapide et involontaire impliquant la moelle épinière",
+   "faux": [
+    "Mouvement volontaire du cerveau",
+    "Digestion",
+    "Respiration"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Arc réflexe court.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-048",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Comment se transmet le message nerveux d'un neurone à l'autre ?",
+   "bonne": "Par libération de neurotransmetteurs au niveau de la synapse",
+   "faux": [
+    "Par contact direct de sang",
+    "Par ondes radio",
+    "Par fil électrique"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Transmission chimique à la synapse.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-049",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce qu'une « drogue » / « substance psychoactive » sur la synapse ?",
+   "bonne": "Modifie la transmission du message nerveux (ex. bloque ou prolonge l'action)",
+   "faux": [
+    "Nourrit les neurones",
+    "Répare l'ADN",
+    "Sans effet"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Peut entraîner dépendance et troubles.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-050",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Dans une centrale thermique à flamme, quelle est la source d'énergie primaire ?",
+   "bonne": "Combustible fossile (charbon, gaz, fioul) ou biomasse",
+   "faux": [
+    "Uranium",
+    "Vent",
+    "Soleil"
+   ],
+   "explFaux": [
+    "Nucléaire.",
+    "Éolien.",
+    "Solaire."
+   ],
+   "orale": "Chauffe de l'eau pour produire de la vapeur.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-051",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Dans une centrale nucléaire, quelle est la source d'énergie primaire ?",
+   "bonne": "Réaction de fission de l'uranium",
+   "faux": [
+    "Combustion du charbon",
+    "Marées",
+    "Géothermie"
+   ],
+   "explFaux": [
+    "Thermique.",
+    "Hydraulique.",
+    "Géothermie."
+   ],
+   "orale": "Produit de la chaleur sans émission directe de CO₂.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-052",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le rendement énergétique d'un système ?",
+   "bonne": "Rapport énergie utile / énergie absorbée (souvent en %)",
+   "faux": [
+    "Somme des énergies",
+    "Puissance maximale",
+    "Tension nominale"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Toujours ≤ 100 % (principe de conservation).",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-053",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce que l'« effet Joule » ?",
+   "bonne": "Dégagement de chaleur lors du passage du courant dans un conducteur résistif",
+   "faux": [
+    "Aimantation",
+    "Réfraction",
+    "Fission"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Utile dans un grille-pain, perte dans une ligne électrique.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-054",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le rôle d'un « disjoncteur différentiel » ?",
+   "bonne": "Couper le courant en cas de fuite vers la terre (électrocution)",
+   "faux": [
+    "Augmenter la tension",
+    "Réguler la fréquence",
+    "Compter les kWh"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Protection indispensable des personnes.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-055",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Dans un algorithme, qu'est-ce qu'une « structure conditionnelle » ?",
+   "bonne": "Instruction exécutée seulement si une condition est vraie (Si… alors… sinon…)",
+   "faux": [
+    "Boucle de répétition",
+    "Déclaration de variable",
+    "Commentaire"
+   ],
+   "explFaux": [
+    "Boucle.",
+    "Variable.",
+    "Note."
+   ],
+   "orale": "Contrôle le flux d'exécution.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-056",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce qu'une « boucle bornée » en programmation ?",
+   "bonne": "Répétition un nombre connu de fois (ex. « répéter 10 fois »)",
+   "faux": [
+    "Répétition infinie",
+    "Condition",
+    "Fonction"
+   ],
+   "explFaux": [
+    "Indéfinie.",
+    "Condition.",
+    "Sous-programme."
+   ],
+   "orale": "S'oppose à la boucle conditionnelle/indéfinie.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-057",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce qu'une « attaque par hameçonnage » (phishing) ?",
+   "bonne": "Tentative de tromperie pour obtenir des données sensibles (mots de passe, CB)",
+   "faux": [
+    "Panne de courant",
+    "Mise à jour",
+    "Sauvegarde"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Ingénierie sociale.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-058",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le principe de l'« authentification à deux facteurs » (2FA) ?",
+   "bonne": "Combiner deux preuves d'identité (ex. mot de passe + code SMS/application)",
+   "faux": [
+    "Utiliser deux mots de passe identiques",
+    "Désactiver le verrouillage",
+    "Partager son compte"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Renforce fortement la sécurité.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-059",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce qu'une « donnée à caractère personnel » (RGPD) ?",
+   "bonne": "Information permettant d'identifier directement ou indirectement une personne",
+   "faux": [
+    "Données météo publiques",
+    "Recette de cuisine",
+    "Code postal seul"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Encadrée par le RGPD en Europe.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-060",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Dans un diagramme forces/actions mécaniques, qu'est-ce qu'une « action à distance » ?",
+   "bonne": "Action exercée sans contact entre les systèmes (gravitation, magnétisme)",
+   "faux": [
+    "Poussée de la main",
+    "Frottement",
+    "Choc"
+   ],
+   "explFaux": [
+    "Contact.",
+    "Contact.",
+    "Contact."
+   ],
+   "orale": "S'oppose aux actions de contact.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-061",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce que le « principe d'inertie » ?",
+   "bonne": "Un corps immobile ou en mouvement rectiligne uniforme reste tel quel sans force compensée",
+   "faux": [
+    "Tout corps tombe en ligne courbe",
+    "La masse varie",
+    "Faux"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Première loi de Newton.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-062",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la différence entre « énergie cinétique » et « énergie potentielle de position » ?",
+   "bonne": "Cinétique : liée au mouvement ; potentielle : liée à l'altitude/position",
+   "faux": [
+    "Aucune",
+    "L'inverse",
+    "Deux unités différentes"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Leur somme est l'énergie mécanique.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-063",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Lors d'une chute libre sans frottement, l'énergie mécanique :",
+   "bonne": "Se conserve (potentielle se convertit en cinétique)",
+   "faux": [
+    "Disparaît",
+    "Double",
+    "Devient nulle"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Em = Ec + Ep = constante.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-064",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le nom du phénomène de « dérive génétique » ?",
+   "bonne": "Modification aléatoire de la fréquence des allèles dans une population",
+   "faux": [
+    "Mutation dirigée",
+    "Sélection sexuelle",
+    "Hybridation"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Particulièrement marquée dans les petites populations.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-065",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce qu'une « espèce » au sens biologique ?",
+   "bonne": "Individus pouvant se reproduire entre eux et donner une descendance fertile",
+   "faux": [
+    "Même couleur",
+    "Même pays",
+    "Même régime alimentaire"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Critère d'interfécondité.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-066",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le rôle de la « biodiversité » dans la résilience d'un écosystème ?",
+   "bonne": "Favoriser l'adaptation et la stabilité face aux perturbations",
+   "faux": [
+    "Ralentir la photosynthèse",
+    "Augmenter les maladies",
+    "Aucun"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Écosystèmes diversifiés souvent plus résilients.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-067",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le nom du « cycle du carbone » ?",
+   "bonne": "Échanges de carbone entre atmosphère, océans, biosphère et lithosphère",
+   "faux": [
+    "Rotation de la Terre",
+    "Marées",
+    "Éclipses"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Perturbé par la combustion des énergies fossiles.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-068",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce que l'« acidification des océans » ?",
+   "bonne": "Baisse du pH océanique due à l'absorption d'une partie du CO₂ atmosphérique",
+   "faux": [
+    "Hausse de la salinité",
+    "Fonte des volcans",
+    "Marée verte"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Menace les coraux et organismes à coquille.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-069",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le rôle d'un « relais » ou « transistor » en électronique ?",
+   "bonne": "Commander un circuit de puissance avec un signal faible",
+   "faux": [
+    "Produire de la lumière",
+    "Mesurer la masse",
+    "Refroidir"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Base de l'électronique moderne.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-070",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Dans un tableur ou code, qu'est-ce qu'un « booléen » ?",
+   "bonne": "Type logique ne prenant que deux valeurs : Vrai ou Faux",
+   "faux": [
+    "Nombre décimal",
+    "Chaîne de texte",
+    "Image"
+   ],
+   "explFaux": [
+    "Float.",
+    "String.",
+    "Média."
+   ],
+   "orale": "Utilisé dans les conditions.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-071",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce que la « complexité » d'un matériau ?",
+   "bonne": "Choix d'un matériau selon contraintes mécaniques, thermiques, coût et impact",
+   "faux": [
+    "Couleur seule",
+    "Poids seul",
+    "Prix seul"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Démarche d'écoconception.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-072",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce que l'« analyse du cycle de vie » (ACV) ?",
+   "bonne": "Évaluation des impacts environnementaux d'un produit de l'extraction à la fin de vie",
+   "faux": [
+    "Test de vitesse",
+    "Étude de marché",
+    "Garantie"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Outil d'écoconception.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-073",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le rôle d'un « système embarqué » ?",
+   "bonne": "Système informatique dédié à une tâche précise intégré dans un équipement",
+   "faux": [
+    "Ordinateur de bureau",
+    "Serveur cloud",
+    "Clavier"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Ex. : ABS automobile, lave-linge.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-074",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce que la « latence » d'un réseau ?",
+   "bonne": "Temps de transit d'un paquet de données entre émetteur et récepteur",
+   "faux": [
+    "Débit maximal",
+    "Taille du disque",
+    "Résolution d'écran"
+   ],
+   "explFaux": [
+    "Bande passante.",
+    "Stockage.",
+    "Affichage."
+   ],
+   "orale": "Mesurée en millisecondes (ms).",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-075",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le rôle du « chiffrement » (cryptographie) ?",
+   "bonne": "Transformer des données pour les rendre illisibles sans la clé",
+   "faux": [
+    "Compresser un fichier",
+    "Supprimer un virus",
+    "Imprimer"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Confidentialité des échanges.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-076",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Dans une réaction chimique, que signifie « réactif limitant » ?",
+   "bonne": "Réactif entièrement consommé en premier, qui arrête la réaction",
+   "faux": [
+    "Réactif en excès",
+    "Catalyseur",
+    "Produit final"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Détermine la quantité maximale de produit formé.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-077",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le nom de la « loi de conservation de la masse » en chimie ?",
+   "bonne": "Loi de Lavoisier (« Rien ne se perd, rien ne se crée, tout se transforme »)",
+   "faux": [
+    "Loi d'Ohm",
+    "Principe d'Archimède",
+    "Loi de Boyle"
+   ],
+   "explFaux": [
+    "Électricité.",
+    "Fluides.",
+    "Gaz."
+   ],
+   "orale": "Les éléments chimiques se conservent.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-078",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le nom du « rayonnement ionisant » associé aux matières radioactives ?",
+   "bonne": "Rayonnements α, β, γ",
+   "faux": [
+    "Lumière visible",
+    "Ondes sonores",
+    "Micro-ondes domestiques"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Peuvent altérer l'ADN à forte dose.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-079",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le rôle des « lymphocytes » dans l'immunité adaptative ?",
+   "bonne": "Reconnaître spécifiquement un antigène (B : anticorps ; T : cellules infectées)",
+   "faux": [
+    "Transporter l'O₂",
+    "Coaguler",
+    "Digérer"
+   ],
+   "explFaux": [
+    "Hématies.",
+    "Plaquettes.",
+    "Enzymes."
+   ],
+   "orale": "Mémoire immunitaire.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-080",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce qu'une « allergie » ?",
+   "bonne": "Réaction excessive et inadaptée du système immunitaire face à une substance (allergène)",
+   "faux": [
+    "Infection bactérienne",
+    "Carences",
+    "Fracture"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Ex. : pollen, arachide.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-081",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est l'ordre de grandeur de la force gravitationnelle entre deux objets si leurs masses doublent et la distance est divisée par 2 ?",
+   "bonne": "Multipliée par 16",
+   "faux": [
+    "Multipliée par 4",
+    "Multipliée par 8",
+    "Inchangée"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "(2 × 2) / (1/2)² = 4 / (1/4) = 16.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-082",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle est l'équation-bilan de la combustion complète du butane (C₄H₁₀) ?",
+   "bonne": "2 C₄H₁₀ + 13 O₂ → 8 CO₂ + 10 H₂O",
+   "faux": [
+    "C₄H₁₀ + O₂ → CO₂ + H₂O",
+    "C₄H₁₀ + 5 O₂ → 4 CO₂ + 5 H₂O",
+    "2 C₄H₁₀ + 5 O₂ → 8 CO₂ + 10 H₂O"
+   ],
+   "explFaux": [
+    "Non équilibré.",
+    "O non équilibré.",
+    "O non équilibré."
+   ],
+   "orale": "Équilibrage rigoureux : 8 C, 20 H, 26 O.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-083",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le rôle de la « télomérase » / « ADN polymérase » lors de la réplication ?",
+   "bonne": "Synthétiser un nouveau brin d'ADN complémentaire",
+   "faux": [
+    "Couper les protéines",
+    "Produire de l'ATP",
+    "Filtrer le sang"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Mécanisme enzymatique de copie.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-084",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce qu'une « spéciation » ?",
+   "bonne": "Formation de nouvelles espèces à partir d'une espèce ancestrale",
+   "faux": [
+    "Extinction massive",
+    "Mutation unique",
+    "Migration"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Souvent liée à l'isolement géographique ou reproductif.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-085",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le rôle de la « plasticité cérébrale » ?",
+   "bonne": "Capacité du cerveau à modifier ses connexions synaptiques selon l'expérience",
+   "faux": [
+    "Perte définitive de mémoire",
+    "Croissance osseuse",
+    "Coagulation"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Base de l'apprentissage.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-086",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Pourquoi la « chaîne de production d'électricité » nucléaire comporte-t-elle un circuit primaire et un circuit secondaire ?",
+   "bonne": "Isoler l'eau radioactive du circuit qui entraîne la turbine",
+   "faux": [
+    "Économiser l'eau",
+    "Augmenter la fréquence",
+    "Refroidir l'alternateur"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Sécurité radiologique.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-087",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce que le « rendement » d'un panneau photovoltaïque typique ?",
+   "bonne": "Souvent entre 15 % et 25 % (conversion lumière → électricité)",
+   "faux": [
+    "100 %",
+    "5 %",
+    "80 %"
+   ],
+   "explFaux": [
+    "Impossible.",
+    "Sous-estimé.",
+    "Surestimé."
+   ],
+   "orale": "Limites physiques liées au spectre solaire.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-088",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Dans un diagramme de forces, si un objet est immobile sur un plan horizontal, la somme vectorielle des forces est :",
+   "bonne": "Nulle (vecteur nul)",
+   "faux": [
+    "Égale au poids",
+    "Dirigée vers le haut",
+    "Infinie"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Équilibre mécanique.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-089",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce que la « puissance Joule » dissipée par une résistance R traversée par I ?",
+   "bonne": "P = R × I²",
+   "faux": [
+    "P = R / I",
+    "P = I / R",
+    "P = R + I"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Explique l'impact fort du courant sur l'échauffement.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-090",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le nom de la « radioactivité α » ?",
+   "bonne": "Émission d'un noyau d'hélium (2 protons, 2 neutrons)",
+   "faux": [
+    "Émission d'un électron",
+    "Rayonnement électromagnétique pur",
+    "Fission"
+   ],
+   "explFaux": [
+    "β.",
+    "γ.",
+    "Faux."
+   ],
+   "orale": "β = électron/positon ; γ = photon.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-091",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le rôle d'un « modérateur » dans un réacteur nucléaire ?",
+   "bonne": "Ralentir les neutrons pour favoriser la fission",
+   "faux": [
+    "Arrêter la turbine",
+    "Produire l'électricité",
+    "Stocker les déchets"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Ex. : eau légère, graphite.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-092",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce que l'« épigénétique » ?",
+   "bonne": "Mécanismes modulant l'expression des gènes sans changer la séquence d'ADN",
+   "faux": [
+    "Mutation de l'ADN",
+    "Division cellulaire",
+    "Vaccination"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Sensible à l'environnement.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-093",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle est la différence entre « antiseptique » et « antibiotique » ?",
+   "bonne": "Antiseptique : usage externe sur tissus/plaies ; antibiotique : traitement interne contre bactéries",
+   "faux": [
+    "Aucune",
+    "Antibiotique tue les virus",
+    "L'inverse"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Bon usage médical.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-094",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce qu'un « vaccin à ARN messager » ?",
+   "bonne": "Apporte l'instruction temporaire pour fabriquer une protéine antigénique inoffensive",
+   "faux": [
+    "Injecte le virus vivant",
+    "Antibiotique",
+    "Anticorps prêts"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Déclenche une réponse immunitaire ciblée.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-095",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Dans un programme Python/Scratch, quel est le résultat de « Si (x > 10) ET (x < 20) » pour x = 15 ?",
+   "bonne": "Vrai",
+   "faux": [
+    "Faux",
+    "Erreur",
+    "15"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Les deux conditions sont vraies.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-096",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce qu'un « déni de service distribué » (DDoS) ?",
+   "bonne": "Saturation d'un serveur par un grand nombre de requêtes pour le rendre indisponible",
+   "faux": [
+    "Vol de mot de passe par courrier",
+    "Mise à jour système",
+    "Sauvegarde"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Attaque de disponibilité.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-097",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le rôle du « DNS » sur Internet ?",
+   "bonne": "Traduire un nom de domaine (ex. exemple.fr) en adresse IP",
+   "faux": [
+    "Chiffrer le Wi-Fi",
+    "Compresser les images",
+    "Alimenter le routeur"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Annuaire d'Internet.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-098",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce qu'une « adresse IPv4 » ?",
+   "bonne": "Identifiant numérique sur 32 bits (4 octets, ex. 192.168.1.1)",
+   "faux": [
+    "Adresse postale",
+    "Mot de passe",
+    "Nom de fichier"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Complétée par IPv6 (128 bits).",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-099",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le rôle d'un « bus » de communication dans un système technique ?",
+   "bonne": "Transporter des informations (données, adresses, commandes) entre composants",
+   "faux": [
+    "Refroidir",
+    "Éclairer",
+    "Stocker"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Architecture matérielle.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-100",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce que la « rétroaction » (boucle de régulation) en automatique ?",
+   "bonne": "Comparer la mesure d'un capteur à la consigne pour ajuster la commande",
+   "faux": [
+    "Couper l'alimentation",
+    "Supprimer le capteur",
+    "Augmenter le bruit"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Ex. : thermostat.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-101",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le nom du « principe de conservation de l'énergie » ?",
+   "bonne": "L'énergie ne se crée ni ne se détruit, elle se convertit",
+   "faux": [
+    "L'énergie disparaît",
+    "L'énergie est infinie",
+    "Faux"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Premier principe de la thermodynamique.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-102",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le nom de la « vitesse de libération » ?",
+   "bonne": "Vitesse minimale pour qu'un objet échappe à l'attraction gravitationnelle d'un astre",
+   "faux": [
+    "Vitesse du son",
+    "Vitesse maximale d'une voiture",
+    "Vitesse de rotation"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "≈ 11,2 km/s pour la Terre.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-103",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Pourquoi la Lune présente-t-elle toujours la même face à la Terre ?",
+   "bonne": "Rotation synchrone (période de rotation égale à la période orbitale)",
+   "faux": [
+    "Absence de rotation",
+    "Éclipse permanente",
+    "Champ magnétique"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Verrouillage gravitationnel.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-104",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce qu'une « exoplanète » ?",
+   "bonne": "Planète orbitant autour d'une étoile autre que le Soleil",
+   "faux": [
+    "Astéroïde",
+    "Satellite artificiel",
+    "Comète"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Plusieurs milliers détectées.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-105",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle est la différence entre « masse » et « inertie » ?",
+   "bonne": "La masse mesure la résistance d'un corps à la modification de son mouvement (inertie)",
+   "faux": [
+    "Aucune",
+    "L'inertie est en volts",
+    "L'inverse"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Lien direct en mécanique classique.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-106",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le rôle d'un « catalyseur » en chimie ?",
+   "bonne": "Accélérer une réaction chimique sans être consommé globalement",
+   "faux": [
+    "Être un réactif limitant",
+    "Modifier l'équilibre",
+    "Changer la masse"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Ex. : enzymes.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-107",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le nom de la « réaction d'oxydoréduction » ?",
+   "bonne": "Réaction impliquant un transfert d'électrons",
+   "faux": [
+    "Changement d'état",
+    "Dissolution",
+    "Filtration"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Oxydation = perte d'électrons ; réduction = gain.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-108",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce qu'un « précipité » en chimie ?",
+   "bonne": "Solide insoluble formé lors d'une réaction en solution aqueuse",
+   "faux": [
+    "Gaz",
+    "Vapeur",
+    "Acide pur"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Ex. : précipité blanc de chlorure d'argent.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-109",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le rôle de la « méiose » ?",
+   "bonne": "Division cellulaire produisant des gamètes à n chromosomes (brassage génétique)",
+   "faux": [
+    "Croissance des os",
+    "Cicatrisation",
+    "Photosynthèse"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Favorise la diversité génétique.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-110",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce que le « brassage interchromosomique » ?",
+   "bonne": "Répartition aléatoire des chromosomes homologues lors de la méiose",
+   "faux": [
+    "Mutation ponctuelle",
+    "Transcription",
+    "Traduction"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Source de diversité des gamètes.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-111",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le nom du « syndrome » / « maladie » liée à une trisomie 21 ?",
+   "bonne": "Trois exemplaires du chromosome 21 (au lieu de deux)",
+   "faux": [
+    "Absence de chromosome Y",
+    "Mutation d'un seul nucléotide",
+    "Infection virale"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Anomalie chromosomique.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-112",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce que l'« immunité collective » (de groupe) ?",
+   "bonne": "Protection indirecte d'une population quand une proportion suffisante est immunisée",
+   "faux": [
+    "Vaccin obligatoire à vie",
+    "Antibiotique généralisé",
+    "Isolement total"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Dépend de la contagiosité du pathogène.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-113",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le rôle d'un « biomarqueur » ?",
+   "bonne": "Indicateur biologique mesurable reflétant un état physiologique ou pathologique",
+   "faux": [
+    "Capteur de pluie",
+    "Câble",
+    "Logiciel"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Utilisé en médecine et environnement.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-114",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce que l'« écoconception » ?",
+   "bonne": "Intégrer l'environnement dès la conception d'un produit ou service",
+   "faux": [
+    "Recycler uniquement à la fin",
+    "Peindre en vert",
+    "Réduire la qualité"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Approche globale.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-115",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est l'intérêt de la « modularité » dans un système technique ?",
+   "bonne": "Faciliter la réparation, la mise à niveau et le recyclage",
+   "faux": [
+    "Augmenter le poids",
+    "Interdire les pièces détachées",
+    "Complexifier"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Prolonge la durée de vie.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-116",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce qu'une « vulnérabilité zéro-jour » (zero-day) ?",
+   "bonne": "Faille logicielle connue des attaquants mais pas encore corrigée par l'éditeur",
+   "faux": [
+    "Mot de passe expiré",
+    "Câble débranché",
+    "Sauvegarde réussie"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Cybersécurité.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-117",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le principe de la « sauvegarde 3-2-1 » ?",
+   "bonne": "3 copies, sur 2 supports différents, dont 1 hors site",
+   "faux": [
+    "3 mots de passe",
+    "2 écrans",
+    "1 sauvegarde par an"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Règle de résilience des données.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-118",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Dans un système de commande, qu'est-ce que le « signal d'erreur » ?",
+   "bonne": "Écart entre la consigne souhaitée et la mesure réelle",
+   "faux": [
+    "Panne définitive",
+    "Tension maximale",
+    "Fréquence"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Permet de corriger l'actionneur.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-119",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le rôle d'un « convertisseur analogique-numérique » (CAN) ?",
+   "bonne": "Transformer un signal continu (analogique) en valeurs discrètes (numériques)",
+   "faux": [
+    "Amplifier le son",
+    "Stocker sur disque",
+    "Imprimer"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Interface capteur-microcontrôleur.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-SCI-3E-120",
+   "theme": "TH_COL_SCI",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle est la différence entre « signal analogique » et « signal logique/numérique » ?",
+   "bonne": "Analogique : variation continue ; logique/numérique : états discrets (ex. 0/1)",
+   "faux": [
+    "Aucune",
+    "Numérique est plus lent",
+    "L'inverse"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Fondement du traitement numérique.",
+   "detail": "Édition Collège (3E) — Sciences (3e - Brevet)",
+   "niveau": "3ème"
   }
  ]
 };
