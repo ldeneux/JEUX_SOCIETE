@@ -120,6 +120,7 @@ export default function Console() {
       <main className="conteneur section" style={{ maxWidth: jeu?.options.some((o) => o.code === 'edition') ? 900 : 720 }}>
         <div className="etiquette">Console</div>
         <h2>Créer une partie</h2>
+        <button type="button" className="btn btn-bloc" style={{ marginBottom: '1rem' }} onClick={() => router.push('/voiture')}>🚗 Mode VOITURE : un seul écran partagé</button>
 
         {connecte === null && <p>Chargement…</p>}
 

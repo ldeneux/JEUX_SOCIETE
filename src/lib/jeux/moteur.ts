@@ -155,9 +155,14 @@ export async function demarrerPartie(
 
 /** Appelé par la route serveur quand un téléphone envoie une action. */
 export async function soumettreAction(deps: Deps, salonId: string, userId: string, action: ActionJoueur) {
-  const [{ s, mod }, joueurId] = await Promise.all([chargerOuErreur(deps, salonId), deps.depot.joueurDeUser(salonId, userId)]);
+  const joueurId = await deps.depot.joueurDeUser(salonId, userId);
   if (!joueurId) throw new ErreurJeu('interdit');
+  return soumettreActionJoueur(deps, salonId, joueurId, action);
+}
 
+/** Action pour un joueur désigné (mode voiture). L'appelant DOIT avoir vérifié les droits. */
+export async function soumettreActionJoueur(deps: Deps, salonId: string, joueurId: string, action: ActionJoueur) {
+  const { s, mod } = await chargerOuErreur(deps, salonId);
   const v = mod.valider(s.etat, joueurId, action);
   if (!v.ok) throw new ErreurJeu('invalide', v.raison);
 
