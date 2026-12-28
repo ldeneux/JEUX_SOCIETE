@@ -19466,6 +19466,8406 @@ export const BANQUE_COLLEGE: Banque = {
    "orale": "1/3 = 4/12, 1/2 = 6/12, donc 5/12 est juste au milieu.",
    "detail": "Édition Collège (5E) — Mathématiques (5e)",
    "niveau": "5ème"
+  },
+  {
+   "id": "COL-MAT-4E-001",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Dans un triangle rectangle, comment s'appelle le côté opposé à l'angle droit ?",
+   "bonne": "L'hypoténuse",
+   "faux": [
+    "La base",
+    "La médiane",
+    "La hauteur"
+   ],
+   "explFaux": [
+    "Côté quelconque.",
+    "Relie sommet et milieu.",
+    "Perpendiculaire."
+   ],
+   "orale": "C'est toujours le plus grand côté du triangle rectangle.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-002",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel théorème permet de calculer une longueur dans un triangle rectangle ?",
+   "bonne": "Le théorème de Pythagore",
+   "faux": [
+    "Le théorème de Thalès",
+    "La réciproque de la symétrie",
+    "Le théorème de la médiane"
+   ],
+   "explFaux": [
+    "Triangles semblables/parallèles.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "a² + b² = c² dans un triangle rectangle.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-003",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Que vaut 3² ?",
+   "bonne": "9",
+   "faux": [
+    "6",
+    "3",
+    "12"
+   ],
+   "explFaux": [
+    "3 × 2.",
+    "3¹.",
+    "3 × 4."
+   ],
+   "orale": "3 × 3 = 9.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-004",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Que vaut 5² ?",
+   "bonne": "25",
+   "faux": [
+    "10",
+    "15",
+    "20"
+   ],
+   "explFaux": [
+    "5 × 2.",
+    "5 × 3.",
+    "5 × 4."
+   ],
+   "orale": "5 × 5 = 25.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-005",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Que vaut √16 ?",
+   "bonne": "4",
+   "faux": [
+    "8",
+    "2",
+    "16"
+   ],
+   "explFaux": [
+    "16 ÷ 2.",
+    "2² = 4.",
+    "Faux."
+   ],
+   "orale": "4 × 4 = 16.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-006",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Que vaut √25 ?",
+   "bonne": "5",
+   "faux": [
+    "12,5",
+    "10",
+    "25"
+   ],
+   "explFaux": [
+    "Moitié.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "5 × 5 = 25.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-007",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Que vaut √49 ?",
+   "bonne": "7",
+   "faux": [
+    "6",
+    "8",
+    "9"
+   ],
+   "explFaux": [
+    "6² = 36.",
+    "8² = 64.",
+    "9² = 81."
+   ],
+   "orale": "7 × 7 = 49.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-008",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Que vaut 10³ ?",
+   "bonne": "1 000",
+   "faux": [
+    "30",
+    "100",
+    "10 000"
+   ],
+   "explFaux": [
+    "10 × 3.",
+    "10².",
+    "10⁴."
+   ],
+   "orale": "10 × 10 × 10 = 1 000.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-009",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Que vaut 10² ?",
+   "bonne": "100",
+   "faux": [
+    "20",
+    "1 000",
+    "10"
+   ],
+   "explFaux": [
+    "10 × 2.",
+    "10³.",
+    "10¹."
+   ],
+   "orale": "10 × 10 = 100.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-010",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Combien font (-3) × (-4) ?",
+   "bonne": "12",
+   "faux": [
+    "-12",
+    "-7",
+    "7"
+   ],
+   "explFaux": [
+    "Signe faux.",
+    "Somme.",
+    "Faux."
+   ],
+   "orale": "Moins par moins donne plus.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-011",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Combien font (-5) × 6 ?",
+   "bonne": "-30",
+   "faux": [
+    "30",
+    "-11",
+    "1"
+   ],
+   "explFaux": [
+    "Signe faux.",
+    "Faux.",
+    "Somme."
+   ],
+   "orale": "Moins par plus donne moins.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-012",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Combien font (-20) ÷ (-4) ?",
+   "bonne": "5",
+   "faux": [
+    "-5",
+    "16",
+    "-16"
+   ],
+   "explFaux": [
+    "Signe faux.",
+    "Différence.",
+    "Faux."
+   ],
+   "orale": "Quotient de deux négatifs = positif.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-013",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Combien font 18 ÷ (-3) ?",
+   "bonne": "-6",
+   "faux": [
+    "6",
+    "-15",
+    "15"
+   ],
+   "explFaux": [
+    "Signe faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Positif divisé par négatif = négatif.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-014",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est l'inverse de 2 ?",
+   "bonne": "1/2 (ou 0,5)",
+   "faux": [
+    "-2",
+    "2",
+    "0"
+   ],
+   "explFaux": [
+    "C'est l'opposé.",
+    "Inchangé.",
+    "Faux."
+   ],
+   "orale": "2 × 1/2 = 1.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-015",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est l'inverse de 3/4 ?",
+   "bonne": "4/3",
+   "faux": [
+    "-3/4",
+    "3/4",
+    "1/4"
+   ],
+   "explFaux": [
+    "Opposé.",
+    "Inchangé.",
+    "Faux."
+   ],
+   "orale": "On échange numérateur et dénominateur.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-016",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Combien font 10⁰ ?",
+   "bonne": "1",
+   "faux": [
+    "0",
+    "10",
+    "-1"
+   ],
+   "explFaux": [
+    "Faux.",
+    "10¹.",
+    "Faux."
+   ],
+   "orale": "Tout nombre non nul à la puissance 0 vaut 1.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-017",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Combien font 2⁴ ?",
+   "bonne": "16",
+   "faux": [
+    "8",
+    "6",
+    "12"
+   ],
+   "explFaux": [
+    "2³.",
+    "2×3.",
+    "Faux."
+   ],
+   "orale": "2 × 2 × 2 × 2 = 16.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-018",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle est la formule de la vitesse moyenne ?",
+   "bonne": "v = d / t",
+   "faux": [
+    "v = d × t",
+    "v = t / d",
+    "v = d + t"
+   ],
+   "explFaux": [
+    "Produit.",
+    "Inversé.",
+    "Somme."
+   ],
+   "orale": "Distance divisée par le temps.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-019",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Si x + 5 = 12, que vaut x ?",
+   "bonne": "7",
+   "faux": [
+    "17",
+    "6",
+    "5"
+   ],
+   "explFaux": [
+    "12 + 5.",
+    "Erreur.",
+    "Erreur."
+   ],
+   "orale": "12 - 5 = 7.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-020",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Si 4x = 20, que vaut x ?",
+   "bonne": "5",
+   "faux": [
+    "16",
+    "24",
+    "4"
+   ],
+   "explFaux": [
+    "Soustraction.",
+    "Addition.",
+    "Erreur."
+   ],
+   "orale": "20 ÷ 4 = 5.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-021",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Dans un triangle rectangle de côtés 3 et 4 autour de l'angle droit, l'hypoténuse vaut :",
+   "bonne": "5",
+   "faux": [
+    "7",
+    "6",
+    "12"
+   ],
+   "explFaux": [
+    "Somme.",
+    "Faux.",
+    "Produit."
+   ],
+   "orale": "3² + 4² = 9 + 16 = 25 → √25 = 5.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-022",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Que vaut √81 ?",
+   "bonne": "9",
+   "faux": [
+    "8",
+    "7",
+    "10"
+   ],
+   "explFaux": [
+    "64.",
+    "49.",
+    "100."
+   ],
+   "orale": "9 × 9 = 81.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-023",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Que vaut √100 ?",
+   "bonne": "10",
+   "faux": [
+    "50",
+    "20",
+    "100"
+   ],
+   "explFaux": [
+    "Moitié.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "10 × 10 = 100.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-024",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Combien font 10¹ ?",
+   "bonne": "10",
+   "faux": [
+    "1",
+    "0",
+    "100"
+   ],
+   "explFaux": [
+    "10⁰.",
+    "Faux.",
+    "10²."
+   ],
+   "orale": "Un seul facteur 10.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-025",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le signe d'un produit de 3 nombres négatifs ?",
+   "bonne": "Négatif",
+   "faux": [
+    "Positif",
+    "Nul",
+    "Impossible"
+   ],
+   "explFaux": [
+    "Nombre pair.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Nombre impair de facteurs négatifs = négatif.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-026",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le signe d'un produit de 4 nombres négatifs ?",
+   "bonne": "Positif",
+   "faux": [
+    "Négatif",
+    "Nul",
+    "Variable"
+   ],
+   "explFaux": [
+    "Impair.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Nombre pair de facteurs négatifs = positif.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-027",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Dans le calcul littéral, que vaut 3x × 2x ?",
+   "bonne": "6x²",
+   "faux": [
+    "6x",
+    "5x²",
+    "5x"
+   ],
+   "explFaux": [
+    "Oubli du carré.",
+    "Addition.",
+    "Faux."
+   ],
+   "orale": "3×2 = 6 et x×x = x².",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-028",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Que vaut (-1)² ?",
+   "bonne": "1",
+   "faux": [
+    "-1",
+    "2",
+    "-2"
+   ],
+   "explFaux": [
+    "Oubli du carré.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "(-1) × (-1) = +1.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-029",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Que vaut (-1)³ ?",
+   "bonne": "-1",
+   "faux": [
+    "1",
+    "-3",
+    "3"
+   ],
+   "explFaux": [
+    "Carré.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Trois facteurs -1 donnent -1.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-030",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle est la formule du volume d'une pyramide ?",
+   "bonne": "(Aire de la base × hauteur) / 3",
+   "faux": [
+    "Aire de la base × hauteur",
+    "4 × côté",
+    "π × r²"
+   ],
+   "explFaux": [
+    "Prisme.",
+    "Carré.",
+    "Disque."
+   ],
+   "orale": "Un tiers du prisme correspondant.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-031",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle est la conversion de 1 m/s en km/h ?",
+   "bonne": "3,6 km/h",
+   "faux": [
+    "10 km/h",
+    "60 km/h",
+    "0,36 km/h"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Multiplier par 3,6 pour passer de m/s à km/h.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-032",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Que vaut 1/2 ÷ 1/2 ?",
+   "bonne": "1",
+   "faux": [
+    "1/4",
+    "1/2",
+    "2"
+   ],
+   "explFaux": [
+    "Produit.",
+    "Inchangé.",
+    "Faux."
+   ],
+   "orale": "Tout nombre non nul divisé par lui-même vaut 1.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-033",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Que vaut 0,001 en puissance de 10 ?",
+   "bonne": "10⁻³",
+   "faux": [
+    "10³",
+    "10⁻²",
+    "10⁻¹"
+   ],
+   "explFaux": [
+    "1 000.",
+    "0,01.",
+    "0,1."
+   ],
+   "orale": "Trois zéros avant le 1.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-034",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Que vaut 10⁻² ?",
+   "bonne": "0,01",
+   "faux": [
+    "-100",
+    "0,1",
+    "100"
+   ],
+   "explFaux": [
+    "Faux.",
+    "10⁻¹.",
+    "10²."
+   ],
+   "orale": "1 / 100 = 0,01.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-035",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel solide possède un sommet et une base circulaire ?",
+   "bonne": "Un cône",
+   "faux": [
+    "Un cylindre",
+    "Un cube",
+    "Un pavé"
+   ],
+   "explFaux": [
+    "2 bases.",
+    "Cube.",
+    "Pavé."
+   ],
+   "orale": "Cône de révolution.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-036",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Combien font (-7) + (-8) ?",
+   "bonne": "-15",
+   "faux": [
+    "15",
+    "-1",
+    "1"
+   ],
+   "explFaux": [
+    "Signe.",
+    "Différence.",
+    "Faux."
+   ],
+   "orale": "Deux négatifs s'additionnent en gardant le signe -.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-037",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Développe : -2(x - 3).",
+   "bonne": "-2x + 6",
+   "faux": [
+    "-2x - 6",
+    "2x + 6",
+    "-2x - 3"
+   ],
+   "explFaux": [
+    "Signe faux sur 6.",
+    "Faux.",
+    "Oubli de ×(-2)."
+   ],
+   "orale": "(-2)×x + (-2)×(-3) = -2x + 6.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-038",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Que vaut 4³ ?",
+   "bonne": "64",
+   "faux": [
+    "12",
+    "16",
+    "48"
+   ],
+   "explFaux": [
+    "4 × 3.",
+    "4².",
+    "Faux."
+   ],
+   "orale": "4 × 4 × 4 = 64.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-039",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Que vaut la somme de deux nombres inverses ? (Non, le produit !)",
+   "bonne": "1 (pour le produit)",
+   "faux": [
+    "0",
+    "-1",
+    "2"
+   ],
+   "explFaux": [
+    "Somme d'opposés.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "a × (1/a) = 1.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-040",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Dans un triangle rectangle, le cosinus d'un angle aigu est toujours compris entre :",
+   "bonne": "0 et 1",
+   "faux": [
+    "-1 et 0",
+    "1 et 2",
+    "0 et 90"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Degrés."
+   ],
+   "orale": "Côté adjacent / hypoténuse, et l'hypoténuse est le plus grand côté.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-041",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Dans un triangle rectangle ABC en A, si AB = 6 cm et AC = 8 cm, que vaut BC ?",
+   "bonne": "10 cm",
+   "faux": [
+    "14 cm",
+    "12 cm",
+    "9 cm"
+   ],
+   "explFaux": [
+    "Somme.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "6² + 8² = 36 + 64 = 100 → √100 = 10 cm.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-042",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Dans un triangle rectangle en A, si BC = 13 cm et AB = 5 cm, que vaut AC ?",
+   "bonne": "12 cm",
+   "faux": [
+    "8 cm",
+    "18 cm",
+    "10 cm"
+   ],
+   "explFaux": [
+    "Différence.",
+    "Somme.",
+    "Faux."
+   ],
+   "orale": "13² - 5² = 169 - 25 = 144 → √144 = 12 cm.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-043",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Un triangle de côtés 5 cm, 12 cm et 13 cm est-il rectangle ?",
+   "bonne": "Oui",
+   "faux": [
+    "Non",
+    "Seulement isocèle",
+    "Impossible à savoir"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "5² + 12² = 25 + 144 = 169 = 13² (réciproque de Pythagore).",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-044",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Un triangle de côtés 4 cm, 5 cm et 6 cm est-il rectangle ?",
+   "bonne": "Non",
+   "faux": [
+    "Oui",
+    "Équilatéral",
+    "Isocèle"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "4² + 5² = 41 ≠ 36 = 6².",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-045",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la notation scientifique de 3 200 ?",
+   "bonne": "3,2 × 10³",
+   "faux": [
+    "32 × 10²",
+    "0,32 × 10⁴",
+    "3,2 × 10²"
+   ],
+   "explFaux": [
+    "Pas scientifique.",
+    "Pas scientifique.",
+    "Mauvais exposant."
+   ],
+   "orale": "Un seul chiffre non nul avant la virgule.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-046",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la notation scientifique de 0,0045 ?",
+   "bonne": "4,5 × 10⁻³",
+   "faux": [
+    "45 × 10⁻⁴",
+    "4,5 × 10³",
+    "0,45 × 10⁻²"
+   ],
+   "explFaux": [
+    "Pas scientifique.",
+    "Positif faux.",
+    "Pas scientifique."
+   ],
+   "orale": "Décalage de 3 rangs vers la droite → exposant -3.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-047",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Combien font 10⁴ × 10³ ?",
+   "bonne": "10⁷",
+   "faux": [
+    "10¹²",
+    "10¹",
+    "20⁷"
+   ],
+   "explFaux": [
+    "Produit.",
+    "Différence.",
+    "Faux."
+   ],
+   "orale": "On additionne les exposants : 4 + 3 = 7.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-048",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Combien font 10⁸ ÷ 10³ ?",
+   "bonne": "10⁵",
+   "faux": [
+    "10¹¹",
+    "10²⁴",
+    "10²"
+   ],
+   "explFaux": [
+    "Somme.",
+    "Produit.",
+    "Faux."
+   ],
+   "orale": "On soustrait les exposants : 8 - 3 = 5.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-049",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Combien font (10²)³ ?",
+   "bonne": "10⁶",
+   "faux": [
+    "10⁵",
+    "10⁸",
+    "10⁹"
+   ],
+   "explFaux": [
+    "Somme.",
+    "2³.",
+    "Faux."
+   ],
+   "orale": "On multiplie les exposants : 2 × 3 = 6.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-050",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Combien font 2/3 ÷ 4/5 ?",
+   "bonne": "5/6",
+   "faux": [
+    "8/15",
+    "6/12",
+    "10/8"
+   ],
+   "explFaux": [
+    "Produit direct.",
+    "Faux.",
+    "Non réduit."
+   ],
+   "orale": "2/3 × 5/4 = 10/12 = 5/6.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-051",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Combien font (-3/4) + (1/2) ?",
+   "bonne": "-1/4",
+   "faux": [
+    "-2/6",
+    "1/4",
+    "-1/2"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Signe.",
+    "Faux."
+   ],
+   "orale": "-3/4 + 2/4 = -1/4.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-052",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la formule du cosinus d'un angle aigu dans un triangle rectangle ?",
+   "bonne": "Adjacent / Hypoténuse",
+   "faux": [
+    "Opposé / Hypoténuse",
+    "Opposé / Adjacent",
+    "Hypoténuse / Adjacent"
+   ],
+   "explFaux": [
+    "Sinus.",
+    "Tangente.",
+    "Inversé."
+   ],
+   "orale": "Moyen mnémotechnique : CAH (SOH-CAH-TOA).",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-053",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Résous l'équation : 5x - 7 = 18.",
+   "bonne": "5",
+   "faux": [
+    "2,2",
+    "11",
+    "25"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "5x."
+   ],
+   "orale": "5x = 25 donc x = 5.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-054",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Résous l'équation : 3x + 2 = x + 10.",
+   "bonne": "4",
+   "faux": [
+    "6",
+    "3",
+    "2"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "2x = 8 donc x = 4.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-055",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Développe : (x + 2)(x + 3).",
+   "bonne": "x² + 5x + 6",
+   "faux": [
+    "x² + 6",
+    "x² + 5x + 5",
+    "2x + 5"
+   ],
+   "explFaux": [
+    "Oubli du 5x.",
+    "2+3=5.",
+    "Faux."
+   ],
+   "orale": "Double distributivité : x² + 3x + 2x + 6.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-056",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Développe : (x - 4)(x + 4).",
+   "bonne": "x² - 16",
+   "faux": [
+    "x² + 16",
+    "x² - 8x - 16",
+    "x² - 8"
+   ],
+   "explFaux": [
+    "Signe faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Identité remarquable (a-b)(a+b) = a² - b².",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-057",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Une voiture parcourt 180 km en 2 h 15 min. Sa vitesse moyenne est :",
+   "bonne": "80 km/h",
+   "faux": [
+    "90 km/h",
+    "83,7 km/h",
+    "75 km/h"
+   ],
+   "explFaux": [
+    "2 h.",
+    "Base 100 fausse.",
+    "Faux."
+   ],
+   "orale": "2 h 15 = 2,25 h ; 180 ÷ 2,25 = 80 km/h.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-058",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Convertis 72 km/h en m/s.",
+   "bonne": "20 m/s",
+   "faux": [
+    "259,2 m/s",
+    "12 m/s",
+    "36 m/s"
+   ],
+   "explFaux": [
+    "Multiplié.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "72 ÷ 3,6 = 20 m/s.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-059",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Convertis 15 m/s en km/h.",
+   "bonne": "54 km/h",
+   "faux": [
+    "4,16 km/h",
+    "45 km/h",
+    "60 km/h"
+   ],
+   "explFaux": [
+    "Divisé.",
+    "×3.",
+    "Faux."
+   ],
+   "orale": "15 × 3,6 = 54 km/h.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-060",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Un objet coûte 80 € après une baisse de 20 %. Quel était son prix initial ?",
+   "bonne": "100 €",
+   "faux": [
+    "96 €",
+    "64 €",
+    "90 €"
+   ],
+   "explFaux": [
+    "80×1,2.",
+    "80×0,8.",
+    "Faux."
+   ],
+   "orale": "0,80 × P = 80 → P = 100 €.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-061",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Dans un triangle ABC, M ∈ [AB] et N ∈ [AC]. Si (MN) // (BC), quelle égalité s'applique ?",
+   "bonne": "AM/AB = AN/AC = MN/BC",
+   "faux": [
+    "AB/AM = AN/AC",
+    "AM×AB = AN×AC",
+    "AM + AN = BC"
+   ],
+   "explFaux": [
+    "Inversé.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Théorème de Thalès (configuration emboîtée).",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-062",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le volume d'un cône de rayon 3 cm et hauteur 10 cm ?",
+   "bonne": "30π cm³",
+   "faux": [
+    "90π cm³",
+    "10π cm³",
+    "60π cm³"
+   ],
+   "explFaux": [
+    "Cylindre.",
+    "Oubli du ².",
+    "Faux."
+   ],
+   "orale": "V = (π × 3² × 10) / 3 = 30π cm³.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-063",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Dans une pyramide à base carrée de côté 4 cm et hauteur 9 cm, V = ?",
+   "bonne": "48 cm³",
+   "faux": [
+    "144 cm³",
+    "36 cm³",
+    "12 cm³"
+   ],
+   "explFaux": [
+    "Oubli ÷3.",
+    "4×9.",
+    "Faux."
+   ],
+   "orale": "Aire base = 16 ; V = (16 × 9) / 3 = 48 cm³.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-064",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la médiane de la série : 12, 5, 8, 19, 3, 15 ?",
+   "bonne": "10",
+   "faux": [
+    "8",
+    "12",
+    "10,3"
+   ],
+   "explFaux": [
+    "3e valeur.",
+    "4e valeur.",
+    "Moyenne."
+   ],
+   "orale": "Ordonnée : 3, 5, 8, 12, 15, 19 → (8+12)/2 = 10.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-065",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la moyenne pondérée de 12 (coeff 1) et 18 (coeff 2) ?",
+   "bonne": "16",
+   "faux": [
+    "15",
+    "14",
+    "17"
+   ],
+   "explFaux": [
+    "Sans coeff.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "(12 + 36) ÷ 3 = 48 ÷ 3 = 16.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-066",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Si 3x² = 27 et x > 0, que vaut x ?",
+   "bonne": "3",
+   "faux": [
+    "9",
+    "4,5",
+    "6"
+   ],
+   "explFaux": [
+    "x².",
+    "27÷6.",
+    "Faux."
+   ],
+   "orale": "x² = 9 donc x = 3.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-067",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Combien font 10⁻⁴ × 10⁶ ?",
+   "bonne": "10²",
+   "faux": [
+    "10¹⁰",
+    "10⁻²⁴",
+    "10⁻²"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Produit.",
+    "Signe."
+   ],
+   "orale": "-4 + 6 = 2 → 10² = 100.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-068",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la valeur de (-2)⁴ ?",
+   "bonne": "16",
+   "faux": [
+    "-16",
+    "-8",
+    "8"
+   ],
+   "explFaux": [
+    "Impair.",
+    "2³.",
+    "2³."
+   ],
+   "orale": "Exposant pair : résultat positif (16).",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-069",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la valeur de -2⁴ (sans parenthèses) ?",
+   "bonne": "-16",
+   "faux": [
+    "16",
+    "-8",
+    "8"
+   ],
+   "explFaux": [
+    "Avec parenthèses.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "La puissance porte uniquement sur 2, puis signe moins.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-070",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Un angle tel que cos(α) = 0,5 mesure :",
+   "bonne": "60°",
+   "faux": [
+    "30°",
+    "45°",
+    "90°"
+   ],
+   "explFaux": [
+    "sin(30°).",
+    "√2/2.",
+    "0."
+   ],
+   "orale": "Valeur remarquable : cos(60°) = 0,5.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-071",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Dans un agrandissement de rapport k = 0,5, il s'agit en fait d'une :",
+   "bonne": "Réduction",
+   "faux": [
+    "Agrandissement",
+    "Symétrie",
+    "Translation"
+   ],
+   "explFaux": [
+    "k > 1.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Si 0 < k < 1, c'est une réduction.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-072",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Une translation conserve :",
+   "bonne": "Les longueurs, les angles et les aires",
+   "faux": [
+    "Uniquement les angles",
+    "Uniquement les longueurs",
+    "Rien"
+   ],
+   "explFaux": [
+    "Incomplet.",
+    "Incomplet.",
+    "Faux."
+   ],
+   "orale": "C'est une isométrie (glissement sans rotation).",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-073",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Combien font (-3/5) × (-10/9) ?",
+   "bonne": "2/3",
+   "faux": [
+    "-2/3",
+    "30/45",
+    "13/14"
+   ],
+   "explFaux": [
+    "Signe faux.",
+    "Non réduit.",
+    "Somme."
+   ],
+   "orale": "30/45 = 2/3, positif car (-)(-) = (+).",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-074",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la solution de -4x = 28 ?",
+   "bonne": "-7",
+   "faux": [
+    "7",
+    "32",
+    "-24"
+   ],
+   "explFaux": [
+    "Signe faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "28 ÷ (-4) = -7.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-075",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Un sac contient 3 boules rouges et 7 boules vertes. Probabilité de tirer une rouge ?",
+   "bonne": "0,3 (3/10)",
+   "faux": [
+    "0,7",
+    "3/7",
+    "1/3"
+   ],
+   "explFaux": [
+    "Verte.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "3 issues favorables sur 10 au total.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-076",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la fréquence de 18 sur 45 ?",
+   "bonne": "0,4 (40 %)",
+   "faux": [
+    "0,2",
+    "0,5",
+    "0,18"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Brut."
+   ],
+   "orale": "18 ÷ 45 = 2/5 = 0,4 = 40 %.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-077",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel nombre est compris entre 10² et 10³ ?",
+   "bonne": "450",
+   "faux": [
+    "99",
+    "1 050",
+    "10"
+   ],
+   "explFaux": [
+    "< 100.",
+    "> 1 000.",
+    "< 100."
+   ],
+   "orale": "Entre 100 et 1 000.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-078",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Dans un triangle rectangle, la longueur de l'hypoténuse est toujours :",
+   "bonne": "Strictement supérieure à chacun des deux autres côtés",
+   "faux": [
+    "Égale à la somme des deux autres",
+    "Inférieure",
+    "Égale"
+   ],
+   "explFaux": [
+    "Inégalité triangulaire.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "c² = a² + b² donc c > a et c > b.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-079",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Que vaut la somme des inverses de 2 et 4 ?",
+   "bonne": "3/4",
+   "faux": [
+    "1/6",
+    "6",
+    "1/2"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Somme.",
+    "Faux."
+   ],
+   "orale": "1/2 + 1/4 = 3/4.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-080",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est l'écriture décimale de 2,5 × 10⁻² ?",
+   "bonne": "0,025",
+   "faux": [
+    "250",
+    "0,25",
+    "0,0025"
+   ],
+   "explFaux": [
+    "Positif.",
+    "1 rang.",
+    "3 rangs."
+   ],
+   "orale": "Décalage de 2 rangs à gauche.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-081",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Dans un triangle rectangle, si AB = 2√3 et AC = 2, que vaut l'hypoténuse BC ?",
+   "bonne": "4",
+   "faux": [
+    "6",
+    "2√4",
+    "√8"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "(2√3)² + 2² = 12 + 4 = 16 → √16 = 4.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-082",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Développe et réduis : (2x - 3)(x + 5).",
+   "bonne": "2x² + 7x - 15",
+   "faux": [
+    "2x² - 15",
+    "2x² + 13x - 15",
+    "2x² + 7x + 15"
+   ],
+   "explFaux": [
+    "Oubli du 7x.",
+    "Signe.",
+    "Signe."
+   ],
+   "orale": "2x² + 10x - 3x - 15 = 2x² + 7x - 15.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-083",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Factorise : x² - 49.",
+   "bonne": "(x - 7)(x + 7)",
+   "faux": [
+    "(x - 7)²",
+    "(x + 7)²",
+    "x(x - 49)"
+   ],
+   "explFaux": [
+    "x²-14x+49.",
+    "x²+14x+49.",
+    "Faux."
+   ],
+   "orale": "Identité a² - b² = (a-b)(a+b).",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-084",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Résous l'équation : 3(2x - 1) = 4x + 5.",
+   "bonne": "4",
+   "faux": [
+    "2",
+    "3",
+    "1"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "6x - 3 = 4x + 5 → 2x = 8 → x = 4.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-085",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Simplifie l'expression : (10³ × 10⁻⁷) / 10⁻².",
+   "bonne": "10⁻²",
+   "faux": [
+    "10⁻⁶",
+    "10²",
+    "10⁻¹²"
+   ],
+   "explFaux": [
+    "Signe.",
+    "Signe.",
+    "Faux."
+   ],
+   "orale": "10⁻⁴ / 10⁻² = 10⁻⁴⁻(⁻²) = 10⁻².",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-086",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Une particule a une taille de 2 × 10⁻⁶ m. En micromètres (1 µm = 10⁻⁶ m), cela vaut :",
+   "bonne": "2 µm",
+   "faux": [
+    "0,2 µm",
+    "20 µm",
+    "200 µm"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Directement 2 µm.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-087",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Une distance de 150 millions de km s'écrit en notation scientifique (en km) :",
+   "bonne": "1,5 × 10⁸ km",
+   "faux": [
+    "15 × 10⁷ km",
+    "1,5 × 10⁷ km",
+    "1,5 × 10⁹ km"
+   ],
+   "explFaux": [
+    "Pas scientifique.",
+    "Trop petit.",
+    "Trop grand."
+   ],
+   "orale": "150 000 000 = 1,5 × 10⁸.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-088",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Calcule : (1/2 - 1/3) ÷ (1/4 + 1/6).",
+   "bonne": "2/5",
+   "faux": [
+    "5/2",
+    "1/12",
+    "1/6"
+   ],
+   "explFaux": [
+    "Inversé.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "(1/6) ÷ (5/12) = (1/6) × (12/5) = 12/30 = 2/5.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-089",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Un triangle ABC a pour côtés AB = 7, AC = 24, BC = 25. Est-il rectangle ?",
+   "bonne": "Oui, en A",
+   "faux": [
+    "Oui, en B",
+    "Oui, en C",
+    "Non"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "7² + 24² = 49 + 576 = 625 = 25².",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-090",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Un écran 16/9 a une largeur de 32 cm. Quelle est sa hauteur ?",
+   "bonne": "18 cm",
+   "faux": [
+    "16 cm",
+    "20 cm",
+    "24 cm"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Proportionnalité : 32/16 = 2 ; 9 × 2 = 18 cm.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-091",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le volume exact d'un cône de diamètre 6 cm et hauteur 5 cm ?",
+   "bonne": "15π cm³",
+   "faux": [
+    "60π cm³",
+    "30π cm³",
+    "45π cm³"
+   ],
+   "explFaux": [
+    "Avec diamètre.",
+    "Faux.",
+    "Cylindre."
+   ],
+   "orale": "Rayon = 3 cm → V = (π×9×5)/3 = 15π cm³.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-092",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle est l'aire totale d'un cube d'arête 4 cm ?",
+   "bonne": "96 cm²",
+   "faux": [
+    "64 cm²",
+    "16 cm²",
+    "48 cm²"
+   ],
+   "explFaux": [
+    "Volume.",
+    "1 face.",
+    "3 faces."
+   ],
+   "orale": "6 faces carrées de 16 cm² : 6 × 16 = 96 cm².",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-093",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Un prix augmente de 25 % puis baisse de 20 %. Au final, il a :",
+   "bonne": "Été inchangé (0 %)",
+   "faux": [
+    "Augmenté de 5 %",
+    "Baissé de 5 %",
+    "Augmenté de 2 %"
+   ],
+   "explFaux": [
+    "Piège !",
+    "Piège !",
+    "Faux."
+   ],
+   "orale": "1,25 × 0,80 = 1,00.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-094",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "La lumière parcourt 300 000 km en 1 seconde. En 8 min 20 s (500 s), quelle distance ?",
+   "bonne": "150 000 000 km",
+   "faux": [
+    "15 000 000 km",
+    "1 500 000 000 km",
+    "300 000 000 km"
+   ],
+   "explFaux": [
+    "Trop petit.",
+    "Trop grand.",
+    "Faux."
+   ],
+   "orale": "3 × 10⁵ × 500 = 1,5 × 10⁸ km (distance Terre-Soleil).",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-095",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle est la médiane de la série groupée : 5 valeurs à 2, 4 valeurs à 5, 3 valeurs à 10 ?",
+   "bonne": "5",
+   "faux": [
+    "2",
+    "10",
+    "4,5"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "12 valeurs au total → moyenne de la 6e et 7e valeur (toutes deux égales à 5).",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-096",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Calcule la valeur exacte de : (-2)³ × 3² + 5.",
+   "bonne": "-67",
+   "faux": [
+    "77",
+    "-43",
+    "-13"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "-8 × 9 + 5 = -72 + 5 = -67.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-097",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Résous l'équation : x/3 - 2 = 4.",
+   "bonne": "18",
+   "faux": [
+    "6",
+    "2",
+    "12"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "x/3 = 6 → x = 18.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-098",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le périmètre d'un triangle rectangle dont les côtés de l'angle droit valent 9 cm et 12 cm ?",
+   "bonne": "36 cm",
+   "faux": [
+    "21 cm",
+    "54 cm",
+    "30 cm"
+   ],
+   "explFaux": [
+    "Sans hypoténuse.",
+    "Aire.",
+    "Faux."
+   ],
+   "orale": "Hypoténuse = √(81+144) = 15 ; P = 9+12+15 = 36 cm.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-099",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle est l'aire de ce même triangle rectangle (côtés 9 cm et 12 cm) ?",
+   "bonne": "54 cm²",
+   "faux": [
+    "108 cm²",
+    "36 cm²",
+    "67,5 cm²"
+   ],
+   "explFaux": [
+    "Sans ÷2.",
+    "Périmètre.",
+    "Faux."
+   ],
+   "orale": "(9 × 12) / 2 = 54 cm².",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-100",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Dans un programme Scratch, si on répète 4 fois « avancer de 50 ; tourner de 90° », on trace :",
+   "bonne": "Un carré",
+   "faux": [
+    "Un triangle",
+    "Un hexagone",
+    "Un cercle"
+   ],
+   "explFaux": [
+    "120°.",
+    "60°.",
+    "Faux."
+   ],
+   "orale": "4 côtés égaux et 4 angles droits.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-101",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Dans Scratch, pour tracer un triangle équilatéral, on répète 3 fois « avancer ; tourner de … » :",
+   "bonne": "120°",
+   "faux": [
+    "60°",
+    "90°",
+    "180°"
+   ],
+   "explFaux": [
+    "Angle intérieur.",
+    "Carré.",
+    "Ligne."
+   ],
+   "orale": "Angle extérieur = 360° ÷ 3 = 120°.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-102",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est l'opposé de l'inverse de -5 ?",
+   "bonne": "1/5",
+   "faux": [
+    "-1/5",
+    "5",
+    "-5"
+   ],
+   "explFaux": [
+    "Inverse seul.",
+    "Opposé seul.",
+    "Inchangé."
+   ],
+   "orale": "Inverse de -5 est -1/5 ; son opposé est +1/5.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-103",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Si 10ⁿ = 0,00001, que vaut n ?",
+   "bonne": "-5",
+   "faux": [
+    "5",
+    "-4",
+    "-6"
+   ],
+   "explFaux": [
+    "100 000.",
+    "0,0001.",
+    "0,000001."
+   ],
+   "orale": "5 chiffres après la virgule.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-104",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le produit de 1/2 × 2/3 × 3/4 × 4/5 ?",
+   "bonne": "1/5",
+   "faux": [
+    "24/60",
+    "1/4",
+    "4/5"
+   ],
+   "explFaux": [
+    "Non réduit.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Simplifications en cascade → 1/5.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-105",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Un objet roule à 36 km/h. Quelle distance parcourt-il en 10 secondes ?",
+   "bonne": "100 m",
+   "faux": [
+    "360 m",
+    "10 m",
+    "36 m"
+   ],
+   "explFaux": [
+    "Faux.",
+    "1 s.",
+    "Faux."
+   ],
+   "orale": "36 km/h = 10 m/s ; en 10 s → 100 m.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-106",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Si a = -2 et b = -3, que vaut a² + b² ?",
+   "bonne": "13",
+   "faux": [
+    "-13",
+    "5",
+    "25"
+   ],
+   "explFaux": [
+    "Signe faux.",
+    "a+b.",
+    "(a+b)²."
+   ],
+   "orale": "4 + 9 = 13.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-107",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Que vaut (2x)² ?",
+   "bonne": "4x²",
+   "faux": [
+    "2x²",
+    "4x",
+    "2x"
+   ],
+   "explFaux": [
+    "Oubli sur 2.",
+    "Oubli sur x.",
+    "Faux."
+   ],
+   "orale": "Le carré s'applique à 2 et à x.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-108",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Dans un losange de côté 5 cm et grande diagonale 8 cm, combien vaut la petite diagonale ?",
+   "bonne": "6 cm",
+   "faux": [
+    "3 cm",
+    "4 cm",
+    "10 cm"
+   ],
+   "explFaux": [
+    "Demi.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Demi-diagonale = √(5² - 4²) = 3 → diagonale = 6 cm.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-109",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle fraction irréductible est égale à 180/240 ?",
+   "bonne": "3/4",
+   "faux": [
+    "9/12",
+    "18/24",
+    "2/3"
+   ],
+   "explFaux": [
+    "Réductible.",
+    "Réductible.",
+    "Faux."
+   ],
+   "orale": "Diviser haut et bas par 60.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-110",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle est la somme des entiers de 1 à 10 ?",
+   "bonne": "55",
+   "faux": [
+    "45",
+    "50",
+    "60"
+   ],
+   "explFaux": [
+    "1 à 9.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "10 × 11 ÷ 2 = 55.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-111",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Un robinet remplit une cuve en 2 h, un autre en 3 h. Ensemble, combien de temps ?",
+   "bonne": "1 h 12 min",
+   "faux": [
+    "2 h 30",
+    "1 h",
+    "1 h 30"
+   ],
+   "explFaux": [
+    "Moyenne.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "1/2 + 1/3 = 5/6 par h → 6/5 h = 1,2 h = 1 h 12 min.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-112",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le dernier chiffre de 2¹⁰ ?",
+   "bonne": "4",
+   "faux": [
+    "2",
+    "6",
+    "8"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "2¹⁰ = 1 024 → dernier chiffre 4.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-113",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Combien de litres d'eau contient un cylindre de rayon 10 cm et hauteur 10 cm (π ≈ 3,14) ?",
+   "bonne": "3,14 L",
+   "faux": [
+    "31,4 L",
+    "0,314 L",
+    "314 L"
+   ],
+   "explFaux": [
+    "×10.",
+    "÷10.",
+    "×100."
+   ],
+   "orale": "V = 3 140 cm³ = 3,14 dm³ = 3,14 L.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-114",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Un triangle équilatéral de côté a a pour hauteur :",
+   "bonne": "a√3 / 2",
+   "faux": [
+    "a / 2",
+    "a√2 / 2",
+    "a√3"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Carré.",
+    "Double."
+   ],
+   "orale": "Par Pythagore : √(a² - a²/4) = a√3/2.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-115",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Résous : x/2 + x/3 = 5.",
+   "bonne": "6",
+   "faux": [
+    "5",
+    "10",
+    "3"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "5x/6 = 5 → x = 6.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-116",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le nombre qui, multiplié par lui-même, donne 0,09 ?",
+   "bonne": "0,3",
+   "faux": [
+    "0,03",
+    "0,9",
+    "0,45"
+   ],
+   "explFaux": [
+    "0,0009.",
+    "0,81.",
+    "Faux."
+   ],
+   "orale": "0,3 × 0,3 = 0,09.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-117",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Dans un groupe de 30 élèves, 18 font anglais et 15 espagnol (5 font les deux). Combien ne font aucune de ces langues ?",
+   "bonne": "2",
+   "faux": [
+    "0",
+    "3",
+    "5"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "18 + 15 - 5 = 28 ; 30 - 28 = 2.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-118",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Que vaut 1 / (1 + 1/2) ?",
+   "bonne": "2/3",
+   "faux": [
+    "3/2",
+    "1/2",
+    "1"
+   ],
+   "explFaux": [
+    "Inversé.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "1 / (3/2) = 2/3.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-119",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Si un cercle double de rayon, son aire est multipliée par :",
+   "bonne": "4",
+   "faux": [
+    "2",
+    "π",
+    "8"
+   ],
+   "explFaux": [
+    "Périmètre.",
+    "Faux.",
+    "Volume."
+   ],
+   "orale": "k² = 2² = 4.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-4E-120",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle est la moyenne harmonique (non, simple) des 3 premiers nombres premiers ?",
+   "bonne": "3,33",
+   "faux": [
+    "2,5",
+    "3",
+    "4"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "2, 3 et 5 → (2+3+5)/3 = 10/3 ≈ 3,33.",
+   "detail": "Édition Collège (4E) — Mathématiques (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-MAT-3E-001",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Dans la fonction affine f(x) = ax + b, comment appelle-t-on le nombre « a » ?",
+   "bonne": "Le coefficient directeur",
+   "faux": [
+    "L'ordonnée à l'origine",
+    "L'abscisse",
+    "L'antécédent"
+   ],
+   "explFaux": [
+    "C'est le nombre b.",
+    "Variable x.",
+    "Valeur de x."
+   ],
+   "orale": "Il indique la pente de la droite.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-002",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Dans la fonction affine f(x) = ax + b, comment appelle-t-on le nombre « b » ?",
+   "bonne": "L'ordonnée à l'origine",
+   "faux": [
+    "Le coefficient directeur",
+    "L'image",
+    "La racine"
+   ],
+   "explFaux": [
+    "C'est le nombre a.",
+    "f(x).",
+    "Faux."
+   ],
+   "orale": "C'est la valeur de f(0).",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-003",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle est la représentation graphique d'une fonction linéaire f(x) = ax ?",
+   "bonne": "Une droite passant par l'origine",
+   "faux": [
+    "Une parabole",
+    "Un cercle",
+    "Une droite ne passant pas par l'origine"
+   ],
+   "explFaux": [
+    "Fonction carré.",
+    "Équation de cercle.",
+    "Fonction affine b ≠ 0."
+   ],
+   "orale": "Puisque f(0) = 0, elle passe toujours par (0;0).",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-004",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Si f(x) = 3x, quelle est l'image de 4 ?",
+   "bonne": "12",
+   "faux": [
+    "7",
+    "1",
+    "34"
+   ],
+   "explFaux": [
+    "3 + 4.",
+    "4 - 3.",
+    "Concaténation."
+   ],
+   "orale": "f(4) = 3 × 4 = 12.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-005",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Si f(x) = 2x + 1, quelle est l'image de 5 ?",
+   "bonne": "11",
+   "faux": [
+    "7",
+    "10",
+    "21"
+   ],
+   "explFaux": [
+    "2 + 5.",
+    "2 × 5.",
+    "Faux."
+   ],
+   "orale": "2 × 5 + 1 = 11.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-006",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Dans un triangle rectangle, que vaut le sinus d'un angle aigu ?",
+   "bonne": "Opposé / Hypoténuse",
+   "faux": [
+    "Adjacent / Hypoténuse",
+    "Opposé / Adjacent",
+    "Hypoténuse / Opposé"
+   ],
+   "explFaux": [
+    "Cosinus (CAH).",
+    "Tangente (TOA).",
+    "Inversé."
+   ],
+   "orale": "Mnémotechnique : SOH (SOH-CAH-TOA).",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-007",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Dans un triangle rectangle, que vaut la tangente d'un angle aigu ?",
+   "bonne": "Opposé / Adjacent",
+   "faux": [
+    "Opposé / Hypoténuse",
+    "Adjacent / Hypoténuse",
+    "Adjacent / Opposé"
+   ],
+   "explFaux": [
+    "Sinus.",
+    "Cosinus.",
+    "Inversé."
+   ],
+   "orale": "Mnémotechnique : TOA (SOH-CAH-TOA).",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-008",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le développement de (a + b)² ?",
+   "bonne": "a² + 2ab + b²",
+   "faux": [
+    "a² + b²",
+    "a² - 2ab + b²",
+    "2a + 2b"
+   ],
+   "explFaux": [
+    "Oubli du double produit.",
+    "Signe faux.",
+    "Faux."
+   ],
+   "orale": "Identité remarquable n°1.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-009",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le développement de (a - b)² ?",
+   "bonne": "a² - 2ab + b²",
+   "faux": [
+    "a² - b²",
+    "a² + 2ab + b²",
+    "2a - 2b"
+   ],
+   "explFaux": [
+    "a²-b² = (a-b)(a+b).",
+    "Signe faux.",
+    "Faux."
+   ],
+   "orale": "Identité remarquable n°2.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-010",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le développement de (a + b)(a - b) ?",
+   "bonne": "a² - b²",
+   "faux": [
+    "a² + b²",
+    "a² - 2ab + b²",
+    "a² + 2ab + b²"
+   ],
+   "explFaux": [
+    "Faux.",
+    "(a-b)².",
+    "(a+b)²."
+   ],
+   "orale": "Identité remarquable n°3.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-011",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Factorise l'expression : x² - 9.",
+   "bonne": "(x - 3)(x + 3)",
+   "faux": [
+    "(x - 3)²",
+    "(x + 3)²",
+    "x(x - 9)"
+   ],
+   "explFaux": [
+    "x²-6x+9.",
+    "x²+6x+9.",
+    "Faux."
+   ],
+   "orale": "x² - 3² = (x - 3)(x + 3).",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-012",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Factorise l'expression : x² - 16.",
+   "bonne": "(x - 4)(x + 4)",
+   "faux": [
+    "(x - 4)²",
+    "(x + 4)²",
+    "x(x - 16)"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "x² - 4² = (x - 4)(x + 4).",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-013",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le volume d'une boule (sphère) de rayon r ?",
+   "bonne": "(4/3) × π × r³",
+   "faux": [
+    "4 × π × r²",
+    "π × r² × h",
+    "2 × π × r"
+   ],
+   "explFaux": [
+    "Aire de la sphère.",
+    "Cylindre.",
+    "Périmètre."
+   ],
+   "orale": "Formule du volume de la boule.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-014",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle est l'aire d'une sphère de rayon r ?",
+   "bonne": "4 × π × r²",
+   "faux": [
+    "(4/3) × π × r³",
+    "π × r²",
+    "2 × π × r"
+   ],
+   "explFaux": [
+    "Volume.",
+    "Disque.",
+    "Périmètre."
+   ],
+   "orale": "Aire latérale de la sphère.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-015",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Dans un programme de calcul, « choisir x, multiplier par 2, ajouter 3 » se traduit par :",
+   "bonne": "2x + 3",
+   "faux": [
+    "2(x + 3)",
+    "3x + 2",
+    "x + 5"
+   ],
+   "explFaux": [
+    "Ajouter avant multiplier.",
+    "Inversé.",
+    "Faux."
+   ],
+   "orale": "On respecte l'ordre des opérations.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-016",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le coefficient multiplicateur d'une hausse de 20 % ?",
+   "bonne": "1,2",
+   "faux": [
+    "0,2",
+    "0,8",
+    "1,02"
+   ],
+   "explFaux": [
+    "Montant de la hausse.",
+    "Baisse de 20 %.",
+    "Hausse de 2 %."
+   ],
+   "orale": "1 + 20/100 = 1,20.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-017",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le coefficient multiplicateur d'une baisse de 15 % ?",
+   "bonne": "0,85",
+   "faux": [
+    "1,15",
+    "0,15",
+    "0,95"
+   ],
+   "explFaux": [
+    "Hausse de 15 %.",
+    "Remise.",
+    "Baisse de 5 %."
+   ],
+   "orale": "1 - 15/100 = 0,85.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-018",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle est la probabilité d'un événement certain ?",
+   "bonne": "1",
+   "faux": [
+    "0",
+    "0,5",
+    "100"
+   ],
+   "explFaux": [
+    "Impossible.",
+    "Équiprobable 2 issues.",
+    "En % seulement."
+   ],
+   "orale": "Une probabilité est toujours comprise entre 0 et 1.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-019",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle est la probabilité d'un événement impossible ?",
+   "bonne": "0",
+   "faux": [
+    "1",
+    "-1",
+    "0,1"
+   ],
+   "explFaux": [
+    "Certain.",
+    "Jamais négatif.",
+    "10 %."
+   ],
+   "orale": "Il n'a aucune chance de se produire.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-020",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Si la probabilité qu'il pleuve est de 0,3, quelle est la probabilité qu'il ne pleuve pas ?",
+   "bonne": "0,7",
+   "faux": [
+    "0,3",
+    "1,3",
+    "0"
+   ],
+   "explFaux": [
+    "Inchangé.",
+    "> 1 impossible.",
+    "Faux."
+   ],
+   "orale": "Événement contraire : 1 - 0,3 = 0,7.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-021",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Dans un triangle rectangle, combien vaut sin²(x) + cos²(x) ?",
+   "bonne": "1",
+   "faux": [
+    "0",
+    "2",
+    "180°"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Identité trigonométrique fondamentale.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-022",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Une homothétie de rapport k = 2 réalise :",
+   "bonne": "Un agrandissement",
+   "faux": [
+    "Une réduction",
+    "Une symétrie axiale",
+    "Une rotation"
+   ],
+   "explFaux": [
+    "|k| < 1.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Si |k| > 1, la figure est agrandie.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-023",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Une homothétie de rapport k = 0,5 réalise :",
+   "bonne": "Une réduction",
+   "faux": [
+    "Un agrandissement",
+    "Une translation",
+    "Une symétrie"
+   ],
+   "explFaux": [
+    "|k| > 1.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Si 0 < |k| < 1, la figure est réduite.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-024",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle est la nature de la section d'un cylindre par un plan parallèle à sa base ?",
+   "bonne": "Un disque (cercle)",
+   "faux": [
+    "Un rectangle",
+    "Un triangle",
+    "Un carré"
+   ],
+   "explFaux": [
+    "Parallèle à l'axe.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Identique à la base.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-025",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle est la nature de la section d'une sphère par un plan ?",
+   "bonne": "Un disque (cercle)",
+   "faux": [
+    "Un carré",
+    "Un triangle",
+    "Un ovale"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Toute section plane d'une sphère est un cercle.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-026",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle est la nature de la section d'un pavé droit par un plan parallèle à une face ?",
+   "bonne": "Un rectangle",
+   "faux": [
+    "Un cercle",
+    "Un triangle",
+    "Un losange"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Superposable à la face parallèle.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-027",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le PGCD de 8 et 12 ?",
+   "bonne": "4",
+   "faux": [
+    "2",
+    "6",
+    "24"
+   ],
+   "explFaux": [
+    "Trop petit.",
+    "Ne divise pas 8.",
+    "PPCM."
+   ],
+   "orale": "Plus grand diviseur commun.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-028",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Qu'est-ce qu'une fraction irréductible ?",
+   "bonne": "Une fraction qu'on ne peut plus simplifier",
+   "faux": [
+    "Une fraction égale à 1",
+    "Une fraction négative",
+    "Une fraction décimale"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Numérateur et dénominateur sont premiers entre eux.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-029",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Dans un tableur, quelle formule commence toujours par un signe spécifique ?",
+   "bonne": "Le signe =",
+   "faux": [
+    "Le signe +",
+    "Le signe :",
+    "Le signe ?"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Ex. : =SOMME(A1:A5).",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-030",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le résultat de l'équation-produit (x - 2)(x + 5) = 0 ?",
+   "bonne": "x = 2 ou x = -5",
+   "faux": [
+    "x = -2 ou x = 5",
+    "x = 2 seulement",
+    "x = 0"
+   ],
+   "explFaux": [
+    "Signes inversés.",
+    "Incomplet.",
+    "Faux."
+   ],
+   "orale": "Un produit est nul si l'un de ses facteurs est nul.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-031",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Combien de solutions possède l'équation x² = 9 ?",
+   "bonne": "2 solutions (3 et -3)",
+   "faux": [
+    "1 solution (3)",
+    "Aucune solution",
+    "3 solutions"
+   ],
+   "explFaux": [
+    "Oubli de -3.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "3² = 9 et (-3)² = 9.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-032",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Combien de solutions réelles possède l'équation x² = -4 ?",
+   "bonne": "Aucune solution",
+   "faux": [
+    "2 solutions (2 et -2)",
+    "1 solution (-2)",
+    "1 solution (2)"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Un carré est toujours positif ou nul.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-033",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Dans Scratch, quel bloc permet de répéter une action un nombre précis de fois ?",
+   "bonne": "Répéter … fois",
+   "faux": [
+    "Si … alors",
+    "Attendre … secondes",
+    "Aller à x: y:"
+   ],
+   "explFaux": [
+    "Condition.",
+    "Pause.",
+    "Déplacement."
+   ],
+   "orale": "C'est une boucle bornée.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-034",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Dans Scratch, quel bloc teste une condition ?",
+   "bonne": "Si … alors (sinon)",
+   "faux": [
+    "Répéter indéfiniment",
+    "Avancer de …",
+    "Stylo en position d'écriture"
+   ],
+   "explFaux": [
+    "Boucle infinie.",
+    "Mouvement.",
+    "Tracé."
+   ],
+   "orale": "Instruction conditionnelle.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-035",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle est la médiane de : 1, 3, 5, 7, 9 ?",
+   "bonne": "5",
+   "faux": [
+    "3",
+    "7",
+    "4"
+   ],
+   "explFaux": [
+    "2e.",
+    "4e.",
+    "Faux."
+   ],
+   "orale": "Valeur centrale de la série ordonnée.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-036",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle est l'étendue de la série : 2, 5, 8, 12, 20 ?",
+   "bonne": "18",
+   "faux": [
+    "20",
+    "2",
+    "10"
+   ],
+   "explFaux": [
+    "Max.",
+    "Min.",
+    "Faux."
+   ],
+   "orale": "Max - Min = 20 - 2 = 18.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-037",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Si f(x) = -2x, la fonction est :",
+   "bonne": "Décroissante (et linéaire)",
+   "faux": [
+    "Croissante",
+    "Constante",
+    "Nulle"
+   ],
+   "explFaux": [
+    "a > 0.",
+    "a = 0.",
+    "Faux."
+   ],
+   "orale": "Coefficient directeur -2 < 0.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-038",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Si f(x) = 5 (constante), sa représentation graphique est :",
+   "bonne": "Une droite horizontale",
+   "faux": [
+    "Une droite verticale",
+    "Une parabole",
+    "Une courbe"
+   ],
+   "explFaux": [
+    "Faux.",
+    "x².",
+    "Faux."
+   ],
+   "orale": "Toujours égale à 5.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-039",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le nombre de diviseurs d'un nombre premier ?",
+   "bonne": "2 (1 et lui-même)",
+   "faux": [
+    "1",
+    "3",
+    "0"
+   ],
+   "explFaux": [
+    "1 seul diviseur.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "1 n'est donc pas premier.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-040",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le plus petit nombre premier pair ?",
+   "bonne": "2",
+   "faux": [
+    "0",
+    "4",
+    "1"
+   ],
+   "explFaux": [
+    "Non premier.",
+    "Divisible par 2.",
+    "Non premier."
+   ],
+   "orale": "C'est le seul nombre premier pair.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-041",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Si f(x) = 2x - 5, quel est l'antécédent de 7 ?",
+   "bonne": "6",
+   "faux": [
+    "9",
+    "1",
+    "12"
+   ],
+   "explFaux": [
+    "f(7).",
+    "Faux.",
+    "2x."
+   ],
+   "orale": "2x - 5 = 7 → 2x = 12 → x = 6.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-042",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la fonction linéaire f telle que f(3) = 12 ?",
+   "bonne": "f(x) = 4x",
+   "faux": [
+    "f(x) = 3x",
+    "f(x) = 9x",
+    "f(x) = x + 9"
+   ],
+   "explFaux": [
+    "f(3)=9.",
+    "Faux.",
+    "Affine."
+   ],
+   "orale": "a = 12 / 3 = 4.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-043",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Dans un triangle rectangle ABC en A, si AB = 5 cm et l'angle B = 60°, que vaut BC ?",
+   "bonne": "10 cm",
+   "faux": [
+    "2,5 cm",
+    "5√3 cm",
+    "5 cm"
+   ],
+   "explFaux": [
+    "AB×0,5.",
+    "AC.",
+    "Faux."
+   ],
+   "orale": "cos(60°) = AB/BC = 0,5 → BC = 5 / 0,5 = 10 cm.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-044",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Dans un triangle rectangle ABC en A, si l'hypoténuse BC = 10 cm et sin(C) = 0,6, que vaut AB ?",
+   "bonne": "6 cm",
+   "faux": [
+    "8 cm",
+    "16 cm",
+    "4 cm"
+   ],
+   "explFaux": [
+    "AC.",
+    "Somme.",
+    "Faux."
+   ],
+   "orale": "sin(C) = AB/BC → AB = 10 × 0,6 = 6 cm.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-045",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Factorise l'expression : 25x² - 4.",
+   "bonne": "(5x - 2)(5x + 2)",
+   "faux": [
+    "(5x - 2)²",
+    "(25x - 2)(x + 2)",
+    "5(5x - 4)"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "(5x)² - 2² = (5x-2)(5x+2).",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-046",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Développe : (3x + 2)².",
+   "bonne": "9x² + 12x + 4",
+   "faux": [
+    "9x² + 4",
+    "3x² + 12x + 4",
+    "9x² + 6x + 4"
+   ],
+   "explFaux": [
+    "Oubli du 12x.",
+    "Oubli du 3².",
+    "Oubli du ×2."
+   ],
+   "orale": "(3x)² + 2×3x×2 + 2².",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-047",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Développe : (2x - 5)².",
+   "bonne": "4x² - 20x + 25",
+   "faux": [
+    "4x² - 25",
+    "4x² + 20x + 25",
+    "4x² - 10x + 25"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Signe faux.",
+    "Oubli du ×2."
+   ],
+   "orale": "4x² - 2×2x×5 + 25.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-048",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Résous l'inéquation : 2x + 3 > 11.",
+   "bonne": "x > 4",
+   "faux": [
+    "x < 4",
+    "x > 7",
+    "x > 14"
+   ],
+   "explFaux": [
+    "Sens faux.",
+    "14÷2.",
+    "2x."
+   ],
+   "orale": "2x > 8 → x > 4.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-049",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Résous l'inéquation : -3x < 12.",
+   "bonne": "x > -4",
+   "faux": [
+    "x < -4",
+    "x > 4",
+    "x < 4"
+   ],
+   "explFaux": [
+    "Oubli de changer le sens.",
+    "Signe.",
+    "Faux."
+   ],
+   "orale": "Diviser par un négatif change le sens de l'inégalité.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-050",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Une boule de rayon 3 cm a un volume exact de :",
+   "bonne": "36π cm³",
+   "faux": [
+    "12π cm³",
+    "27π cm³",
+    "9π cm³"
+   ],
+   "explFaux": [
+    "4π×3.",
+    "r³ seul.",
+    "r² seul."
+   ],
+   "orale": "(4/3) × π × 3³ = (4/3) × 27π = 36π cm³.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-051",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Une réduction multiplie les longueurs par 0,5. Par combien est multipliée l'aire ?",
+   "bonne": "0,25",
+   "faux": [
+    "0,5",
+    "0,125",
+    "2"
+   ],
+   "explFaux": [
+    "Longueurs.",
+    "Volume.",
+    "Faux."
+   ],
+   "orale": "k² = 0,5² = 0,25.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-052",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Un agrandissement multiplie les longueurs par 3. Par combien est multiplié le volume ?",
+   "bonne": "27",
+   "faux": [
+    "9",
+    "3",
+    "6"
+   ],
+   "explFaux": [
+    "Aire.",
+    "Longueurs.",
+    "Faux."
+   ],
+   "orale": "k³ = 3³ = 27.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-053",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Dans un triangle ABC, M ∈ [AB], N ∈ [AC], AM = 2, AB = 6, MN = 3. Si (MN)//(BC), BC = ?",
+   "bonne": "9",
+   "faux": [
+    "6",
+    "12",
+    "4,5"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Thalès : AM/AB = 1/3 = MN/BC → BC = 3×3 = 9.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-054",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Dans un repère, quelle est l'ordonnée à l'origine de la droite passant par (0 ; -4) et (2 ; 2) ?",
+   "bonne": "-4",
+   "faux": [
+    "2",
+    "3",
+    "0"
+   ],
+   "explFaux": [
+    "Abscisse/ordonnée.",
+    "Coeff directeur.",
+    "Faux."
+   ],
+   "orale": "C'est l'ordonnée du point d'abscisse 0.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-055",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est le coefficient directeur de la droite passant par (0 ; -4) et (2 ; 2) ?",
+   "bonne": "3",
+   "faux": [
+    "2",
+    "-3",
+    "6"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Signe.",
+    "Δy seul."
+   ],
+   "orale": "(yB - yA) / (xB - xA) = (2 - (-4)) / (2 - 0) = 6/2 = 3.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-056",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la probabilité d'obtenir deux « Pile » consécutifs en lançant 2 pièces équilibrées ?",
+   "bonne": "1/4",
+   "faux": [
+    "1/2",
+    "1/3",
+    "3/4"
+   ],
+   "explFaux": [
+    "1 lancer.",
+    "Faux.",
+    "Au moins un Pile."
+   ],
+   "orale": "1/2 × 1/2 = 1/4.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-057",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la probabilité d'obtenir au moins un « Face » en lançant 2 pièces équilibrées ?",
+   "bonne": "3/4",
+   "faux": [
+    "1/2",
+    "1/4",
+    "1"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Deux Pile.",
+    "Faux."
+   ],
+   "orale": "1 - P(Pile, Pile) = 1 - 1/4 = 3/4.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-058",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le résultat de l'équation-produit (2x - 6)(x + 4) = 0 ?",
+   "bonne": "x = 3 ou x = -4",
+   "faux": [
+    "x = 6 ou x = -4",
+    "x = -3 ou x = 4",
+    "x = 3 seulement"
+   ],
+   "explFaux": [
+    "Oubli ÷2.",
+    "Signes.",
+    "Incomplet."
+   ],
+   "orale": "2x - 6 = 0 → x = 3 ; x + 4 = 0 → x = -4.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-059",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Un article passe de 120 € à 96 €. Quel est le pourcentage de réduction ?",
+   "bonne": "20 %",
+   "faux": [
+    "24 %",
+    "15 %",
+    "25 %"
+   ],
+   "explFaux": [
+    "Montant brut.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "-24 € sur 120 € : 24 / 120 = 0,20 = 20 %.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-060",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Un article à 80 € subit une TVA de 20 %. Son prix TTC est :",
+   "bonne": "96 €",
+   "faux": [
+    "100 €",
+    "88 €",
+    "92 €"
+   ],
+   "explFaux": [
+    "80+20.",
+    "10 %.",
+    "15 %."
+   ],
+   "orale": "80 × 1,20 = 96 €.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-061",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Un prix TTC de 120 € inclut une TVA de 20 %. Quel est le prix HT ?",
+   "bonne": "100 €",
+   "faux": [
+    "96 €",
+    "104 €",
+    "110 €"
+   ],
+   "explFaux": [
+    "120×0,80 (erreur classique).",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "120 ÷ 1,20 = 100 €.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-062",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Dans un tableur, quelle formule calcule la moyenne de la plage B2 à B10 ?",
+   "bonne": "=MOYENNE(B2:B10)",
+   "faux": [
+    "=SOMME(B2:B10)",
+    "=MEDIANE(B2:B10)",
+    "=AVG(B2;B10)"
+   ],
+   "explFaux": [
+    "Somme.",
+    "Médiane.",
+    "Anglais."
+   ],
+   "orale": "Syntaxe française standard Excel/Calc.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-063",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle formule calcule l'effectif total des cellules C1 à C8 dans un tableur ?",
+   "bonne": "=SOMME(C1:C8)",
+   "faux": [
+    "=MOYENNE(C1:C8)",
+    "=MIN(C1:C8)",
+    "=MAX(C1:C8)"
+   ],
+   "explFaux": [
+    "Moyenne.",
+    "Minimum.",
+    "Maximum."
+   ],
+   "orale": "Additionne toutes les valeurs de la plage.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-064",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "La section d'une pyramide par un plan parallèle à sa base est :",
+   "bonne": "Une réduction de la base",
+   "faux": [
+    "Un agrandissement",
+    "Un cercle",
+    "Un cylindre"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Cône.",
+    "Faux."
+   ],
+   "orale": "Même forme, dimensions réduites.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-065",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Décompose 84 en produit de facteurs premiers.",
+   "bonne": "2² × 3 × 7",
+   "faux": [
+    "4 × 21",
+    "2 × 6 × 7",
+    "2² × 21"
+   ],
+   "explFaux": [
+    "Non premiers.",
+    "6 non premier.",
+    "21 non premier."
+   ],
+   "orale": "84 = 4 × 3 × 7 = 2² × 3 × 7.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-066",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Simplifie la fraction 84/126 sous forme irréductible.",
+   "bonne": "2/3",
+   "faux": [
+    "4/6",
+    "14/21",
+    "42/63"
+   ],
+   "explFaux": [
+    "Réductible.",
+    "Réductible.",
+    "Réductible."
+   ],
+   "orale": "PGCD(84,126) = 42 → 2/3.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-067",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Si un dé équilibré donne successivement 6, 6, 6, quelle est la probabilité d'avoir 6 au 4e lancer ?",
+   "bonne": "1/6",
+   "faux": [
+    "1/36",
+    "1/2",
+    "1/216"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Les lancers sont indépendants !",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-068",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le résultat de : 3√2 + 5√2 ?",
+   "bonne": "8√2",
+   "faux": [
+    "8√4",
+    "15√2",
+    "8"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Produit.",
+    "Faux."
+   ],
+   "orale": "On additionne les coefficients devant √2.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-069",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Simplifie √50.",
+   "bonne": "5√2",
+   "faux": [
+    "2√5",
+    "25√2",
+    "10√5"
+   ],
+   "explFaux": [
+    "√20.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "√(25 × 2) = 5√2.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-070",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Calcule (√7)².",
+   "bonne": "7",
+   "faux": [
+    "49",
+    "√14",
+    "14"
+   ],
+   "explFaux": [
+    "7².",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Le carré et la racine carrée s'annulent.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-071",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Une vitesse de 108 km/h correspond à :",
+   "bonne": "30 m/s",
+   "faux": [
+    "25 m/s",
+    "36 m/s",
+    "388,8 m/s"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Multiplié."
+   ],
+   "orale": "108 ÷ 3,6 = 30 m/s.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-072",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le premier quartile Q1 de 20 valeurs rangées dans l'ordre croissant ?",
+   "bonne": "La 5e valeur",
+   "faux": [
+    "La 10e valeur",
+    "La 15e valeur",
+    "La 4e valeur"
+   ],
+   "explFaux": [
+    "Médiane.",
+    "Q3.",
+    "Faux."
+   ],
+   "orale": "25 % de 20 = 5 → 5e valeur.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-073",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le troisième quartile Q3 de 20 valeurs rangées dans l'ordre croissant ?",
+   "bonne": "La 15e valeur",
+   "faux": [
+    "La 10e valeur",
+    "La 5e valeur",
+    "La 18e valeur"
+   ],
+   "explFaux": [
+    "Médiane.",
+    "Q1.",
+    "Faux."
+   ],
+   "orale": "75 % de 20 = 15 → 15e valeur.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-074",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Si f(x) = x² - 4, que vaut f(-2) ?",
+   "bonne": "0",
+   "faux": [
+    "-8",
+    "8",
+    "-4"
+   ],
+   "explFaux": [
+    "-4-4.",
+    "Faux.",
+    "f(0)."
+   ],
+   "orale": "(-2)² - 4 = 4 - 4 = 0.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-075",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Un programme de calcul donne x² - 2x + 1. Sa forme factorisée est :",
+   "bonne": "(x - 1)²",
+   "faux": [
+    "(x + 1)²",
+    "(x - 1)(x + 1)",
+    "x(x - 2)"
+   ],
+   "explFaux": [
+    "Signe faux.",
+    "x²-1.",
+    "Oubli du +1."
+   ],
+   "orale": "Identité remarquable a² - 2ab + b².",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-076",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la diagonale d'un carré de côté 1 cm ?",
+   "bonne": "√2 cm",
+   "faux": [
+    "2 cm",
+    "1,5 cm",
+    "√3 cm"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Cube."
+   ],
+   "orale": "1² + 1² = 2 → √2 cm.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-077",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le nombre qui vérifie à la fois x > 2 et x < 5 ?",
+   "bonne": "Un nombre entre 2 et 5 (ex. 3)",
+   "faux": [
+    "1",
+    "6",
+    "5"
+   ],
+   "explFaux": [
+    "≤ 2.",
+    "≥ 5.",
+    "Exclu."
+   ],
+   "orale": "Intervalle ouvert ]2 ; 5[.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-078",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Deux événements incompatibles A et B ont pour probabilité de (A ou B) :",
+   "bonne": "P(A) + P(B)",
+   "faux": [
+    "P(A) × P(B)",
+    "P(A) - P(B)",
+    "1"
+   ],
+   "explFaux": [
+    "Indépendants.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Puisqu'ils ne peuvent pas arriver en même temps.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-079",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Dans un triangle ABC, si AB = 3, AC = 4, BC = 5, que vaut cos(B̂) ?",
+   "bonne": "3/5 (0,6)",
+   "faux": [
+    "4/5 (0,8)",
+    "3/4 (0,75)",
+    "5/3"
+   ],
+   "explFaux": [
+    "sin(B̂).",
+    "tan(B̂).",
+    "Inversé."
+   ],
+   "orale": "Adjacent/hypoténuse = AB/BC = 3/5.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-080",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Si tan(α) = 1, l'angle aigu α mesure :",
+   "bonne": "45°",
+   "faux": [
+    "30°",
+    "60°",
+    "90°"
+   ],
+   "explFaux": [
+    "√3/3.",
+    "√3.",
+    "Non défini."
+   ],
+   "orale": "Opposé = Adjacent dans un triangle rectangle isocèle.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-081",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Factorise l'expression : (x + 2)² - (x + 2)(3x - 1).",
+   "bonne": "(x + 2)(-2x + 3)",
+   "faux": [
+    "(x + 2)(4x + 1)",
+    "(x + 2)(-2x + 1)",
+    "(x + 2)(2x - 3)"
+   ],
+   "explFaux": [
+    "Addition.",
+    "Signe sur -1.",
+    "Signes inversés."
+   ],
+   "orale": "Facteur commun (x+2) : [(x+2) - (3x-1)] = -2x + 3.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-082",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Résous l'équation : x² - 25 = 0.",
+   "bonne": "x = 5 ou x = -5",
+   "faux": [
+    "x = 5 seulement",
+    "x = 25",
+    "Aucune solution"
+   ],
+   "explFaux": [
+    "Oubli de -5.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "(x-5)(x+5) = 0.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-083",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Résous l'équation : (2x - 1)² = 9.",
+   "bonne": "x = 2 ou x = -1",
+   "faux": [
+    "x = 2 seulement",
+    "x = 5 ou x = -4",
+    "x = 1"
+   ],
+   "explFaux": [
+    "Incomplet.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "2x - 1 = 3 → x = 2 ; ou 2x - 1 = -3 → x = -1.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-084",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Un cône de rayon R et hauteur H est coupé à mi-hauteur parallèlement à sa base. Le volume du petit cône est :",
+   "bonne": "1/8 du grand cône",
+   "faux": [
+    "1/2 du grand cône",
+    "1/4 du grand cône",
+    "1/3 du grand cône"
+   ],
+   "explFaux": [
+    "Longueurs.",
+    "Aires.",
+    "Faux."
+   ],
+   "orale": "Rapport k = 1/2 → volume multiplié par k³ = 1/8.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-085",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle est la grande diagonale d'un cube d'arête 1 cm ?",
+   "bonne": "√3 cm",
+   "faux": [
+    "√2 cm",
+    "2 cm",
+    "3 cm"
+   ],
+   "explFaux": [
+    "Diagonale de face.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "√(1² + 1² + 1²) = √3 cm.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-086",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Détermine la fonction affine f telle que f(1) = 3 et f(3) = 7.",
+   "bonne": "f(x) = 2x + 1",
+   "faux": [
+    "f(x) = 2x + 3",
+    "f(x) = x + 2",
+    "f(x) = 3x"
+   ],
+   "explFaux": [
+    "b faux.",
+    "a faux.",
+    "f(3)=9."
+   ],
+   "orale": "a = (7-3)/(3-1) = 2 ; puis 2(1)+b = 3 → b = 1.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-087",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Dans un système { x + y = 10 ; x - y = 2 }, que valent x et y ?",
+   "bonne": "x = 6 et y = 4",
+   "faux": [
+    "x = 5 et y = 5",
+    "x = 7 et y = 3",
+    "x = 8 et y = 2"
+   ],
+   "explFaux": [
+    "Différence 0.",
+    "Différence 4.",
+    "Différence 6."
+   ],
+   "orale": "En additionnant : 2x = 12 → x = 6, puis y = 4.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-088",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le résultat exact de sin(30°) ?",
+   "bonne": "0,5 (1/2)",
+   "faux": [
+    "√3/2",
+    "√2/2",
+    "1"
+   ],
+   "explFaux": [
+    "cos(30°).",
+    "45°.",
+    "sin(90°)."
+   ],
+   "orale": "Valeur remarquable de trigonométrie.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-089",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le résultat exact de cos(30°) ?",
+   "bonne": "√3/2",
+   "faux": [
+    "0,5",
+    "√2/2",
+    "0"
+   ],
+   "explFaux": [
+    "cos(60°).",
+    "45°.",
+    "cos(90°)."
+   ],
+   "orale": "Valeur remarquable de trigonométrie.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-090",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle est la valeur exacte de (√3 + √2)(√3 - √2) ?",
+   "bonne": "1",
+   "faux": [
+    "5",
+    "√5",
+    "2"
+   ],
+   "explFaux": [
+    "3+2.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "a² - b² = 3 - 2 = 1.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-091",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Simplifie la fraction (2 × 10⁵ × 3 × 10⁻²) / (6 × 10¹).",
+   "bonne": "10² (100)",
+   "faux": [
+    "10³",
+    "10¹",
+    "1"
+   ],
+   "explFaux": [
+    "Erreur exposant.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "(6 × 10³) / (6 × 10¹) = 10² = 100.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-092",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Un cycliste fait l'aller à 20 km/h et le retour à 30 km/h sur la même distance. Vitesse moyenne ?",
+   "bonne": "24 km/h",
+   "faux": [
+    "25 km/h",
+    "22,5 km/h",
+    "26 km/h"
+   ],
+   "explFaux": [
+    "Piège classique !",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Moyenne harmonique : 2/(1/20 + 1/30) = 24 km/h.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-093",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Une population double tous les 10 ans. En 30 ans, elle est multipliée par :",
+   "bonne": "8",
+   "faux": [
+    "6",
+    "3",
+    "9"
+   ],
+   "explFaux": [
+    "2×3.",
+    "Faux.",
+    "3²."
+   ],
+   "orale": "3 doublements : 2³ = 8.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-094",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le reste de la division euclidienne de 125 par 7 ?",
+   "bonne": "6",
+   "faux": [
+    "5",
+    "4",
+    "1"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "7 × 17 = 119 ; 125 - 119 = 6.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-095",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Deux nombres premiers entre eux ont pour PGCD :",
+   "bonne": "1",
+   "faux": [
+    "0",
+    "2",
+    "Leur produit"
+   ],
+   "explFaux": [
+    "Jamais 0.",
+    "Faux.",
+    "PPCM."
+   ],
+   "orale": "Définition même de nombres premiers entre eux.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-096",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Dans un groupe de 4 personnes, combien de poignées de main différentes si chacun salue tous les autres ?",
+   "bonne": "6",
+   "faux": [
+    "12",
+    "4",
+    "8"
+   ],
+   "explFaux": [
+    "Sans ÷2.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "4 × 3 ÷ 2 = 6.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-097",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Si n est un entier naturel, n² - n est toujours divisible par :",
+   "bonne": "2",
+   "faux": [
+    "3",
+    "4",
+    "5"
+   ],
+   "explFaux": [
+    "Pas pour n=2.",
+    "Pas pour n=2.",
+    "Pas pour n=2."
+   ],
+   "orale": "n(n-1) est le produit de deux entiers consécutifs : un des deux est pair.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-098",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est l'antécédent de 0 par la fonction affine f(x) = -4x + 12 ?",
+   "bonne": "3",
+   "faux": [
+    "-3",
+    "12",
+    "4"
+   ],
+   "explFaux": [
+    "Signe faux.",
+    "f(0).",
+    "Faux."
+   ],
+   "orale": "-4x + 12 = 0 → 4x = 12 → x = 3.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-099",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Une pyramide et un prisme ont la même base et la même hauteur. Le volume du prisme est :",
+   "bonne": "3 fois celui de la pyramide",
+   "faux": [
+    "2 fois",
+    "4 fois",
+    "Égal"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "V_pyramide = V_prisme / 3.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-100",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle est la surface d'un disque dont le périmètre est 2π cm ?",
+   "bonne": "π cm²",
+   "faux": [
+    "2π cm²",
+    "4π cm²",
+    "1 cm²"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Oubli de π."
+   ],
+   "orale": "P = 2πr = 2π → r = 1 → A = π × 1² = π cm².",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-101",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Pour quelle valeur de x l'expression (x - 4) / (x + 2) n'est-elle pas définie ?",
+   "bonne": "x = -2",
+   "faux": [
+    "x = 4",
+    "x = 0",
+    "x = 2"
+   ],
+   "explFaux": [
+    "Annule numérateur.",
+    "Valide.",
+    "Signe."
+   ],
+   "orale": "On ne peut pas diviser par 0 : x + 2 = 0 → x = -2.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-102",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Combien de zéros y a-t-il à la fin de 10! (factorielle 10) ?",
+   "bonne": "2",
+   "faux": [
+    "1",
+    "3",
+    "10"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Deux facteurs 5 (5 et 10) associés à des facteurs 2 → 2 zéros.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-103",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Dans un triangle ABC rectangle en A, si AH est la hauteur relative à l'hypoténuse, on a :",
+   "bonne": "AH² = BH × HC",
+   "faux": [
+    "AH = BH + HC",
+    "AH = (BH × HC)/2",
+    "AH² = AB × AC"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Relation métrique classique du triangle rectangle.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-104",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Un objet subit 3 baisses successives de 10 %. Il a baissé au total de :",
+   "bonne": "27,1 %",
+   "faux": [
+    "30 %",
+    "25 %",
+    "29 %"
+   ],
+   "explFaux": [
+    "Piège !",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "0,9³ = 0,729 → 1 - 0,729 = 27,1 %.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-105",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Si 2ˣ = 32, que vaut x ?",
+   "bonne": "5",
+   "faux": [
+    "4",
+    "6",
+    "16"
+   ],
+   "explFaux": [
+    "16.",
+    "64.",
+    "Faux."
+   ],
+   "orale": "2 × 2 × 2 × 2 × 2 = 32.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-106",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le résultat de √(a² + b²) quand a = 6 et b = 8 ?",
+   "bonne": "10",
+   "faux": [
+    "14",
+    "√14",
+    "48"
+   ],
+   "explFaux": [
+    "Piège classique !",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "√(36+64) = √100 = 10 (≠ a+b !).",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-107",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Une boule de pétanque a un diamètre de 8 cm. Son volume exact est :",
+   "bonne": "(256/3)π cm³",
+   "faux": [
+    "256π cm³",
+    "(512/3)π cm³",
+    "64π cm³"
+   ],
+   "explFaux": [
+    "Oubli ÷3.",
+    "Avec diamètre.",
+    "Faux."
+   ],
+   "orale": "Rayon = 4 → (4/3) × π × 4³ = (256/3)π.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-108",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Sur une carte à l'échelle 1/25 000, un champ de 4 cm² sur la carte a une aire réelle de :",
+   "bonne": "0,25 km² (25 ha)",
+   "faux": [
+    "1 km²",
+    "100 m²",
+    "0,04 km²"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Longueurs ×25 000 → Aires ×625 000 000 cm² = 250 000 m² = 0,25 km².",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-109",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "La somme de 3 entiers consécutifs est toujours divisible par :",
+   "bonne": "3",
+   "faux": [
+    "2",
+    "4",
+    "5"
+   ],
+   "explFaux": [
+    "Pas toujours.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "(n-1) + n + (n+1) = 3n.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-110",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Résous : |x - 3| = 5.",
+   "bonne": "x = 8 ou x = -2",
+   "faux": [
+    "x = 8 seulement",
+    "x = 2 ou x = -8",
+    "x = 5"
+   ],
+   "explFaux": [
+    "Incomplet.",
+    "Signes.",
+    "Faux."
+   ],
+   "orale": "x-3 = 5 → 8 ; ou x-3 = -5 → -2.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-111",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le chiffre des unités de 3⁴ ?",
+   "bonne": "1",
+   "faux": [
+    "3",
+    "9",
+    "7"
+   ],
+   "explFaux": [
+    "3¹.",
+    "3².",
+    "3³."
+   ],
+   "orale": "3⁴ = 81 → chiffre des unités : 1.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-112",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le chiffre des unités de 7⁴ ?",
+   "bonne": "1",
+   "faux": [
+    "7",
+    "9",
+    "3"
+   ],
+   "explFaux": [
+    "7¹.",
+    "7².",
+    "7³."
+   ],
+   "orale": "7⁴ = 2 401 → chiffre des unités : 1.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-113",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Dans un programme Scratch, si la variable « score » commence à 0 et qu'on répète 5 fois « ajouter 3 à score », score vaut :",
+   "bonne": "15",
+   "faux": [
+    "8",
+    "5",
+    "3"
+   ],
+   "explFaux": [
+    "5+3.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "5 × 3 = 15.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-114",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le résultat de l'expression : (1 - 1/2)(1 - 1/3)(1 - 1/4) ?",
+   "bonne": "1/4",
+   "faux": [
+    "1/24",
+    "1/2",
+    "3/4"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "(1/2)×(2/3)×(3/4) = 1/4.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-115",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Si f est linéaire et f(2) = -10, que vaut f(-3) ?",
+   "bonne": "15",
+   "faux": [
+    "-15",
+    "6",
+    "-6"
+   ],
+   "explFaux": [
+    "Signe faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "a = -10/2 = -5 ; f(-3) = -5 × (-3) = 15.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-116",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Un triangle isocèle rectangle a ses angles aigus égaux à :",
+   "bonne": "45°",
+   "faux": [
+    "60°",
+    "30°",
+    "90°"
+   ],
+   "explFaux": [
+    "Équilatéral.",
+    "Faux.",
+    "Angle droit."
+   ],
+   "orale": "(180° - 90°) ÷ 2 = 45°.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-117",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle est la moyenne de la série {a - 2, a, a + 2} ?",
+   "bonne": "a",
+   "faux": [
+    "a + 2",
+    "a - 2",
+    "3a"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Somme."
+   ],
+   "orale": "(a-2 + a + a+2)/3 = 3a/3 = a.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-118",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Dans un dé à 6 faces truqué, si P(1)=P(2)=P(3)=P(4)=P(5)=0,1, que vaut P(6) ?",
+   "bonne": "0,5",
+   "faux": [
+    "0,1",
+    "0,6",
+    "0,4"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "1 - 5 × 0,1 = 0,5.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-119",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est l'ensemble des solutions de x² ≥ 0 ?",
+   "bonne": "Tous les nombres réels",
+   "faux": [
+    "x > 0 seulement",
+    "x = 0 seulement",
+    "Aucune solution"
+   ],
+   "explFaux": [
+    "Oubli de 0 et négatifs.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Le carré de tout nombre réel est positif ou nul.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-MAT-3E-120",
+   "theme": "TH_COL_MAT",
+   "ages": [
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Si un rectangle a une aire de 12 et un périmètre de 14, ses dimensions sont :",
+   "bonne": "3 et 4",
+   "faux": [
+    "2 et 6",
+    "1 et 12",
+    "5 et 2"
+   ],
+   "explFaux": [
+    "Périmètre 16.",
+    "Périmètre 26.",
+    "Aire 10."
+   ],
+   "orale": "3×4 = 12 et 2×(3+4) = 14.",
+   "detail": "Édition Collège (3E) — Mathématiques (3e - Brevet)",
+   "niveau": "3ème"
+  },
+  {
+   "id": "COL-HGO-5E-001",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel empereur a été couronné à Rome en l'an 800 ?",
+   "bonne": "Charlemagne",
+   "faux": [
+    "Clovis",
+    "Louis XIV",
+    "Napoléon"
+   ],
+   "explFaux": [
+    "Roi des Francs (Ve-VIe).",
+    "Roi-Soleil (XVIIe).",
+    "Empereur (XIXe)."
+   ],
+   "orale": "Charlemagne dirigeait l'Empire carolingien.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-002",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle grande épidémie a décimé l'Europe au XIVe siècle ?",
+   "bonne": "La peste noire",
+   "faux": [
+    "La grippe espagnole",
+    "Le choléra",
+    "La variole"
+   ],
+   "explFaux": [
+    "XXe siècle.",
+    "XIXe siècle.",
+    "Autre maladie."
+   ],
+   "orale": "Elle a emporté environ un tiers de la population européenne.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-003",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Comment appelle-t-on le lieu de prière des musulmans ?",
+   "bonne": "Une mosquée",
+   "faux": [
+    "Une église",
+    "Une synagogue",
+    "Un temple"
+   ],
+   "explFaux": [
+    "Christianisme.",
+    "Judaïsme.",
+    "Autres religions."
+   ],
+   "orale": "Les chrétiens vont à l'église, les juifs à la synagogue.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-004",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le livre sacré de l'islam ?",
+   "bonne": "Le Coran",
+   "faux": [
+    "La Bible",
+    "La Torah",
+    "L'Odyssée"
+   ],
+   "explFaux": [
+    "Christianisme.",
+    "Judaïsme.",
+    "Épopée grecque."
+   ],
+   "orale": "Révélé au prophète Mahomet selon la tradition musulmane.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-005",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "En quelle année Christophe Colomb a-t-il atteint l'Amérique ?",
+   "bonne": "1492",
+   "faux": [
+    "1515",
+    "1789",
+    "1815"
+   ],
+   "explFaux": [
+    "Marignan.",
+    "Révolution.",
+    "Waterloo."
+   ],
+   "orale": "Ce voyage marque traditionnellement la fin du Moyen Âge.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-006",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Qui a inventé l'imprimerie à caractères mobiles en Europe vers 1450 ?",
+   "bonne": "Gutenberg",
+   "faux": [
+    "Léonard de Vinci",
+    "Galilée",
+    "Copernic"
+   ],
+   "explFaux": [
+    "Artiste/savant.",
+    "Astronome.",
+    "Astronome."
+   ],
+   "orale": "Johannes Gutenberg a révolutionné la diffusion des livres.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-007",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel roi de France a remporté la bataille de Marignan en 1515 ?",
+   "bonne": "François Ier",
+   "faux": [
+    "Henri IV",
+    "Louis XIV",
+    "Philippe Auguste"
+   ],
+   "explFaux": [
+    "Édit de Nantes.",
+    "Versailles.",
+    "Bouvines."
+   ],
+   "orale": "Grande victoire de la Renaissance française.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-008",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel château célèbre a été construit sous Louis XIV ?",
+   "bonne": "Le château de Versailles",
+   "faux": [
+    "Le château de Chambord",
+    "Le château de Vincennes",
+    "Le château fort de Coucy"
+   ],
+   "explFaux": [
+    "François Ier.",
+    "Moyen Âge.",
+    "Moyen Âge."
+   ],
+   "orale": "Symbole de la monarchie absolue.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-009",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Dans un château fort médiéval, comment appelle-t-on la tour principale ?",
+   "bonne": "Le donjon",
+   "faux": [
+    "Le pont-levis",
+    "Les douves",
+    "Le chemin de ronde"
+   ],
+   "explFaux": [
+    "Pont mobile.",
+    "Fossé rempli d'eau.",
+    "Passage sur les murs."
+   ],
+   "orale": "Le seigneur y vit et c'est l'ultime refuge.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-010",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Comment appelle-t-on le fossé rempli d'eau entourant un château fort ?",
+   "bonne": "Les douves",
+   "faux": [
+    "Le donjon",
+    "Les créneaux",
+    "La herse"
+   ],
+   "explFaux": [
+    "Tour principale.",
+    "En haut des murs.",
+    "Grille mobile."
+   ],
+   "orale": "Les douves protègent contre les assauts et les sapes.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-011",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel roi des Francs s'est converti au christianisme à Reims ?",
+   "bonne": "Clovis",
+   "faux": [
+    "Charlemagne",
+    "Hugues Capet",
+    "Saint Louis"
+   ],
+   "explFaux": [
+    "An 800.",
+    "987.",
+    "XIIIe siècle."
+   ],
+   "orale": "Baptisé vers 496-498.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-012",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel navigateur portugais a dirigé la première expédition à faire le tour du monde ?",
+   "bonne": "Magellan",
+   "faux": [
+    "Christophe Colomb",
+    "Vasco de Gama",
+    "Jacques Cartier"
+   ],
+   "explFaux": [
+    "Amérique.",
+    "Inde.",
+    "Canada."
+   ],
+   "orale": "L'expédition s'achève en 1522 avec Elcano.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-013",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel explorateur français a remonté le fleuve Saint-Laurent (Canada) ?",
+   "bonne": "Jacques Cartier",
+   "faux": [
+    "Magellan",
+    "Marco Polo",
+    "Vasco de Gama"
+   ],
+   "explFaux": [
+    "Tour du monde.",
+    "Asie.",
+    "Inde."
+   ],
+   "orale": "En 1534, il prend possession de la Nouvelle-France.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-014",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel peintre et inventeur de la Renaissance a peint la Joconde ?",
+   "bonne": "Léonard de Vinci",
+   "faux": [
+    "Michel-Ange",
+    "Raphaël",
+    "Rembrandt"
+   ],
+   "explFaux": [
+    "Chapelle Sixtine.",
+    "École d'Athènes.",
+    "XVIIe siècle."
+   ],
+   "orale": "Conservée au musée du Louvre à Paris.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-015",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle est la religion officielle de l'Empire byzantin ?",
+   "bonne": "Le christianisme (orthodoxe)",
+   "faux": [
+    "L'islam",
+    "Le bouddhisme",
+    "Le polythéisme romain"
+   ],
+   "explFaux": [
+    "Autre empire.",
+    "Asie.",
+    "Antiquité."
+   ],
+   "orale": "Constantinople en est la capitale.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-016",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle était la capitale de l'Empire byzantin ?",
+   "bonne": "Constantinople",
+   "faux": [
+    "Rome",
+    "Paris",
+    "Athènes"
+   ],
+   "explFaux": [
+    "Occident.",
+    "Gaule.",
+    "Grèce."
+   ],
+   "orale": "Aujourd'hui Istanbul en Turquie.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-017",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "En géographie, quelle ressource est essentielle pour la vie et l'agriculture ?",
+   "bonne": "L'eau douce",
+   "faux": [
+    "L'or",
+    "Le pétrole",
+    "Le charbon"
+   ],
+   "explFaux": [
+    "Métal.",
+    "Énergie.",
+    "Énergie."
+   ],
+   "orale": "Seulement environ 2,5 % de l'eau sur Terre est douce.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-018",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle énergie est dite « renouvelable » ?",
+   "bonne": "L'énergie solaire",
+   "faux": [
+    "Le pétrole",
+    "Le charbon",
+    "Le gaz naturel"
+   ],
+   "explFaux": [
+    "Fossile.",
+    "Fossile.",
+    "Fossile."
+   ],
+   "orale": "Elle se régénère naturellement à l'échelle humaine.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-019",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle énergie est dite « fossile » ?",
+   "bonne": "Le pétrole",
+   "faux": [
+    "L'éolien",
+    "Le solaire",
+    "L'hydraulique"
+   ],
+   "explFaux": [
+    "Vent.",
+    "Soleil.",
+    "Eau."
+   ],
+   "orale": "Formée sur des millions d'années et non renouvelable.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-020",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Que signifie l'acronyme « IDH » en géographie ?",
+   "bonne": "Indice de Développement Humain",
+   "faux": [
+    "Indice de Densité Humaine",
+    "Indicateur de Dépenses Hospitalières",
+    "Institut de Développement Historique"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Il combine richesse, santé (espérance de vie) et éducation.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-021",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Sur quel continent se situe la majorité des pays les plus pauvres ?",
+   "bonne": "L'Afrique",
+   "faux": [
+    "L'Europe",
+    "L'Amérique du Nord",
+    "L'Océanie"
+   ],
+   "explFaux": [
+    "Riche.",
+    "Riche.",
+    "Riche."
+   ],
+   "orale": "Notamment en Afrique subsaharienne.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-022",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le nombre approximatif d'habitants sur Terre ?",
+   "bonne": "Environ 8 milliards",
+   "faux": [
+    "Environ 1 milliard",
+    "Environ 2 milliards",
+    "Environ 20 milliards"
+   ],
+   "explFaux": [
+    "Trop faible.",
+    "Trop faible.",
+    "Trop élevé."
+   ],
+   "orale": "Seuil des 8 milliards franchi en 2022.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-023",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel pays est aujourd'hui le plus peuplé du monde ?",
+   "bonne": "L'Inde",
+   "faux": [
+    "La France",
+    "Le Japon",
+    "L'Allemagne"
+   ],
+   "explFaux": [
+    "68 M.",
+    "125 M.",
+    "84 M."
+   ],
+   "orale": "L'Inde a dépassé la Chine en 2023.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-024",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel phénomène climatique majeur menace les littoraux bas et les îles ?",
+   "bonne": "La montée du niveau des mers",
+   "faux": [
+    "Les tremblements de terre",
+    "Les volcans",
+    "Les avalanches"
+   ],
+   "explFaux": [
+    "Sismique.",
+    "Volcanique.",
+    "Montagne."
+   ],
+   "orale": "Liée à la fonte des glaces et à la dilatation thermique.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-025",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Qu'est-ce qu'un risque naturel ?",
+   "bonne": "Un aléa naturel (séisme, crue) menaçant des enjeux humains",
+   "faux": [
+    "Une panne de courant",
+    "Un accident de voiture",
+    "Une grève"
+   ],
+   "explFaux": [
+    "Technologique.",
+    "Humain.",
+    "Social."
+   ],
+   "orale": "Risque = Aléa × Vulnérabilité (enjeux).",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-026",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le principal gaz à effet de serre émis par les activités humaines ?",
+   "bonne": "Le dioxyde de carbone (CO₂)",
+   "faux": [
+    "Le dioxygène (O₂)",
+    "Le diazote (N₂)",
+    "L'hélium"
+   ],
+   "explFaux": [
+    "Respiration.",
+    "78 % de l'air.",
+    "Gaz rare."
+   ],
+   "orale": "Issu de la combustion des énergies fossiles.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-027",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel mot désigne la variété des espèces vivantes sur Terre ?",
+   "bonne": "La biodiversité",
+   "faux": [
+    "La démographie",
+    "L'urbanisation",
+    "La féodalité"
+   ],
+   "explFaux": [
+    "Population.",
+    "Villes.",
+    "Moyen Âge."
+   ],
+   "orale": "Essentielle à l'équilibre des écosystèmes.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-028",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle grande forêt tropicale est souvent appelée le « poumon de la Terre » ?",
+   "bonne": "L'Amazonie",
+   "faux": [
+    "La taïga",
+    "La forêt de Fontainebleau",
+    "La savane"
+   ],
+   "explFaux": [
+    "Forêt boréale.",
+    "France.",
+    "Afrique."
+   ],
+   "orale": "Située en Amérique du Sud (Brésil, Pérou…).",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-029",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Au Moyen Âge, comment appelle-t-on le paysan attaché à la terre d'un seigneur ?",
+   "bonne": "Un serf",
+   "faux": [
+    "Un suzerain",
+    "Un vassal",
+    "Un évêque"
+   ],
+   "explFaux": [
+    "Seigneur supérieur.",
+    "Chevalier lié par serment.",
+    "Clergé."
+   ],
+   "orale": "Il n'est pas libre de quitter la seigneurie.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-030",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Comment s'appelle le roi qui a fondé la dynastie capétienne en 987 ?",
+   "bonne": "Hugues Capet",
+   "faux": [
+    "Clovis",
+    "Charlemagne",
+    "François Ier"
+   ],
+   "explFaux": [
+    "Mérovingiens.",
+    "Carolingiens.",
+    "Valois."
+   ],
+   "orale": "Élu roi des Francs en 987.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-031",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel chevalier français a mené la bataille de Bouvines en 1214 ?",
+   "bonne": "Philippe Auguste",
+   "faux": [
+    "Louis XIV",
+    "Henri IV",
+    "Charles VII"
+   ],
+   "explFaux": [
+    "XVIIe.",
+    "XVIe.",
+    "XVe."
+   ],
+   "orale": "Grande victoire royale qui renforce l'autorité du roi.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-032",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle héroïne a aidé Charles VII à se faire sacrer à Reims en 1429 ?",
+   "bonne": "Jeanne d'Arc",
+   "faux": [
+    "Aliénor d'Aquitaine",
+    "Marie-Antoinette",
+    "Catherine de Médicis"
+   ],
+   "explFaux": [
+    "XIIe.",
+    "XVIIIe.",
+    "XVIe."
+   ],
+   "orale": "Pendant la guerre de Cent Ans.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-033",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle guerre a opposé la France et l'Angleterre au Moyen Âge ?",
+   "bonne": "La guerre de Cent Ans",
+   "faux": [
+    "La guerre de Trente Ans",
+    "La guerre de Sécession",
+    "La guerre froide"
+   ],
+   "explFaux": [
+    "XVIIe.",
+    "XIXe (USA).",
+    "XXe."
+   ],
+   "orale": "De 1337 à 1453.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-034",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Comment appelle-t-on un artiste de la Renaissance protégé par un prince riche ?",
+   "bonne": "Un artiste sous mécénat",
+   "faux": [
+    "Un serf",
+    "Un trouvère",
+    "Un conquistador"
+   ],
+   "explFaux": [
+    "Moyen Âge.",
+    "Moyen Âge.",
+    "Amérique."
+   ],
+   "orale": "François Ier fut le mécène de Léonard de Vinci.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-035",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le prénom du roi de France Henri IV ?",
+   "bonne": "Henri",
+   "faux": [
+    "Louis",
+    "François",
+    "Charles"
+   ],
+   "explFaux": [
+    "Autre roi.",
+    "Autre roi.",
+    "Autre roi."
+   ],
+   "orale": "Il signe l'édit de Nantes en 1598.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-036",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Que garantit l'édit de Nantes (1598) ?",
+   "bonne": "La liberté de culte aux protestants en France",
+   "faux": [
+    "La fin des impôts",
+    "La découverte de l'Amérique",
+    "L'abolition de la royauté"
+   ],
+   "explFaux": [
+    "Faux.",
+    "1492.",
+    "1792."
+   ],
+   "orale": "Met fin aux guerres de Religion.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-037",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel roi a révoqué l'édit de Nantes en 1685 ?",
+   "bonne": "Louis XIV",
+   "faux": [
+    "Henri IV",
+    "Louis XIII",
+    "Louis XVI"
+   ],
+   "explFaux": [
+    "Signataire.",
+    "Père.",
+    "Révolution."
+   ],
+   "orale": "Par l'édit de Fontainebleau.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-038",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Dans un système de développement durable, quels sont les 3 piliers ?",
+   "bonne": "Économique, social et environnemental",
+   "faux": [
+    "Militaire, religieux et agricole",
+    "Sportif, culturel et scolaire",
+    "Urbain, rural et maritime"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Répondre aux besoins actuels sans compromettre ceux des générations futures.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-039",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Qu'est-ce que l'agriculture vivrière ?",
+   "bonne": "Une agriculture destinée à nourrir la famille/population locale",
+   "faux": [
+    "Une agriculture destinée à l'exportation mondiale",
+    "Une agriculture sans eau",
+    "Une agriculture uniquement urbaine"
+   ],
+   "explFaux": [
+    "Commerciale.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Fréquente dans les pays en développement.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-040",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel continent connaît la plus forte croissance démographique actuelle ?",
+   "bonne": "L'Afrique",
+   "faux": [
+    "L'Europe",
+    "L'Asie de l'Est",
+    "L'Amérique du Nord"
+   ],
+   "explFaux": [
+    "Vieillissante.",
+    "Ralentie.",
+    "Modérée."
+   ],
+   "orale": "Population jeune et fécondité élevée.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-041",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce que la féodalité au Moyen Âge ?",
+   "bonne": "Un système de liens personnels entre suzerain et vassal autour d'un fief",
+   "faux": [
+    "Une démocratie directe",
+    "Un régime communiste",
+    "Une république marchande"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Le vassal jure fidélité (hommage) et reçoit une terre (fief).",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-042",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce que la « réserve » dans une seigneurie médiévale ?",
+   "bonne": "Les terres exploitées directement pour le seigneur",
+   "faux": [
+    "Les terres louées aux paysans",
+    "Une forêt interdite",
+    "Un impôt en argent"
+   ],
+   "explFaux": [
+    "Tenures.",
+    "Faux.",
+    "Taille/cens."
+   ],
+   "orale": "Les paysans y effectuent des corvées gratuites.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-043",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Que sont les « tenures » dans une seigneurie ?",
+   "bonne": "Les terres confiées aux paysans contre redevances",
+   "faux": [
+    "Les murs du château",
+    "Les armures des chevaliers",
+    "Les prières des moines"
+   ],
+   "explFaux": [
+    "Remparts.",
+    "Équipement.",
+    "Clergé."
+   ],
+   "orale": "En échange, les paysans paient le cens ou le champart.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-044",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la différence entre une église romane et une église gothique ?",
+   "bonne": "Le roman a des arcs en plein cintre (ronds), le gothique des arcs brisés (ogives)",
+   "faux": [
+    "Aucune différence",
+    "Le roman est en bois",
+    "Le gothique n'a pas de vitraux"
+   ],
+   "explFaux": [
+    "Faux.",
+    "En pierre.",
+    "Grands vitraux."
+   ],
+   "orale": "Le gothique est plus haut et plus lumineux.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-045",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce que l'humanisme à la Renaissance ?",
+   "bonne": "Un courant intellectuel qui place l'être humain au centre de la réflexion",
+   "faux": [
+    "Un mouvement contre l'écriture",
+    "Une guerre de religion",
+    "Une réforme fiscale"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Inspiré des auteurs de l'Antiquité (ex. Érasme, Rabelais).",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-046",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Qui a lancé la Réforme protestante en 1517 en Allemagne ?",
+   "bonne": "Martin Luther",
+   "faux": [
+    "Jean Calvin",
+    "François Ier",
+    "Charles Quint"
+   ],
+   "explFaux": [
+    "Genève.",
+    "Roi de France.",
+    "Empereur."
+   ],
+   "orale": "Avec ses 95 thèses critiquant l'Église catholique.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-047",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Comment appelle-t-on le massacre de protestants à Paris en août 1572 ?",
+   "bonne": "La Saint-Barthélemy",
+   "faux": [
+    "Les Vêpres siciliennes",
+    "La Terreur",
+    "La Fronde"
+   ],
+   "explFaux": [
+    "Sicile.",
+    "1793-1794.",
+    "XVIIe."
+   ],
+   "orale": "Épisode tragique des guerres de Religion.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-048",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel astronome a défendu l'héliocentrisme (la Terre tourne autour du Soleil) au XVIe siècle ?",
+   "bonne": "Nicolas Copernic",
+   "faux": [
+    "Ptolémée",
+    "Aristote",
+    "Newton"
+   ],
+   "explFaux": [
+    "Géocentrisme.",
+    "Antiquité.",
+    "Gravitation."
+   ],
+   "orale": "Confirmé ensuite par Galilée.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-049",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce que le « commerce triangulaire » ?",
+   "bonne": "Échanges entre Europe, Afrique (esclaves) et Amérique (sucre, café)",
+   "faux": [
+    "Commerce entre trois villes françaises",
+    "Échange de sel au Moyen Âge",
+    "Route de la soie"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Asie."
+   ],
+   "orale": "S'est intensifié aux XVIIe-XVIIIe siècles.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-050",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel empire amérindien est conquis par Hernán Cortés en 1521 ?",
+   "bonne": "L'Empire aztèque",
+   "faux": [
+    "L'Empire inca",
+    "L'Empire maya",
+    "L'Empire romain"
+   ],
+   "explFaux": [
+    "Pizarro (Pérou).",
+    "Antérieur.",
+    "Europe."
+   ],
+   "orale": "Au Mexique actuel (capitale Tenochtitlan).",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-051",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel empire amérindien est conquis par Francisco Pizarro en 1532 ?",
+   "bonne": "L'Empire inca",
+   "faux": [
+    "L'Empire aztèque",
+    "L'Empire égyptien",
+    "L'Empire ottoman"
+   ],
+   "explFaux": [
+    "Cortés.",
+    "Afrique.",
+    "Moyen-Orient."
+   ],
+   "orale": "Dans les Andes péruviennes.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-052",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "En quelle année Constantinople tombe-t-elle aux mains des Ottomans ?",
+   "bonne": "1453",
+   "faux": [
+    "1492",
+    "800",
+    "1099"
+   ],
+   "explFaux": [
+    "Amérique.",
+    "Charlemagne.",
+    "1re croisade."
+   ],
+   "orale": "Fin de l'Empire byzantin et date clé de la fin du Moyen Âge.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-053",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Qui dirigeait l'Empire ottoman lors de son apogée au XVIe siècle ?",
+   "bonne": "Soliman le Magnifique",
+   "faux": [
+    "Saladin",
+    "Charlemagne",
+    "Alexandre"
+   ],
+   "explFaux": [
+    "XIIe.",
+    "IXe.",
+    "Antiquité."
+   ],
+   "orale": "Allié de François Ier face à Charles Quint.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-054",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce qu'une croisade ?",
+   "bonne": "Une expédition militaire chrétienne vers la Terre sainte",
+   "faux": [
+    "Un voyage commercial en Chine",
+    "Une révolte paysanne",
+    "Un concours poétique"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Jacquerie.",
+    "Faux."
+   ],
+   "orale": "La première est lancée en 1095 par Urbain II.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-055",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce que l'Hégire (622) dans le calendrier musulman ?",
+   "bonne": "Le départ de Mahomet de La Mecque vers Médine",
+   "faux": [
+    "La chute de Constantinople",
+    "La naissance de Jésus",
+    "La construction de Versailles"
+   ],
+   "explFaux": [
+    "1453.",
+    "Ère chrétienne.",
+    "XVIIe."
+   ],
+   "orale": "Point de départ de l'ère musulmane.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-056",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la définition de la « transition démographique » ?",
+   "bonne": "Passage d'une forte natalité et mortalité à une faible natalité et mortalité",
+   "faux": [
+    "Migration vers les campagnes",
+    "Construction de barrages",
+    "Augmentation des séismes"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Elle explique l'explosion démographique récente.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-057",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce qu'un pays émergent (ex. Brésil, Inde) ?",
+   "bonne": "Un pays en développement connaissant une forte croissance économique",
+   "faux": [
+    "Un pays sans industrie",
+    "Un pays en guerre civile",
+    "Un pays très peu peuplé"
+   ],
+   "explFaux": [
+    "PMA.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Mais qui conserve souvent de fortes inégalités.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-058",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Que signifie l'acronyme « PMA » en géographie ?",
+   "bonne": "Pays les Moins Avancés",
+   "faux": [
+    "Pays des Montagnes Alpines",
+    "Population Mondiale Actuelle",
+    "Plan Maritime Africain"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Catégorie définie par l'ONU (faible revenu, faible IDH).",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-059",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel indicateur mesure la richesse moyenne produite par habitant dans un pays ?",
+   "bonne": "Le PIB par habitant",
+   "faux": [
+    "La densité",
+    "L'espérance de vie",
+    "Le taux de natalité"
+   ],
+   "explFaux": [
+    "Hab./km².",
+    "Santé.",
+    "Naissances."
+   ],
+   "orale": "Produit Intérieur Brut divisé par la population.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-060",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce que le « stress hydrique » ?",
+   "bonne": "Situation où les ressources en eau douce disponibles sont insuffisantes",
+   "faux": [
+    "Peur de la mer",
+    "Inondation majeure",
+    "Pollution sonore"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Excès d'eau.",
+    "Faux."
+   ],
+   "orale": "Seuil : moins de 1 700 m³ d'eau/an/hab.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-061",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le risque majeur lié à l'exploitation intensive des sols tropicaux ?",
+   "bonne": "La déforestation et l'érosion des sols",
+   "faux": [
+    "La glaciation",
+    "La hausse de la biodiversité",
+    "Le froid extrême"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Baisse.",
+    "Faux."
+   ],
+   "orale": "Ex. : déforestation en Amazonie pour l'élevage ou le soja.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-062",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel traité international adopté en 2015 vise à limiter le réchauffement climatique ?",
+   "bonne": "L'Accord de Paris (COP21)",
+   "faux": [
+    "Le traité de Versailles",
+    "Le traité de Verdun",
+    "L'édit de Nantes"
+   ],
+   "explFaux": [
+    "1919.",
+    "843.",
+    "1598."
+   ],
+   "orale": "Objectif : rester bien en dessous de +2 °C.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-063",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce qu'un « risque industriel / technologique » ?",
+   "bonne": "Danger lié aux activités humaines (usines chimiques, nucléaire)",
+   "faux": [
+    "Un cyclone",
+    "Un tsunami",
+    "Un volcan"
+   ],
+   "explFaux": [
+    "Naturel.",
+    "Naturel.",
+    "Naturel."
+   ],
+   "orale": "Ex. : explosion de l'usine AZF à Toulouse (2001).",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-064",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Comment appelle-t-on le fait de prévoir et limiter les dégâts d'un risque ?",
+   "bonne": "La prévention",
+   "faux": [
+    "La fatalité",
+    "La migration",
+    "La déforestation"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Plans d'alerte, normes parasismiques, digues.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-065",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle grande région du monde concentre le plus de consommateurs d'énergie fossile ?",
+   "bonne": "L'Amérique du Nord, l'Europe et l'Asie de l'Est",
+   "faux": [
+    "L'Antarctique",
+    "L'Afrique centrale",
+    "L'Océanie rurale"
+   ],
+   "explFaux": [
+    "Vide.",
+    "Faible.",
+    "Faible."
+   ],
+   "orale": "Pays développés et grandes puissances industrielles.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-066",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce que l'empreinte écologique ?",
+   "bonne": "La surface terrestre nécessaire pour produire ce qu'on consomme et absorber nos déchets",
+   "faux": [
+    "La taille d'un pied",
+    "Le nombre de forêts",
+    "La température moyenne"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "L'humanité consomme aujourd'hui plus que ce que la Terre régénère.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-067",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Qui dirige une monarchie absolue de droit divin en France ?",
+   "bonne": "Le roi, qui tient son pouvoir de Dieu seul",
+   "faux": [
+    "Un parlement élu",
+    "Un président",
+    "Le pape"
+   ],
+   "explFaux": [
+    "Monarchie parlementaire.",
+    "République.",
+    "Église."
+   ],
+   "orale": "Ex. : Louis XIV au XVIIe siècle.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-068",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel ministre de Louis XIV a développé les manufactures et le commerce ?",
+   "bonne": "Colbert",
+   "faux": [
+    "Richelieu",
+    "Mazarin",
+    "Sully"
+   ],
+   "explFaux": [
+    "Louis XIII.",
+    "Régence.",
+    "Henri IV."
+   ],
+   "orale": "Politique économique appelée le colbertisme / mercantilisme.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-069",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel ministre de Louis XIII a renforcé l'autorité royale face aux nobles ?",
+   "bonne": "Richelieu",
+   "faux": [
+    "Colbert",
+    "Turgot",
+    "Necker"
+   ],
+   "explFaux": [
+    "Louis XIV.",
+    "Louis XVI.",
+    "Louis XVI."
+   ],
+   "orale": "Le cardinal de Richelieu.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-070",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce que le « servage » ?",
+   "bonne": "Statut de paysan non libre attaché à une terre",
+   "faux": [
+    "Service militaire",
+    "Impôt sur le sel",
+    "Commerce maritime"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Gabelle.",
+    "Faux."
+   ],
+   "orale": "S'oppose au statut de vilain (paysan libre).",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-071",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Au Moyen Âge, comment appelle-t-on l'impôt sur le sel en France ?",
+   "bonne": "La gabelle",
+   "faux": [
+    "La dîme",
+    "La taille",
+    "La corvée"
+   ],
+   "explFaux": [
+    "Impôt à l'Église.",
+    "Impôt direct royal.",
+    "Travail gratuit."
+   ],
+   "orale": "Impôt très impopulaire sous l'Ancien Régime.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-072",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Au Moyen Âge, quel impôt (environ 10 % des récoltes) est versé à l'Église ?",
+   "bonne": "La dîme",
+   "faux": [
+    "La gabelle",
+    "Le cens",
+    "La taille"
+   ],
+   "explFaux": [
+    "Sel.",
+    "Seigneur.",
+    "Roi."
+   ],
+   "orale": "Finance le clergé et les œuvres charitables.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-073",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel savant italien du XVIIe siècle a observé les lunes de Jupiter avec une lunette ?",
+   "bonne": "Galilée",
+   "faux": [
+    "Copernic",
+    "Léonard de Vinci",
+    "Vésale"
+   ],
+   "explFaux": [
+    "XVIe.",
+    "XVe-XVIe.",
+    "Anatomie."
+   ],
+   "orale": "Condamné par l'Inquisition pour avoir soutenu l'héliocentrisme.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-074",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Comment appelle-t-on les grands royaumes d'Afrique de l'Ouest riches en or au Moyen Âge ?",
+   "bonne": "Le Mali et le Songhaï (et le Ghana)",
+   "faux": [
+    "L'Égypte pharaonique",
+    "Carthage",
+    "Les Incas"
+   ],
+   "explFaux": [
+    "Antiquité.",
+    "Antiquité.",
+    "Amérique."
+   ],
+   "orale": "Célèbres pour le roi Mansa Moussa.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-075",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel souverain du Mali fit un pèlerinage légendaire à La Mecque en 1324 ?",
+   "bonne": "Mansa Moussa",
+   "faux": [
+    "Saladin",
+    "Soliman",
+    "Charlemagne"
+   ],
+   "explFaux": [
+    "Égypte/Syrie.",
+    "Ottoman.",
+    "Europe."
+   ],
+   "orale": "Il distribua tellement d'or que sa valeur baissa en Égypte.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-076",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce qu'une « charte de franchise » au Moyen Âge ?",
+   "bonne": "Un document accordant des libertés et privilèges à une ville",
+   "faux": [
+    "Un traité de guerre",
+    "Un impôt royal",
+    "Un livre religieux"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Les villes franches se gouvernent en partie elles-mêmes.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-077",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle grande ligue commerciale dominait la mer Baltique au Moyen Âge ?",
+   "bonne": "La Hanse (Ligue hanséatique)",
+   "faux": [
+    "L'OTAN",
+    "L'ONU",
+    "La Ligue de Délos"
+   ],
+   "explFaux": [
+    "XXe.",
+    "XXe.",
+    "Antiquité."
+   ],
+   "orale": "Regroupait des villes comme Lübeck et Hambourg.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-078",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce que l'« exode rural » ?",
+   "bonne": "Le départ durable des habitants des campagnes vers les villes",
+   "faux": [
+    "Un voyage touristique",
+    "La construction de villages",
+    "La fermeture d'usines"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "S'est accéléré avec l'industrialisation.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-079",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce que le « développement durable » ?",
+   "bonne": "Un développement économiquement viable, socialement équitable et écologiquement tolérable",
+   "faux": [
+    "Une croissance illimitée",
+    "L'arrêt total de l'économie",
+    "La suppression des villes"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Concept défini dans le rapport Brundtland (1987).",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-080",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la différence entre un « migrant » et un « réfugié » ?",
+   "bonne": "Un réfugié fuit des persécutions ou une guerre (statut protégé)",
+   "faux": [
+    "Aucune",
+    "Un migrant fuit toujours un volcan",
+    "Un réfugié est un touriste"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Encadré par la convention de Genève de 1951.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-081",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "En quelle année le traité de Verdun partage-t-il l'Empire carolingien en trois ?",
+   "bonne": "843",
+   "faux": [
+    "800",
+    "987",
+    "1214"
+   ],
+   "explFaux": [
+    "Couronnement.",
+    "Hugues Capet.",
+    "Bouvines."
+   ],
+   "orale": "Entre les trois petits-fils de Charlemagne (Lothaire, Louis, Charles).",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-082",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel événement marque la fin du Moyen Âge français selon la chronologie scolaire ?",
+   "bonne": "1492 (ou 1453 selon les pays)",
+   "faux": [
+    "843",
+    "1610",
+    "1789"
+   ],
+   "explFaux": [
+    "Verdun.",
+    "Mort d'Henri IV.",
+    "Révolution."
+   ],
+   "orale": "Découverte de l'Amérique en 1492 / chute de Constantinople en 1453.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-083",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Qui a réalisé le premier voyage maritime direct entre l'Europe et l'Inde (1498) ?",
+   "bonne": "Vasco de Gama",
+   "faux": [
+    "Christophe Colomb",
+    "Magellan",
+    "Cortés"
+   ],
+   "explFaux": [
+    "Amérique.",
+    "Tour du monde.",
+    "Mexique."
+   ],
+   "orale": "Il contourne l'Afrique par le cap de Bonne-Espérance.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-084",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce que le « calvinisme » au XVIe siècle ?",
+   "bonne": "Un courant du protestantisme fondé par Jean Calvin",
+   "faux": [
+    "Une secte romaine",
+    "Un ordre de chevaliers",
+    "Une révolte paysanne"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Implanté à Genève, très influent en France (huguenots).",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-085",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce que la « Contre-Réforme » catholique ?",
+   "bonne": "La réponse de l'Église catholique (concile de Trente) face au protestantisme",
+   "faux": [
+    "Une guerre contre les Vikings",
+    "La création de l'imprimerie",
+    "L'abolition du pape"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Réaffirme les dogmes catholiques et réforme le clergé.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-086",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce que l'« art baroque » (XVIIe siècle) ?",
+   "bonne": "Un style artistique expressif, chargé et théâtral",
+   "faux": [
+    "Un style très sobre et vide",
+    "Un style antique égyptien",
+    "Un style futuriste"
+   ],
+   "explFaux": [
+    "Minimalisme.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Utilisé notamment par la Contre-Réforme catholique.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-087",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce que l'« édit de Fontainebleau » (1685) ?",
+   "bonne": "La révocation de l'édit de Nantes par Louis XIV",
+   "faux": [
+    "La signature de l'édit de Nantes",
+    "La création de Versailles",
+    "La fin de la guerre de Cent Ans"
+   ],
+   "explFaux": [
+    "1598.",
+    "Faux.",
+    "1453."
+   ],
+   "orale": "Il interdit le protestantisme en France et provoque l'exil des huguenots.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-088",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle grande révolte nobiliaire et parlementaire a marqué la jeunesse de Louis XIV ?",
+   "bonne": "La Fronde",
+   "faux": [
+    "La Jacquerie",
+    "La Commune",
+    "La Terreur"
+   ],
+   "explFaux": [
+    "XIVe.",
+    "1871.",
+    "1793."
+   ],
+   "orale": "De 1648 à 1653, elle l'a poussé à renforcer l'absolutisme.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-089",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel traité de 1529 ou paix de 1559 a mis fin aux guerres d'Italie ?",
+   "bonne": "Le traité du Cateau-Cambrésis (1559)",
+   "faux": [
+    "Le traité de Verdun",
+    "Le traité de Rome",
+    "Le traité de Maastricht"
+   ],
+   "explFaux": [
+    "843.",
+    "1957.",
+    "1992."
+   ],
+   "orale": "Met fin aux conflits entre Valois et Habsbourg en Italie.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-090",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce que le « mercantilisme » au XVIIe siècle ?",
+   "bonne": "Accumuler les métaux précieux en exportant plus qu'on n'importe",
+   "faux": [
+    "Supprimer tout commerce",
+    "Interdire les manufactures",
+    "Partager les terres"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Appliqué en France par Colbert.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-091",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle est la définition précise d'un « aléa » en géographie ?",
+   "bonne": "La probabilité qu'un phénomène dangereux se produise",
+   "faux": [
+    "Le nombre de morts",
+    "Le coût des réparations",
+    "La densité urbaine"
+   ],
+   "explFaux": [
+    "Bilan.",
+    "Coût.",
+    "Faux."
+   ],
+   "orale": "Ne devient un risque que s'il menace des enjeux humains.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-092",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce que la « vulnérabilité » d'une société face à un risque ?",
+   "bonne": "Le degré de fragilité et d'exposition des populations et des biens",
+   "faux": [
+    "La force du séisme",
+    "La hauteur de la montagne",
+    "La vitesse du vent"
+   ],
+   "explFaux": [
+    "Aléa.",
+    "Relief.",
+    "Aléa."
+   ],
+   "orale": "Les pays pauvres sont souvent plus vulnérables.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-093",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce que la « résilience » d'un territoire ?",
+   "bonne": "Sa capacité à surmonter une catastrophe et à se reconstruire",
+   "faux": [
+    "Son refus de construire",
+    "Son isolement total",
+    "Sa richesse minière"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Notion clé en gestion des risques.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-094",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle est la part approximative de l'eau salée dans l'hydrosphère terrestre ?",
+   "bonne": "97,5 %",
+   "faux": [
+    "50 %",
+    "25 %",
+    "10 %"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "L'eau douce ne représente qu'environ 2,5 %.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-095",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le secteur économique le plus consommateur d'eau douce dans le monde ?",
+   "bonne": "L'agriculture (environ 70 %)",
+   "faux": [
+    "L'industrie",
+    "L'usage domestique",
+    "Le tourisme"
+   ],
+   "explFaux": [
+    "≈ 20 %.",
+    "≈ 10 %.",
+    "Faible."
+   ],
+   "orale": "Principalement pour l'irrigation des cultures.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-096",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce que le « commerce équitable » ?",
+   "bonne": "Garantir une rémunération juste aux petits producteurs des pays du Sud",
+   "faux": [
+    "Vendre sans impôts",
+    "Exporter uniquement en avion",
+    "Interdire les banques"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Respecte des critères sociaux et environnementaux.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-097",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le nom du traité qui crée l'Organisation mondiale de la santé (OMS) ? (Non, l'année ?)",
+   "bonne": "1948",
+   "faux": [
+    "1919",
+    "1992",
+    "2015"
+   ],
+   "explFaux": [
+    "SDN.",
+    "Maastricht.",
+    "COP21."
+   ],
+   "orale": "Agence spécialisée de l'ONU fondée le 7 avril 1948.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-098",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce que la « géothermie » ?",
+   "bonne": "L'énergie issue de la chaleur interne de la Terre",
+   "faux": [
+    "L'énergie des vagues",
+    "L'énergie du vent",
+    "L'énergie du charbon"
+   ],
+   "explFaux": [
+    "Marémotrice.",
+    "Éolienne.",
+    "Fossile."
+   ],
+   "orale": "Énergie renouvelable utilisée pour le chauffage ou l'électricité.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-099",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce que la « biomasse » en tant que source d'énergie ?",
+   "bonne": "L'énergie issue de la matière organique (bois, biogaz, agrocarburants)",
+   "faux": [
+    "L'énergie nucléaire",
+    "L'énergie solaire pure",
+    "L'énergie des marées"
+   ],
+   "explFaux": [
+    "Uranium.",
+    "Photovoltaïque.",
+    "Marées."
+   ],
+   "orale": "Renouvelable si gérée durablement.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-100",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel pays d'Europe est un leader mondial de la géothermie grâce à son volcanisme ?",
+   "bonne": "L'Islande",
+   "faux": [
+    "La Belgique",
+    "Les Pays-Bas",
+    "L'Irlande"
+   ],
+   "explFaux": [
+    "Plat.",
+    "Plat.",
+    "Peu volcanique."
+   ],
+   "orale": "Presque tout son chauffage urbain est géothermique.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-101",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce que l'« indice de fécondité » ?",
+   "bonne": "Le nombre moyen d'enfants par femme en âge de procréer",
+   "faux": [
+    "Le nombre de morts par an",
+    "L'âge moyen de la population",
+    "Le nombre d'immigrés"
+   ],
+   "explFaux": [
+    "Mortalité.",
+    "Âge médian.",
+    "Migrations."
+   ],
+   "orale": "Seuil de renouvellement des générations ≈ 2,1 dans les pays développés.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-102",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Que signifie le « solde naturel » d'un pays ?",
+   "bonne": "La différence entre les naissances et les décès",
+   "faux": [
+    "La différence entre entrées et sorties",
+    "Le nombre de mariages",
+    "Le PIB moins les dettes"
+   ],
+   "explFaux": [
+    "Solde migratoire.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Positif si naissances > décès.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-103",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Que signifie le « solde migratoire » ?",
+   "bonne": "La différence entre les entrées (immigrés) et les sorties (émigrés)",
+   "faux": [
+    "Les naissances moins les décès",
+    "Le nombre de touristes",
+    "Les exportations moins importations"
+   ],
+   "explFaux": [
+    "Solde naturel.",
+    "Faux.",
+    "Balance commerciale."
+   ],
+   "orale": "S'ajoute au solde naturel pour la croissance démographique.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-104",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce que le « vieillissement démographique » ?",
+   "bonne": "L'augmentation de la part des personnes âgées dans la population",
+   "faux": [
+    "La baisse de l'espérance de vie",
+    "La hausse des naissances",
+    "La disparition des villes"
+   ],
+   "explFaux": [
+    "Contraire.",
+    "Contraire.",
+    "Faux."
+   ],
+   "orale": "Défi majeur en Europe et au Japon.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-105",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce que le « dividende démographique » ?",
+   "bonne": "Période où la part de la population en âge de travailler est maximale",
+   "faux": [
+    "Un impôt sur les naissances",
+    "Une crise alimentaire",
+    "La fin du commerce"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Opportunité économique si des emplois sont créés.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-106",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le nom du canal qui relie l'océan Atlantique au Pacifique ?",
+   "bonne": "Le canal de Panama",
+   "faux": [
+    "Le canal de Suez",
+    "Le canal du Midi",
+    "Le canal de Kiel"
+   ],
+   "explFaux": [
+    "Méditerranée/Mer Rouge.",
+    "France.",
+    "Allemagne."
+   ],
+   "orale": "Inauguré en 1914 en Amérique centrale.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-107",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel grand écrivain et médecin humaniste a prôné « Science sans conscience n'est que ruine de l'âme » ?",
+   "bonne": "François Rabelais",
+   "faux": [
+    "Montaigne",
+    "Érasme",
+    "Descartes"
+   ],
+   "explFaux": [
+    "Essais.",
+    "Éloge de la folie.",
+    "XVIIe."
+   ],
+   "orale": "Dans son roman « Pantagruel » (1532).",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-108",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel roi de France a été assassiné par Ravaillac en 1610 ?",
+   "bonne": "Henri IV",
+   "faux": [
+    "Henri III",
+    "Louis XIII",
+    "François II"
+   ],
+   "explFaux": [
+    "Jacques Clément (1589).",
+    "Mort naturelle.",
+    "Mort jeune."
+   ],
+   "orale": "Il avait mis fin aux guerres de Religion.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-109",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce que la « lettre de cachet » sous l'Ancien Régime ?",
+   "bonne": "Un ordre royal permettant d'emprisonner quelqu'un sans procès",
+   "faux": [
+    "Une lettre d'amour",
+    "Un diplôme universitaire",
+    "Une carte routière"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Symbole de l'arbitraire royal.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-110",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le nom du grand rassemblement d'évêques qui lance la Contre-Réforme (1545-1563) ?",
+   "bonne": "Le concile de Trente",
+   "faux": [
+    "Le concile de Nicée",
+    "Les états généraux",
+    "Le synode de Paris"
+   ],
+   "explFaux": [
+    "IVe siècle.",
+    "Politique.",
+    "Faux."
+   ],
+   "orale": "Fixe la doctrine catholique face à Luther et Calvin.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-111",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le sens du mot « schisme » en histoire religieuse ?",
+   "bonne": "Une séparation/rupture au sein d'une religion",
+   "faux": [
+    "Une prière",
+    "Un pèlerinage",
+    "Un temple"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Ex. : le schisme de 1054 entre catholiques et orthodoxes.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-112",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "En quelle année a lieu la séparation entre l'Église catholique de Rome et l'Église orthodoxe ?",
+   "bonne": "1054",
+   "faux": [
+    "800",
+    "1453",
+    "1517"
+   ],
+   "explFaux": [
+    "Charlemagne.",
+    "Constantinople.",
+    "Luther."
+   ],
+   "orale": "Grand schisme d'Orient.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-113",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Qui a écrit « Les Essais » au XVIe siècle, prônant la tolérance et l'esprit critique ?",
+   "bonne": "Michel de Montaigne",
+   "faux": [
+    "Rabelais",
+    "Ronsard",
+    "Molière"
+   ],
+   "explFaux": [
+    "Gargantua.",
+    "Pléiade.",
+    "XVIIe."
+   ],
+   "orale": "« Que sais-je ? » est sa devise.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-114",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le nom du courant de poètes français du XVIe siècle mené par Ronsard et Du Bellay ?",
+   "bonne": "La Pléiade",
+   "faux": [
+    "Le romantisme",
+    "Le réalisme",
+    "Le classicisme"
+   ],
+   "explFaux": [
+    "XIXe.",
+    "XIXe.",
+    "XVIIe."
+   ],
+   "orale": "Veulent enrichir la langue française.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-115",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le nom du traité qui partage le Nouveau Monde entre l'Espagne et le Portugal en 1494 ?",
+   "bonne": "Le traité de Tordesillas",
+   "faux": [
+    "Le traité de Verdun",
+    "Le traité de Nantes",
+    "Le traité de Westphalie"
+   ],
+   "explFaux": [
+    "843.",
+    "1598.",
+    "1648."
+   ],
+   "orale": "Trace un méridien de démarcation dans l'Atlantique.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-116",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce que l'« édit de Villers-Cotterêts » (1539) signé par François Ier ?",
+   "bonne": "Il impose le français à la place du latin dans les actes officiels",
+   "faux": [
+    "Il interdit les livres",
+    "Il crée Versailles",
+    "Il déclare la guerre à l'Espagne"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Étape décisive pour l'unité linguistique de la France.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-117",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce que la « révolution copernicienne » ?",
+   "bonne": "Le passage du géocentrisme à l'héliocentrisme",
+   "faux": [
+    "L'invention de la roue",
+    "La chute de Rome",
+    "La guerre de Cent Ans"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Remise en cause de la place de la Terre au centre de l'univers.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-118",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel navigateur italien a donné son nom au continent américain ?",
+   "bonne": "Amerigo Vespucci",
+   "faux": [
+    "Christophe Colomb",
+    "Marco Polo",
+    "Cabot"
+   ],
+   "explFaux": [
+    "Colombie.",
+    "Asie.",
+    "Canada."
+   ],
+   "orale": "Il comprend qu'il s'agit d'un « Nouveau Monde » distinct de l'Asie.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-119",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce qu'une « bulle pontificale » au Moyen Âge et à la Renaissance ?",
+   "bonne": "Un document officiel scellé émanant du pape",
+   "faux": [
+    "Une bulle de savon",
+    "Un impôt paysan",
+    "Un navire de guerre"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Sert à publier des décisions religieuses majeures.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-5E-120",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce que l'« agriculture intensive » ?",
+   "bonne": "Agriculture cherchant des rendements très élevés via engrais, machines et irrigation",
+   "faux": [
+    "Agriculture sans machine",
+    "Simple cueillette",
+    "Jardinage de balcon"
+   ],
+   "explFaux": [
+    "Extensif.",
+    "Préhistoire.",
+    "Faux."
+   ],
+   "orale": "Peut entraîner des pollutions (nitrates, pesticides) si mal maîtrisée.",
+   "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
+   "niveau": "5ème"
   }
  ]
 };

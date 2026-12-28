@@ -8,6 +8,8 @@
     "start": "next start",
     "test": "vitest run",
     "typecheck": "tsc --noEmit",
+    "trivial": "tsx scripts/regenerer-trivial.ts",
+    "import:trivial": "tsx scripts/importer-trivial.ts",
     "seed:roles": "tsx scripts/seed-roles.ts",
     "sim:bataille": "tsx scripts/simuler-bataille.ts",
     "sim:biomes": "tsx scripts/simuler-biomes.ts",

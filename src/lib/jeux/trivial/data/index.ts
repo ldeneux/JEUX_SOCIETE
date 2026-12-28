@@ -1,0 +1,11 @@
+/** Généré par scripts/regenerer-trivial.ts : ne pas modifier à la main. */
+import type { Banque } from '../banque';
+import { BANQUE_BASKET } from './basket';
+import { BANQUE_CLASSIQUE } from './classique';
+import { BANQUE_COLLEGE } from './college';
+import { BANQUE_ECO_PLANETE } from './eco-planete';
+import { BANQUE_NATATION } from './natation';
+import { BANQUE_NOEL } from './noel';
+
+export { BANQUE_BASKET, BANQUE_CLASSIQUE, BANQUE_COLLEGE, BANQUE_ECO_PLANETE, BANQUE_NATATION, BANQUE_NOEL };
+export const BANQUES: Record<string, Banque> = { 'basket': BANQUE_BASKET, 'classique': BANQUE_CLASSIQUE, 'college': BANQUE_COLLEGE, 'eco-planete': BANQUE_ECO_PLANETE, 'natation': BANQUE_NATATION, 'noel': BANQUE_NOEL };

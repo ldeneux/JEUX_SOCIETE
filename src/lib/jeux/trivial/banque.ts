@@ -3,12 +3,7 @@
  * Une question porte la bonne réponse et trois mauvaises, chacune avec sa ligne d'explication ; l'ordre des choix est mélangé à chaque tirage.
  */
 import { LIBELLE_TRANCHE, TRANCHES, type Tranche } from './config';
-import { BANQUE_CLASSIQUE } from './data/classique';
-import { BANQUE_BASKET } from './data/basket';
-import { BANQUE_ECO_PLANETE } from './data/eco-planete';
-import { BANQUE_NOEL } from './data/noel';
-import { BANQUE_NATATION } from './data/natation';
-import { BANQUE_COLLEGE } from './data/college';
+import { BANQUE_CLASSIQUE, BANQUES } from './data';
 
 export interface ThemeTr { id: string; nom: string; emoji?: string; couleur?: string; image?: string }
 export interface QuestionTr {
@@ -39,8 +34,8 @@ export const banqueActive = (): Banque => active;
 export const utiliserBanque = (b: Banque): void => { active = b; };
 export const banqueParDefaut = (): Banque => BANQUE_CLASSIQUE;
 
-/** Une ligne par édition disponible. Pour en activer une : importer sa banque et l'ajouter ici. */
-export const BANQUES: Record<string, Banque> = { classique: BANQUE_CLASSIQUE, basket: BANQUE_BASKET, 'eco-planete': BANQUE_ECO_PLANETE, noel: BANQUE_NOEL, natation: BANQUE_NATATION, college: BANQUE_COLLEGE };
+/** Liste générée à partir des lots (npm run trivial). */
+export { BANQUES };
 /** Une édition n'est jouable que si sa banque contient au moins une question. */
 export const editionJouable = (code: string): boolean => !!BANQUES[code]?.questions.length;
 
