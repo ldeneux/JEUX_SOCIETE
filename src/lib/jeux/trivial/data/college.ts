@@ -27866,6 +27866,2886 @@ export const BANQUE_COLLEGE: Banque = {
    "orale": "Peut entraîner des pollutions (nitrates, pesticides) si mal maîtrisée.",
    "detail": "Édition Collège (5E) — Histoire-Géographie (5e)",
    "niveau": "5ème"
+  },
+  {
+   "id": "COL-HGO-4E-001",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "En quelle année a débuté la Révolution française ?",
+   "bonne": "1789",
+   "faux": [
+    "1799",
+    "1815",
+    "1848"
+   ],
+   "explFaux": [
+    "Consulat/Napoléon.",
+    "Waterloo.",
+    "IIe République."
+   ],
+   "orale": "Prise de la Bastille le 14 juillet 1789.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-002",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel événement symbolique a eu lieu le 14 juillet 1789 à Paris ?",
+   "bonne": "La prise de la Bastille",
+   "faux": [
+    "La mort de Louis XVI",
+    "Le sacre de Napoléon",
+    "L'appel du 18 Juin"
+   ],
+   "explFaux": [
+    "1793.",
+    "1804.",
+    "1940."
+   ],
+   "orale": "Forteresse royale perçue comme un symbole de l'absolutisme.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-003",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel texte fondamental est adopté le 26 août 1789 ?",
+   "bonne": "La Déclaration des droits de l'homme et du citoyen (DDHC)",
+   "faux": [
+    "Le Code civil",
+    "L'édit de Nantes",
+    "La Charte de l'ONU"
+   ],
+   "explFaux": [
+    "1804.",
+    "1598.",
+    "1945."
+   ],
+   "orale": "Proclame la liberté, l'égalité et la souveraineté nationale.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-004",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel roi de France a été guillotiné en janvier 1793 ?",
+   "bonne": "Louis XVI",
+   "faux": [
+    "Louis XIV",
+    "Henri IV",
+    "Charles X"
+   ],
+   "explFaux": [
+    "Roi-Soleil.",
+    "XVIe siècle.",
+    "1830."
+   ],
+   "orale": "Suite à la proclamation de la République en septembre 1792.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-005",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Qui est devenu empereur des Français en 1804 ?",
+   "bonne": "Napoléon Bonaparte",
+   "faux": [
+    "Robespierre",
+    "La Fayette",
+    "Louis XVIII"
+   ],
+   "explFaux": [
+    "Révolution.",
+    "Général/homme politique.",
+    "Restauration."
+   ],
+   "orale": "Sacre à Notre-Dame de Paris.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-006",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "En quelle année l'esclavage a-t-il été définitivement aboli en France ?",
+   "bonne": "1848",
+   "faux": [
+    "1789",
+    "1815",
+    "1905"
+   ],
+   "explFaux": [
+    "DDHC.",
+    "Congrès de Vienne.",
+    "Laïcité."
+   ],
+   "orale": "Décret de Victor Schœlcher sous la IIe République.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-007",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle loi française a instauré la séparation des Églises et de l'État ?",
+   "bonne": "La loi de 1905",
+   "faux": [
+    "La loi de 1881",
+    "La loi de 1789",
+    "La loi de 1945"
+   ],
+   "explFaux": [
+    "Liberté de la presse.",
+    "Révolution.",
+    "Sécurité sociale."
+   ],
+   "orale": "Fondement de la laïcité en France.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-008",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Qui a rendu l'école primaire gratuite, laïque et obligatoire en France (1881-1882) ?",
+   "bonne": "Jules Ferry",
+   "faux": [
+    "Victor Hugo",
+    "Jean Jaurès",
+    "Georges Clemenceau"
+   ],
+   "explFaux": [
+    "Écrivain.",
+    "Socialiste.",
+    "Première Guerre mondiale."
+   ],
+   "orale": "Lois scolaires de la IIIe République.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-009",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle source d'énergie a déclenché la première révolution industrielle au XVIIIe siècle ?",
+   "bonne": "Le charbon (machine à vapeur)",
+   "faux": [
+    "L'énergie solaire",
+    "Le nucléaire",
+    "L'éolien"
+   ],
+   "explFaux": [
+    "Moderne.",
+    "XXe siècle.",
+    "Moderne."
+   ],
+   "orale": "James Watt perfectionne la machine à vapeur.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-010",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Dans quel type de lieu travaillaient les ouvriers au XIXe siècle ?",
+   "bonne": "L'usine (et la manufacture)",
+   "faux": [
+    "La seigneurie",
+    "Le monastère",
+    "L'agora"
+   ],
+   "explFaux": [
+    "Moyen Âge.",
+    "Moyen Âge.",
+    "Antiquité."
+   ],
+   "orale": "Concentration des machines et de la main-d'œuvre.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-011",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel moyen de transport s'est développé massivement au XIXe siècle ?",
+   "bonne": "Le chemin de fer",
+   "faux": [
+    "La fusée",
+    "Le TGV",
+    "L'avion supersonique"
+   ],
+   "explFaux": [
+    "XXe siècle.",
+    "Fin XXe.",
+    "XXe siècle."
+   ],
+   "orale": "Premières lignes dès les années 1820-1830.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-012",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle grande ville française est devenue la première métropole mondiale ?",
+   "bonne": "Paris",
+   "faux": [
+    "Lyon",
+    "Marseille",
+    "Lille"
+   ],
+   "explFaux": [
+    "2e pôle.",
+    "Grand port.",
+    "Nord."
+   ],
+   "orale": "Capitale politique, économique et culturelle.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-013",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Qu'est-ce qu'une « métropole » en géographie ?",
+   "bonne": "Une grande ville concentrant pouvoirs, services et population",
+   "faux": [
+    "Un petit village de montagne",
+    "Un désert",
+    "Une île inhabitée"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Ex. : Paris, Londres, Tokyo, New York.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-014",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel pays européen a connu une forte colonisation en Afrique de l'Ouest et du Nord ?",
+   "bonne": "La France",
+   "faux": [
+    "La Suède",
+    "La Suisse",
+    "L'Islande"
+   ],
+   "explFaux": [
+    "Pas d'empire majeur.",
+    "Neutre.",
+    "Faux."
+   ],
+   "orale": "Empire colonial français aux XIXe-XXe siècles.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-015",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le nom du philosophe des Lumières auteur de « Candide » ?",
+   "bonne": "Voltaire",
+   "faux": [
+    "Rousseau",
+    "Montesquieu",
+    "Diderot"
+   ],
+   "explFaux": [
+    "Du Contrat social.",
+    "De l'esprit des lois.",
+    "Encyclopédie."
+   ],
+   "orale": "Critique l'intolérance et le fanatisme.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-016",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel philosophe des Lumières a écrit « Du Contrat social » ?",
+   "bonne": "Jean-Jacques Rousseau",
+   "faux": [
+    "Voltaire",
+    "Buffon",
+    "Condorcet"
+   ],
+   "explFaux": [
+    "Candide.",
+    "Naturaliste.",
+    "Éducation."
+   ],
+   "orale": "Défend la souveraineté du peuple.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-017",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel philosophe des Lumières a théorisé la séparation des pouvoirs ?",
+   "bonne": "Montesquieu",
+   "faux": [
+    "Voltaire",
+    "Rousseau",
+    "D'Alembert"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Encyclopédie."
+   ],
+   "orale": "Législatif, exécutif et judiciaire.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-018",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Comment s'appelle l'ouvrage collectif majeur des Lumières dirigé par Diderot et d'Alembert ?",
+   "bonne": "L'Encyclopédie",
+   "faux": [
+    "Le Code civil",
+    "La Bible",
+    "Le Capital"
+   ],
+   "explFaux": [
+    "Droit.",
+    "Religion.",
+    "Marx."
+   ],
+   "orale": "Diffuse les savoirs scientifiques et philosophiques.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-019",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Dans la société d'Ancien Régime, quel ordre représentait environ 98 % de la population ?",
+   "bonne": "Le Tiers État",
+   "faux": [
+    "La noblesse",
+    "Le clergé",
+    "La cour"
+   ],
+   "explFaux": [
+    "2e ordre.",
+    "1er ordre.",
+    "Faux."
+   ],
+   "orale": "Paysans, artisans, bourgeois, sans privilèges.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-020",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle assemblée est convoquée en mai 1789 pour résoudre la crise financière ?",
+   "bonne": "Les États généraux",
+   "faux": [
+    "Le Parlement européen",
+    "L'Assemblée nationale",
+    "Le Sénat"
+   ],
+   "explFaux": [
+    "XXe.",
+    "Issue du serment.",
+    "Chambre haute."
+   ],
+   "orale": "Réunit clergé, noblesse et Tiers État.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-021",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel serment prêtent les députés du Tiers État en juin 1789 ?",
+   "bonne": "Le serment du Jeu de paume",
+   "faux": [
+    "Le serment de Strasbourg",
+    "Le serment d'allégeance",
+    "Le serment olympique"
+   ],
+   "explFaux": [
+    "IXe.",
+    "Faux.",
+    "Sport."
+   ],
+   "orale": "S'engagent à ne pas se séparer avant d'avoir donné une Constitution.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-022",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel événement marque la fin du Premier Empire de Napoléon en 1815 ?",
+   "bonne": "La bataille de Waterloo",
+   "faux": [
+    "Austerlitz",
+    "Valmy",
+    "Marignan"
+   ],
+   "explFaux": [
+    "Victoire (1805).",
+    "1792.",
+    "1515."
+   ],
+   "orale": "Défaite face à la coalition européenne.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-023",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel régime politique succède à la chute du Second Empire en 1870 ?",
+   "bonne": "La Troisième République",
+   "faux": [
+    "La monarchie absolue",
+    "Le Consulat",
+    "La Ire République"
+   ],
+   "explFaux": [
+    "Ancien Régime.",
+    "1799.",
+    "1792."
+   ],
+   "orale": "Elle durera jusqu'en 1940.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-024",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel continent est le plus urbanisé au monde aujourd'hui ?",
+   "bonne": "L'Amérique du Nord (et l'Amérique latine)",
+   "faux": [
+    "L'Afrique subsaharienne",
+    "L'Asie du Sud",
+    "L'Océanie rurale"
+   ],
+   "explFaux": [
+    "Moins urbanisée.",
+    "Plus rurale.",
+    "Faux."
+   ],
+   "orale": "Plus de 80 % de citadins en Amérique du Nord.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-025",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Qu'est-ce que la « mondialisation » ?",
+   "bonne": "L'intensification des échanges de biens, capitaux, personnes et idées à l'échelle mondiale",
+   "faux": [
+    "La fermeture des frontières",
+    "La fin du commerce",
+    "Le retour au troc"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Favorisée par les transports et le numérique.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-026",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel type de port joue un rôle clé dans la mondialisation maritime ?",
+   "bonne": "Le port à conteneurs (ex. Rotterdam, Shanghai)",
+   "faux": [
+    "Le port de pêche artisanal",
+    "Le port fluvial isolé",
+    "Le port gelé"
+   ],
+   "explFaux": [
+    "Local.",
+    "Limité.",
+    "Inactif."
+   ],
+   "orale": "Standardisation du transport maritime.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-027",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quelle ville américaine est un centre financier mondial majeur ?",
+   "bonne": "New York (Wall Street)",
+   "faux": [
+    "Anchorage",
+    "Honolulu",
+    "Denver"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Capitale économique et financière mondiale.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-028",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel pays asiatique est surnommé « l'atelier du monde » ?",
+   "bonne": "La Chine",
+   "faux": [
+    "La Mongolie",
+    "Le Népal",
+    "Le Bhoutan"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Première puissance manufacturière mondiale.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-029",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Comment appelle-t-on un quartier d'affaires moderne (ex. La Défense) ?",
+   "bonne": "Un CBD (Central Business District)",
+   "faux": [
+    "Une friche",
+    "Un bidonville",
+    "Une zone agricole"
+   ],
+   "explFaux": [
+    "Friche.",
+    "Habitat précaire.",
+    "Campagne."
+   ],
+   "orale": "Concentration de gratte-ciel, banques et sièges sociaux.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-030",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel est le nom du suffrage universel qui accorde le droit de vote à tous les citoyens adultes ?",
+   "bonne": "Le suffrage universel",
+   "faux": [
+    "Le suffrage censitaire",
+    "Le vote par tirage au sort",
+    "Le vote des nobles"
+   ],
+   "explFaux": [
+    "Selon l'impôt.",
+    "Faux.",
+    "Privilège."
+   ],
+   "orale": "En France, suffrage universel masculin en 1848, féminin en 1944.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-031",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "En quelle année les femmes ont-elles obtenu le droit de vote en France ?",
+   "bonne": "1944",
+   "faux": [
+    "1789",
+    "1848",
+    "1905"
+   ],
+   "explFaux": [
+    "Non accordé.",
+    "Hommes seuls.",
+    "Laïcité."
+   ],
+   "orale": "Ordonnance du 21 avril 1944 (premier vote en 1945).",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-032",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel journaliste et écrivain a publié « J'accuse… ! » en 1898 dans l'affaire Dreyfus ?",
+   "bonne": "Émile Zola",
+   "faux": [
+    "Victor Hugo",
+    "Gustave Flaubert",
+    "Guy de Maupassant"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Madame Bovary.",
+    "Nouvelles."
+   ],
+   "orale": "Dénonce l'erreur judiciaire et l'antisémitisme.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-033",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel mouvement politique défend les droits des travailleurs au XIXe siècle ?",
+   "bonne": "Le socialisme / syndicalisme",
+   "faux": [
+    "L'absolutisme",
+    "La féodalité",
+    "Le mercantilisme"
+   ],
+   "explFaux": [
+    "Ancien Régime.",
+    "Moyen Âge.",
+    "XVIIe."
+   ],
+   "orale": "Naissance des bourses du travail et des syndicats.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-034",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Qu'est-ce que l'« exode urbain » ou la « périurbanisation » ?",
+   "bonne": "L'étalement des villes vers les communes rurales voisines",
+   "faux": [
+    "La disparition des routes",
+    "Le retour au Moyen Âge",
+    "La fonte des glaciers"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Développement des maisons individuelles et des navettes.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-035",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel pays est l'un des principaux acteurs du tourisme mondial ?",
+   "bonne": "La France",
+   "faux": [
+    "L'Antarctique",
+    "Le Groenland",
+    "La Somalie"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Première destination touristique mondiale en nombre de visiteurs.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-036",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Qu'est-ce qu'une « firme transnationale » (FTN) ?",
+   "bonne": "Une grande entreprise implantée dans plusieurs pays",
+   "faux": [
+    "Une épicerie de quartier",
+    "Une association caritative",
+    "Un ministère"
+   ],
+   "explFaux": [
+    "Local.",
+    "ONG.",
+    "État."
+   ],
+   "orale": "Organise sa production à l'échelle mondiale.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-037",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel océan concentre aujourd'hui le plus intense trafic maritime commercial ?",
+   "bonne": "L'océan Pacifique (et l'Atlantique/Indien)",
+   "faux": [
+    "L'océan Arctique",
+    "La mer Morte",
+    "La mer Caspienne"
+   ],
+   "explFaux": [
+    "Glacé.",
+    "Lac salé.",
+    "Lac."
+   ],
+   "orale": "Axe majeur entre l'Asie et l'Amérique du Nord.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-038",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Qu'est-ce que le « e-commerce » ?",
+   "bonne": "Le commerce de biens et services via Internet",
+   "faux": [
+    "Le commerce de charbon",
+    "Le troc agricole",
+    "La vente aux enchères sur place"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Transforme la logistique et la consommation.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-039",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Quel événement révolutionne la communication au XIXe siècle avant Internet ?",
+   "bonne": "Le télégraphe (puis le téléphone)",
+   "faux": [
+    "Le pigeon voyageur seul",
+    "La presse manuscrite",
+    "Le tam-tam"
+   ],
+   "explFaux": [
+    "Ancien.",
+    "Moyen Âge.",
+    "Faux."
+   ],
+   "orale": "Transmission quasi instantanée des messages.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-040",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 1,
+   "question": "Dans une ville mondiale, qu'est-ce qu'un « hub » aérien ?",
+   "bonne": "Un grand aéroport de correspondance international",
+   "faux": [
+    "Une gare de tramway",
+    "Un parking souterrain",
+    "Un musée"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Relie les métropoles entre elles.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-041",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce que la « nuit du 4 août 1789 » ?",
+   "bonne": "L'abolition des privilèges et des droits féodaux",
+   "faux": [
+    "La proclamation de l'Empire",
+    "La prise des Tuileries",
+    "La paix de Versailles"
+   ],
+   "explFaux": [
+    "1804.",
+    "1792.",
+    "1919."
+   ],
+   "orale": "Met fin à la société d'ordres.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-042",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Comment appelle-t-on la période de répression révolutionnaire en 1793-1794 ?",
+   "bonne": "La Terreur",
+   "faux": [
+    "La Restauration",
+    "La Belle Époque",
+    "Les Cent-Jours"
+   ],
+   "explFaux": [
+    "1814-1830.",
+    "Fin XIXe-1914.",
+    "1815."
+   ],
+   "orale": "Marquée par le Comité de salut public et Robespierre.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-043",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel coup d'État met fin au Directoire en novembre 1799 ?",
+   "bonne": "Le 18 Brumaire (Napoléon Bonaparte)",
+   "faux": [
+    "Le 9 Thermidor",
+    "Le 14 Juillet",
+    "Le 2 Décembre"
+   ],
+   "explFaux": [
+    "Chute de Robespierre.",
+    "Révolution.",
+    "Coup d'État de Louis-Napoléon."
+   ],
+   "orale": "Instauration du Consulat.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-044",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce que le « Code civil » (1804) ?",
+   "bonne": "L'unification des lois civiles en France sous Napoléon",
+   "faux": [
+    "Un recueil de poèmes",
+    "Un traité militaire",
+    "Un impôt foncier"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Toujours la base du droit civil français.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-045",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "En quelle année a eu lieu la « révolution des Trois Glorieuses » ?",
+   "bonne": "1830",
+   "faux": [
+    "1789",
+    "1848",
+    "1871"
+   ],
+   "explFaux": [
+    "Révolution.",
+    "IIe République.",
+    "Commune de Paris."
+   ],
+   "orale": "Renverse Charles X et installe Louis-Philippe.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-046",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce que la « Commune de Paris » (1871) ?",
+   "bonne": "Une insurrection révolutionnaire et socialiste à Paris après la défaite de 1870",
+   "faux": [
+    "Un jumelage de villes",
+    "Une loi municipale",
+    "Un festival"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Sévèrement réprimée pendant la Semaine sanglante.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-047",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce que le « suffrage censitaire » ?",
+   "bonne": "Le droit de vote réservé aux citoyens payant un certain niveau d'impôt",
+   "faux": [
+    "Le vote de tous les citoyens",
+    "Le vote des femmes seules",
+    "Le vote obligatoire"
+   ],
+   "explFaux": [
+    "Universel.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "En vigueur en France sous la Restauration et la monarchie de Juillet.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-048",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qui a dirigé l'abolition de l'esclavage en 1848 en France ?",
+   "bonne": "Victor Schœlcher",
+   "faux": [
+    "Napoléon Ier",
+    "Jules Ferry",
+    "Napoleon III"
+   ],
+   "explFaux": [
+    "Rétabli en 1802.",
+    "Écoles.",
+    "IIe Empire."
+   ],
+   "orale": "Sous-secrétaire d'État à la Marine et aux Colonies.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-049",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce que la « question sociale » au XIXe siècle ?",
+   "bonne": "Les conditions de vie et de travail difficiles du prolétariat ouvrier",
+   "faux": [
+    "Un débat sur les langues",
+    "Une crise agricole antique",
+    "Un problème de navigation"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Suscité par l'industrialisation rapide.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-050",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce que le « paternalisme » patronal au XIXe siècle ?",
+   "bonne": "Encadrement social des ouvriers par le patron (logements, écoles, caisses)",
+   "faux": [
+    "Grève générale",
+    "Nationalisation",
+    "Travail des enfants interdit dès 1800"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Ex. : cités ouvrières de Schneider au Creusot.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-051",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce que la « colonisation » au XIXe siècle ?",
+   "bonne": "La domination politique, économique et culturelle d'un territoire par une puissance étrangère",
+   "faux": [
+    "L'exploration spatiale",
+    "La création d'un parc naturel",
+    "Un accord commercial libre"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Justifiée alors par une prétendue « mission civilisatrice ».",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-052",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle conférence internationale (1884-1885) organise le partage de l'Afrique ?",
+   "bonne": "La conférence de Berlin",
+   "faux": [
+    "La conférence de Yalta",
+    "Le traité de Versailles",
+    "La COP21"
+   ],
+   "explFaux": [
+    "1945.",
+    "1919.",
+    "2015."
+   ],
+   "orale": "Entre puissances européennes.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-053",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce qu'une « ville globale » (ou ville mondiale) ?",
+   "bonne": "Une métropole exerçant un rayonnement économique, financier et culturel planétaire",
+   "faux": [
+    "Une ville isolée",
+    "Une capitale historique sans économie",
+    "Un village"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Ex. : Londres, New York, Tokyo, Paris.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-054",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce que la « Division Internationale du Travail » (DIT) ?",
+   "bonne": "Répartition mondiale des étapes de production selon les avantages des territoires",
+   "faux": [
+    "Interdiction d'exporter",
+    "Partage des fuseaux horaires",
+    "Syndicat mondial"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Ex. : conception dans les pays riches, assemblage en Asie.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-055",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce qu'une « ZES » ou « zone franche » ?",
+   "bonne": "Un espace bénéficiant d'avantages fiscaux et douaniers pour attirer les FTN",
+   "faux": [
+    "Une réserve naturelle",
+    "Un désert",
+    "Une zone militaire interdite"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Fréquente dans les ports et pays émergents.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-056",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce que la « gentrification » ?",
+   "bonne": "La transformation d'un quartier populaire par l'arrivée de populations plus aisées",
+   "faux": [
+    "La construction d'autoroutes",
+    "La désertification",
+    "La ruralisation"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Entraîne hausse des loyers et parfois éviction des anciens habitants.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-057",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce qu'un « bidonville » (ou favela, slum) ?",
+   "bonne": "Un quartier d'habitat précaire et informel en périphérie des grandes villes",
+   "faux": [
+    "Un centre d'affaires",
+    "Un campus",
+    "Un quartier historique"
+   ],
+   "explFaux": [
+    "CBD.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Témoigne des inégalités urbaines, surtout au Sud.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-058",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le rôle des « flux immatériels » dans la mondialisation ?",
+   "bonne": "Circulation des données, capitaux, informations et brevets",
+   "faux": [
+    "Transport de conteneurs",
+    "Déplacement des touristes",
+    "Exportation de blé"
+   ],
+   "explFaux": [
+    "Matériels.",
+    "Matériels.",
+    "Matériels."
+   ],
+   "orale": "Flux matériels = marchandises/personnes.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-059",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle grande organisation internationale régule le commerce mondial ?",
+   "bonne": "L'OMC (Organisation mondiale du commerce)",
+   "faux": [
+    "L'UNESCO",
+    "L'OMS",
+    "La FIFA"
+   ],
+   "explFaux": [
+    "Culture.",
+    "Santé.",
+    "Sport."
+   ],
+   "orale": "Créée en 1995.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-060",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce que le « protectionnisme » ?",
+   "bonne": "Protéger l'économie nationale par des droits de douane ou quotas",
+   "faux": [
+    "Supprimer toutes les taxes",
+    "Interdire la monnaie",
+    "Subventionner l'étranger"
+   ],
+   "explFaux": [
+    "Libre-échange.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "S'oppose au libre-échange.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-061",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce que la « révolution agricole » du XVIIIe-XIXe siècle ?",
+   "bonne": "Modernisation des techniques (assolement, machines, engrais) augmentant les rendements",
+   "faux": [
+    "Retour à la chasse",
+    "Suppression des champs",
+    "Cultures uniquement en serre"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Libère de la main-d'œuvre pour les usines.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-062",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel inventeur a déposé le brevet de la machine à vapeur perfectionnée ?",
+   "bonne": "James Watt",
+   "faux": [
+    "Thomas Edison",
+    "Louis Pasteur",
+    "Gustave Eiffel"
+   ],
+   "explFaux": [
+    "Électricité.",
+    "Vaccins.",
+    "Métallurgie."
+   ],
+   "orale": "Moteur clé de la première révolution industrielle.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-063",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce que le « taylorisme » / « fordisme » ?",
+   "bonne": "Organisation scientifique du travail et travail à la chaîne (production de masse)",
+   "faux": [
+    "Artisanat individuel",
+    "Télétravail",
+    "Agriculture bio"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Début du XXe siècle.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-064",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce que l'« affaire Dreyfus » (1894-1906) ?",
+   "bonne": "Scandale politico-judiciaire révélant les fractures de la IIIe République",
+   "faux": [
+    "Guerre coloniale",
+    "Crise boursière",
+    "Révolution russe"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Alfred Dreyfus est finalement innocenté et réhabilité.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-065",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel écrivain a écrit « Germinal » (1885) sur les mineurs du Nord ?",
+   "bonne": "Émile Zola",
+   "faux": [
+    "Victor Hugo",
+    "Honoré de Balzac",
+    "Stendhal"
+   ],
+   "explFaux": [
+    "Les Misérables.",
+    "La Comédie humaine.",
+    "Le Rouge et le Noir."
+   ],
+   "orale": "Roman naturaliste dénonçant la condition ouvrière.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-066",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel événement marque l'entrée de la France dans la IIe République ?",
+   "bonne": "La révolution de février 1848",
+   "faux": [
+    "La prise de la Bastille",
+    "Waterloo",
+    "L'armistice de 1918"
+   ],
+   "explFaux": [
+    "1789.",
+    "1815.",
+    "1918."
+   ],
+   "orale": "Abolition de l'esclavage et suffrage universel masculin.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-067",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce que la « Belle Époque » ?",
+   "bonne": "Période de paix relative et d'innovations en Europe (fin XIXe - 1914)",
+   "faux": [
+    "Le Moyen Âge",
+    "La Terreur",
+    "La guerre froide"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Expositions universelles, cinéma, électricité.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-068",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel monument a été construit pour l'Exposition universelle de 1889 à Paris ?",
+   "bonne": "La tour Eiffel",
+   "faux": [
+    "L'Arc de triomphe",
+    "Le Panthéon",
+    "Le Sacré-Cœur"
+   ],
+   "explFaux": [
+    "Empire.",
+    "Néoclassique.",
+    "XIXe."
+   ],
+   "orale": "Symbole de la maîtrise du fer.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-069",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce que l'« impérialisme » ?",
+   "bonne": "Politique d'expansion territoriale et de domination d'un État sur d'autres",
+   "faux": [
+    "Le pacifisme absolu",
+    "Le fédéralisme",
+    "L'autarcie"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Moteur des conquêtes coloniales du XIXe siècle.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-070",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel pays a subi l'ère Meiji (modernisation rapide à partir de 1868) ?",
+   "bonne": "Le Japon",
+   "faux": [
+    "La Chine",
+    "L'Inde",
+    "Le Brésil"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Devient une puissance industrielle et militaire en Asie.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-071",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce que la « périurbanisation » ?",
+   "bonne": "Croissance démographique et spatiale des couronnes périphériques autour des villes",
+   "faux": [
+    "Déclin des campagnes",
+    "Construction de ports",
+    "Fonte des glaces"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Accroît la dépendance à la voiture individuelle.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-072",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce que la « métropolisation » ?",
+   "bonne": "Concentration croissante des hommes, des richesses et des fonctions dans les métropoles",
+   "faux": [
+    "Dépeuplement des capitales",
+    "Répartition égale",
+    "Fermeture des gares"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Renforce les hiérarchies urbaines.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-073",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est l'inconvénient majeur de l'étalement urbain ?",
+   "bonne": "Consommation d'espaces agricoles/naturels et hausse des déplacements",
+   "faux": [
+    "Trop de transports en commun",
+    "Baisse du prix du foncier",
+    "Absence de routes"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Défi pour l'aménagement durable.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-074",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Dans un pays du Sud, qu'est-ce que la « macrocéphalie urbaine » ?",
+   "bonne": "Poids démographique et économique disproportionné de la capitale",
+   "faux": [
+    "Maladie neurologique",
+    "Ville sans habitants",
+    "Désert"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Ex. : Le Caire, Buenos Aires, Bangkok.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-075",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce qu'un « couloir de transport » / « corridor » ?",
+   "bonne": "Axe majeur concentrant routes, voies ferrées, fleuves et oléoducs",
+   "faux": [
+    "Un passage secret",
+    "Une galerie marchande",
+    "Un tunnel de métro"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Structurant pour la mondialisation.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-076",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quelle est la principale route maritime reliant l'Europe à l'Asie via la Méditerranée ?",
+   "bonne": "Le canal de Suez",
+   "faux": [
+    "Le canal de Panama",
+    "Le détroit de Béring",
+    "Le cap Horn"
+   ],
+   "explFaux": [
+    "Atlantique/Pacifique.",
+    "Arctique.",
+    "Sud Amérique."
+   ],
+   "orale": "Inauguré en 1869.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-077",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel est le rôle des « paradis fiscaux » dans la mondialisation ?",
+   "bonne": "Territoires à fiscalité très basse attirant des capitaux internationaux",
+   "faux": [
+    "Réserves de biodiversité",
+    "Centres de recherche",
+    "Ports de pêche"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Posent des enjeux de transparence et de justice fiscale.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-078",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce que le « tourisme de masse » ?",
+   "bonne": "Déplacements touristiques très importants et standardisés",
+   "faux": [
+    "Voyage en solitaire",
+    "Exploration polaire",
+    "Pèlerinage"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Source de revenus mais aussi de pressions environnementales.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-079",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Quel traité de 1815 redessine la carte de l'Europe après Napoléon ?",
+   "bonne": "Le congrès de Vienne",
+   "faux": [
+    "Le traité de Versailles",
+    "Le traité de Rome",
+    "La paix d'Augsbourg"
+   ],
+   "explFaux": [
+    "1919.",
+    "1957.",
+    "1555."
+   ],
+   "orale": "Restaure les monarchies européennes.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-080",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 2,
+   "question": "Qu'est-ce que la « citoyenneté » au sens moderne ?",
+   "bonne": "Statut juridique et politique permettant de participer à la vie de la cité (droits et devoirs)",
+   "faux": [
+    "Un titre de noblesse",
+    "Un passeport touristique",
+    "Un impôt local"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Affirmée dès 1789.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-081",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle Constitution instaure la monarchie constitutionnelle en France en 1791 ?",
+   "bonne": "La Constitution de 1791",
+   "faux": [
+    "La charte de 1814",
+    "La Constitution de 1848",
+    "La Constitution de 1958"
+   ],
+   "explFaux": [
+    "Restauration.",
+    "IIe République.",
+    "Ve République."
+   ],
+   "orale": "Limite les pouvoirs du roi face à l'Assemblée législative.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-082",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce que le « blocus continental » (1806) ?",
+   "bonne": "Interdiction faite aux pays européens de commercer avec le Royaume-Uni",
+   "faux": [
+    "Un barrage naval américain",
+    "Une alliance avec la Russie",
+    "Un traité de paix"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Décidé par Napoléon Ier pour asphyxier l'économie britannique.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-083",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel événement déclenche la chute de Charles X en juillet 1830 ?",
+   "bonne": "Les ordonnances de Saint-Cloud (restreignant la presse et le vote)",
+   "faux": [
+    "La bataille d'Austerlitz",
+    "La crise de 1929",
+    "L'affaire Dreyfus"
+   ],
+   "explFaux": [
+    "1805.",
+    "XXe.",
+    "Fin XIXe."
+   ],
+   "orale": "Provoque les Trois Glorieuses.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-084",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce que les « ateliers nationaux » en 1848 ?",
+   "bonne": "Chantiers publics créés pour donner du travail aux chômeurs parisiens",
+   "faux": [
+    "Des usines d'armement",
+    "Des écoles d'art",
+    "Des banques"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Fermés en juin 1848, déclenchant les journées de Juin.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-085",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel coup d'État met fin à la IIe République en décembre 1851 ?",
+   "bonne": "Le coup d'État de Louis-Napoléon Bonaparte",
+   "faux": [
+    "Le 18 Brumaire",
+    "La Commune",
+    "Le 14 Juillet"
+   ],
+   "explFaux": [
+    "1799.",
+    "1871.",
+    "1789."
+   ],
+   "orale": "Prépare la proclamation du Second Empire en 1852.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-086",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce que le « traité de Francfort » (1871) ?",
+   "bonne": "Traité mettant fin à la guerre franco-allemande et cédant l'Alsace-Moselle",
+   "faux": [
+    "Traité de création de l'UE",
+    "Accord sur le climat",
+    "Traité de paix avec l'Espagne"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Source d'un fort esprit de revanche en France.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-087",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel homme politique français est surnommé le « père de la République » / fondateur de la IIIe ?",
+   "bonne": "Léon Gambetta (et Jules Ferry)",
+   "faux": [
+    "Napoléon III",
+    "Charles X",
+    "Robespierre"
+   ],
+   "explFaux": [
+    "Empereur.",
+    "Roi.",
+    "Révolution."
+   ],
+   "orale": "Figure majeure de l'installation républicaine.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-088",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce que le « boulangisme » à la fin des années 1880 ?",
+   "bonne": "Mouvement populiste et antiparlementaire menaçant la IIIe République",
+   "faux": [
+    "Une école de cuisine",
+    "Une grève minière",
+    "Un courant pictural"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Échec final du général Boulanger en 1889.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-089",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle loi de 1884 légalise les syndicats en France ?",
+   "bonne": "La loi Waldeck-Rousseau",
+   "faux": [
+    "La loi Veil",
+    "La loi Macron",
+    "La loi Guizot"
+   ],
+   "explFaux": [
+    "XXe.",
+    "XXIe.",
+    "1833 (école)."
+   ],
+   "orale": "Étape clé du droit social.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-090",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce que l'« entente cordiale » (1904) ?",
+   "bonne": "Rapprochement diplomatique entre la France et le Royaume-Uni",
+   "faux": [
+    "Alliance avec l'Allemagne",
+    "Traité de commerce maritime",
+    "Pacte colonial"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Met fin aux rivalités coloniales majeures entre les deux pays.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-091",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce que le « syndicalisme révolutionnaire » / charte d'Amiens (1906) ?",
+   "bonne": "Affirmation de l'indépendance des syndicats vis-à-vis des partis politiques",
+   "faux": [
+    "Interdiction de la grève",
+    "Création du SMIC",
+    "Vote des femmes"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Fondement historique de la CGT.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-092",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le sens du mot « prolétariat » au XIXe siècle ?",
+   "bonne": "Classe ouvrière ne possédant que sa force de travail",
+   "faux": [
+    "Propriétaires terriens",
+    "Aristocratie",
+    "Banquiers"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Bourgeoisie."
+   ],
+   "orale": "Concept central chez Karl Marx.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-093",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce que la « deuxième révolution industrielle » (fin XIXe - début XXe) ?",
+   "bonne": "Essor de l'électricité, du pétrole, de la chimie et de l'automobile",
+   "faux": [
+    "Découverte de l'agriculture",
+    "Invention de l'imprimerie",
+    "Machine à vapeur seule"
+   ],
+   "explFaux": [
+    "Néolithique.",
+    "XVe.",
+    "1re révolution."
+   ],
+   "orale": "Succède à la révolution du charbon et du textile.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-094",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce que le « libre-échange » ?",
+   "bonne": "Circulation des marchandises sans barrières douanières ni quotas",
+   "faux": [
+    "Taxe de 100 % sur les importations",
+    "Monopole d'État",
+    "Troc local"
+   ],
+   "explFaux": [
+    "Protectionnisme.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "S'oppose au protectionnisme.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-095",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce qu'une « archipel mondialisé » (ou mégalopole) ?",
+   "bonne": "Réseau des territoires les plus intégrés à la mondialisation",
+   "faux": [
+    "Une île déserte",
+    "Un désert",
+    "Une chaîne de montagnes"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Met en évidence les inégalités spatiales (intégrés vs marges).",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-096",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce que la « littoralisation » ?",
+   "bonne": "Concentration croissante des populations, activités et ports sur les côtes",
+   "faux": [
+    "Déplacement vers l'intérieur des terres",
+    "Assèchement des mers",
+    "Urbanisation en altitude"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Très marquée dans la mondialisation.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-097",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce que la « glocalisation » ?",
+   "bonne": "Adaptation d'un produit ou service mondial aux spécificités locales",
+   "faux": [
+    "Suppression des cultures locales",
+    "Interdiction d'exporter",
+    "Uniformisation totale"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Ex. : menus adaptés selon les pays.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-098",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce que le « dumping social » ?",
+   "bonne": "Concurrence fondée sur des coûts du travail très bas et une protection sociale faible",
+   "faux": [
+    "Subvention agricole",
+    "Norme écologique stricte",
+    "Taxe carbone"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Suscite des débats sur la régulation de la mondialisation.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-099",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel pays forme avec la France et l'Allemagne le cœur de la « banane bleue » (mégalopole européenne) ?",
+   "bonne": "Le Benelux / Italie du Nord / Suisse",
+   "faux": [
+    "L'Espagne / Portugal",
+    "La Grèce / Bulgarie",
+    "L'Irlande / Islande"
+   ],
+   "explFaux": [
+    "Périphérie.",
+    "Périphérie.",
+    "Périphérie."
+   ],
+   "orale": "Axe historique d'urbanisation et d'industrialisation en Europe.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-100",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce que le « tourisme durable » ?",
+   "bonne": "Forme de tourisme respectant l'environnement, le patrimoine et les sociétés locales",
+   "faux": [
+    "Tourisme sans limite",
+    "Croisières polluantes",
+    "Destruction de sites"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Cherche à réduire l'empreinte du secteur.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-101",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce que la « gentrification verte » ?",
+   "bonne": "Hausse des prix immobiliers liée à la création d'espaces verts ou d'écoquartiers",
+   "faux": [
+    "Déforestation urbaine",
+    "Baisse des taxes",
+    "Fermeture des parcs"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Peut accentuer la ségrégation socio-spatiale.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-102",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle est la différence entre « urbanisation » et « taux d'urbanisation » ?",
+   "bonne": "L'urbanisation est le processus ; le taux est la part (%) de citadins",
+   "faux": [
+    "Aucune",
+    "Le taux est la superficie",
+    "L'inverse"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Rigueur de vocabulaire géographique.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-103",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel courant artistique du XIXe siècle saisit la lumière et la modernité urbaine ?",
+   "bonne": "L'impressionnisme",
+   "faux": [
+    "Le roman",
+    "Le baroque",
+    "Le cubisme"
+   ],
+   "explFaux": [
+    "Moyen Âge.",
+    "XVIIe.",
+    "XXe."
+   ],
+   "orale": "Ex. : Monet, Renoir, Caillebotte.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-104",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Qui a écrit « Le Manifeste du parti communiste » en 1848 ?",
+   "bonne": "Karl Marx et Friedrich Engels",
+   "faux": [
+    "Émile Zola",
+    "Victor Hugo",
+    "Adam Smith"
+   ],
+   "explFaux": [
+    "Naturalisme.",
+    "Romantisme.",
+    "Libéralisme économique."
+   ],
+   "orale": "Texte fondateur du marxisme.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-105",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel économiste écossais du XVIIIe siècle est associé au libéralisme économique ?",
+   "bonne": "Adam Smith",
+   "faux": [
+    "Karl Marx",
+    "Colbert",
+    "Keynes"
+   ],
+   "explFaux": [
+    "Marxisme.",
+    "Mercantilisme.",
+    "XXe."
+   ],
+   "orale": "« Recherches sur la nature et les causes de la richesse des nations » (1776).",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-106",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce que le « protectorat » dans le système colonial ?",
+   "bonne": "Statut où l'État colonisé garde ses institutions locales sous contrôle militaire/diplomatique",
+   "faux": [
+    "Annexion pure et simple",
+    "Indépendance totale",
+    "Ville libre"
+   ],
+   "explFaux": [
+    "Colonie de peuplement.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Ex. : Tunisie ou Maroc sous protectorat français.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-107",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce qu'une « colonie de peuplement » ?",
+   "bonne": "Territoire où s'installe durablement une population venue de la métropole",
+   "faux": [
+    "Comptoir commercial",
+    "Base militaire",
+    "Parc"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Ex. : Algérie française, Australie, Canada.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-108",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "En quelle année a eu lieu la révolte des Cipayes (grande révolte en Inde britannique) ?",
+   "bonne": "1857",
+   "faux": [
+    "1789",
+    "1914",
+    "1947"
+   ],
+   "explFaux": [
+    "Révolution.",
+    "1re Guerre.",
+    "Indépendance."
+   ],
+   "orale": "Entraîne le passage direct de l'Inde sous contrôle de la Couronne.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-109",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel événement marque la fin du régime des « sans-culottes » et de la Convention montagnarde ?",
+   "bonne": "Le 9 Thermidor (juillet 1794)",
+   "faux": [
+    "Le 14 Juillet",
+    "Le 18 Brumaire",
+    "Waterloo"
+   ],
+   "explFaux": [
+    "1789.",
+    "1799.",
+    "1815."
+   ],
+   "orale": "Chute et exécution de Robespierre.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-110",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce que la « Restauration » en France (1814-1830) ?",
+   "bonne": "Retour de la monarchie des Bourbons (Louis XVIII puis Charles X)",
+   "faux": [
+    "Retour de la République",
+    "Empire napoléonien",
+    "Régime de Vichy"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "XXe."
+   ],
+   "orale": "Après la chute de Napoléon.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-111",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce que l'« haussmannisation » de Paris (second Empire) ?",
+   "bonne": "Grands travaux d'urbanisme (boulevards, égouts, parcs) sous Napoléon III",
+   "faux": [
+    "Construction du métro",
+    "Érection du mur des Fermiers généraux",
+    "Destruction du Louvre"
+   ],
+   "explFaux": [
+    "XXe.",
+    "XVIIIe.",
+    "Faux."
+   ],
+   "orale": "Menés par le préfet Haussmann.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-112",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le nom du traité qui met fin à la guerre de Crimée en 1856 ?",
+   "bonne": "Le traité de Paris",
+   "faux": [
+    "Le traité de Versailles",
+    "Le traité de Tordesillas",
+    "Le traité de Verdun"
+   ],
+   "explFaux": [
+    "1919.",
+    "1494.",
+    "843."
+   ],
+   "orale": "Limite l'influence russe en mer Noire.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-113",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce que l'« unifications allemande » (1871) ?",
+   "bonne": "Création de l'Empire allemand autour de la Prusse sous Bismarck",
+   "faux": [
+    "Division en deux États",
+    "Entrée dans l'UE",
+    "Révolution de 1848"
+   ],
+   "explFaux": [
+    "1949.",
+    "1957.",
+    "Printemps des peuples."
+   ],
+   "orale": "Proclamée à Versailles en janvier 1871.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-114",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce que le « Risorgimento » au XIXe siècle ?",
+   "bonne": "Mouvement d'unification politique de l'Italie",
+   "faux": [
+    "Réforme fiscale",
+    "Guerre civile américaine",
+    "Révolution russe"
+   ],
+   "explFaux": [
+    "Faux.",
+    "1861-1865.",
+    "1917."
+   ],
+   "orale": "Aboutit en 1861/1871.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-115",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel président américain a aboli l'esclavage aux États-Unis (guerre de Sécession) ?",
+   "bonne": "Abraham Lincoln",
+   "faux": [
+    "George Washington",
+    "Thomas Jefferson",
+    "Theodore Roosevelt"
+   ],
+   "explFaux": [
+    "1er président.",
+    "Rédacteur de la Déclaration.",
+    "XXe."
+   ],
+   "orale": "Proclamation d'émancipation en 1863.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-116",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce que la « doctrine Monroe » (1823) ?",
+   "bonne": "Opposition des États-Unis à toute nouvelle colonisation européenne dans les Amériques",
+   "faux": [
+    "Plan d'aide à l'Europe",
+    "Traité de libre-échange",
+    "Alliance militaire en Asie"
+   ],
+   "explFaux": [
+    "1947.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Affirme l'influence américaine sur le continent.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-117",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quel est le nom de la « crise de 1847 » / « Printemps des peuples » ?",
+   "bonne": "Vague de révolutions libérales et nationales en Europe en 1848",
+   "faux": [
+    "Krach boursier de Wall Street",
+    "Guerre franco-prussienne",
+    "Peste noire"
+   ],
+   "explFaux": [
+    "1929.",
+    "1870.",
+    "XIVe."
+   ],
+   "orale": "Touche la France, l'Italie, l'Allemagne, l'Empire d'Autriche.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-118",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Qu'est-ce qu'une « marge » en géographie de la mondialisation ?",
+   "bonne": "Territoire peu intégré ou à l'écart des grands flux mondiaux",
+   "faux": [
+    "Centre d'affaires",
+    "Port à conteneurs",
+    "Capitale"
+   ],
+   "explFaux": [
+    "Centre.",
+    "Centre.",
+    "Centre."
+   ],
+   "orale": "S'oppose aux centres moteurs.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-119",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Comment appelle-t-on le phénomène de « compression espace-temps » ?",
+   "bonne": "Raccourcissement des distances perçues grâce aux transports et au numérique",
+   "faux": [
+    "Fonte des glaciers",
+    "Déplacement des continents",
+    "Érosion"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Effet majeur de la mondialisation.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
+  },
+  {
+   "id": "COL-HGO-4E-120",
+   "theme": "TH_COL_HGO",
+   "ages": [
+    "PREADO",
+    "ADO"
+   ],
+   "difficulte": 3,
+   "question": "Quelle est la fonction d'un « SI » / « système d'information géographique » (SIG) ?",
+   "bonne": "Collecter, analyser et cartographier des données localisées",
+   "faux": [
+    "Prévoir la météo à 100 ans",
+    "Fabriquer des cartes papier uniquement",
+    "Traduire des textes"
+   ],
+   "explFaux": [
+    "Faux.",
+    "Faux.",
+    "Faux."
+   ],
+   "orale": "Outil essentiel de l'aménagement du territoire.",
+   "detail": "Édition Collège (4E) — Histoire-Géographie (4e)",
+   "niveau": "4ème"
   }
  ]
 };
