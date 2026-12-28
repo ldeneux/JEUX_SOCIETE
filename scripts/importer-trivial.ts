@@ -22,10 +22,7 @@ async function main() {
   const themes = new Map<string, ThemeTr>();
   const questions: QuestionTr[] = [];
   // Nom de l'édition et nom de la constante générée, d'après le début des identifiants (BAS-NBA-001 -> BAS)
-  const EDITIONS: Record<string, [string, string]> = { CLA: ['Classique', 'CLASSIQUE'], BAS: ['Basketball', 'BASKET'], ECO: ['Éco Planète', 'ECO_PLANETE'], NAT: ['Natation', 'NATATION'], COL: ['Collège', 'COLLEGE'], LYC: ['Lycée', 'LYCEE'] };
-  // Les lots Collège notent la classe (6E…3E) au lieu de la tranche d'âge du jeu
-  const CLASSES: Record<string, string[]> = { '6E': ['PREADO'], '5E': ['PREADO'], '4E': ['PREADO', 'ADO'], '3E': ['ADO'], '2DE': ['ADO'], '1RE': ['ADO'], TLE: ['ADO'] };
-  const NIVEAUX: Record<string, string> = { '6E': '6ème', '5E': '5ème', '4E': '4ème', '3E': '3ème', '2DE': 'Seconde', '1RE': 'Première', TLE: 'Terminale' };
+  const EDITIONS: Record<string, [string, string]> = { CLA: ['Classique', 'CLASSIQUE'], BAS: ['Basketball', 'BASKET'], ECO: ['Éco Planète', 'ECO_PLANETE'], NOE: ['Noël', 'NOEL'] };
   let edition = { id: 'ED_CLA', nom: 'Classique' };
   let constante = 'CLASSIQUE';
 
@@ -44,7 +41,7 @@ async function main() {
       const themeId = `TH_${ed}_${code}`;
       if (!themes.has(themeId)) {
         const t = th.get(code);
-        themes.set(themeId, { id: themeId, nom: (t?.nom || code).replace(/\s*\((6e|5e|4e|3e|2de|1re|terminale)[^)]*\)$/, ''), emoji: t?.emoji || '🎲', couleur: t?.couleur || '#d4af5a' });
+        themes.set(themeId, { id: themeId, nom: t?.nom || code, emoji: t?.emoji || '🎲', couleur: t?.couleur || '#d4af5a' });
       }
       if (r.edition_id) edition = { id: r.edition_id, nom: EDITIONS[ed]?.[0] ?? ed };
       constante = EDITIONS[ed]?.[1] ?? ed;
@@ -52,13 +49,11 @@ async function main() {
       const ex: Record<string, string> = { A: r.expl_a, B: r.expl_b, C: r.expl_c, D: r.expl_d };
       const autres = ['A', 'B', 'C', 'D'].filter((l) => l !== r.reponse_code);
       const q: QuestionTr = {
-        id: r.question_id, theme: themeId, ages: [...new Set(r.ages_cibles.split(',').flatMap((a) => CLASSES[a.trim()] ?? [a.trim()]))] as QuestionTr['ages'],
+        id: r.question_id, theme: themeId, ages: r.ages_cibles.split(',').map((a) => a.trim()) as QuestionTr['ages'],
         difficulte: Number(r.difficulte) as QuestionTr['difficulte'], question: r.question, bonne: ch[r.reponse_code],
         faux: autres.map((l) => ch[l]) as QuestionTr['faux'], explFaux: autres.map((l) => ex[l]) as QuestionTr['explFaux'],
         orale: r.explication_orale, detail: r.explication_detaillee,
       };
-      const niveau = NIVEAUX[r.ages_cibles.split(',')[0].trim()];
-      if (niveau) q.niveau = niveau;
       if (r.image_url) q.image = r.image_url;
       questions.push(q);
     }

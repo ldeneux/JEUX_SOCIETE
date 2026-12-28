@@ -6,8 +6,7 @@ import { TRANCHES, type Tranche } from './config';
 import { BANQUE_CLASSIQUE } from './data/classique';
 import { BANQUE_BASKET } from './data/basket';
 import { BANQUE_ECO_PLANETE } from './data/eco-planete';
-import { BANQUE_NATATION } from './data/natation';
-import { BANQUE_COLLEGE } from './data/college';
+import { BANQUE_NOEL } from './data/noel';
 
 export interface ThemeTr { id: string; nom: string; emoji?: string; couleur?: string; image?: string }
 export interface QuestionTr {
@@ -16,8 +15,6 @@ export interface QuestionTr {
   /** Première tranche = principale ; les suivantes sont des passerelles. */
   ages: Tranche[];
   difficulte: 1 | 2 | 3;
-  /** Classe scolaire (éditions Collège et Lycée), affichée en badge à la place de la tranche d'âge. */
-  niveau?: string;
   question: string;
   bonne: string;
   faux: [string, string, string];
@@ -39,7 +36,7 @@ export const utiliserBanque = (b: Banque): void => { active = b; };
 export const banqueParDefaut = (): Banque => BANQUE_CLASSIQUE;
 
 /** Une ligne par édition disponible. Pour en activer une : importer sa banque et l'ajouter ici. */
-export const BANQUES: Record<string, Banque> = { classique: BANQUE_CLASSIQUE, basket: BANQUE_BASKET, 'eco-planete': BANQUE_ECO_PLANETE, natation: BANQUE_NATATION, college: BANQUE_COLLEGE };
+export const BANQUES: Record<string, Banque> = { classique: BANQUE_CLASSIQUE, basket: BANQUE_BASKET, 'eco-planete': BANQUE_ECO_PLANETE, noel: BANQUE_NOEL };
 /** Une édition n'est jouable que si sa banque contient au moins une question. */
 export const editionJouable = (code: string): boolean => !!BANQUES[code]?.questions.length;
 /** Banque de l'édition choisie ; la classique (ou celle imposée par les tests) sinon. */
