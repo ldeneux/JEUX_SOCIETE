@@ -17,11 +17,11 @@ const Q1: QuestionTr[] = [
    "Hermès"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Hedwige.",
-   "Non, il fallait répondre : Hedwige.",
-   "Non, il fallait répondre : Hedwige."
+   "Errol est le vieux hibou épuisé des Weasley.",
+   "Coquecigrue est le minuscule hibou de Ron.",
+   "Hermès est le hibou de Percy."
   ],
-  "orale": "La bonne réponse : Hedwige.",
+  "orale": "Cette chouette harfang est un cadeau de Hagrid pour les 11 ans de Harry.",
   "detail": ""
  },
  {
@@ -39,11 +39,11 @@ const Q1: QuestionTr[] = [
    "Le griffon"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Le phénix.",
-   "Non, il fallait répondre : Le phénix.",
-   "Non, il fallait répondre : Le phénix."
+   "L’hippogriffe est mi-aigle, mi-cheval, et ne renaît pas.",
+   "Le hibou sert surtout au courrier.",
+   "Le griffon est mi-aigle, mi-lion."
   ],
-  "orale": "La bonne réponse : Le phénix.",
+  "orale": "Ses larmes guérissent et il peut porter de très lourdes charges.",
   "detail": ""
  },
  {
@@ -61,11 +61,11 @@ const Q1: QuestionTr[] = [
    "Aragog"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Touffu.",
-   "Non, il fallait répondre : Touffu.",
-   "Non, il fallait répondre : Touffu."
+   "Crockdur est le molosse peureux de Hagrid, à une seule tête.",
+   "Norbert est un dragon.",
+   "Aragog est une araignée."
   ],
-  "orale": "La bonne réponse : Touffu.",
+  "orale": "Il garde la trappe de la Pierre philosophale et s’endort en entendant de la musique.",
   "detail": ""
  },
  {
@@ -83,11 +83,11 @@ const Q1: QuestionTr[] = [
    "Magorian"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Buck.",
-   "Non, il fallait répondre : Buck.",
-   "Non, il fallait répondre : Buck."
+   "Norbert est le dragon de Hagrid.",
+   "Graup est le demi-frère géant de Hagrid.",
+   "Magorian est un centaure."
   ],
-  "orale": "La bonne réponse : Buck.",
+  "orale": "Grâce au Retourneur de temps, Buck échappe à l’exécution et s’enfuit avec Sirius.",
   "detail": ""
  },
  {
@@ -105,11 +105,11 @@ const Q1: QuestionTr[] = [
    "Pattenrond"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Fumseck.",
-   "Non, il fallait répondre : Fumseck.",
-   "Non, il fallait répondre : Fumseck."
+   "Nagini est le serpent de Voldemort.",
+   "Trevor est le crapaud de Neville.",
+   "Pattenrond est le chat d’Hermione."
   ],
-  "orale": "La bonne réponse : Fumseck.",
+  "orale": "Fumseck apporte le Choixpeau à Harry dans la Chambre des Secrets et crève les yeux du basilic.",
   "detail": ""
  },
  {
@@ -119,19 +119,19 @@ const Q1: QuestionTr[] = [
    "ADO"
   ],
   "difficulte": 2,
-  "question": "Quelle araignée géante Hagrid a-t-il élevée ?",
+  "question": "Comment s’appelle l’araignée géante élevée par Hagrid ?",
   "bonne": "Aragog",
   "faux": [
    "Mosag",
-   "Fluffy",
-   "Shelob"
+   "Touffu",
+   "Arachne"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Aragog.",
-   "Non, il fallait répondre : Aragog.",
-   "Non, il fallait répondre : Aragog."
+   "Mosag est la compagne d’Aragog.",
+   "Touffu est le chien à trois têtes.",
+   "Arachne vient de la mythologie grecque."
   ],
-  "orale": "La bonne réponse : Aragog.",
+  "orale": "Accusé à tort à cause d’elle, Hagrid fut renvoyé de Poudlard.",
   "detail": ""
  },
  {
@@ -149,11 +149,11 @@ const Q1: QuestionTr[] = [
    "Un furet"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Un rat.",
-   "Non, il fallait répondre : Un rat.",
-   "Non, il fallait répondre : Un rat."
+   "Le crapaud est celui de Neville.",
+   "Le chat est celui d’Hermione, qui pourchasse justement Croûtard.",
+   "C’est Drago qui est changé en furet au tome 4."
   ],
-  "orale": "La bonne réponse : Un rat.",
+  "orale": "Croûtard est en réalité Peter Pettigrow, caché pendant douze ans sous sa forme d’Animagus.",
   "detail": ""
  },
  {
@@ -171,11 +171,11 @@ const Q1: QuestionTr[] = [
    "Les enfants de moins de 11 ans"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Ceux qui ont vu la mort.",
-   "Non, il fallait répondre : Ceux qui ont vu la mort.",
-   "Non, il fallait répondre : Ceux qui ont vu la mort."
+   "Le sang ne joue aucun rôle.",
+   "Des élèves comme Luna les voient aussi.",
+   "L’âge n’a pas d’importance."
   ],
-  "orale": "La bonne réponse : Ceux qui ont vu la mort.",
+  "orale": "Ces chevaux ailés tirent les diligences ; Harry les voit après la mort de Cedric.",
   "detail": ""
  },
  {
@@ -185,7 +185,7 @@ const Q1: QuestionTr[] = [
    "JEUNAD"
   ],
   "difficulte": 2,
-  "question": "Quelle créature garde la banque Gringotts dans ses profondeurs ?",
+  "question": "Quelle créature garde les coffres les plus profonds de Gringotts ?",
   "bonne": "Un dragon",
   "faux": [
    "Un troll",
@@ -193,11 +193,11 @@ const Q1: QuestionTr[] = [
    "Une chimère"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Un dragon.",
-   "Non, il fallait répondre : Un dragon.",
-   "Non, il fallait répondre : Un dragon."
+   "Les trolls de sécurité sont évoqués, mais ce n’est pas eux qu’on chevauche au tome 7.",
+   "Le basilic vivait sous Poudlard.",
+   "La chimère ne garde pas Gringotts."
   ],
-  "orale": "La bonne réponse : Un dragon.",
+  "orale": "Harry, Ron et Hermione s’évadent de la banque sur le dos de ce dragon presque aveugle.",
   "detail": ""
  },
  {
@@ -207,7 +207,7 @@ const Q1: QuestionTr[] = [
    "JEUNAD"
   ],
   "difficulte": 2,
-  "question": "Quel est le dragon que Harry affronte au Tournoi ?",
+  "question": "Quel dragon Harry affronte-t-il au Tournoi ?",
   "bonne": "Le Magyar à pointes",
   "faux": [
    "Le Boutefeu chinois",
@@ -215,11 +215,11 @@ const Q1: QuestionTr[] = [
    "Le Suédois à museau court"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Le Magyar à pointes.",
-   "Non, il fallait répondre : Le Magyar à pointes.",
-   "Non, il fallait répondre : Le Magyar à pointes."
+   "Le Boutefeu chinois échoit à Krum.",
+   "Le Vert gallois échoit à Fleur.",
+   "Le Suédois échoit à Cedric."
   ],
-  "orale": "La bonne réponse : Le Magyar à pointes.",
+  "orale": "Réputé le plus féroce ; Harry doit lui prendre un œuf d’or.",
   "detail": ""
  },
  {
@@ -229,7 +229,7 @@ const Q1: QuestionTr[] = [
    "JEUNAD"
   ],
   "difficulte": 2,
-  "question": "Quelle créature tue d’un regard ?",
+  "question": "Quelle créature tue d’un regard direct ?",
   "bonne": "Le basilic",
   "faux": [
    "L’acromantule",
@@ -237,11 +237,11 @@ const Q1: QuestionTr[] = [
    "La manticore"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Le basilic.",
-   "Non, il fallait répondre : Le basilic.",
-   "Non, il fallait répondre : Le basilic."
+   "L’acromantule est une araignée géante venimeuse.",
+   "Le kelpy est un démon des eaux.",
+   "La manticore a un dard mortel, pas un regard."
   ],
-  "orale": "La bonne réponse : Le basilic.",
+  "orale": "Vu en reflet, son regard pétrifie seulement, ce qui sauve plusieurs élèves.",
   "detail": ""
  },
  {
@@ -251,7 +251,7 @@ const Q1: QuestionTr[] = [
    "JEUNAD"
   ],
   "difficulte": 2,
-  "question": "Qu’est-ce qui peut tuer un basilic par son chant ?",
+  "question": "Quel animal a un chant fatal au basilic ?",
   "bonne": "Le coq",
   "faux": [
    "Le hibou",
@@ -259,11 +259,11 @@ const Q1: QuestionTr[] = [
    "Le rossignol"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Le coq.",
-   "Non, il fallait répondre : Le coq.",
-   "Non, il fallait répondre : Le coq."
+   "Le hibou n’a aucun effet sur lui.",
+   "Le chant des êtres de l’eau n’est pas cité contre le basilic.",
+   "Le rossignol ne joue aucun rôle."
   ],
-  "orale": "La bonne réponse : Le coq.",
+  "orale": "C’est pourquoi les coqs de Hagrid sont tués au tome 2.",
   "detail": ""
  },
  {
@@ -281,11 +281,11 @@ const Q1: QuestionTr[] = [
    "Salazar"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Nagini.",
-   "Non, il fallait répondre : Nagini.",
-   "Non, il fallait répondre : Nagini."
+   "Le basilic est le monstre de la Chambre des Secrets.",
+   "Ananta est un serpent de la mythologie indienne.",
+   "Salazar est le prénom du fondateur de Serpentard."
   ],
-  "orale": "La bonne réponse : Nagini.",
+  "orale": "Nagini est aussi un Horcruxe ; Neville la décapite avec l’épée de Gryffondor.",
   "detail": ""
  },
  {
@@ -295,7 +295,7 @@ const Q1: QuestionTr[] = [
    "ADU"
   ],
   "difficulte": 2,
-  "question": "Quel est le nom du demi-frère géant de Hagrid ?",
+  "question": "Comment s’appelle le demi-frère géant de Hagrid ?",
   "bonne": "Graup",
   "faux": [
    "Golgomath",
@@ -303,11 +303,11 @@ const Q1: QuestionTr[] = [
    "Fridwulfa"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Graup.",
-   "Non, il fallait répondre : Graup.",
-   "Non, il fallait répondre : Graup."
+   "Golgomath est un géant qui prend le pouvoir par la violence.",
+   "Karkus est le chef des géants qu’il renverse.",
+   "Fridwulfa est la mère géante de Hagrid et Graup."
   ],
-  "orale": "La bonne réponse : Graup.",
+  "orale": "Hagrid le ramène de chez les géants et le cache dans la Forêt interdite.",
   "detail": ""
  },
  {
@@ -317,7 +317,7 @@ const Q1: QuestionTr[] = [
    "ADU"
   ],
   "difficulte": 2,
-  "question": "Quelle petite créature aime tout ce qui brille ?",
+  "question": "Quelle petite créature est irrésistiblement attirée par ce qui brille ?",
   "bonne": "Le Niffleur",
   "faux": [
    "Le Botruc",
@@ -325,11 +325,11 @@ const Q1: QuestionTr[] = [
    "Le Focifère"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Le Niffleur.",
-   "Non, il fallait répondre : Le Niffleur.",
-   "Non, il fallait répondre : Le Niffleur."
+   "Le Botruc est un petit gardien d’arbres.",
+   "Le Veracrasse est un ver très ennuyeux.",
+   "Le Focifère est un oiseau dont le chant rend fou."
   ],
-  "orale": "La bonne réponse : Le Niffleur.",
+  "orale": "Sorte de taupe à long museau, il range son butin dans une poche ventrale.",
   "detail": ""
  },
  {
@@ -339,7 +339,7 @@ const Q1: QuestionTr[] = [
    "ADU"
   ],
   "difficulte": 3,
-  "question": "Quel est le nom du crapaud de Neville ?",
+  "question": "Comment s’appelle le crapaud de Neville ?",
   "bonne": "Trevor",
   "faux": [
    "Errol",
@@ -347,11 +347,11 @@ const Q1: QuestionTr[] = [
    "Norbert"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Trevor.",
-   "Non, il fallait répondre : Trevor.",
-   "Non, il fallait répondre : Trevor."
+   "Errol est un hibou.",
+   "Arnold est la boursouflette naine de Ginny.",
+   "Norbert est un dragon."
   ],
-  "orale": "La bonne réponse : Trevor.",
+  "orale": "Il s’échappe sans cesse, dès le premier voyage en Poudlard Express.",
   "detail": ""
  },
  {
@@ -361,19 +361,19 @@ const Q1: QuestionTr[] = [
    "ADU"
   ],
   "difficulte": 3,
-  "question": "Comment s’appellent les créatures qui font sortir les gens de leur chemin avec une lanterne ?",
-  "bonne": "Les Pitiponks",
+  "question": "Quelle créature égare les voyageurs avec une lanterne ?",
+  "bonne": "Le Pitiponk",
   "faux": [
-   "Les Strangulots",
-   "Les Chaporouges",
-   "Les Lutins de Cornouailles"
+   "Le Strangulot",
+   "Le Chaporouge",
+   "Le Lutin de Cornouailles"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Les Pitiponks.",
-   "Non, il fallait répondre : Les Pitiponks.",
-   "Non, il fallait répondre : Les Pitiponks."
+   "Le Strangulot est un démon aquatique aux longs doigts.",
+   "Le Chaporouge hante les lieux où le sang a coulé.",
+   "Les lutins bleus sèment la pagaille au cours de Lockhart."
   ],
-  "orale": "La bonne réponse : Les Pitiponks.",
+  "orale": "Ce petit être à une jambe attire les imprudents dans les marécages.",
   "detail": ""
  },
  {
@@ -388,14 +388,14 @@ const Q1: QuestionTr[] = [
   "faux": [
    "Le Détraqueur",
    "L’Inferius",
-   "Le Lethifold"
+   "Le Moremplis"
   ],
   "explFaux": [
-   "Non, il fallait répondre : L’Épouvantard.",
-   "Non, il fallait répondre : L’Épouvantard.",
-   "Non, il fallait répondre : L’Épouvantard."
+   "Le Détraqueur aspire le bonheur mais garde sa forme.",
+   "L’Inferius est un cadavre animé.",
+   "Le Moremplis est une cape vivante qui étouffe ses victimes."
   ],
-  "orale": "La bonne réponse : L’Épouvantard.",
+  "orale": "Nul ne sait à quoi il ressemble quand personne ne le regarde.",
   "detail": ""
  },
  {
@@ -405,7 +405,7 @@ const Q1: QuestionTr[] = [
    "SEN"
   ],
   "difficulte": 2,
-  "question": "Quel est le nom du dragon né dans la cabane de Hagrid ?",
+  "question": "Comment Hagrid baptise-t-il le dragon né dans sa cabane ?",
   "bonne": "Norbert",
   "faux": [
    "Ronan",
@@ -413,11 +413,11 @@ const Q1: QuestionTr[] = [
    "Bane"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Norbert.",
-   "Non, il fallait répondre : Norbert.",
-   "Non, il fallait répondre : Norbert."
+   "Ronan est un centaure.",
+   "Firenze est aussi un centaure.",
+   "Bane est un centaure hostile aux humains."
   ],
-  "orale": "La bonne réponse : Norbert.",
+  "orale": "L’animal est confié à des amis de Charlie Weasley ; on apprend plus tard que c’est une femelle.",
   "detail": ""
  },
  {
@@ -435,11 +435,11 @@ const Q1: QuestionTr[] = [
    "Magorian"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Firenze.",
-   "Non, il fallait répondre : Firenze.",
-   "Non, il fallait répondre : Firenze."
+   "Ronan reste dans la forêt.",
+   "Bane reproche justement à Firenze de servir les humains.",
+   "Magorian mène le troupeau et ne l’approuve pas."
   ],
-  "orale": "La bonne réponse : Firenze.",
+  "orale": "Banni par son troupeau pour avoir accepté, il enseigne dans une salle transformée en forêt.",
   "detail": ""
  },
  {
@@ -457,11 +457,11 @@ const Q1: QuestionTr[] = [
    "J. R. R. Tolkien"
   ],
   "explFaux": [
-   "Non, il fallait répondre : J. K. Rowling.",
-   "Non, il fallait répondre : J. K. Rowling.",
-   "Non, il fallait répondre : J. K. Rowling."
+   "Dahl a écrit « Charlie et la chocolaterie ».",
+   "Lewis est l’auteur de « Narnia ».",
+   "Tolkien est l’auteur du « Seigneur des anneaux »."
   ],
-  "orale": "La bonne réponse : J. K. Rowling.",
+  "orale": "L’idée lui serait venue en 1990, pendant un trajet en train entre Manchester et Londres.",
   "detail": ""
  },
  {
@@ -479,11 +479,11 @@ const Q1: QuestionTr[] = [
    "Elijah Wood"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Daniel Radcliffe.",
-   "Non, il fallait répondre : Daniel Radcliffe.",
-   "Non, il fallait répondre : Daniel Radcliffe."
+   "Grint joue Ron.",
+   "Felton joue Drago.",
+   "Wood joue Frodon dans « Le Seigneur des anneaux »."
   ],
-  "orale": "La bonne réponse : Daniel Radcliffe.",
+  "orale": "Choisi à 11 ans, il a tenu le rôle dans les huit films.",
   "detail": ""
  },
  {
@@ -501,11 +501,11 @@ const Q1: QuestionTr[] = [
    "10"
   ],
   "explFaux": [
-   "Non, il fallait répondre : 7.",
-   "Non, il fallait répondre : 7.",
-   "Non, il fallait répondre : 7."
+   "Il manquerait « Les Reliques de la Mort ».",
+   "« L’Enfant maudit » est une pièce de théâtre, pas un huitième roman.",
+   "La saga n’a jamais compté dix tomes."
   ],
-  "orale": "La bonne réponse : 7.",
+  "orale": "Un par année scolaire, le dernier se déroulant hors de l’école pour l’essentiel.",
   "detail": ""
  },
  {
@@ -523,11 +523,11 @@ const Q1: QuestionTr[] = [
    "Evanna Lynch"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Emma Watson.",
-   "Non, il fallait répondre : Emma Watson.",
-   "Non, il fallait répondre : Emma Watson."
+   "Emma Stone est connue pour « La La Land ».",
+   "Bonnie Wright joue Ginny.",
+   "Evanna Lynch joue Luna."
   ],
-  "orale": "La bonne réponse : Emma Watson.",
+  "orale": "Elle a ensuite joué Belle dans « La Belle et la Bête ».",
   "detail": ""
  },
  {
@@ -545,11 +545,11 @@ const Q1: QuestionTr[] = [
    "L’École des sorciers"
   ],
   "explFaux": [
-   "Non, il fallait répondre : La Chambre des Secrets.",
-   "Non, il fallait répondre : La Chambre des Secrets.",
-   "Non, il fallait répondre : La Chambre des Secrets."
+   "C’est le tome 3.",
+   "C’est le tome 4.",
+   "C’est le titre du tome 1."
   ],
-  "orale": "La bonne réponse : La Chambre des Secrets.",
+  "orale": "On y découvre le basilic et le premier Horcruxe.",
   "detail": ""
  },
  {
@@ -567,11 +567,11 @@ const Q1: QuestionTr[] = [
    "10"
   ],
   "explFaux": [
-   "Non, il fallait répondre : 8.",
-   "Non, il fallait répondre : 8.",
-   "Non, il fallait répondre : 8."
+   "Il y a bien sept romans, mais un film de plus.",
+   "« Les Animaux fantastiques » forment une série à part.",
+   "Dix ne correspond pas à la saga principale."
   ],
-  "orale": "La bonne réponse : 8.",
+  "orale": "Le dernier roman a été coupé en deux films, sortis en 2010 et 2011.",
   "detail": ""
  },
  {
@@ -586,14 +586,14 @@ const Q1: QuestionTr[] = [
   "faux": [
    "Daniel Lauzon",
    "Francis Ledoux",
-   "Jean Esch"
+   "Rose-Marie Vassallo"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Jean-François Ménard.",
-   "Non, il fallait répondre : Jean-François Ménard.",
-   "Non, il fallait répondre : Jean-François Ménard."
+   "Lauzon a retraduit « Le Seigneur des anneaux ».",
+   "Ledoux en est le premier traducteur français.",
+   "Vassallo a traduit les orphelins Baudelaire."
   ],
-  "orale": "La bonne réponse : Jean-François Ménard.",
+  "orale": "On lui doit des trouvailles comme Choixpeau, Poufsouffle ou Fourchelang.",
   "detail": ""
  },
  {
@@ -611,11 +611,11 @@ const Q1: QuestionTr[] = [
    "David Yates"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Chris Columbus.",
-   "Non, il fallait répondre : Chris Columbus.",
-   "Non, il fallait répondre : Chris Columbus."
+   "Cuarón réalise le troisième.",
+   "Newell réalise le quatrième.",
+   "Yates réalise les quatre derniers."
   ],
-  "orale": "La bonne réponse : Chris Columbus.",
+  "orale": "Il avait auparavant réalisé « Maman, j’ai raté l’avion ! ».",
   "detail": ""
  },
  {
@@ -630,14 +630,14 @@ const Q1: QuestionTr[] = [
   "faux": [
    "Guillermo del Toro",
    "Mike Newell",
-   "Tim Burton"
+   "Chris Columbus"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Alfonso Cuarón.",
-   "Non, il fallait répondre : Alfonso Cuarón.",
-   "Non, il fallait répondre : Alfonso Cuarón."
+   "Del Toro est un autre cinéaste mexicain, auteur du « Labyrinthe de Pan ».",
+   "Newell signe le film suivant.",
+   "Columbus est ici producteur, après avoir réalisé les deux premiers."
   ],
-  "orale": "La bonne réponse : Alfonso Cuarón.",
+  "orale": "Il donne à la saga un ton plus sombre ; il a ensuite signé « Gravity ».",
   "detail": ""
  },
  {
@@ -647,7 +647,7 @@ const Q1: QuestionTr[] = [
    "JEUNAD"
   ],
   "difficulte": 2,
-  "question": "Qui a composé le thème musical d’Hedwige ?",
+  "question": "Qui a composé le thème d’Hedwige ?",
   "bonne": "John Williams",
   "faux": [
    "Hans Zimmer",
@@ -655,11 +655,11 @@ const Q1: QuestionTr[] = [
    "Howard Shore"
   ],
   "explFaux": [
-   "Non, il fallait répondre : John Williams.",
-   "Non, il fallait répondre : John Williams.",
-   "Non, il fallait répondre : John Williams."
+   "Zimmer a composé pour « Gladiator » et « Inception ».",
+   "Desplat arrive seulement pour les deux derniers films.",
+   "Shore est le compositeur du « Seigneur des anneaux »."
   ],
-  "orale": "La bonne réponse : John Williams.",
+  "orale": "Williams a signé la musique des trois premiers films ; son thème revient ensuite.",
   "detail": ""
  },
  {
@@ -677,11 +677,11 @@ const Q1: QuestionTr[] = [
    "Ralph Fiennes"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Alan Rickman.",
-   "Non, il fallait répondre : Alan Rickman.",
-   "Non, il fallait répondre : Alan Rickman."
+   "Oldman joue Sirius.",
+   "Isaacs joue Lucius Malefoy.",
+   "Fiennes joue Voldemort."
   ],
-  "orale": "La bonne réponse : Alan Rickman.",
+  "orale": "Rowling lui avait confié très tôt des éléments du destin de Rogue.",
   "detail": ""
  },
  {
@@ -691,7 +691,7 @@ const Q1: QuestionTr[] = [
    "JEUNAD"
   ],
   "difficulte": 2,
-  "question": "Quel acteur succède à Richard Harris dans le rôle de Dumbledore ?",
+  "question": "Qui succède à Richard Harris dans le rôle de Dumbledore ?",
   "bonne": "Michael Gambon",
   "faux": [
    "Ian McKellen",
@@ -699,11 +699,11 @@ const Q1: QuestionTr[] = [
    "John Hurt"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Michael Gambon.",
-   "Non, il fallait répondre : Michael Gambon.",
-   "Non, il fallait répondre : Michael Gambon."
+   "McKellen incarne Gandalf.",
+   "Law joue Dumbledore jeune dans « Les Animaux fantastiques ».",
+   "Hurt joue Ollivander."
   ],
-  "orale": "La bonne réponse : Michael Gambon.",
+  "orale": "Gambon reprend le rôle à partir du troisième film, après la mort de Harris en 2002.",
   "detail": ""
  },
  {
@@ -721,11 +721,11 @@ const Q1: QuestionTr[] = [
    "2001"
   ],
   "explFaux": [
-   "Non, il fallait répondre : 1997.",
-   "Non, il fallait répondre : 1997.",
-   "Non, il fallait répondre : 1997."
+   "En 1995, le manuscrit cherchait encore un éditeur.",
+   "En 1999 paraît le tome 3.",
+   "2001 est l’année du premier film."
   ],
-  "orale": "La bonne réponse : 1997.",
+  "orale": "Le premier tirage en grand format cartonné n’était que de 500 exemplaires environ.",
   "detail": ""
  },
  {
@@ -743,11 +743,11 @@ const Q1: QuestionTr[] = [
    "Bayard"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Gallimard Jeunesse.",
-   "Non, il fallait répondre : Gallimard Jeunesse.",
-   "Non, il fallait répondre : Gallimard Jeunesse."
+   "Hachette publie de nombreux livres jeunesse, mais pas cette saga.",
+   "Flammarion n’en est pas l’éditeur.",
+   "Bayard publie surtout la presse et des livres jeunesse."
   ],
-  "orale": "La bonne réponse : Gallimard Jeunesse.",
+  "orale": "Le premier tome y paraît en 1998.",
   "detail": ""
  },
  {
@@ -765,11 +765,11 @@ const Q1: QuestionTr[] = [
    "Kenneth Branagh"
   ],
   "explFaux": [
-   "Non, il fallait répondre : David Yates.",
-   "Non, il fallait répondre : David Yates.",
-   "Non, il fallait répondre : David Yates."
+   "Newell n’a réalisé que « La Coupe de feu ».",
+   "Columbus a réalisé les deux premiers.",
+   "Branagh est acteur dans la saga : il joue Lockhart."
   ],
-  "orale": "La bonne réponse : David Yates.",
+  "orale": "Venu de la télévision britannique, il dirige ensuite « Les Animaux fantastiques ».",
   "detail": ""
  },
  {
@@ -779,7 +779,7 @@ const Q1: QuestionTr[] = [
    "ADU"
   ],
   "difficulte": 3,
-  "question": "Quel compositeur français a signé la musique des deux parties des « Reliques de la Mort » ?",
+  "question": "Quel compositeur français signe la musique des « Reliques de la Mort » ?",
   "bonne": "Alexandre Desplat",
   "faux": [
    "Éric Serra",
@@ -787,11 +787,11 @@ const Q1: QuestionTr[] = [
    "Bruno Coulais"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Alexandre Desplat.",
-   "Non, il fallait répondre : Alexandre Desplat.",
-   "Non, il fallait répondre : Alexandre Desplat."
+   "Serra est le compositeur de Luc Besson.",
+   "Tiersen a signé la musique d’« Amélie Poulain ».",
+   "Coulais a composé pour « Les Choristes »."
   ],
-  "orale": "La bonne réponse : Alexandre Desplat.",
+  "orale": "Desplat a obtenu des Oscars pour d’autres films, dont « The Grand Budapest Hotel ».",
   "detail": ""
  },
  {
@@ -809,11 +809,11 @@ const Q1: QuestionTr[] = [
    "Brendan Gleeson"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Gary Oldman.",
-   "Non, il fallait répondre : Gary Oldman.",
-   "Non, il fallait répondre : Gary Oldman."
+   "Thewlis joue Lupin.",
+   "Spall joue Pettigrow.",
+   "Gleeson joue Maugrey."
   ],
-  "orale": "La bonne réponse : Gary Oldman.",
+  "orale": "Oldman a plus tard reçu un Oscar pour le rôle de Churchill.",
   "detail": ""
  },
  {
@@ -831,11 +831,11 @@ const Q1: QuestionTr[] = [
    "John le Carré"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Robert Galbraith.",
-   "Non, il fallait répondre : Robert Galbraith.",
-   "Non, il fallait répondre : Robert Galbraith."
+   "Bachman est un pseudonyme de Stephen King.",
+   "Westmacott est un pseudonyme d’Agatha Christie.",
+   "Le Carré est le nom de plume de David Cornwell."
   ],
-  "orale": "La bonne réponse : Robert Galbraith.",
+  "orale": "Elle y suit le détective Cormoran Strike ; le secret fut vite éventé, en 2013.",
   "detail": ""
  },
  {
@@ -853,11 +853,11 @@ const Q1: QuestionTr[] = [
    "Emma Thompson"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Maggie Smith.",
-   "Non, il fallait répondre : Maggie Smith.",
-   "Non, il fallait répondre : Maggie Smith."
+   "Judi Dench ne joue pas dans la saga.",
+   "Walters joue Molly Weasley.",
+   "Thompson joue Trelawney."
   ],
-  "orale": "La bonne réponse : Maggie Smith.",
+  "orale": "Maggie Smith fut aussi la comtesse douairière de « Downton Abbey ».",
   "detail": ""
  },
  {
@@ -867,7 +867,7 @@ const Q1: QuestionTr[] = [
    "SEN"
   ],
   "difficulte": 2,
-  "question": "Quelle est la première maison d’édition britannique de la saga ?",
+  "question": "Quel éditeur britannique a publié la saga en premier ?",
   "bonne": "Bloomsbury",
   "faux": [
    "Penguin",
@@ -875,11 +875,11 @@ const Q1: QuestionTr[] = [
    "Faber"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Bloomsbury.",
-   "Non, il fallait répondre : Bloomsbury.",
-   "Non, il fallait répondre : Bloomsbury."
+   "Penguin n’est pas l’éditeur de la saga.",
+   "Scholastic est l’éditeur américain.",
+   "Faber est connu pour la poésie et le théâtre."
   ],
-  "orale": "La bonne réponse : Bloomsbury.",
+  "orale": "Après plusieurs refus, Bloomsbury accepte le manuscrit.",
   "detail": ""
  },
  {
@@ -897,11 +897,11 @@ const Q1: QuestionTr[] = [
    "Une licorne"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Un balai.",
-   "Non, il fallait répondre : Un balai.",
-   "Non, il fallait répondre : Un balai."
+   "Les tapis volants sont interdits d’importation en Grande-Bretagne.",
+   "Monter un dragon n’a rien d’un sport.",
+   "La licorne ne vole pas."
   ],
-  "orale": "La bonne réponse : Un balai.",
+  "orale": "Le balai est le moyen de vol sportif des sorciers ; Harry devient le plus jeune attrapeur depuis un siècle.",
   "detail": ""
  },
  {
@@ -919,11 +919,11 @@ const Q1: QuestionTr[] = [
    "Des gants"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Une cape.",
-   "Non, il fallait répondre : Une cape.",
-   "Non, il fallait répondre : Une cape."
+   "Le chapeau célèbre est le Choixpeau, qui répartit les élèves.",
+   "L’écharpe porte les couleurs de la maison.",
+   "Les gants en peau de dragon protègent seulement les mains."
   ],
-  "orale": "La bonne réponse : Une cape.",
+  "orale": "La cape, héritée de son père, est l’une des trois Reliques de la Mort.",
   "detail": ""
  },
  {
@@ -937,15 +937,15 @@ const Q1: QuestionTr[] = [
   "bonne": "La carte du Maraudeur",
   "faux": [
    "La carte des Fondateurs",
-   "Le Rapeltout",
-   "La carte de Dumbledore"
+   "La carte de Dumbledore",
+   "La carte des Passages"
   ],
   "explFaux": [
-   "Non, il fallait répondre : La carte du Maraudeur.",
-   "Non, il fallait répondre : La carte du Maraudeur.",
-   "Non, il fallait répondre : La carte du Maraudeur."
+   "Les fondateurs n’ont laissé aucune carte.",
+   "Dumbledore n’a pas de carte de ce genre.",
+   "Ce nom n’existe pas, même si la carte du Maraudeur montre des passages."
   ],
-  "orale": "La bonne réponse : La carte du Maraudeur.",
+  "orale": "Créée par James, Sirius, Lupin et Pettigrow ; Fred et George l’offrent à Harry.",
   "detail": ""
  },
  {
@@ -958,16 +958,16 @@ const Q1: QuestionTr[] = [
   "question": "Quel miroir montre le plus profond désir du cœur ?",
   "bonne": "Le miroir du Riséd",
   "faux": [
-   "La glace à l’ennemi",
+   "La Glace à l’ennemi",
    "Le miroir à double sens",
    "La Pensine"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Le miroir du Riséd.",
-   "Non, il fallait répondre : Le miroir du Riséd.",
-   "Non, il fallait répondre : Le miroir du Riséd."
+   "La Glace à l’ennemi montre les ennemis qui approchent.",
+   "Le miroir à double sens permet de communiquer.",
+   "La Pensine est une bassine à souvenirs."
   ],
-  "orale": "La bonne réponse : Le miroir du Riséd.",
+  "orale": "Riséd est « désir » écrit à l’envers ; Harry y voit sa famille.",
   "detail": ""
  },
  {
@@ -981,15 +981,15 @@ const Q1: QuestionTr[] = [
   "bonne": "La Pensine",
   "faux": [
    "Le Retourneur de temps",
-   "La Boule de cristal",
+   "La boule de cristal",
    "Le Déluminateur"
   ],
   "explFaux": [
-   "Non, il fallait répondre : La Pensine.",
-   "Non, il fallait répondre : La Pensine.",
-   "Non, il fallait répondre : La Pensine."
+   "Le Retourneur ramène réellement dans le passé.",
+   "La boule de cristal sert à la divination.",
+   "Le Déluminateur capture les lumières."
   ],
-  "orale": "La bonne réponse : La Pensine.",
+  "orale": "On y verse des filaments argentés et l’on plonge dans la scène.",
   "detail": ""
  },
  {
@@ -1007,11 +1007,11 @@ const Q1: QuestionTr[] = [
    "Le Portoloin"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Le Retourneur de temps.",
-   "Non, il fallait répondre : Le Retourneur de temps.",
-   "Non, il fallait répondre : Le Retourneur de temps."
+   "Le Rapeltout signale un oubli.",
+   "Le Scrutoscope détecte les gens indignes de confiance.",
+   "Le Portoloin transporte dans l’espace, pas dans le temps."
   ],
-  "orale": "La bonne réponse : Le Retourneur de temps.",
+  "orale": "McGonagall le lui confie au tome 3 ; il sert aussi à sauver Buck et Sirius.",
   "detail": ""
  },
  {
@@ -1029,11 +1029,11 @@ const Q1: QuestionTr[] = [
    "L’épée de Gryffondor"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Le Déluminateur.",
-   "Non, il fallait répondre : Le Déluminateur.",
-   "Non, il fallait répondre : Le Déluminateur."
+   "Le Vif d’or revient à Harry.",
+   "Le livre revient à Hermione.",
+   "L’épée est destinée à Harry, mais le ministère refuse de la remettre."
   ],
-  "orale": "La bonne réponse : Le Déluminateur.",
+  "orale": "Il permet à Ron de retrouver ses amis après sa fuite.",
   "detail": ""
  },
  {
@@ -1051,11 +1051,11 @@ const Q1: QuestionTr[] = [
    "Un coffre sans fond"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Un objet qui transporte à distance.",
-   "Non, il fallait répondre : Un objet qui transporte à distance.",
-   "Non, il fallait répondre : Un objet qui transporte à distance."
+   "Ce n’est pas une porte, malgré son nom.",
+   "Les balais de course sont le Nimbus ou l’Éclair de feu.",
+   "Un coffre sans fond relève plutôt du sortilège d’extension."
   ],
-  "orale": "La bonne réponse : Un objet qui transporte à distance.",
+  "orale": "Souvent un objet banal, comme une vieille botte, pour ne pas attirer les Moldus.",
   "detail": ""
  },
  {
@@ -1065,19 +1065,19 @@ const Q1: QuestionTr[] = [
    "JEUNAD"
   ],
   "difficulte": 2,
-  "question": "Que signale la boule du Rapeltout quand la fumée devient rouge ?",
-  "bonne": "Qu’on a oublié quelque chose",
+  "question": "Que signifie une fumée rouge dans le Rapeltout ?",
+  "bonne": "On a oublié quelque chose",
   "faux": [
-   "Qu’un ennemi approche",
-   "Qu’on ment",
-   "Qu’il va pleuvoir"
+   "Un ennemi approche",
+   "Quelqu’un ment",
+   "Il va pleuvoir"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Qu’on a oublié quelque chose.",
-   "Non, il fallait répondre : Qu’on a oublié quelque chose.",
-   "Non, il fallait répondre : Qu’on a oublié quelque chose."
+   "L’approche d’un ennemi se lit dans la Glace à l’ennemi.",
+   "Le Scrutoscope signale la malhonnêteté.",
+   "Le Rapeltout n’est pas un baromètre."
   ],
-  "orale": "La bonne réponse : Qu’on a oublié quelque chose.",
+  "orale": "Neville en reçoit un de sa grand-mère, mais il ne dit pas ce qu’il a oublié.",
   "detail": ""
  },
  {
@@ -1087,19 +1087,19 @@ const Q1: QuestionTr[] = [
    "JEUNAD"
   ],
   "difficulte": 2,
-  "question": "Lequel est l’une des trois Reliques de la Mort ?",
+  "question": "Lequel de ces objets est une Relique de la Mort ?",
   "bonne": "La Baguette de Sureau",
   "faux": [
    "La coupe de Poufsouffle",
    "Le diadème de Serdaigle",
-   "La Pierre philosophale"
+   "La pierre philosophale"
   ],
   "explFaux": [
-   "Non, il fallait répondre : La Baguette de Sureau.",
-   "Non, il fallait répondre : La Baguette de Sureau.",
-   "Non, il fallait répondre : La Baguette de Sureau."
+   "La coupe est un Horcruxe.",
+   "Le diadème est aussi un Horcruxe.",
+   "La pierre philosophale est l’œuvre de Flamel."
   ],
-  "orale": "La bonne réponse : La Baguette de Sureau.",
+  "orale": "Avec la pierre de Résurrection et la cape, elle forme les trois Reliques.",
   "detail": ""
  },
  {
@@ -1109,7 +1109,7 @@ const Q1: QuestionTr[] = [
    "JEUNAD"
   ],
   "difficulte": 2,
-  "question": "Qui a créé la Pierre philosophale ?",
+  "question": "Qui a créé la pierre philosophale ?",
   "bonne": "Nicolas Flamel",
   "faux": [
    "Albus Dumbledore",
@@ -1117,11 +1117,11 @@ const Q1: QuestionTr[] = [
    "Merlin"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Nicolas Flamel.",
-   "Non, il fallait répondre : Nicolas Flamel.",
-   "Non, il fallait répondre : Nicolas Flamel."
+   "Dumbledore a travaillé avec lui, mais n’en est pas le créateur.",
+   "Paracelse figure sur les cartes de Chocogrenouille.",
+   "Merlin est le grand sorcier des légendes."
   ],
-  "orale": "La bonne réponse : Nicolas Flamel.",
+  "orale": "Flamel a réellement existé à Paris au XIVe siècle ; dans le livre, il a plus de 600 ans.",
   "detail": ""
  },
  {
@@ -1139,11 +1139,11 @@ const Q1: QuestionTr[] = [
    "Un bracelet"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Un médaillon.",
-   "Non, il fallait répondre : Un médaillon.",
-   "Non, il fallait répondre : Un médaillon."
+   "Le diadème vient de Serdaigle.",
+   "La coupe vient de Poufsouffle.",
+   "Aucun bracelet ne figure parmi les Horcruxes."
   ],
-  "orale": "La bonne réponse : Un médaillon.",
+  "orale": "Ron le détruit avec l’épée de Gryffondor.",
   "detail": ""
  },
  {
@@ -1161,11 +1161,11 @@ const Q1: QuestionTr[] = [
    "Dans la Forêt interdite"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Dans la Chambre des Secrets.",
-   "Non, il fallait répondre : Dans la Chambre des Secrets.",
-   "Non, il fallait répondre : Dans la Chambre des Secrets."
+   "La Salle sur Demande voit la fin du diadème.",
+   "À Gringotts se trouvait la coupe.",
+   "La forêt est le lieu où Voldemort frappe Harry au tome 7."
   ],
-  "orale": "La bonne réponse : Dans la Chambre des Secrets.",
+  "orale": "Le souvenir de Jedusor s’efface lorsque le journal est percé.",
   "detail": ""
  },
  {
@@ -1183,11 +1183,11 @@ const Q1: QuestionTr[] = [
    "Une dague de gobelin"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Un crochet de basilic.",
-   "Non, il fallait répondre : Un crochet de basilic.",
-   "Non, il fallait répondre : Un crochet de basilic."
+   "L’épée lui sert à tuer le basilic, pas à percer le journal.",
+   "Une baguette ne peut pas détruire un Horcruxe de cette façon.",
+   "Aucune dague de gobelin n’intervient."
   ],
-  "orale": "La bonne réponse : Un crochet de basilic.",
+  "orale": "Le venin de basilic est l’une des rares substances capables de détruire un Horcruxe.",
   "detail": ""
  },
  {
@@ -1197,7 +1197,7 @@ const Q1: QuestionTr[] = [
    "ADU"
   ],
   "difficulte": 2,
-  "question": "De quoi est fait le cœur de la baguette de Harry ?",
+  "question": "Quel est le cœur de la baguette de Harry ?",
   "bonne": "Une plume de phénix",
   "faux": [
    "Un crin de licorne",
@@ -1205,11 +1205,11 @@ const Q1: QuestionTr[] = [
    "Un cheveu de Vélane"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Une plume de phénix.",
-   "Non, il fallait répondre : Une plume de phénix.",
-   "Non, il fallait répondre : Une plume de phénix."
+   "Le crin de licorne est au cœur de la seconde baguette de Ron.",
+   "Le ventricule de dragon équipe la baguette d’Hermione.",
+   "Le cheveu de Vélane équipe celle de Fleur."
   ],
-  "orale": "La bonne réponse : Une plume de phénix.",
+  "orale": "La plume vient de Fumseck, comme celle de la baguette de Voldemort.",
   "detail": ""
  },
  {
@@ -1219,7 +1219,7 @@ const Q1: QuestionTr[] = [
    "ADU"
   ],
   "difficulte": 3,
-  "question": "Quel est le bois de la baguette de Harry ?",
+  "question": "En quel bois est la baguette de Harry ?",
   "bonne": "Le houx",
   "faux": [
    "L’if",
@@ -1227,11 +1227,11 @@ const Q1: QuestionTr[] = [
    "La vigne"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Le houx.",
-   "Non, il fallait répondre : Le houx.",
-   "Non, il fallait répondre : Le houx."
+   "L’if est le bois de la baguette de Voldemort.",
+   "Le saule est celui de la seconde baguette de Ron.",
+   "La vigne est celui d’Hermione."
   ],
-  "orale": "La bonne réponse : Le houx.",
+  "orale": "Elle mesure 27,5 cm ; le houx est associé à la protection.",
   "detail": ""
  },
  {
@@ -1241,7 +1241,7 @@ const Q1: QuestionTr[] = [
    "ADU"
   ],
   "difficulte": 3,
-  "question": "Quel modèle de balai Harry reçoit-il de Sirius ?",
+  "question": "Quel balai Harry reçoit-il de Sirius ?",
   "bonne": "L’Éclair de feu",
   "faux": [
    "Le Nimbus 2000",
@@ -1249,11 +1249,11 @@ const Q1: QuestionTr[] = [
    "Le Comète 260"
   ],
   "explFaux": [
-   "Non, il fallait répondre : L’Éclair de feu.",
-   "Non, il fallait répondre : L’Éclair de feu.",
-   "Non, il fallait répondre : L’Éclair de feu."
+   "Le Nimbus 2000 lui est offert en première année par McGonagall et finit brisé par le Saule cogneur.",
+   "Le Brossdur est un modèle familial bien plus modeste.",
+   "Le Comète est un balai courant, loin des performances de l’Éclair."
   ],
-  "orale": "La bonne réponse : L’Éclair de feu.",
+  "orale": "McGonagall le confisque d’abord, craignant qu’il soit ensorcelé.",
   "detail": ""
  },
  {
@@ -1263,7 +1263,7 @@ const Q1: QuestionTr[] = [
    "ADU"
   ],
   "difficulte": 3,
-  "question": "Quel objet Molly Weasley consulte-t-elle pour savoir où est sa famille ?",
+  "question": "Quel objet montre à Molly Weasley où se trouve sa famille ?",
   "bonne": "Une horloge à aiguilles",
   "faux": [
    "Une boule de cristal",
@@ -1271,11 +1271,11 @@ const Q1: QuestionTr[] = [
    "Un miroir"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Une horloge à aiguilles.",
-   "Non, il fallait répondre : Une horloge à aiguilles.",
-   "Non, il fallait répondre : Une horloge à aiguilles."
+   "La boule de cristal sert à la divination.",
+   "Aucun globe n’a cette fonction au Terrier.",
+   "Les miroirs magiques ont d’autres usages."
   ],
-  "orale": "La bonne réponse : Une horloge à aiguilles.",
+  "orale": "Chaque aiguille porte le nom d’un membre et indique par exemple « en danger de mort ».",
   "detail": ""
  },
  {
@@ -1285,7 +1285,7 @@ const Q1: QuestionTr[] = [
    "SEN"
   ],
   "difficulte": 2,
-  "question": "Quel objet choisit les champions du Tournoi des Trois Sorciers ?",
+  "question": "Quel objet désigne les champions du Tournoi des Trois Sorciers ?",
   "bonne": "La Coupe de feu",
   "faux": [
    "Le Choixpeau",
@@ -1293,11 +1293,11 @@ const Q1: QuestionTr[] = [
    "Le Vif d’or"
   ],
   "explFaux": [
-   "Non, il fallait répondre : La Coupe de feu.",
-   "Non, il fallait répondre : La Coupe de feu.",
-   "Non, il fallait répondre : La Coupe de feu."
+   "Le Choixpeau répartit dans les maisons.",
+   "La Pensine conserve les souvenirs.",
+   "Le Vif d’or est une balle de Quidditch."
   ],
-  "orale": "La bonne réponse : La Coupe de feu.",
+  "orale": "Elle recrache un nom par école, et, cette année-là, un quatrième : celui de Harry.",
   "detail": ""
  },
  {
@@ -1315,11 +1315,11 @@ const Q1: QuestionTr[] = [
    "La Vie et les Mensonges d’Albus Dumbledore"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Les Contes de Beedle le Barde.",
-   "Non, il fallait répondre : Les Contes de Beedle le Barde.",
-   "Non, il fallait répondre : Les Contes de Beedle le Barde."
+   "C’est le livre de chevet d’Hermione, mais non le legs.",
+   "C’est le manuel de Dragonneau.",
+   "C’est la biographie à charge écrite par Rita Skeeter."
   ],
-  "orale": "La bonne réponse : Les Contes de Beedle le Barde.",
+  "orale": "Le « Conte des trois frères » qu’il contient révèle l’histoire des Reliques.",
   "detail": ""
  },
  {
@@ -1337,11 +1337,11 @@ const Q1: QuestionTr[] = [
    "Seamus Finnigan"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Ron Weasley.",
-   "Non, il fallait répondre : Ron Weasley.",
-   "Non, il fallait répondre : Ron Weasley."
+   "Neville est un ami de Gryffondor, maladroit puis héroïque, mais il n’est pas roux.",
+   "Drago est le rival blond de Serpentard.",
+   "Seamus, l’Irlandais du dortoir, est un camarade plutôt que le meilleur ami."
   ],
-  "orale": "La bonne réponse : Ron Weasley.",
+  "orale": "Harry rencontre Ron dans le Poudlard Express : sixième fils des Weasley, il devient son plus fidèle compagnon.",
   "detail": ""
  },
  {
@@ -1359,11 +1359,11 @@ const Q1: QuestionTr[] = [
    "Cornelius Fudge"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Albus Dumbledore.",
-   "Non, il fallait répondre : Albus Dumbledore.",
-   "Non, il fallait répondre : Albus Dumbledore."
+   "Rogue ne devient directeur que dans le dernier tome.",
+   "Rusard est le concierge, et il est Cracmol.",
+   "Fudge est le ministre de la Magie, pas le directeur."
   ],
-  "orale": "La bonne réponse : Albus Dumbledore.",
+  "orale": "Dumbledore dirige l’école et a vaincu le mage noir Grindelwald en 1945.",
   "detail": ""
  },
  {
@@ -1381,11 +1381,11 @@ const Q1: QuestionTr[] = [
    "Horace Slughorn"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Rubeus Hagrid.",
-   "Non, il fallait répondre : Rubeus Hagrid.",
-   "Non, il fallait répondre : Rubeus Hagrid."
+   "Rusard surveille les couloirs avec sa chatte Miss Teigne.",
+   "Flitwick est le professeur de sortilèges.",
+   "Slughorn est un professeur de potions, grand amateur d’élèves prometteurs."
   ],
-  "orale": "La bonne réponse : Rubeus Hagrid.",
+  "orale": "Hagrid, demi-géant, est venu chercher Harry pour ses 11 ans ; il enseigne aussi les soins aux créatures magiques à partir du tome 3.",
   "detail": ""
  },
  {
@@ -1403,11 +1403,11 @@ const Q1: QuestionTr[] = [
    "Narcissa"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Lily.",
-   "Non, il fallait répondre : Lily.",
-   "Non, il fallait répondre : Lily."
+   "Pétunia est la sœur de Lily, donc la tante de Harry.",
+   "Molly est la mère de Ron, qui traite Harry comme un fils.",
+   "Narcissa est la mère de Drago Malefoy."
   ],
-  "orale": "La bonne réponse : Lily.",
+  "orale": "Lily Potter, née Evans, s’est sacrifiée pour son fils : cette protection explique la survie de Harry.",
   "detail": ""
  },
  {
@@ -1425,11 +1425,11 @@ const Q1: QuestionTr[] = [
    "Barty Croupton"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Tom Elvis Jedusor.",
-   "Non, il fallait répondre : Tom Elvis Jedusor.",
-   "Non, il fallait répondre : Tom Elvis Jedusor."
+   "Gaunt est la famille de sa mère ; Marvolo, son grand-père.",
+   "Grindelwald est un autre mage noir, antérieur à Voldemort.",
+   "Croupton est le nom d’un fonctionnaire du ministère et de son fils Mangemort."
   ],
-  "orale": "La bonne réponse : Tom Elvis Jedusor.",
+  "orale": "En mélangeant les lettres de « Tom Elvis Jedusor », on obtient « Je suis Voldemort » ; en anglais, c’est Tom Marvolo Riddle.",
   "detail": ""
  },
  {
@@ -1447,11 +1447,11 @@ const Q1: QuestionTr[] = [
    "Queudver"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Patmol.",
-   "Non, il fallait répondre : Patmol.",
-   "Non, il fallait répondre : Patmol."
+   "Lunard est Remus Lupin, en référence à la lune et à sa condition de loup-garou.",
+   "Cornedrue est James Potter, qui se changeait en cerf.",
+   "Queudver est Peter Pettigrow, qui se changeait en rat."
   ],
-  "orale": "La bonne réponse : Patmol.",
+  "orale": "Sirius est un Animagus qui se change en grand chien noir, d’où Patmol.",
   "detail": ""
  },
  {
@@ -1469,11 +1469,11 @@ const Q1: QuestionTr[] = [
    "Horace Slughorn"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Remus Lupin.",
-   "Non, il fallait répondre : Remus Lupin.",
-   "Non, il fallait répondre : Remus Lupin."
+   "Lockhart est un imposteur qui s’attribue les exploits des autres.",
+   "Quirrell abritait Voldemort à l’arrière de sa tête.",
+   "Slughorn peut se déguiser en fauteuil, mais n’a rien d’un loup-garou."
   ],
-  "orale": "La bonne réponse : Remus Lupin.",
+  "orale": "Lupin, professeur de défense contre les forces du Mal au tome 3, a été mordu enfant par Fenrir Greyback.",
   "detail": ""
  },
  {
@@ -1491,11 +1491,11 @@ const Q1: QuestionTr[] = [
    "Bathilda Tourdesac"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Rita Skeeter.",
-   "Non, il fallait répondre : Rita Skeeter.",
-   "Non, il fallait répondre : Rita Skeeter."
+   "Luna est une élève, fille du directeur du journal Le Chicaneur.",
+   "Ombrage est l’envoyée du ministère qui tyrannise Poudlard au tome 5.",
+   "Bathilda est une historienne, voisine des Dumbledore à Godric’s Hollow."
   ],
-  "orale": "La bonne réponse : Rita Skeeter.",
+  "orale": "Rita, Animagus non déclarée, espionne sous la forme d’un scarabée ; Hermione finit par la piéger.",
   "detail": ""
  },
  {
@@ -1513,11 +1513,11 @@ const Q1: QuestionTr[] = [
    "Gellert"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Abelforth.",
-   "Non, il fallait répondre : Abelforth.",
-   "Non, il fallait répondre : Abelforth."
+   "Perceval est le père d’Albus, mort à Azkaban.",
+   "Elphias Doge est son ami d’école, auteur de sa nécrologie.",
+   "Gellert Grindelwald est son ami de jeunesse devenu son ennemi."
   ],
-  "orale": "La bonne réponse : Abelforth.",
+  "orale": "Abelforth tient la Tête de Sanglier à Pré-au-Lard et aide Harry lors de la dernière bataille.",
   "detail": ""
  },
  {
@@ -1535,11 +1535,11 @@ const Q1: QuestionTr[] = [
    "Igor Karkaroff"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Barty Croupton Junior.",
-   "Non, il fallait répondre : Barty Croupton Junior.",
-   "Non, il fallait répondre : Barty Croupton Junior."
+   "Pettigrow est alors auprès de Voldemort et participe à sa renaissance.",
+   "Lucius rejoint Voldemort au cimetière mais n’est pas infiltré à l’école.",
+   "Karkaroff dirige Durmstrang ; ancien Mangemort, il prend la fuite."
   ],
-  "orale": "La bonne réponse : Barty Croupton Junior.",
+  "orale": "Grâce au Polynectar, Croupton Junior joue Maugrey toute l’année et enferme le vrai dans une malle.",
   "detail": ""
  },
  {
@@ -1557,11 +1557,11 @@ const Q1: QuestionTr[] = [
    "Camille"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Gabrielle.",
-   "Non, il fallait répondre : Gabrielle.",
-   "Non, il fallait répondre : Gabrielle."
+   "Apolline est la mère de Fleur.",
+   "Victoire est la fille de Fleur et Bill, née après la guerre.",
+   "Aucune Camille ne figure dans la famille Delacour."
   ],
-  "orale": "La bonne réponse : Gabrielle.",
+  "orale": "Harry la ramène du fond du lac lors de la deuxième tâche, ce qui lui vaut la reconnaissance de Fleur.",
   "detail": ""
  },
  {
@@ -1579,11 +1579,11 @@ const Q1: QuestionTr[] = [
    "Barty Croupton"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Rufus Scrimgeour.",
-   "Non, il fallait répondre : Rufus Scrimgeour.",
-   "Non, il fallait répondre : Rufus Scrimgeour."
+   "Thicknesse vient ensuite : il est placé sous Imperium par les Mangemorts.",
+   "Shacklebolt ne devient ministre qu’après la chute de Voldemort.",
+   "Croupton a été pressenti pour le poste, avant le scandale de son fils."
   ],
-  "orale": "La bonne réponse : Rufus Scrimgeour.",
+  "orale": "Ancien chef des Aurors, Scrimgeour prend le poste au tome 6 et meurt sans avoir livré Harry.",
   "detail": ""
  },
  {
@@ -1601,11 +1601,11 @@ const Q1: QuestionTr[] = [
    "Hokey"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Kreattur.",
-   "Non, il fallait répondre : Kreattur.",
-   "Non, il fallait répondre : Kreattur."
+   "Dobby servait les Malefoy avant d’être libéré par Harry.",
+   "Winky servait la famille Croupton.",
+   "Hokey servait Hepzibah Smith, à qui Jedusor a volé deux reliques."
   ],
-  "orale": "La bonne réponse : Kreattur.",
+  "orale": "D’abord hostile, Kreattur devient loyal à Harry qui lui offre le faux médaillon de son maître Regulus.",
   "detail": ""
  },
  {
@@ -1623,11 +1623,11 @@ const Q1: QuestionTr[] = [
    "Nymphadora Tonks"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Molly Weasley.",
-   "Non, il fallait répondre : Molly Weasley.",
-   "Non, il fallait répondre : Molly Weasley."
+   "Neville, dont elle a torturé les parents, tue lui le serpent Nagini.",
+   "McGonagall affronte alors Voldemort avec Slughorn et Shacklebolt.",
+   "Tonks meurt pendant la bataille, des mains de sa tante Bellatrix selon J. K. Rowling."
   ],
-  "orale": "La bonne réponse : Molly Weasley.",
+  "orale": "Molly s’interpose quand Bellatrix vise Ginny, pendant la bataille de Poudlard.",
   "detail": ""
  },
  {
@@ -1637,7 +1637,7 @@ const Q1: QuestionTr[] = [
    "ADU"
   ],
   "difficulte": 2,
-  "question": "Quel est le nom de jeune fille de la mère de Voldemort, Mérope ?",
+  "question": "Quel est le nom de famille de Mérope, la mère de Voldemort ?",
   "bonne": "Gaunt",
   "faux": [
    "Black",
@@ -1645,11 +1645,11 @@ const Q1: QuestionTr[] = [
    "Rowle"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Gaunt.",
-   "Non, il fallait répondre : Gaunt.",
-   "Non, il fallait répondre : Gaunt."
+   "Les Black sont la famille de Sirius.",
+   "Prince est le nom de la mère de Rogue.",
+   "Rowle est le nom d’un Mangemort."
   ],
-  "orale": "La bonne réponse : Gaunt.",
+  "orale": "Les Gaunt, descendants de Salazar Serpentard, étaient ruinés ; Mérope a séduit le Moldu Tom Jedusor avec un philtre.",
   "detail": ""
  },
  {
@@ -1667,11 +1667,11 @@ const Q1: QuestionTr[] = [
    "L’Héritier"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Le Prince de Sang-Mêlé.",
-   "Non, il fallait répondre : Le Prince de Sang-Mêlé.",
-   "Non, il fallait répondre : Le Prince de Sang-Mêlé."
+   "Ce titre n’existe pas ; « Seigneur » évoque plutôt Voldemort.",
+   "L’idée est proche, mais ce n’est pas l’expression du livre.",
+   "L’Héritier de Serpentard désigne Jedusor, au tome 2."
   ],
-  "orale": "La bonne réponse : Le Prince de Sang-Mêlé.",
+  "orale": "Sa mère s’appelait Eileen Prince et son père était un Moldu : il a tiré de là son surnom.",
   "detail": ""
  },
  {
@@ -1681,19 +1681,19 @@ const Q1: QuestionTr[] = [
    "ADU"
   ],
   "difficulte": 3,
-  "question": "Qui est l’auteur du manuel d’« Histoire de la magie » utilisé à Poudlard ?",
+  "question": "Qui est l’auteur du manuel d’Histoire de la magie utilisé à Poudlard ?",
   "bonne": "Bathilda Tourdesac",
   "faux": [
    "Phyllida Augirolle",
-   "Newt Dragonneau",
+   "Norbert Dragonneau",
    "Miranda Fauconnette"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Bathilda Tourdesac.",
-   "Non, il fallait répondre : Bathilda Tourdesac.",
-   "Non, il fallait répondre : Bathilda Tourdesac."
+   "Phyllida Augirolle a écrit le manuel de botanique.",
+   "Dragonneau est l’auteur des « Animaux fantastiques ».",
+   "Fauconnette a écrit le « Livre des sorts et enchantements »."
   ],
-  "orale": "La bonne réponse : Bathilda Tourdesac.",
+  "orale": "Bathilda, historienne réputée, était la grand-tante de Grindelwald.",
   "detail": ""
  },
  {
@@ -1703,19 +1703,19 @@ const Q1: QuestionTr[] = [
    "ADU"
   ],
   "difficulte": 3,
-  "question": "Quel est le prénom du fils de Lupin et Tonks ?",
+  "question": "Comment s’appelle le fils de Lupin et Tonks ?",
   "bonne": "Teddy",
   "faux": [
    "Albus",
-   "Rémus junior",
+   "James Sirius",
    "Hugo"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Teddy.",
-   "Non, il fallait répondre : Teddy.",
-   "Non, il fallait répondre : Teddy."
+   "Albus Severus est le fils cadet de Harry et Ginny.",
+   "James Sirius est le fils aîné de Harry.",
+   "Hugo est le fils de Ron et Hermione."
   ],
-  "orale": "La bonne réponse : Teddy.",
+  "orale": "Orphelin après la bataille, Teddy a Harry pour parrain et hérite du don de Métamorphomage de sa mère.",
   "detail": ""
  },
  {
@@ -1733,11 +1733,11 @@ const Q1: QuestionTr[] = [
    "Barjow"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Ollivander.",
-   "Non, il fallait répondre : Ollivander.",
-   "Non, il fallait répondre : Ollivander."
+   "Gregorovitch est un fabricant étranger qui a possédé la Baguette de Sureau.",
+   "Fleury donne son nom à la librairie Fleury et Bott.",
+   "Barjow tient la boutique Barjow et Beurk, dans l’Allée des Embrumes."
   ],
-  "orale": "La bonne réponse : Ollivander.",
+  "orale": "Ollivander se souvient de chaque baguette qu’il a vendue et affirme que la baguette choisit son sorcier.",
   "detail": ""
  },
  {
@@ -1755,11 +1755,11 @@ const Q1: QuestionTr[] = [
    "Andromeda"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Pétunia.",
-   "Non, il fallait répondre : Pétunia.",
-   "Non, il fallait répondre : Pétunia."
+   "Marge est la sœur de l’oncle Vernon, que Harry fait gonfler au tome 3.",
+   "Muriel est la grand-tante acariâtre de Ron.",
+   "Andromeda est la mère de Tonks."
   ],
-  "orale": "La bonne réponse : Pétunia.",
+  "orale": "Pétunia Dursley héberge Harry 4, Privet Drive, ce qui maintient la protection du sang de Lily.",
   "detail": ""
  },
  {
@@ -1777,11 +1777,11 @@ const Q1: QuestionTr[] = [
    "Poufsouffle"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Gryffondor.",
-   "Non, il fallait répondre : Gryffondor.",
-   "Non, il fallait répondre : Gryffondor."
+   "Serpentard, maison de la ruse et de l’ambition, est celle que Harry refuse.",
+   "Serdaigle accueille les esprits curieux, comme Luna.",
+   "Poufsouffle, maison de la loyauté, est celle de Cedric Diggory."
   ],
-  "orale": "La bonne réponse : Gryffondor.",
+  "orale": "Le Choixpeau hésite avec Serpentard, puis suit le souhait de Harry : Gryffondor, la maison du courage.",
   "detail": ""
  },
  {
@@ -1799,11 +1799,11 @@ const Q1: QuestionTr[] = [
    "Un balai"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Le Choixpeau magique.",
-   "Non, il fallait répondre : Le Choixpeau magique.",
-   "Non, il fallait répondre : Le Choixpeau magique."
+   "La Coupe de feu désigne les champions du Tournoi.",
+   "Le Miroir montre le désir le plus profond.",
+   "Le balai sert à voler, notamment au Quidditch."
   ],
-  "orale": "La bonne réponse : Le Choixpeau magique.",
+  "orale": "Ce vieux chapeau, qui appartenait à Godric Gryffondor, chante une chanson à chaque rentrée.",
   "detail": ""
  },
  {
@@ -1821,11 +1821,11 @@ const Q1: QuestionTr[] = [
    "Un blaireau"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Un serpent.",
-   "Non, il fallait répondre : Un serpent.",
-   "Non, il fallait répondre : Un serpent."
+   "Le lion est l’emblème de Gryffondor.",
+   "L’aigle est l’emblème de Serdaigle.",
+   "Le blaireau est l’emblème de Poufsouffle."
   ],
-  "orale": "La bonne réponse : Un serpent.",
+  "orale": "Salazar Serpentard parlait le Fourchelang, la langue des serpents.",
   "detail": ""
  },
  {
@@ -1843,11 +1843,11 @@ const Q1: QuestionTr[] = [
    "Un corbeau"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Un blaireau.",
-   "Non, il fallait répondre : Un blaireau.",
-   "Non, il fallait répondre : Un blaireau."
+   "L’aigle représente Serdaigle.",
+   "Le lion représente Gryffondor.",
+   "Le corbeau n’est l’emblème d’aucune maison, malgré le nom anglais « Ravenclaw » de Serdaigle."
   ],
-  "orale": "La bonne réponse : Un blaireau.",
+  "orale": "Le blaireau, travailleur et tenace, convient à la maison fondée par Helga Poufsouffle.",
   "detail": ""
  },
  {
@@ -1865,11 +1865,11 @@ const Q1: QuestionTr[] = [
    "Sibylle Trelawney"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Filius Flitwick.",
-   "Non, il fallait répondre : Filius Flitwick.",
-   "Non, il fallait répondre : Filius Flitwick."
+   "Chourave dirige Poufsouffle.",
+   "McGonagall dirige Gryffondor.",
+   "Trelawney enseigne la divination mais ne dirige aucune maison."
   ],
-  "orale": "La bonne réponse : Filius Flitwick.",
+  "orale": "Le minuscule professeur de sortilèges fut, dit-on, un champion de duel.",
   "detail": ""
  },
  {
@@ -1887,11 +1887,11 @@ const Q1: QuestionTr[] = [
    "La Dame Grise"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Nick Quasi-Sans-Tête.",
-   "Non, il fallait répondre : Nick Quasi-Sans-Tête.",
-   "Non, il fallait répondre : Nick Quasi-Sans-Tête."
+   "Le Baron Sanglant hante Serpentard et fait peur à Peeves.",
+   "Le Moine Gras est le fantôme jovial de Poufsouffle.",
+   "La Dame Grise est le fantôme de Serdaigle."
   ],
-  "orale": "La bonne réponse : Nick Quasi-Sans-Tête.",
+  "orale": "Sa décapitation ratée laisse sa tête tenue par un lambeau de peau, ce qui l’exclut du club des Sans-Tête.",
   "detail": ""
  },
  {
@@ -1909,11 +1909,11 @@ const Q1: QuestionTr[] = [
    "Waterloo"
   ],
   "explFaux": [
-   "Non, il fallait répondre : King’s Cross.",
-   "Non, il fallait répondre : King’s Cross.",
-   "Non, il fallait répondre : King’s Cross."
+   "Paddington est surtout la gare de l’ours du même nom.",
+   "Victoria dessert le sud de l’Angleterre.",
+   "Waterloo est une grande gare londonienne absente de ce départ."
   ],
-  "orale": "La bonne réponse : King’s Cross.",
+  "orale": "On traverse la barrière entre les quais 9 et 10 pour atteindre la voie 9¾.",
   "detail": ""
  },
  {
@@ -1931,11 +1931,11 @@ const Q1: QuestionTr[] = [
    "Charity Burbage"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Pomona Chourave.",
-   "Non, il fallait répondre : Pomona Chourave.",
-   "Non, il fallait répondre : Pomona Chourave."
+   "Vector enseigne l’arithmancie, matière favorite d’Hermione.",
+   "Bibine donne les cours de vol et arbitre le Quidditch.",
+   "Burbage enseigne l’étude des Moldus et est tuée au début du tome 7."
   ],
-  "orale": "La bonne réponse : Pomona Chourave.",
+  "orale": "Professeur de botanique, elle cultive les mandragores qui sauvent les élèves pétrifiés.",
   "detail": ""
  },
  {
@@ -1953,11 +1953,11 @@ const Q1: QuestionTr[] = [
    "Mondingus Fletcher"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Argus Rusard.",
-   "Non, il fallait répondre : Argus Rusard.",
-   "Non, il fallait répondre : Argus Rusard."
+   "Ogg était un ancien garde-chasse, évoqué par Molly Weasley.",
+   "Stan est le contrôleur du Magicobus.",
+   "Mondingus est un petit escroc membre de l’Ordre du Phénix."
   ],
-  "orale": "La bonne réponse : Argus Rusard.",
+  "orale": "Rusard, un Cracmol, rêve de rétablir les anciennes punitions et connaît les passages secrets.",
   "detail": ""
  },
  {
@@ -1972,14 +1972,14 @@ const Q1: QuestionTr[] = [
   "faux": [
    "Mimi Geignarde",
    "Binns",
-   "Le Baron"
+   "Le Baron Sanglant"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Peeves.",
-   "Non, il fallait répondre : Peeves.",
-   "Non, il fallait répondre : Peeves."
+   "Mimi est le fantôme d’une élève, qui hante des toilettes.",
+   "Binns est un fantôme professeur.",
+   "Le Baron est un fantôme, le seul que Peeves craint."
   ],
-  "orale": "La bonne réponse : Peeves.",
+  "orale": "Peeves sème le chaos ; il est totalement absent des films, bien que présent dans les livres.",
   "detail": ""
  },
  {
@@ -1997,11 +1997,11 @@ const Q1: QuestionTr[] = [
    "Mimi Geignarde"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Héléna Serdaigle.",
-   "Non, il fallait répondre : Héléna Serdaigle.",
-   "Non, il fallait répondre : Héléna Serdaigle."
+   "Rowena est sa mère, fondatrice de la maison.",
+   "Helga est une autre des quatre fondateurs.",
+   "Mimi est une élève tuée par le basilic."
   ],
-  "orale": "La bonne réponse : Héléna Serdaigle.",
+  "orale": "Fille de la fondatrice, Héléna avait dérobé le diadème de sa mère, devenu plus tard un Horcruxe.",
   "detail": ""
  },
  {
@@ -2011,7 +2011,7 @@ const Q1: QuestionTr[] = [
    "JEUNAD"
   ],
   "difficulte": 2,
-  "question": "Quel personnage garde l’entrée de la salle commune de Gryffondor ?",
+  "question": "Qui garde l’entrée de la salle commune de Gryffondor ?",
   "bonne": "La Grosse Dame",
   "faux": [
    "Le chevalier du Catogan",
@@ -2019,11 +2019,11 @@ const Q1: QuestionTr[] = [
    "Une gargouille"
   ],
   "explFaux": [
-   "Non, il fallait répondre : La Grosse Dame.",
-   "Non, il fallait répondre : La Grosse Dame.",
-   "Non, il fallait répondre : La Grosse Dame."
+   "Il ne la remplace que provisoirement au tome 3, après l’attaque de Sirius.",
+   "L’aigle de bronze garde l’entrée de Serdaigle.",
+   "Une gargouille garde le bureau du directeur."
   ],
-  "orale": "La bonne réponse : La Grosse Dame.",
+  "orale": "Ce portrait en robe rose ne laisse passer qu’avec le bon mot de passe.",
   "detail": ""
  },
  {
@@ -2041,11 +2041,11 @@ const Q1: QuestionTr[] = [
    "En caressant une poire"
   ],
   "explFaux": [
-   "Non, il fallait répondre : En répondant à une énigme.",
-   "Non, il fallait répondre : En répondant à une énigme.",
-   "Non, il fallait répondre : En répondant à une énigme."
+   "Le mot de passe sert à Gryffondor et à Serpentard.",
+   "C’est la méthode de Poufsouffle : il faut taper le bon rythme.",
+   "La poire chatouillée ouvre les cuisines."
   ],
-  "orale": "La bonne réponse : En répondant à une énigme.",
+  "orale": "Le heurtoir en forme d’aigle pose une question : la réflexion remplace le mot de passe.",
   "detail": ""
  },
  {
@@ -2059,15 +2059,15 @@ const Q1: QuestionTr[] = [
   "bonne": "En chatouillant la poire d’un tableau",
   "faux": [
    "En tirant une torche",
-   "En disant un mot de passe au concierge",
+   "En donnant un mot de passe à Rusard",
    "En poussant une armure"
   ],
   "explFaux": [
-   "Non, il fallait répondre : En chatouillant la poire d’un tableau.",
-   "Non, il fallait répondre : En chatouillant la poire d’un tableau.",
-   "Non, il fallait répondre : En chatouillant la poire d’un tableau."
+   "Aucune torche n’ouvre les cuisines.",
+   "Rusard n’a rien à voir avec cet accès.",
+   "Les armures décorent les couloirs sans ouvrir ce passage."
   ],
-  "orale": "La bonne réponse : En chatouillant la poire d’un tableau.",
+  "orale": "La poire du tableau de fruits se met à rire et se change en poignée : des centaines d’elfes travaillent derrière.",
   "detail": ""
  },
  {
@@ -2085,11 +2085,11 @@ const Q1: QuestionTr[] = [
    "Le noir"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Le bleu.",
-   "Non, il fallait répondre : Le bleu.",
-   "Non, il fallait répondre : Le bleu."
+   "L’argent accompagne le vert de Serpentard, et le bleu seulement dans les films.",
+   "Le vert est la couleur de Serpentard.",
+   "Le noir accompagne le jaune de Poufsouffle."
   ],
-  "orale": "La bonne réponse : Le bleu.",
+  "orale": "Dans les livres, c’est bleu et bronze ; les films ont choisi bleu et argent.",
   "detail": ""
  },
  {
@@ -2102,16 +2102,16 @@ const Q1: QuestionTr[] = [
   "question": "Quel professeur enseigne l’histoire de la magie, bien qu’il soit un fantôme ?",
   "bonne": "Le professeur Binns",
   "faux": [
-   "Le professeur Kettleburn",
+   "Le professeur Brûlopot",
    "Le professeur Vector",
    "Le professeur Sinistra"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Le professeur Binns.",
-   "Non, il fallait répondre : Le professeur Binns.",
-   "Non, il fallait répondre : Le professeur Binns."
+   "Brûlopot enseignait les soins aux créatures magiques avant Hagrid.",
+   "Vector enseigne l’arithmancie.",
+   "Sinistra enseigne l’astronomie."
   ],
-  "orale": "La bonne réponse : Le professeur Binns.",
+  "orale": "Binns est mort dans la salle des professeurs et s’est levé pour faire cours sans son corps.",
   "detail": ""
  },
  {
@@ -2129,11 +2129,11 @@ const Q1: QuestionTr[] = [
    "Les runes"
   ],
   "explFaux": [
-   "Non, il fallait répondre : L’astronomie.",
-   "Non, il fallait répondre : L’astronomie.",
-   "Non, il fallait répondre : L’astronomie."
+   "L’arithmancie est la matière de Vector.",
+   "La divination est enseignée par Trelawney, puis aussi par Firenze.",
+   "Les runes anciennes sont enseignées par Bathsheba Babbling."
   ],
-  "orale": "La bonne réponse : L’astronomie.",
+  "orale": "Les cours ont lieu la nuit, au sommet de la tour d’astronomie.",
   "detail": ""
  },
  {
@@ -2151,11 +2151,11 @@ const Q1: QuestionTr[] = [
    "200"
   ],
   "explFaux": [
-   "Non, il fallait répondre : 150.",
-   "Non, il fallait répondre : 150.",
-   "Non, il fallait répondre : 150."
+   "Un but au Souafle ne vaut que 10 points ; 50 ne correspond à rien.",
+   "100 est inférieur à la valeur réelle.",
+   "200 est excessif."
   ],
-  "orale": "La bonne réponse : 150.",
+  "orale": "La capture vaut 150 points et met fin au match : elle décide souvent de la victoire, mais pas toujours.",
   "detail": ""
  },
  {
@@ -2173,11 +2173,11 @@ const Q1: QuestionTr[] = [
    "Au septième étage"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Sous le lac, dans les cachots.",
-   "Non, il fallait répondre : Sous le lac, dans les cachots.",
-   "Non, il fallait répondre : Sous le lac, dans les cachots."
+   "Les tours abritent Gryffondor et Serdaigle.",
+   "C’est Poufsouffle qui loge près des cuisines.",
+   "Au septième étage se trouve la Salle sur Demande."
   ],
-  "orale": "La bonne réponse : Sous le lac, dans les cachots.",
+  "orale": "Sa lumière verdâtre vient du lac ; Harry et Ron la visitent sous Polynectar au tome 2.",
   "detail": ""
  },
  {
@@ -2195,11 +2195,11 @@ const Q1: QuestionTr[] = [
    "Loutry Ste Chaspoule"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Pré-au-Lard.",
-   "Non, il fallait répondre : Pré-au-Lard.",
-   "Non, il fallait répondre : Pré-au-Lard."
+   "Godric’s Hollow est le village natal de Harry.",
+   "Little Whinging est la ville des Dursley.",
+   "Loutry Ste Chaspoule est le village voisin des Weasley."
   ],
-  "orale": "La bonne réponse : Pré-au-Lard.",
+  "orale": "Seul village entièrement sorcier de Grande-Bretagne, il abrite Honeydukes et les Trois Balais.",
   "detail": ""
  },
  {
@@ -2217,11 +2217,11 @@ const Q1: QuestionTr[] = [
    "Reparo"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Wingardium Leviosa.",
-   "Non, il fallait répondre : Wingardium Leviosa.",
-   "Non, il fallait répondre : Wingardium Leviosa."
+   "Lumos allume la baguette.",
+   "Accio attire un objet vers soi, sans le faire léviter sur place.",
+   "Reparo répare un objet cassé."
   ],
-  "orale": "La bonne réponse : Wingardium Leviosa.",
+  "orale": "Hermione insiste sur la prononciation ; Ron s’en sert ensuite pour assommer un troll avec sa propre massue.",
   "detail": ""
  },
  {
@@ -2239,11 +2239,11 @@ const Q1: QuestionTr[] = [
    "Alohomora"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Lumos.",
-   "Non, il fallait répondre : Lumos.",
-   "Non, il fallait répondre : Lumos."
+   "Nox fait l’inverse : il éteint la baguette.",
+   "Incendio met le feu.",
+   "Alohomora déverrouille."
   ],
-  "orale": "La bonne réponse : Lumos.",
+  "orale": "Lumos vient du latin « lumen », la lumière.",
   "detail": ""
  },
  {
@@ -2261,11 +2261,11 @@ const Q1: QuestionTr[] = [
    "Reducto"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Alohomora.",
-   "Non, il fallait répondre : Alohomora.",
-   "Non, il fallait répondre : Alohomora."
+   "Colloportus fait l’inverse et verrouille une porte.",
+   "Accio fait venir un objet.",
+   "Reducto pulvérise un obstacle : efficace, mais peu discret."
   ],
-  "orale": "La bonne réponse : Alohomora.",
+  "orale": "Hermione l’utilise dès le premier tome pour échapper à Rusard, et découvre Touffu.",
   "detail": ""
  },
  {
@@ -2283,11 +2283,11 @@ const Q1: QuestionTr[] = [
    "Impedimenta"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Expelliarmus.",
-   "Non, il fallait répondre : Expelliarmus.",
-   "Non, il fallait répondre : Expelliarmus."
+   "Stupéfix assomme l’adversaire.",
+   "Protego crée un bouclier.",
+   "Impedimenta ralentit ou stoppe."
   ],
-  "orale": "La bonne réponse : Expelliarmus.",
+  "orale": "C’est devenu la signature de Harry, qui l’oppose à Voldemort lors du duel final.",
   "detail": ""
  },
  {
@@ -2305,11 +2305,11 @@ const Q1: QuestionTr[] = [
    "Engorgio"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Accio.",
-   "Non, il fallait répondre : Accio.",
-   "Non, il fallait répondre : Accio."
+   "Depulso repousse les objets, c’est le sort inverse.",
+   "Reparo répare.",
+   "Engorgio fait grossir."
   ],
-  "orale": "La bonne réponse : Accio.",
+  "orale": "Harry l’apprend pour récupérer son Éclair de feu face au dragon.",
   "detail": ""
  },
  {
@@ -2327,11 +2327,11 @@ const Q1: QuestionTr[] = [
    "Finite"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Spero Patronum.",
-   "Non, il fallait répondre : Spero Patronum.",
-   "Non, il fallait répondre : Spero Patronum."
+   "Riddikulus sert contre les Épouvantards.",
+   "Le bouclier Protego n’arrête pas un Détraqueur.",
+   "Finite met fin à des sortilèges en cours."
   ],
-  "orale": "La bonne réponse : Spero Patronum.",
+  "orale": "Il fait apparaître un Patronus, nourri par un souvenir heureux ; celui de Harry est un cerf.",
   "detail": ""
  },
  {
@@ -2349,11 +2349,11 @@ const Q1: QuestionTr[] = [
    "Le Veritaserum"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Le Polynectar.",
-   "Non, il fallait répondre : Le Polynectar.",
-   "Non, il fallait répondre : Le Polynectar."
+   "Felix Felicis porte chance.",
+   "L’Amortentia est un philtre d’amour.",
+   "Le Veritaserum force à dire la vérité."
   ],
-  "orale": "La bonne réponse : Le Polynectar.",
+  "orale": "Il faut un mois de préparation et un élément du corps de la personne imitée, souvent un cheveu.",
   "detail": ""
  },
  {
@@ -2371,11 +2371,11 @@ const Q1: QuestionTr[] = [
    "Rendre amoureux"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Obliger à dire la vérité.",
-   "Non, il fallait répondre : Obliger à dire la vérité.",
-   "Non, il fallait répondre : Obliger à dire la vérité."
+   "L’endormissement profond est l’effet de la Goutte du Mort-Vivant.",
+   "La chance vient du Felix Felicis.",
+   "L’amour obsessionnel vient de l’Amortentia."
   ],
-  "orale": "La bonne réponse : Obliger à dire la vérité.",
+  "orale": "Trois gouttes suffisent ; Dumbledore s’en sert pour faire avouer Croupton Junior.",
   "detail": ""
  },
  {
@@ -2388,16 +2388,16 @@ const Q1: QuestionTr[] = [
   "question": "Quel est le surnom de la potion Felix Felicis ?",
   "bonne": "La chance liquide",
   "faux": [
-   "La goutte du mort-vivant",
-   "Le philtre d’amour",
+   "La Goutte du Mort-Vivant",
+   "Le philtre de paix",
    "La boisson de vérité"
   ],
   "explFaux": [
-   "Non, il fallait répondre : La chance liquide.",
-   "Non, il fallait répondre : La chance liquide.",
-   "Non, il fallait répondre : La chance liquide."
+   "La Goutte du Mort-Vivant est un puissant somnifère.",
+   "Le philtre de paix calme l’anxiété.",
+   "La boisson de vérité désignerait plutôt le Veritaserum."
   ],
-  "orale": "La bonne réponse : La chance liquide.",
+  "orale": "Harry la gagne au premier cours de Slughorn et s’en sert pour obtenir un souvenir capital.",
   "detail": ""
  },
  {
@@ -2415,11 +2415,11 @@ const Q1: QuestionTr[] = [
    "Obscuro"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Oubliettes.",
-   "Non, il fallait répondre : Oubliettes.",
-   "Non, il fallait répondre : Oubliettes."
+   "Confundo embrouille l’esprit sans effacer les souvenirs.",
+   "Silencio fait taire.",
+   "Obscuro bande les yeux."
   ],
-  "orale": "La bonne réponse : Oubliettes.",
+  "orale": "Lockhart en a abusé pour voler les exploits d’autrui, avant qu’il se retourne contre lui.",
   "detail": ""
  },
  {
@@ -2432,16 +2432,16 @@ const Q1: QuestionTr[] = [
   "question": "Quel sort sert à vaincre un Épouvantard ?",
   "bonne": "Riddikulus",
   "faux": [
-   "Expecto",
+   "Spero Patronum",
    "Evanesco",
    "Flipendo"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Riddikulus.",
-   "Non, il fallait répondre : Riddikulus.",
-   "Non, il fallait répondre : Riddikulus."
+   "Le Patronus vise les Détraqueurs.",
+   "Evanesco fait disparaître des objets.",
+   "Flipendo vient surtout des jeux vidéo."
   ],
-  "orale": "La bonne réponse : Riddikulus.",
+  "orale": "Il faut imaginer sa peur sous une forme comique : c’est le rire qui achève la créature.",
   "detail": ""
  },
  {
@@ -2459,11 +2459,11 @@ const Q1: QuestionTr[] = [
    "Levicorpus"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Imperium.",
-   "Non, il fallait répondre : Imperium.",
-   "Non, il fallait répondre : Imperium."
+   "Sectumsempra est très dangereux, mais n’est pas classé Impardonnable.",
+   "Confringo provoque une explosion.",
+   "Levicorpus suspend quelqu’un par la cheville."
   ],
-  "orale": "La bonne réponse : Imperium.",
+  "orale": "L’Imperium soumet la volonté ; les deux autres Impardonnables sont Doloris et Avada Kedavra.",
   "detail": ""
  },
  {
@@ -2481,11 +2481,11 @@ const Q1: QuestionTr[] = [
    "Bellatrix Lestrange"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Severus Rogue.",
-   "Non, il fallait répondre : Severus Rogue.",
-   "Non, il fallait répondre : Severus Rogue."
+   "Voldemort n’en est pas l’auteur.",
+   "James est plutôt une cible de ce genre de magie.",
+   "Bellatrix préfère le Doloris."
   ],
-  "orale": "La bonne réponse : Severus Rogue.",
+  "orale": "Rogue l’avait noté « pour les ennemis » dans son manuel ; Harry le lance sur Drago sans en connaître l’effet.",
   "detail": ""
  },
  {
@@ -2503,11 +2503,11 @@ const Q1: QuestionTr[] = [
    "La Goutte du Mort-Vivant"
   ],
   "explFaux": [
-   "Non, il fallait répondre : La potion Tue-Loup.",
-   "Non, il fallait répondre : La potion Tue-Loup.",
-   "Non, il fallait répondre : La potion Tue-Loup."
+   "Le Poussos fait repousser les os.",
+   "La Pimentine soigne le rhume.",
+   "La Goutte du Mort-Vivant endort profondément."
   ],
-  "orale": "La bonne réponse : La potion Tue-Loup.",
+  "orale": "Rogue la prépare pour Lupin : elle n’empêche pas la transformation, mais préserve sa raison.",
   "detail": ""
  },
  {
@@ -2525,11 +2525,11 @@ const Q1: QuestionTr[] = [
    "Rendre invisible"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Faire repousser les os.",
-   "Non, il fallait répondre : Faire repousser les os.",
-   "Non, il fallait répondre : Faire repousser les os."
+   "Le rhume se soigne avec la Pimentine.",
+   "Pour les nerfs, il y a le philtre de paix.",
+   "L’invisibilité s’obtient surtout avec la cape."
   ],
-  "orale": "La bonne réponse : Faire repousser les os.",
+  "orale": "Harry en boit après que Lockhart a fait disparaître les os de son bras.",
   "detail": ""
  },
  {
@@ -2539,19 +2539,19 @@ const Q1: QuestionTr[] = [
    "ADU"
   ],
   "difficulte": 3,
-  "question": "Quel objet trouvé dans l’estomac d’une chèvre est un antidote à la plupart des poisons ?",
+  "question": "Quelle pierre prise dans l’estomac d’une chèvre est un antidote à la plupart des poisons ?",
   "bonne": "Le bézoard",
   "faux": [
-   "La mandragore",
-   "La corne de bicorne",
-   "La pierre de lune"
+   "La pierre de lune",
+   "La pierre philosophale",
+   "La pierre de Résurrection"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Le bézoard.",
-   "Non, il fallait répondre : Le bézoard.",
-   "Non, il fallait répondre : Le bézoard."
+   "La pierre de lune entre dans le philtre de paix.",
+   "La pierre philosophale produit l’élixir de longue vie.",
+   "La pierre de Résurrection est l’une des Reliques de la Mort."
   ],
-  "orale": "La bonne réponse : Le bézoard.",
+  "orale": "Rogue en parle dès le premier cours ; Harry en sauve Ron au tome 6.",
   "detail": ""
  },
  {
@@ -2566,14 +2566,14 @@ const Q1: QuestionTr[] = [
   "faux": [
    "Le Veritaserum",
    "La Pimentine",
-   "La Solution de Force"
+   "La solution de Force"
   ],
   "explFaux": [
-   "Non, il fallait répondre : L’Amortentia.",
-   "Non, il fallait répondre : L’Amortentia.",
-   "Non, il fallait répondre : L’Amortentia."
+   "Le Veritaserum fait avouer.",
+   "La Pimentine soigne le rhume en faisant fumer les oreilles.",
+   "La solution de Force revigore."
   ],
-  "orale": "La bonne réponse : L’Amortentia.",
+  "orale": "Elle ne crée pas un véritable amour, seulement une obsession.",
   "detail": ""
  },
  {
@@ -2591,11 +2591,11 @@ const Q1: QuestionTr[] = [
    "Evanesco"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Aguamenti.",
-   "Non, il fallait répondre : Aguamenti.",
-   "Non, il fallait répondre : Aguamenti."
+   "Glacius gèle.",
+   "Tergeo nettoie, il aspire la saleté.",
+   "Evanesco fait disparaître."
   ],
-  "orale": "La bonne réponse : Aguamenti.",
+  "orale": "Harry l’apprend au tome 6 et tente de donner à boire à Dumbledore dans la caverne.",
   "detail": ""
  },
  {
@@ -2613,11 +2613,11 @@ const Q1: QuestionTr[] = [
    "Diffindo"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Reparo.",
-   "Non, il fallait répondre : Reparo.",
-   "Non, il fallait répondre : Reparo."
+   "Episkey soigne de petites blessures, comme un nez cassé.",
+   "Ferula pose une attelle.",
+   "Diffindo découpe, à l’opposé d’une réparation."
   ],
-  "orale": "La bonne réponse : Reparo.",
+  "orale": "Hermione s’en sert pour les lunettes de Harry.",
   "detail": ""
  },
  {
@@ -2627,19 +2627,19 @@ const Q1: QuestionTr[] = [
    "SEN"
   ],
   "difficulte": 2,
-  "question": "Que donne Amortentia à sentir à chacun ?",
-  "bonne": "Une odeur qui l’attire personnellement",
+  "question": "Que sent-on en respirant l’Amortentia ?",
+  "bonne": "Des odeurs qui nous attirent personnellement",
   "faux": [
-   "Toujours la rose",
+   "Toujours un parfum de rose",
    "Aucune odeur",
    "Une odeur de soufre"
   ],
   "explFaux": [
-   "Non, il fallait répondre : Une odeur qui l’attire personnellement.",
-   "Non, il fallait répondre : Une odeur qui l’attire personnellement.",
-   "Non, il fallait répondre : Une odeur qui l’attire personnellement."
+   "L’odeur varie d’une personne à l’autre.",
+   "Son parfum est au contraire très marqué.",
+   "Rien à voir avec le soufre : elle est conçue pour séduire."
   ],
-  "orale": "La bonne réponse : Une odeur qui l’attire personnellement.",
+  "orale": "Hermione y perçoit l’herbe coupée, le parchemin neuf et un troisième parfum qu’elle tait.",
   "detail": ""
  }
 ];
