@@ -1,5 +1,4 @@
 import { obtenirModule } from '@/lib/jeux/registre';
-import { vuePourJoueur } from '@/lib/jeux/moteur';
 import { ErreurHttp } from '@/lib/serveur/supabase';
 import { creerDeps, repondre, salonParCode, sbService, utilisateur, type Params } from '@/lib/serveur/api';
 import { JEUX_VOITURE } from '@/lib/voiture';
@@ -37,11 +36,14 @@ export async function GET(req: Request, { params }: Params) {
     const { data, error } = await sb.from('plateforme_joueurs').select('id,pseudo').eq('salon_id', salon.id).is('user_id', null).eq('est_ia', false).order('place');
     if (error) throw error;
     if (salon.statut === 'attente') return { joueurs: [] };
-    const deps = creerDeps(sb, salon);
-    // joueurDeUser est court-circuité : l'identifiant du passager est déjà connu.
-    const joueurs = await Promise.all((data ?? []).map(async (j: { id: string; pseudo: string }) => ({
-      ...j, ...(await vuePourJoueur({ ...deps, depot: { ...deps.depot, joueurDeUser: async () => j.id } }, salon.id, '')),
-    })));
+    const etat = await creerDeps(sb, salon).depot.charger(salon.id);
+    if (!etat) return { joueurs: [] };
+    const mod = obtenirModule(etat.jeuCode);
+    // Qui doit jouer : seul le moteur le sait (ces jeux ne remplissent pas vue.actions).
+    const attendus: string[] = mod.resultat(etat.etat) ? [] : mod.attente(etat.etat).attendus;
+    const joueurs = (data ?? []).map((j: { id: string; pseudo: string }) => ({
+      ...j, version: etat.version, vue: mod.vueJoueur(etat.etat, j.id), attendu: attendus.includes(j.id),
+    }));
     return { joueurs };
   });
 }

@@ -6,8 +6,9 @@ import { appeler, choisirJoueur } from '@/lib/client/api';
 import { useCompteARebours, useSalon, useVue } from '@/lib/client/hooks';
 import { CartesConsole } from '@/components/cartes/CartesConsole';
 import { CartesJoueur } from '@/components/cartes/CartesJoueur';
+import { joueurAAfficher } from '@/lib/voiture';
 
-interface Passager { id: string; pseudo: string; version: number; vue: VueJoueur }
+interface Passager { id: string; pseudo: string; version: number; vue: VueJoueur; attendu: boolean }
 
 export default function PartieVoiture() {
   const code = String(useParams<{ code: string }>().code).toUpperCase();
@@ -41,10 +42,8 @@ export default function PartieVoiture() {
     return () => clearTimeout(timer);
   }, [code, diff.echeance, diff.version]);
 
-  // Le joueur affiché : celui qu'on a touché s'il peut agir, sinon le premier qui doit jouer.
-  const actif = joueurs.find((j) => j.id === choisi && j.vue.actions.length > 0)
-    ?? joueurs.find((j) => j.vue.actions.length > 0)
-    ?? joueurs.find((j) => j.id === choisi) ?? joueurs[0];
+  // Le joueur affiché suit le tour de jeu.
+  const actif = joueurAAfficher(joueurs, choisi);
   choisirJoueur(actif?.id ?? null);
   useEffect(() => () => choisirJoueur(null), []);
 
@@ -55,10 +54,11 @@ export default function PartieVoiture() {
       <div style={{ display: 'flex', flexWrap: 'wrap', gap: '.6rem', justifyContent: 'center', margin: '1rem 0' }}>
         {joueurs.map((j) => (
           <button key={j.id} className={`btn${j.id === actif?.id ? ' btn-or' : ''}`} style={{ minHeight: 56 }} onClick={() => setChoisi(j.id)}>
-            {j.pseudo}{j.vue.actions.length > 0 ? ' ●' : ''}
+            {j.pseudo}{j.attendu ? ' ●' : ''}
           </button>
         ))}
       </div>
+      {actif?.attendu && <h2 style={{ textAlign: 'center' }} aria-live="polite">Au tour de {actif.pseudo}</h2>}
       {actif && salon && <CartesJoueur key={actif.id} jeu={salon.jeu_code} code={code} vue={actif.vue} version={actif.version} />}
       <button className="btn btn-bloc" style={{ marginTop: '1rem' }} onClick={() => router.push('/voiture')}>Changer de jeu</button>
     </main>
