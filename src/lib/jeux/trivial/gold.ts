@@ -16,6 +16,12 @@ export type GrandTheme = keyof typeof GRANDS_THEMES;
 
 /** Édition → nom du thème → grand thème. */
 export const CORRESPONDANCE: Record<string, Record<string, GrandTheme>> = {
+  'astronomie': { 'Système solaire': 'SCIENCES', 'Terre & Lune': 'SCIENCES', 'Étoiles & galaxies': 'SCIENCES', 'Univers & espace profond': 'SCIENCES', 'Conquête spatiale': 'SCIENCES', 'Astronomes & instruments': 'SCIENCES' },
+  'grands-esprits': { 'Inventions & découvertes': 'SCIENCES', 'Savants & pionniers': 'SCIENCES', 'Génies des arts & lettres': 'CULTURE', 'Leaders & société': 'SOCIETE', 'Explorateurs de l’extrême': 'MONDE', 'Visionnaires & tech': 'SOCIETE' },
+  'age-or-jeu': { 'Jeux traditionnels & en bois': 'LOISIRS', 'Société & plateau': 'LOISIRS', 'Cartes, dés & jeux de rôle': 'LOISIRS', 'Rétro & arcade': 'LOISIRS', 'Gaming & esport': 'LOISIRS', 'Jouets & culture pop': 'LOISIRS' },
+  'halloween': { 'Monstres & créatures': 'LOISIRS', 'Cinéma & séries frisson': 'LOISIRS', 'Origines & traditions': 'SOCIETE', 'Littérature & contes noirs': 'CULTURE', 'Sciences de la peur': 'SCIENCES', 'Ambiances & pop culture': 'LOISIRS' },
+  'faune-sauvage': { 'Mammifères & savane': 'SCIENCES', 'Océans & abysses': 'SCIENCES', 'Oiseaux & rapaces': 'SCIENCES', 'Insectes & micro-monde': 'SCIENCES', 'Records & survie': 'SCIENCES', 'Animaux mythiques & disparus': 'SCIENCES' },
+  'mythes-legendes': { 'Mythologie grecque & romaine': 'CULTURE', 'Nordique, celte & arthurienne': 'CULTURE', 'Légendes du monde': 'CULTURE', 'Merveilles & cités perdues': 'MONDE', 'Contes & folklore': 'CULTURE', 'Énigmes de l’Histoire': 'SOCIETE' },
   classique: { 'Géographie': 'MONDE', 'Histoire': 'SOCIETE', 'Sciences & nature': 'SCIENCES', 'Arts & littérature': 'CULTURE', 'Sport': 'SPORT', 'Divertissement': 'LOISIRS' },
   college: { 'Langues vivantes': 'MONDE', 'Histoire-Géo & EMC': 'SOCIETE', 'Mathématiques': 'SCIENCES', 'Sciences': 'SCIENCES', 'Français': 'CULTURE', 'Arts & Culture générale': 'CULTURE' },
   'eco-planete': { 'Océans et eau douce': 'MONDE', 'Éco-gestes et recyclage': 'SOCIETE', 'Acteurs et dates de l’écologie': 'SOCIETE', 'Climat et énergies': 'SCIENCES', 'Faune menacée': 'SCIENCES', 'Flore et forêts': 'SCIENCES' },

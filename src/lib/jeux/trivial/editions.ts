@@ -25,6 +25,12 @@ export const EDITIONS_TR: { code: string; nom: string; categories: string[]; cou
   { code: 'primaire', nom: 'Les Incollables · Primaire', categories: [] },
   { code: 'college', nom: 'Les Incollables · Collège', categories: ['Français', 'Mathématiques', 'Histoire-Géo & EMC', 'Sciences', 'Langues vivantes', 'Arts & Culture générale'], couleurs: ['#eab308', '#a855f7', '#3b82f6', '#22c55e', '#ec4899', '#f97316'] },
   { code: 'lycee', nom: 'Les Incollables · Lycée', categories: [] },
+  { code: 'astronomie', nom: 'Astronomie', categories: ['Système solaire', 'Terre & Lune', 'Étoiles & galaxies', 'Univers & espace profond', 'Conquête spatiale', 'Astronomes & instruments'] },
+  { code: 'grands-esprits', nom: 'Les Grands Esprits', categories: ['Inventions & découvertes', 'Savants & pionniers', 'Génies des arts & lettres', 'Leaders & société', 'Explorateurs de l’extrême', 'Visionnaires & tech'] },
+  { code: 'age-or-jeu', nom: 'L’Âge d’or du jeu', categories: ['Jeux traditionnels & en bois', 'Société & plateau', 'Cartes, dés & jeux de rôle', 'Rétro & arcade', 'Gaming & esport', 'Jouets & culture pop'] },
+  { code: 'halloween', nom: 'Halloween', categories: ['Monstres & créatures', 'Cinéma & séries frisson', 'Origines & traditions', 'Littérature & contes noirs', 'Sciences de la peur', 'Ambiances & pop culture'] },
+  { code: 'faune-sauvage', nom: 'Faune & Mondes Sauvages', categories: ['Mammifères & savane', 'Océans & abysses', 'Oiseaux & rapaces', 'Insectes & micro-monde', 'Records & survie', 'Animaux mythiques & disparus'] },
+  { code: 'mythes-legendes', nom: 'Mythes, Légendes & Merveilles', categories: ['Mythologie grecque & romaine', 'Nordique, celte & arthurienne', 'Légendes du monde', 'Merveilles & cités perdues', 'Contes & folklore', 'Énigmes de l’Histoire'] },
   // Toutes les éditions réunies (voir gold.ts) : les noms doivent rester ceux des grands thèmes
   { code: 'gold', nom: 'Gold Edition', categories: ['Géographie & Monde', 'Histoire & Société', 'Sciences & Nature', 'Arts, Lettres & Culture', 'Sports', 'Divertissement & Fêtes'] },
 ];

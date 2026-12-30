@@ -1,9 +1,9 @@
 .menu { margin-bottom: 1rem; }
 .titre { margin-bottom: .5rem; font-weight: 700; }
 .titre small { color: var(--doux); font-weight: 400; margin-right: .3rem; }
-.galerie { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: .5rem; }
+.galerie { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: .4rem; }
 .tuile { display: flex; flex-direction: column; align-items: center; gap: .25rem; padding: .4rem .25rem; font: inherit; color: var(--texte); background: rgba(0,0,0,.25); border: 2px solid var(--bord); border-radius: 12px; cursor: pointer; }
-.tuile img, .vide { width: 100%; aspect-ratio: 256 / 201; object-fit: contain; }
+.tuile img, .vide { width: 100%; height: clamp(40px, 8.5vh, 96px); object-fit: contain; }
 .vide { display: grid; place-items: center; font-size: 2rem; }
 .nom { font-size: .7rem; line-height: 1.15; text-align: center; overflow-wrap: anywhere; }
 .tuile[aria-pressed='true'] { border-color: var(--or); background: rgba(224,177,74,.18); box-shadow: 0 0 12px rgba(224,177,74,.5); }
