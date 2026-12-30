@@ -25,7 +25,7 @@ export default function Accueil() {
           <div className="etiquette">Les jeux</div>
           <h2>Choisissez votre aventure</h2>
           <div className="liste-bannieres">
-            <article className="banniere visuel" style={{ backgroundImage: 'url(/jeux/esquisse.webp)', ['--ratio' as string]: 1.3333 }}>
+            <article className="banniere visuel" style={{ backgroundImage: 'url(/jeux/esquisse.webp)', backgroundPosition: 'center 75%', ['--ratio' as string]: 1.7768 }}>
               <span className="badge badge-ok coin">Jouable</span>
               <div className="contenu">
                 <h3>ESQUISSE</h3>
