@@ -5,7 +5,7 @@ import styles from './MenuEditions.module.css';
 export interface Categorie { nom: string; couleur: string; total?: number; detail?: { libelle: string; n: number }[] }
 export interface ChoixEdition { valeur: string; libelle: string; image?: string; desactive?: boolean; categories?: Categorie[] }
 
-/** Galerie des éditions (7 par ligne) : les éditions sans question sont grisées et non cliquables. */
+/** Galerie des éditions (6 par ligne) : les éditions sans question sont grisées et non cliquables. */
 export function MenuEditions({ choix, valeur, onChange }: { choix: ChoixEdition[]; valeur: string; onChange: (v: string) => void }) {
   // Les éditions dont l'icône n'existe pas encore affichent un dé à la place
   const [sansImage, setSansImage] = useState<string[]>([]);
