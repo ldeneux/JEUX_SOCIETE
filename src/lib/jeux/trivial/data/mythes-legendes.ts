@@ -1,4 +1,4 @@
-/** Banque de questions de l’édition Mythes, Légendes & Merveilles (générée par scripts/importer-trivial.ts depuis les classeurs Excel : ne pas modifier à la main). */
+/** Banque de questions de l’édition MYL (générée par scripts/importer-trivial.ts depuis les classeurs Excel : ne pas modifier à la main). */
 import type { Banque, QuestionTr } from '../banque';
 
 const Q1: QuestionTr[] = [
@@ -2644,8 +2644,8 @@ const Q1: QuestionTr[] = [
  }
 ];
 
-export const BANQUE_MYTHES_LEGENDES: Banque = {
- edition: {"id":"ED_MYL","nom":"Mythes, Légendes & Merveilles"},
+export const BANQUE_MYL: Banque = {
+ edition: {"id":"ED_MYL","nom":"MYL"},
  themes: [{"id":"TH_MYL_GRE","nom":"Mythologie grecque & romaine","emoji":"🏛️","couleur":"#3b82f6"},{"id":"TH_MYL_NOR","nom":"Nordique, celte & arthurienne","emoji":"⚔️","couleur":"#ec4899"},{"id":"TH_MYL_MON","nom":"Légendes du monde","emoji":"🌏","couleur":"#facc15"},{"id":"TH_MYL_MER","nom":"Merveilles & cités perdues","emoji":"🗺️","couleur":"#a855f7"},{"id":"TH_MYL_CON","nom":"Contes & folklore","emoji":"🧚","couleur":"#22c55e"},{"id":"TH_MYL_MYS","nom":"Énigmes & mystères de l’Histoire","emoji":"🔍","couleur":"#f97316"}],
  questions: [...Q1],
 };
