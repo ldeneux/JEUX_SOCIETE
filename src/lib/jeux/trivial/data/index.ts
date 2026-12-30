@@ -9,6 +9,7 @@ import { BANQUE_HARRY_POTTER } from './harry-potter';
 import { BANQUE_NATATION } from './natation';
 import { BANQUE_NOEL } from './noel';
 import { BANQUE_RHONE_ALPES } from './rhone-alpes';
+import { BANQUE_SCIENCES_ET_VIE } from './sciences-et-vie';
 
-export { BANQUE_BASKET, BANQUE_CLASSIQUE, BANQUE_COLLEGE, BANQUE_DIS, BANQUE_ECO_PLANETE, BANQUE_HARRY_POTTER, BANQUE_NATATION, BANQUE_NOEL, BANQUE_RHONE_ALPES };
-export const BANQUES: Record<string, Banque> = { 'basket': BANQUE_BASKET, 'classique': BANQUE_CLASSIQUE, 'college': BANQUE_COLLEGE, 'disney-pixar': BANQUE_DIS, 'eco-planete': BANQUE_ECO_PLANETE, 'harry-potter': BANQUE_HARRY_POTTER, 'natation': BANQUE_NATATION, 'noel': BANQUE_NOEL, 'rhone-alpes': BANQUE_RHONE_ALPES };
+export { BANQUE_BASKET, BANQUE_CLASSIQUE, BANQUE_COLLEGE, BANQUE_DIS, BANQUE_ECO_PLANETE, BANQUE_HARRY_POTTER, BANQUE_NATATION, BANQUE_NOEL, BANQUE_RHONE_ALPES, BANQUE_SCIENCES_ET_VIE };
+export const BANQUES: Record<string, Banque> = { 'basket': BANQUE_BASKET, 'classique': BANQUE_CLASSIQUE, 'college': BANQUE_COLLEGE, 'disney-pixar': BANQUE_DIS, 'eco-planete': BANQUE_ECO_PLANETE, 'harry-potter': BANQUE_HARRY_POTTER, 'natation': BANQUE_NATATION, 'noel': BANQUE_NOEL, 'rhone-alpes': BANQUE_RHONE_ALPES, 'sciences-et-vie': BANQUE_SCIENCES_ET_VIE };
