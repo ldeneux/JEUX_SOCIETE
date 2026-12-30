@@ -7,7 +7,7 @@
  * Mode « table commune » : les tranches actives de la console servent à tout le monde.
  */
 import type { ActionJoueur, Attente, Evenement, Joueur, JoueurId, Rng, Transition, Validation } from '../contract';
-import { banqueDe, themesJouables, type QuestionTr } from './banque';
+import { banqueDe, editionJouable, themesJouables, type QuestionTr } from './banque';
 import { ageActif, TRANCHES, type Config, type Tranche, LIBELLE_TRANCHE } from './config';
 import type { EtatTr, JoueurTr } from './etat';
 
@@ -44,8 +44,13 @@ export function ecart(q: QuestionTr, visees: Tranche[]): number {
   return m;
 }
 
+export const banqueJoueur = (d: EtatTr, j?: JoueurTr) => banqueDe(j?.edition ?? d.config.edition);
+export const partsDe = (d: EtatTr, j: JoueurTr) => j.partsRequises ?? d.partsRequises;
+/** Ce joueur a-t-il fait tous ses choix de départ (âge, édition) ? */
+export const pret = (d: EtatTr, j: JoueurTr) => j.ia || ((d.mode !== 'adapte' || !!j.tranche) && (!d.config.editionParJoueur || !!j.edition));
+
 function themesPour(d: EtatTr, j: JoueurTr): string[] {
-  const tous = themesJouables(banqueDe(d.config.edition)).map((t) => t.id);
+  const tous = themesJouables(banqueJoueur(d, j)).map((t) => t.id);
   const restants = tous.filter((t) => !j.valides.includes(t));
   return restants.length ? restants : tous;
 }
@@ -53,7 +58,7 @@ function themesPour(d: EtatTr, j: JoueurTr): string[] {
 function tirerQuestion(c: Ctx, theme: string) {
   const d = c.d;
   const j = courant(d);
-  const banque = banqueDe(d.config.edition);
+  const banque = banqueJoueur(d, j);
   const duTheme = banque.questions.filter((q) => q.theme === theme);
   let pool = duTheme.filter((q) => !d.vus.includes(q.id));
   if (!pool.length) { // toutes posées : on recommence ce thème
@@ -79,7 +84,7 @@ function tirerQuestion(c: Ctx, theme: string) {
 function debutTour(c: Ctx) {
   const d = c.d;
   const themes = themesPour(d, courant(d));
-  if (d.nbThemes > 1 && themes.length > 1) {
+  if (themes.length > 1) {
     d.propositions = c.rng.melanger(themes).slice(0, 6);
     d.phase = 'theme';
   } else {
@@ -90,6 +95,7 @@ function debutTour(c: Ctx) {
 function demarrer(c: Ctx) {
   c.d.courant = 0;
   c.d.tour = 1;
+  for (const j of c.d.joueurs) j.partsRequises = Math.max(1, Math.min(c.d.config.parts, themesJouables(banqueJoueur(c.d, j)).length));
   note(c, `${courant(c.d).pseudo} ouvre la partie.`);
   debutTour(c);
 }
@@ -107,7 +113,7 @@ export function creerEtatTr(joueurs: Joueur[], mode: string, config: Config, rng
     partsRequises: Math.max(1, Math.min(config.parts, nbThemes)), nbThemes, journal: [], compteur: 0, fin: null,
   };
   const c: Ctx = { d, ev: [], rng };
-  if (d.mode === 'adapte' && d.joueurs.some((j) => !j.ia)) { d.phase = 'age'; note(c, 'Chacun choisit sa tranche d’âge sur son téléphone.'); }
+  if (d.joueurs.some((j) => !pret(d, j))) { d.phase = 'age'; note(c, 'Chacun fait ses choix sur son téléphone.'); }
   else demarrer(c);
   return { etat: c.d, evenements: c.ev };
 }
@@ -117,7 +123,7 @@ export function creerEtatTr(joueurs: Joueur[], mode: string, config: Config, rng
 export function attenteTr(d: EtatTr): Attente {
   if (d.fin) return { attendus: [], dureeSecondes: null };
   switch (d.phase) {
-    case 'age': return { attendus: d.joueurs.filter((j) => !j.ia && !j.tranche).map((j) => j.id), dureeSecondes: 60 };
+    case 'age': return { attendus: d.joueurs.filter((j) => !pret(d, j)).map((j) => j.id), dureeSecondes: 60 };
     case 'theme': return { attendus: [courant(d).id], dureeSecondes: 20 };
     case 'question': return { attendus: [courant(d).id], dureeSecondes: d.config.tempsTour };
     case 'revelation': return { attendus: [courant(d).id], dureeSecondes: d.config.tempsRevelation };
@@ -139,7 +145,8 @@ export function validerTr(d: EtatTr, joueurId: JoueurId, action: ActionJoueur): 
     return actives.length === 1 && actives[0] === v ? ko('Garde au moins une tranche') : { ok: true };
   }
   if (d.phase === 'age') {
-    if (action.id !== 'age') return ko('Choisis ta tranche d’âge');
+    if (action.id === 'edition') return d.config.editionParJoueur && typeof v === 'string' && editionJouable(v) ? { ok: true } : ko('Édition indisponible');
+    if (action.id !== 'age' || d.mode !== 'adapte') return ko('Choisis ta tranche d’âge');
     return typeof v === 'string' && (TRANCHES as readonly string[]).includes(v) ? { ok: true } : ko('Tranche d’âge inconnue');
   }
   if (courant(d).id !== joueurId) return ko('Ce n’est pas ton tour');
@@ -161,7 +168,7 @@ function repondre(c: Ctx, j: JoueurTr, idx: number | null) {
   q.reponse = idx;
   q.correct = idx !== null && idx === q.bonne;
   j.posees++;
-  const nomTheme = banqueDe(c.d.config.edition).themes.find((t) => t.id === q.theme)?.nom ?? q.theme;
+  const nomTheme = banqueJoueur(c.d, j).themes.find((t) => t.id === q.theme)?.nom ?? q.theme;
   if (q.correct) {
     j.bonnes++;
     j.parTheme[q.theme] = (j.parTheme[q.theme] ?? 0) + 1;
@@ -180,7 +187,7 @@ function repondre(c: Ctx, j: JoueurTr, idx: number | null) {
 
 function verifierFin(c: Ctx) {
   const d = c.d;
-  const finalistes = d.joueurs.filter((j) => j.valides.length >= d.partsRequises);
+  const finalistes = d.joueurs.filter((j) => j.valides.length >= partsDe(d, j));
   if (!finalistes.length && d.tour <= MAX_TOURS) return;
   const pool = finalistes.length ? finalistes : d.joueurs;
   const cle = (j: JoueurTr) => j.valides.length * 1000 + j.bonnes;
@@ -218,7 +225,10 @@ export function appliquerTr(c: Ctx, j: JoueurTr, action: ActionJoueur) {
   } else if (action.id === 'age') {
     j.tranche = v as Tranche;
     j.tranches = undefined;
-    if (c.d.joueurs.every((x) => x.ia || x.tranche)) demarrer(c);
+    if (c.d.joueurs.every((x) => pret(c.d, x))) demarrer(c);
+  } else if (action.id === 'edition') {
+    j.edition = v;
+    if (c.d.joueurs.every((x) => pret(c.d, x))) demarrer(c);
   } else if (action.id === 'theme') tirerQuestion(c, v);
   else if (action.id === 'repondre') repondre(c, j, LETTRES.indexOf(v as (typeof LETTRES)[number]));
   else if (action.id === 'suite') suivant(c);
@@ -229,7 +239,7 @@ export function avancerTr(c: Ctx) {
   const d = c.d;
   if (d.fin) return;
   if (d.phase === 'age') {
-    for (const j of d.joueurs) if (!j.tranche) j.tranche = 'ADU';
+    for (const j of d.joueurs) if (d.mode === 'adapte' && !j.tranche) j.tranche = 'ADU';
     demarrer(c);
   } else if (d.phase === 'theme') tirerQuestion(c, c.rng.tirer(d.propositions));
   else if (d.phase === 'question') repondre(c, courant(d), null);

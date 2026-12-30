@@ -12,6 +12,7 @@ export default function Voiture() {
   const [jeux, setJeux] = useState<Jeu[]>([]);
   const [jeu, setJeu] = useState<Jeu | null>(null);
   const [noms, setNoms] = useState('');
+  const [chacun, setChacun] = useState(false);
   const [erreur, setErreur] = useState('');
   const [occupe, setOccupe] = useState(false);
 
@@ -29,6 +30,7 @@ export default function Voiture() {
       await session(true);
       const mode = jeu.modes.find((m) => m.code === 'equilibre')?.code ?? jeu.modes[0]?.code ?? '';
       const options = Object.fromEntries(jeu.options.map((o) => [o.code, o.defaut]));
+      if (jeu.code === 'trivial') options.editionParJoueur = chacun;
       const { code } = await appeler<{ code: string }>('/api/salons', { corps: { jeu: jeu.code, mode, options } });
       await appeler(`/api/salons/${code}/voiture`, { corps: { pseudos } });
       await appeler(`/api/salons/${code}/demarrer`, { method: 'POST', corps: {} });
@@ -54,6 +56,7 @@ export default function Voiture() {
           })}
         </div>
         <label className="champ"><span>Prénoms des joueurs, séparés par des virgules</span><input value={noms} onChange={(e) => setNoms(e.target.value)} /></label>
+        {jeu?.code === 'trivial' && <label className="interrupteur"><span>Chacun choisit son édition</span><input type="checkbox" checked={chacun} onChange={(e) => setChacun(e.target.checked)} style={{ width: 24, height: 24 }} /></label>}
         {erreur && <div className="erreur">{erreur}</div>}
         <button className="btn btn-or btn-bloc btn-grand" disabled={!jeu || occupe} onClick={lancer}>Lancer la partie</button>
       </main>

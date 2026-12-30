@@ -34,13 +34,13 @@ export function TrivialJoueur({ code, vue, version }: { code: string; vue: VueJo
   const th = u.theme;
   const neuve = rev?.correct && m.monTour && th && moiJ.parTheme[th.id] === u.objectif ? th.id : null;
   const message = fin ? (u.fin!.vainqueurs.includes(m.id) ? 'Tu as gagné !' : 'Partie terminée')
-    : u.phase === 'age' ? (m.tranche ? 'Merci ! On attend les autres…' : 'Choisis ta tranche d’âge : tes questions seront à ta portée.')
+    : u.phase === 'age' ? (!m.attendu ? 'Merci ! On attend les autres…' : u.editionParJoueur ? (u.mode === 'adapte' ? 'Choisis ta tranche d’âge et ton édition.' : 'Choisis ton édition.') : 'Choisis ta tranche d’âge : tes questions seront à ta portée.')
     : u.phase === 'theme' ? (m.monTour ? 'À toi : choisis un thème.' : `${cour?.pseudo ?? '…'} choisit un thème`)
     : u.phase === 'question' ? (m.monTour ? 'À toi : choisis ta réponse.' : `Au tour de ${cour?.pseudo ?? '…'} : écoute la question.`)
     : rev ? (rev.correct ? 'Bonne réponse !' : rev.reponse === null ? 'Temps écoulé' : 'Pas cette fois') : '';
 
   // Ma couronne : une gemme par thème validé. Pendant la question, elle passe sous les réponses pour les garder à l'écran
-  const couronne = <PanneauCouronne themes={u.themes} joueur={moiJ} objectif={u.objectif} partsRequises={u.partsRequises} neuve={neuve} titre="Ma couronne" compact />;
+  const couronne = <PanneauCouronne themes={moiJ.themes} joueur={moiJ} objectif={u.objectif} partsRequises={moiJ.partsRequises} neuve={neuve} titre="Ma couronne" compact />;
   const enQuestion = u.phase === 'question' && !fin;
 
   return (
@@ -48,7 +48,7 @@ export function TrivialJoueur({ code, vue, version }: { code: string; vue: VueJo
       <div className={css.contenu}>
         <div className={css.haut}>
           <span><b>TRIVIAL</b> · tour {u.tour}</span>
-          <span>{moiJ.bonnes} ✓ · {moiJ.valides}/{u.partsRequises} thème{u.partsRequises > 1 ? 's' : ''}</span>
+          <span>{moiJ.bonnes} ✓ · {moiJ.valides}/{moiJ.partsRequises} thème{moiJ.partsRequises > 1 ? 's' : ''}</span>
           {!fin && u.phase !== 'age' && <span className={`${css.timer}${m.monTour && reste < 10 && u.phase === 'question' ? ` ${css.urgent}` : ''}`}>⏱ {Math.ceil(reste)} s</span>}
         </div>
 
@@ -67,10 +67,20 @@ export function TrivialJoueur({ code, vue, version }: { code: string; vue: VueJo
         <div className={css.message} role="status">{message}</div>
         {erreur && <div className={css.erreur} role="alert">{erreur}</div>}
 
-        {u.phase === 'age' && !fin && (
+        {u.phase === 'age' && !fin && u.mode === 'adapte' && (
           <div className={tr.ages}>
             {TRANCHES.map((t) => <button key={t} type="button" disabled={envoi || !m.attendu && !!m.tranche} style={m.tranche === t ? { borderColor: '#d4af5a' } : undefined} onClick={() => void envoyer('age', t)}>{LIBELLE_TRANCHE[t]}</button>)}
           </div>
+        )}
+
+        {u.phase === 'age' && !fin && u.editionParJoueur && (
+          <label style={{ display: 'grid', gap: '.4rem' }}>
+            <span>Mon édition</span>
+            <select value={m.editionChoisie ? moiJ.edition : ''} disabled={envoi} onChange={(e) => void envoyer('edition', e.target.value)} style={{ minHeight: 48, fontSize: '1.1rem' }}>
+              <option value="" disabled>Choisir…</option>
+              {u.editions.map((e) => <option key={e.code} value={e.code}>{e.nom}</option>)}
+            </select>
+          </label>
         )}
 
         {u.phase === 'theme' && !fin && (

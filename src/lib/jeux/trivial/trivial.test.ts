@@ -247,3 +247,25 @@ describe('narration et IA', () => {
     expect(tot / poses).toBeLessThan(0.95);
   });
 });
+
+describe('édition par joueur', () => {
+  it('attend le choix de chacun puis tire dans la banque du joueur', () => {
+    const config = trivial.configSchema.parse({ editionParJoueur: true });
+    const joueurs = [{ id: 'a', pseudo: 'Ana', place: 0 }, { id: 'b', pseudo: 'Bea', place: 1 }];
+    let { etat } = trivial.setup({ joueurs, mode: 'commun', config, rng: creerRng('x') } as never);
+    const jouer = (id: string, a: string, valeur: string) => {
+      expect(trivial.valider(etat, id, { id: a, valeur }).ok).toBe(true);
+      etat = trivial.appliquer(etat, id, { id: a, valeur }, creerRng(a + id)).etat;
+    };
+    jouer('a', 'edition', 'harry-potter');
+    expect(etat.phase).toBe('age');
+    jouer('b', 'edition', 'basket');
+    const noms = () => (trivial.vueConsole(etat).donnees as any).trivial.propositions.map((t: any) => t.nom);
+    expect(etat.phase).toBe('theme');
+    expect(noms()).toContain('Personnages');
+    jouer('a', 'theme', etat.propositions[0]);
+    jouer('a', 'repondre', 'A');
+    jouer('a', 'suite', 'ok');
+    expect(noms()).toContain('Légendes');
+  });
+});

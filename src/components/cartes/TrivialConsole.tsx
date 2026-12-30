@@ -36,15 +36,15 @@ export function TrivialConsole({ vue }: { vue: VueConsole; secondes?: number | n
             {u.joueurs.map((j) => (
               <div key={j.id} className={`${tr.joueurQ}${j.courant ? ` ${tr.courant}` : ''}`}>
                 <b>{j.ia ? '🤖 ' : ''}{j.pseudo}{j.courant ? ' ◀' : ''}</b>
-                <small>{j.tranche ? LIBELLE_TRANCHE[j.tranche].split(' · ')[0] : '…'} · {j.bonnes} ✓ · {j.valides}/{u.partsRequises} thème{u.partsRequises > 1 ? 's' : ''}</small>
-                <Couronne themes={u.themes} joueur={j} largeur={96} />
+                <small>{j.tranche ? LIBELLE_TRANCHE[j.tranche].split(' · ')[0] : '…'} · {j.bonnes} ✓ · {j.valides}/{j.partsRequises} thème{j.partsRequises > 1 ? 's' : ''}{u.editionParJoueur && u.phase !== 'age' ? ` · ${j.editionNom}` : ''}</small>
+                <Couronne themes={j.themes} joueur={j} largeur={96} />
               </div>
             ))}
           </div>
 
           {u.phase === 'age' && (
             <div className={tr.carteQ}>
-              <h2 className={tr.question}>Chacun choisit sa tranche d’âge sur son téléphone</h2>
+              <h2 className={tr.question}>{u.editionParJoueur ? 'Chacun fait ses choix sur son téléphone' : 'Chacun choisit sa tranche d’âge sur son téléphone'}</h2>
               <div className={tr.attendus}>{u.joueurs.filter((j) => !j.ia).map((j) => <span key={j.id} className={j.attendu ? '' : tr.pret}>{j.attendu ? '⏳' : '✓'} {j.pseudo}</span>)}</div>
             </div>
           )}
@@ -92,7 +92,7 @@ export function TrivialConsole({ vue }: { vue: VueConsole; secondes?: number | n
             </div>
           )}
         </div>
-        {avecCouronne && <PanneauCouronne themes={u.themes} joueur={cour} objectif={u.objectif} partsRequises={u.partsRequises} neuve={neuve} titre={`La couronne de ${cour.pseudo}`} />}
+        {avecCouronne && <PanneauCouronne themes={cour.themes} joueur={cour} objectif={u.objectif} partsRequises={cour.partsRequises} neuve={neuve} titre={`La couronne de ${cour.pseudo}`} />}
         </div>
 
         <div className={css.consoleBas}>

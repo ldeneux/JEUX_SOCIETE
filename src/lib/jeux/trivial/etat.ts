@@ -9,6 +9,9 @@ export interface JoueurTr {
   tranche: Tranche | null;
   /** Tranches de questions demandées avec les badges (absent = seulement son âge). */
   tranches?: Tranche[];
+  /** Édition choisie par le joueur (absente = celle de la console). */
+  edition?: string;
+  partsRequises?: number;
   bonnes: number; posees: number;
   /** Bonnes réponses par thème, et thèmes validés. */
   parTheme: Record<string, number>;

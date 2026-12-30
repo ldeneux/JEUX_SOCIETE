@@ -30,6 +30,7 @@ const manifeste: Manifeste = {
   ],
   options: [
     { code: 'edition', type: 'choix', libelle: 'Édition', defaut: 'classique', choix: EDITIONS_TR.map((e) => ({ valeur: e.code, libelle: e.nom, image: `/jeux/editions/${e.code}.webp`, desactive: !editionJouable(e.code), categories: categoriesDe(e.code).map((c) => ({ ...c, ...repartitionTheme(e.code, c.nom) })) })) },
+    { code: 'editionParJoueur', type: 'booleen', libelle: 'Chacun choisit son édition au démarrage', defaut: false },
     { code: 'objectif', type: 'nombre', libelle: 'Bonnes réponses pour valider un thème', defaut: 5, min: 1, max: 15, preselections: [{ valeur: 3, libelle: 'Court · 3' }, { valeur: 5, libelle: 'Classique · 5' }, { valeur: 8, libelle: 'Long · 8' }] },
     { code: 'parts', type: 'nombre', libelle: 'Thèmes à valider pour gagner', defaut: 6, min: 1, max: 6 },
     { code: 'tempsTour', type: 'nombre', libelle: 'Temps pour répondre (secondes)', defaut: 30, min: 10, max: 120 },
