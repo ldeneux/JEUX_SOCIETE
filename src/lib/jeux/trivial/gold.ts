@@ -21,6 +21,8 @@ export const CORRESPONDANCE: Record<string, Record<string, GrandTheme>> = {
   'eco-planete': { 'Océans et eau douce': 'MONDE', 'Éco-gestes et recyclage': 'SOCIETE', 'Acteurs et dates de l’écologie': 'SOCIETE', 'Climat et énergies': 'SCIENCES', 'Faune menacée': 'SCIENCES', 'Flore et forêts': 'SCIENCES' },
   'sciences-et-vie': { 'Corps humain & santé': 'SCIENCES', 'Espace': 'SCIENCES', 'Animaux & plantes': 'SCIENCES', 'Physique & chimie': 'SCIENCES', 'Inventions & technologies': 'SCIENCES', 'Planète & climat': 'SCIENCES' },
   'rhone-alpes': { 'Villes & villages': 'MONDE', 'Montagnes, lacs & rivières': 'MONDE', 'Histoire locale': 'SOCIETE', 'Personnalités': 'SOCIETE', 'Gastronomie': 'SOCIETE', 'Sports & loisirs': 'SPORT' },
+  'gastronomie': { 'Cuisine française': 'SOCIETE', 'Cuisines du monde': 'SOCIETE', 'Fromages & terroir': 'SOCIETE', 'Desserts & pâtisserie': 'SOCIETE', 'Fruits & légumes': 'SOCIETE', 'Techniques de cuisine': 'SOCIETE' },
+  'voyages': { 'Capitales': 'MONDE', 'Drapeaux & pays': 'MONDE', 'Merveilles du monde': 'MONDE', 'Mers, fleuves & montagnes': 'MONDE', 'Coutumes & langues': 'MONDE', 'Transports': 'MONDE' },
   noel: { 'Noël dans le monde': 'MONDE', 'Traditions': 'SOCIETE', 'Contes & légendes': 'CULTURE', 'Chants de Noël': 'LOISIRS', 'Films de Noël': 'LOISIRS', 'Repas de fête': 'LOISIRS' },
   basket: { 'Équipe de France M/F': 'SPORT', 'NBA et WNBA': 'SPORT', 'Clubs français et européens': 'SPORT', 'Règles et arbitrage': 'SPORT', 'Légendes': 'SPORT', 'Culture basket': 'SPORT' },
   natation: { 'Les nages et la technique': 'SPORT', 'Champions français': 'SPORT', 'Légendes internationales': 'SPORT', 'Jeux olympiques et records': 'SPORT', 'Les autres disciplines aquatiques': 'SPORT', 'Règles, sécurité et culture': 'SPORT' },
