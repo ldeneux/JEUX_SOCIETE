@@ -3,7 +3,8 @@
  * Une question porte la bonne réponse et trois mauvaises, chacune avec sa ligne d'explication ; l'ordre des choix est mélangé à chaque tirage.
  */
 import { LIBELLE_TRANCHE, TRANCHES, type Tranche } from './config';
-import { BANQUE_CLASSIQUE, BANQUES } from './data';
+import { BANQUE_CLASSIQUE, BANQUES as BANQUES_LOTS } from './data';
+import { construireGold } from './gold';
 
 export interface ThemeTr { id: string; nom: string; emoji?: string; couleur?: string; image?: string }
 export interface QuestionTr {
@@ -34,8 +35,8 @@ export const banqueActive = (): Banque => active;
 export const utiliserBanque = (b: Banque): void => { active = b; };
 export const banqueParDefaut = (): Banque => BANQUE_CLASSIQUE;
 
-/** Liste générée à partir des lots (npm run trivial). */
-export { BANQUES };
+/** Les éditions générées à partir des lots (npm run trivial), plus la Gold Edition qui les regroupe toutes. */
+export const BANQUES: Record<string, Banque> = { ...BANQUES_LOTS, gold: construireGold(BANQUES_LOTS) };
 /** Une édition n'est jouable que si sa banque contient au moins une question. */
 export const editionJouable = (code: string): boolean => !!BANQUES[code]?.questions.length;
 

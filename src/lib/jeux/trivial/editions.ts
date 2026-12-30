@@ -25,6 +25,8 @@ export const EDITIONS_TR: { code: string; nom: string; categories: string[]; cou
   { code: 'primaire', nom: 'Les Incollables · Primaire', categories: [] },
   { code: 'college', nom: 'Les Incollables · Collège', categories: ['Français', 'Mathématiques', 'Histoire-Géo & EMC', 'Sciences', 'Langues vivantes', 'Arts & Culture générale'], couleurs: ['#eab308', '#a855f7', '#3b82f6', '#22c55e', '#ec4899', '#f97316'] },
   { code: 'lycee', nom: 'Les Incollables · Lycée', categories: [] },
+  // Toutes les éditions réunies (voir gold.ts) : les noms doivent rester ceux des grands thèmes
+  { code: 'gold', nom: 'Gold Edition', categories: ['Géographie & Monde', 'Histoire & Société', 'Sciences & Nature', 'Arts, Lettres & Culture', 'Sports', 'Divertissement & Fêtes'] },
 ];
 /** Les 6 catégories (nom + couleur) d'une édition. */
 export const categoriesDe = (code?: string): { nom: string; couleur: string }[] => {

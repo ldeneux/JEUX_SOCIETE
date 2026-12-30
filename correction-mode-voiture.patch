@@ -1,0 +1,112 @@
+diff --git a/src/app/api/salons/[code]/voiture/route.ts b/src/app/api/salons/[code]/voiture/route.ts
+index c020a61..382257e 100644
+--- a/src/app/api/salons/[code]/voiture/route.ts
++++ b/src/app/api/salons/[code]/voiture/route.ts
+@@ -1,5 +1,4 @@
+ import { obtenirModule } from '@/lib/jeux/registre';
+-import { vuePourJoueur } from '@/lib/jeux/moteur';
+ import { ErreurHttp } from '@/lib/serveur/supabase';
+ import { creerDeps, repondre, salonParCode, sbService, utilisateur, type Params } from '@/lib/serveur/api';
+ import { JEUX_VOITURE } from '@/lib/voiture';
+@@ -37,11 +36,14 @@ export async function GET(req: Request, { params }: Params) {
+     const { data, error } = await sb.from('plateforme_joueurs').select('id,pseudo').eq('salon_id', salon.id).is('user_id', null).eq('est_ia', false).order('place');
+     if (error) throw error;
+     if (salon.statut === 'attente') return { joueurs: [] };
+-    const deps = creerDeps(sb, salon);
+-    // joueurDeUser est court-circuité : l'identifiant du passager est déjà connu.
+-    const joueurs = await Promise.all((data ?? []).map(async (j: { id: string; pseudo: string }) => ({
+-      ...j, ...(await vuePourJoueur({ ...deps, depot: { ...deps.depot, joueurDeUser: async () => j.id } }, salon.id, '')),
+-    })));
++    const etat = await creerDeps(sb, salon).depot.charger(salon.id);
++    if (!etat) return { joueurs: [] };
++    const mod = obtenirModule(etat.jeuCode);
++    // Qui doit jouer : seul le moteur le sait (ces jeux ne remplissent pas vue.actions).
++    const attendus: string[] = mod.resultat(etat.etat) ? [] : mod.attente(etat.etat).attendus;
++    const joueurs = (data ?? []).map((j: { id: string; pseudo: string }) => ({
++      ...j, version: etat.version, vue: mod.vueJoueur(etat.etat, j.id), attendu: attendus.includes(j.id),
++    }));
+     return { joueurs };
+   });
+ }
+diff --git a/src/app/voiture/[code]/page.tsx b/src/app/voiture/[code]/page.tsx
+index 03c6845..db28d1f 100644
+--- a/src/app/voiture/[code]/page.tsx
++++ b/src/app/voiture/[code]/page.tsx
+@@ -6,8 +6,9 @@ import { appeler, choisirJoueur } from '@/lib/client/api';
+ import { useCompteARebours, useSalon, useVue } from '@/lib/client/hooks';
+ import { CartesConsole } from '@/components/cartes/CartesConsole';
+ import { CartesJoueur } from '@/components/cartes/CartesJoueur';
++import { joueurAAfficher } from '@/lib/voiture';
+ 
+-interface Passager { id: string; pseudo: string; version: number; vue: VueJoueur }
++interface Passager { id: string; pseudo: string; version: number; vue: VueJoueur; attendu: boolean }
+ 
+ export default function PartieVoiture() {
+   const code = String(useParams<{ code: string }>().code).toUpperCase();
+@@ -41,10 +42,8 @@ export default function PartieVoiture() {
+     return () => clearTimeout(timer);
+   }, [code, diff.echeance, diff.version]);
+ 
+-  // Le joueur affiché : celui qu'on a touché s'il peut agir, sinon le premier qui doit jouer.
+-  const actif = joueurs.find((j) => j.id === choisi && j.vue.actions.length > 0)
+-    ?? joueurs.find((j) => j.vue.actions.length > 0)
+-    ?? joueurs.find((j) => j.id === choisi) ?? joueurs[0];
++  // Le joueur affiché suit le tour de jeu.
++  const actif = joueurAAfficher(joueurs, choisi);
+   choisirJoueur(actif?.id ?? null);
+   useEffect(() => () => choisirJoueur(null), []);
+ 
+@@ -55,10 +54,11 @@ export default function PartieVoiture() {
+       <div style={{ display: 'flex', flexWrap: 'wrap', gap: '.6rem', justifyContent: 'center', margin: '1rem 0' }}>
+         {joueurs.map((j) => (
+           <button key={j.id} className={`btn${j.id === actif?.id ? ' btn-or' : ''}`} style={{ minHeight: 56 }} onClick={() => setChoisi(j.id)}>
+-            {j.pseudo}{j.vue.actions.length > 0 ? ' ●' : ''}
++            {j.pseudo}{j.attendu ? ' ●' : ''}
+           </button>
+         ))}
+       </div>
++      {actif?.attendu && <h2 style={{ textAlign: 'center' }} aria-live="polite">Au tour de {actif.pseudo}</h2>}
+       {actif && salon && <CartesJoueur key={actif.id} jeu={salon.jeu_code} code={code} vue={actif.vue} version={actif.version} />}
+       <button className="btn btn-bloc" style={{ marginTop: '1rem' }} onClick={() => router.push('/voiture')}>Changer de jeu</button>
+     </main>
+diff --git a/src/lib/voiture.test.ts b/src/lib/voiture.test.ts
+new file mode 100644
+index 0000000..564b713
+--- /dev/null
++++ b/src/lib/voiture.test.ts
+@@ -0,0 +1,22 @@
++import { describe, expect, it } from 'vitest';
++import { creerRng } from './jeux/contract';
++import { obtenirModule } from './jeux/registre';
++import { JEUX_VOITURE, joueurAAfficher } from './voiture';
++
++const joueurs = ['a', 'b', 'c'].map((id, place) => ({ id, pseudo: id, place, ia: false }));
++
++describe('mode voiture', () => {
++  it.each(JEUX_VOITURE)('%s : l’écran passe d’un joueur à l’autre', (code) => {
++    const mod = obtenirModule(code);
++    let etat = mod.setup({ joueurs, mode: mod.manifeste.modes[0].code, config: mod.configSchema.parse({}), rng: creerRng('v') }).etat;
++    const vus = new Set<string>();
++    for (let i = 0; i < 300 && !mod.resultat(etat) && vus.size < joueurs.length; i++) {
++      const attendus = mod.attente(etat).attendus;
++      const actif = joueurAAfficher(joueurs.map((j) => ({ ...j, attendu: attendus.includes(j.id) })), null)!;
++      const action = attendus.length ? mod.ia!(etat, actif.id, creerRng(`v${i}`)) : null;
++      if (attendus.length) vus.add(actif.id);
++      etat = (action && mod.valider(etat, actif.id, action).ok ? mod.appliquer(etat, actif.id, action, creerRng(`a${i}`)) : mod.avancer(etat, creerRng(`n${i}`))).etat;
++    }
++    expect(vus.size).toBe(joueurs.length);
++  });
++});
+diff --git a/src/lib/voiture.ts b/src/lib/voiture.ts
+index 00b8db0..11eb581 100644
+--- a/src/lib/voiture.ts
++++ b/src/lib/voiture.ts
+@@ -1,2 +1,8 @@
+ /** Jeux jouables sur un seul écran partagé (aucune main à cacher). */
+ export const JEUX_VOITURE: readonly string[] = ['trivial', 'flip7', 'blackjack', 'skyjo'];
++
++/** Joueur à afficher : celui qu'on a touché s'il doit jouer, sinon le premier attendu. */
++export function joueurAAfficher<J extends { id: string; attendu: boolean }>(joueurs: J[], choisi: string | null): J | undefined {
++  const touche = joueurs.find((j) => j.id === choisi);
++  return (touche?.attendu ? touche : joueurs.find((j) => j.attendu)) ?? touche ?? joueurs[0];
++}

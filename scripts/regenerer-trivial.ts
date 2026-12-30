@@ -46,4 +46,8 @@ sorties.push([`${DATA}/index.ts`, [
   '',
 ].join('\n')]);
 for (const [chemin, contenu] of sorties) writeFileSync(chemin, contenu);
+// Avertissement seulement (jamais bloquant) : thèmes absents de la table de la Gold Edition
+Promise.all([import('../src/lib/jeux/trivial/data/index'), import('../src/lib/jeux/trivial/gold')]).then(([d, g]) => {
+  for (const t of g.themesNonRanges(d.BANQUES)) console.warn(`Gold Edition : « ${t} » absent de gold.ts, rangé dans « Arts, Lettres & Culture ».`);
+});
 console.log('\nTerminé.');
