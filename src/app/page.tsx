@@ -25,6 +25,18 @@ export default function Accueil() {
           <div className="etiquette">Les jeux</div>
           <h2>Choisissez votre aventure</h2>
           <div className="liste-bannieres">
+            <article className="banniere visuel" style={{ backgroundImage: 'url(/jeux/esquisse.webp)', ['--ratio' as string]: 1.3333 }}>
+              <span className="badge badge-ok coin">Jouable</span>
+              <div className="contenu">
+                <h3>ESQUISSE</h3>
+                <p>Un trait, une idée : dessinez sur votre téléphone, les autres devinent.</p>
+                <div className="rang">
+                  <span className="puce">2–12 joueurs</span>
+                  <span className="puce">3 modes de jeu</span>
+                </div>
+                <div className="actions-jeu"><Link href="/console?jeu=esquisse" className="btn btn-or">Dessiner</Link></div>
+              </div>
+            </article>
             <article className="banniere visuel" style={{ backgroundImage: `url(${loups.visuel})`, ['--ratio' as string]: 1.7768 }}>
               <span className="badge badge-ok coin">Jouable</span>
               <div className="contenu">

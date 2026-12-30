@@ -5,6 +5,7 @@ import type { VueJoueur } from '@/lib/jeux/contract';
 import { session } from '@/lib/client/api';
 import { useCompteARebours, useSalon, useVue } from '@/lib/client/hooks';
 import { Actions } from '@/components/Actions';
+import { EsquisseJoueur } from '@/components/Esquisse';
 import { CarteRole } from '@/components/CarteRole';
 import { ArchivesJoueur } from '@/components/ArchivesJoueur';
 import { BatailleJoueur } from '@/components/bataille/BatailleJoueur';
@@ -86,6 +87,17 @@ export default function Telephone() {
         <div className="fond leger" />
         <main className="tel">
           <BiomesJoueur code={code} vue={vue} version={diff.version} />
+        </main>
+      </>
+    );
+  }
+
+  if (salon?.jeu_code === 'esquisse' && vue) {
+    return (
+      <>
+        <div className="fond leger" />
+        <main className="tel">
+          <EsquisseJoueur code={code} vue={vue} secondes={secondes} />
         </main>
       </>
     );
