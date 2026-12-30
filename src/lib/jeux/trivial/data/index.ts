@@ -1,5 +1,6 @@
 /** Généré par scripts/regenerer-trivial.ts : ne pas modifier à la main. */
 import type { Banque } from '../banque';
+import { BANQUE_AOR } from './age-or-jeu';
 import { BANQUE_ASTRONOMIE } from './astronomie';
 import { BANQUE_BASKET } from './basket';
 import { BANQUE_CLASSIQUE } from './classique';
@@ -18,5 +19,5 @@ import { BANQUE_RHONE_ALPES } from './rhone-alpes';
 import { BANQUE_SCIENCES_ET_VIE } from './sciences-et-vie';
 import { BANQUE_VOYAGES } from './voyages';
 
-export { BANQUE_ASTRONOMIE, BANQUE_BASKET, BANQUE_CLASSIQUE, BANQUE_COLLEGE, BANQUE_DIS, BANQUE_ECO_PLANETE, BANQUE_FAUNE_SAUVAGE, BANQUE_GASTRONOMIE, BANQUE_GES, BANQUE_HARRY_POTTER, BANQUE_MUS, BANQUE_MYL, BANQUE_NATATION, BANQUE_NOEL, BANQUE_RHONE_ALPES, BANQUE_SCIENCES_ET_VIE, BANQUE_VOYAGES };
-export const BANQUES: Record<string, Banque> = { 'astronomie': BANQUE_ASTRONOMIE, 'basket': BANQUE_BASKET, 'classique': BANQUE_CLASSIQUE, 'college': BANQUE_COLLEGE, 'disney-pixar': BANQUE_DIS, 'eco-planete': BANQUE_ECO_PLANETE, 'faune-sauvage': BANQUE_FAUNE_SAUVAGE, 'gastronomie': BANQUE_GASTRONOMIE, 'grands-esprits': BANQUE_GES, 'harry-potter': BANQUE_HARRY_POTTER, 'musique': BANQUE_MUS, 'mythes-legendes': BANQUE_MYL, 'natation': BANQUE_NATATION, 'noel': BANQUE_NOEL, 'rhone-alpes': BANQUE_RHONE_ALPES, 'sciences-et-vie': BANQUE_SCIENCES_ET_VIE, 'voyages': BANQUE_VOYAGES };
+export { BANQUE_AOR, BANQUE_ASTRONOMIE, BANQUE_BASKET, BANQUE_CLASSIQUE, BANQUE_COLLEGE, BANQUE_DIS, BANQUE_ECO_PLANETE, BANQUE_FAUNE_SAUVAGE, BANQUE_GASTRONOMIE, BANQUE_GES, BANQUE_HARRY_POTTER, BANQUE_MUS, BANQUE_MYL, BANQUE_NATATION, BANQUE_NOEL, BANQUE_RHONE_ALPES, BANQUE_SCIENCES_ET_VIE, BANQUE_VOYAGES };
+export const BANQUES: Record<string, Banque> = { 'age-or-jeu': BANQUE_AOR, 'astronomie': BANQUE_ASTRONOMIE, 'basket': BANQUE_BASKET, 'classique': BANQUE_CLASSIQUE, 'college': BANQUE_COLLEGE, 'disney-pixar': BANQUE_DIS, 'eco-planete': BANQUE_ECO_PLANETE, 'faune-sauvage': BANQUE_FAUNE_SAUVAGE, 'gastronomie': BANQUE_GASTRONOMIE, 'grands-esprits': BANQUE_GES, 'harry-potter': BANQUE_HARRY_POTTER, 'musique': BANQUE_MUS, 'mythes-legendes': BANQUE_MYL, 'natation': BANQUE_NATATION, 'noel': BANQUE_NOEL, 'rhone-alpes': BANQUE_RHONE_ALPES, 'sciences-et-vie': BANQUE_SCIENCES_ET_VIE, 'voyages': BANQUE_VOYAGES };
