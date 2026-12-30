@@ -1,6 +1,6 @@
 /* Jeux de cartes (UNO…) : module CSS, aucune collision avec le reste de l'application. */
-.racine { position: fixed; inset: 0; z-index: 0; overflow: auto; color: #f4f1e8; background: #06140d url('/cartes/fond.webp') center / cover no-repeat; font-family: system-ui, sans-serif; padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); }
-.racine::before { content: ''; position: fixed; inset: 0; background: radial-gradient(ellipse at 50% 55%, rgba(5, 30, 18, .55), rgba(2, 8, 5, .9)); pointer-events: none; }
+.racine { position: fixed; inset: 0; z-index: 0; overflow: auto; color: #f4f1e8; background: #06140d url('/cartes/tapis.webp') center / cover no-repeat; font-family: system-ui, sans-serif; padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); }
+.racine::before { content: ''; position: fixed; inset: 0; background: radial-gradient(ellipse at 50% 55%, rgba(0, 0, 0, 0), rgba(0, 0, 0, .25)); pointer-events: none; }
 .contenu { position: relative; display: flex; flex-direction: column; min-height: 100%; gap: .6rem; padding: .7rem .8rem 1rem; max-width: 760px; margin: 0 auto; }
 .haut { display: flex; justify-content: space-between; align-items: center; gap: .6rem; font-size: .85rem; color: #d8cf9a; }
 .haut b { font-size: 1.1rem; letter-spacing: .12em; color: #ffd374; }

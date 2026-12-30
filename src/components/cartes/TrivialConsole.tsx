@@ -37,7 +37,11 @@ export function TrivialConsole({ vue }: { vue: VueConsole; secondes?: number | n
               <div key={j.id} className={`${tr.joueurQ}${j.courant ? ` ${tr.courant}` : ''}`}>
                 <b>{j.ia ? '🤖 ' : ''}{j.pseudo}{j.courant ? ' ◀' : ''}</b>
                 <small>{j.tranche ? LIBELLE_TRANCHE[j.tranche].split(' · ')[0] : '…'} · {j.bonnes} ✓ · {j.valides}/{j.partsRequises} thème{j.partsRequises > 1 ? 's' : ''}{u.editionParJoueur && u.phase !== 'age' ? ` · ${j.editionNom}` : ''}</small>
-                <Couronne themes={j.themes} joueur={j} largeur={96} />
+                <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '.5rem' }}>
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={`/jeux/editions/${j.edition}.webp`} alt={j.editionNom} title={j.editionNom} width={64} height={64} style={{ objectFit: 'contain', flex: 'none' }} />
+                  <Couronne themes={j.themes} joueur={j} largeur={96} />
+                </div>
               </div>
             ))}
           </div>
