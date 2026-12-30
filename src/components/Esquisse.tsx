@@ -3,11 +3,13 @@ import { useEffect, useRef, useState } from 'react';
 import type { VueConsole, VueJoueur } from '@/lib/jeux/contract';
 import { appeler } from '@/lib/client/api';
 import type { Trait } from '@/lib/jeux/esquisse';
+import { Dessinateur } from './EsquisseDessinateur';
 
 const COULEURS = ['#111111', '#ffffff', '#e11d48', '#f97316', '#facc15', '#22c55e', '#14b8a6', '#2563eb', '#7c3aed', '#ec4899', '#92400e', '#6b7280'];
 type A = { artiste: string; traits: Trait[]; dernier: string; pret: boolean; indice: string; equipe: number };
 
-function Toile({ traits, couleur, epaisseur, onTrait }: { traits: Trait[]; couleur?: string; epaisseur?: number; onTrait?: (t: Trait) => void }) {
+export function Toile({ traits, couleur, epaisseur, onTrait, outil, forme }: { traits: Trait[]; couleur?: string; epaisseur?: number; onTrait?: (t: Trait) => void; outil?: string; forme?: (x0: number, y0: number, x1: number, y1: number) => Trait }) {
+  const depart = useRef<number[]>([]);
   const ref = useRef<HTMLCanvasElement>(null);
   const cours = useRef<Trait | null>(null);
   const dessiner = () => {
@@ -16,11 +18,13 @@ function Toile({ traits, couleur, epaisseur, onTrait }: { traits: Trait[]; coule
     g.fillRect(0, 0, 1000, 1000);
     g.lineCap = g.lineJoin = 'round';
     for (const t of cours.current ? [...traits, cours.current] : traits) {
-      g.strokeStyle = t.c;
+      if (t.t === 'remplir') { remplir(g, t.p[0], t.p[1], t.c); continue; }
+      g.strokeStyle = g.fillStyle = t.c;
       g.lineWidth = t.e;
       g.beginPath();
       g.moveTo(t.p[0], t.p[1]);
       for (let i = 0; i < t.p.length; i += 2) g.lineTo(t.p[i], t.p[i + 1]);
+      if (t.t === 'plein') g.fill();
       g.stroke();
     }
   };
@@ -32,10 +36,32 @@ function Toile({ traits, couleur, epaisseur, onTrait }: { traits: Trait[]; coule
   const finir = () => { if (cours.current) onTrait?.(cours.current); cours.current = null; };
   return (
     <canvas ref={ref} width={1000} height={1000} style={{ width: '100%', aspectRatio: '1', borderRadius: 12, touchAction: 'none', background: '#fff' }}
-      onPointerDown={(e) => { if (!onTrait) return; e.currentTarget.setPointerCapture(e.pointerId); cours.current = { c: couleur!, e: epaisseur!, p: point(e) }; dessiner(); }}
-      onPointerMove={(e) => { const t = cours.current; if (!t) return; t.p.push(...point(e)); dessiner(); if (t.p.length >= 238) { finir(); cours.current = { ...t, p: t.p.slice(-2) }; } }}
+      onPointerDown={(e) => { if (!onTrait) return; e.currentTarget.setPointerCapture(e.pointerId); if (outil === 'remplir') { onTrait({ c: couleur!, e: 1, p: point(e), t: 'remplir' }); return; } depart.current = point(e); cours.current = { c: couleur!, e: epaisseur!, p: [...depart.current] }; dessiner(); }}
+      onPointerMove={(e) => { const t = cours.current; if (!t) return; if (forme) { const [x, y] = point(e); cours.current = forme(depart.current[0], depart.current[1], x, y); dessiner(); return; } t.p.push(...point(e)); dessiner(); if (t.p.length >= 238) { finir(); cours.current = { ...t, p: t.p.slice(-2) }; } }}
       onPointerUp={finir} onPointerCancel={finir} />
   );
+}
+
+/** Pot de peinture : colore la zone contiguë de même couleur. */
+function remplir(g: CanvasRenderingContext2D, x: number, y: number, c: string) {
+  const img = g.getImageData(0, 0, 1000, 1000);
+  const px = new Uint32Array(img.data.buffer);
+  const [r, v, b] = [1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16));
+  const neuf = ((255 << 24) | (b << 16) | (v << 8) | r) >>> 0;
+  const depart = Math.min(999, y) * 1000 + Math.min(999, x);
+  const cible = px[depart];
+  if (cible === neuf) return;
+  const pile = [depart];
+  while (pile.length) {
+    const i = pile.pop()!;
+    if (px[i] !== cible) continue;
+    px[i] = neuf;
+    if (i % 1000 > 0) pile.push(i - 1);
+    if (i % 1000 < 999) pile.push(i + 1);
+    if (i >= 1000) pile.push(i - 1000);
+    if (i < 999000) pile.push(i + 1000);
+  }
+  g.putImageData(img, 0, 0);
 }
 
 export function EsquisseConsole({ vue, secondes }: { vue: VueConsole; secondes: number | null }) {
@@ -62,40 +88,21 @@ export function EsquisseConsole({ vue, secondes }: { vue: VueConsole; secondes: 
 
 export function EsquisseJoueur({ code, vue, secondes }: { code: string; vue: VueJoueur; secondes: number | null }) {
   const d = vue.donnees as { atelier: A; dessine: boolean; trouve: boolean; mot?: string; choix: { mot: string; theme: string; base: number }[] | null; indiceRestant: number; mode: string };
-  const [couleur, setCouleur] = useState(COULEURS[0]);
-  const [epaisseur, setEpaisseur] = useState(10);
   const [texte, setTexte] = useState('');
-  const [attente, setAttente] = useState(0);
   const [erreur, setErreur] = useState('');
   const file = useRef<Promise<unknown>>(Promise.resolve());
-  // « Passer » reste grisé 5 s après chaque mot.
-  useEffect(() => { setAttente(5); const i = setInterval(() => setAttente((v) => Math.max(0, v - 1)), 1000); return () => clearInterval(i); }, [d.mot]);
   // Les envois partent l'un après l'autre pour garder l'ordre des traits.
   const envoyer = (id: string, valeur: unknown = null) => {
     file.current = file.current.then(() => appeler(`/api/salons/${code}/action`, { corps: { id, valeur } })).then(() => setErreur(''), (e) => setErreur(e.message));
   };
   if (vue.ecran !== 'jeu') return <div className="panneau" style={{ textAlign: 'center' }}><h2>{vue.titre}</h2></div>;
-  if (d.choix) return (
-    <div className="panneau">
-      <h2>À toi de dessiner : choisis un mot</h2>
-      {d.choix.map((c, i) => <button key={i} className="btn btn-grand" style={{ width: '100%', marginBottom: 8 }} onClick={() => envoyer('choisir', i)}>{c.mot} ({c.theme}, {c.base} pts)</button>)}
-    </div>
-  );
+  if (d.dessine) return <Dessinateur d={d as never} secondes={secondes} envoyer={envoyer} erreur={erreur} />;
   return (
     <div style={{ width: '100%' }}>
-      <h2 style={{ textAlign: 'center' }}>{d.dessine ? d.mot : d.trouve ? 'Trouvé !' : 'Devine le dessin'} {secondes !== null && `· ${secondes} s`}</h2>
-      <Toile traits={d.atelier.traits} couleur={couleur} epaisseur={epaisseur} onTrait={d.dessine ? (t) => envoyer('trait', t) : undefined} />
+      <h2 style={{ textAlign: 'center' }}>{d.trouve ? 'Trouvé !' : 'Devine le dessin'} {secondes !== null && `· ${secondes} s`}</h2>
+      <Toile traits={d.atelier.traits} />
       {erreur && <div className="erreur">{erreur}</div>}
-      {d.dessine ? (
-        <>
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(6, 1fr)', gap: 6, margin: '8px 0' }}>
-            {COULEURS.map((c) => <button key={c} aria-label={`Couleur ${c}`} onClick={() => setCouleur(c)} style={{ height: 36, borderRadius: 8, background: c, border: c === couleur ? '3px solid #fbbf24' : '1px solid #888' }} />)}
-          </div>
-          <input type="range" min={3} max={40} value={epaisseur} aria-label="Épaisseur du trait" onChange={(e) => setEpaisseur(+e.target.value)} style={{ width: '100%' }} />
-          <button className="btn" onClick={() => envoyer('effacer')}>Tout effacer</button>{' '}
-          <button className="btn" disabled={attente > 0 || (secondes ?? 99) <= 5} onClick={() => envoyer('passer')}>{attente > 0 ? `Passer (${attente})` : 'Passer'}</button>
-        </>
-      ) : !d.trouve && d.atelier.pret && (
+      {!d.trouve && d.atelier.pret && (
         <>
           {secondes !== null && (d.mode === 'equipe' || secondes <= d.indiceRestant) && <p>Indice : {d.atelier.indice}</p>}
           <form onSubmit={(e) => { e.preventDefault(); if (texte.trim()) envoyer('proposer', texte.trim()); setTexte(''); }} style={{ display: 'flex', gap: 8, marginTop: 8 }}>

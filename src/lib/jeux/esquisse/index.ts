@@ -1,12 +1,7 @@
 /** ESQUISSE : dessiner et deviner. Modes classique, relais, équipe. Fonctions pures (voir contract.ts). */
 import { z } from 'zod';
+import { MOTS } from './mots';
 import type { ActionJoueur, JeuModule, Joueur, JoueurId, Rng, Transition, Validation } from '../contract';
-
-const MOTS: Record<number, string[]> = {
-  50: ['chat|Animal', 'maison|Lieu', 'soleil|Nature', 'vélo|Transport', 'arbre|Nature', 'poisson|Animal', 'ballon|Objet', 'fleur|Nature', 'voiture|Transport', 'lunettes|Objet', 'pizza|Nourriture', 'bateau|Transport', 'parapluie|Objet', 'escargot|Animal', 'gâteau|Nourriture'],
-  100: ['girafe|Animal', 'volcan|Nature', 'guitare|Musique', 'château|Lieu', 'pompier|Métier', 'fusée|Transport', 'kangourou|Animal', 'phare|Lieu', 'épouvantail|Objet', 'plongeur|Métier', 'cactus|Nature', 'igloo|Lieu', 'tracteur|Transport', 'sirène|Imaginaire', 'boussole|Objet'],
-  150: ['embouteillage|Situation', 'gravité|Science', 'cauchemar|Imaginaire', 'déménagement|Situation', 'Sagrada Família|Monument', 'photosynthèse|Science', 'marionnettiste|Métier', 'décalage horaire|Situation', 'paresse|Idée', 'écho|Phénomène', 'recyclage|Idée', 'somnambule|Situation', 'mirage|Phénomène', 'anniversaire surprise|Situation', 'liberté|Idée'],
-};
 
 export const configSchema = z.object({
   dureeManche: z.coerce.number().min(30).max(180).default(80),
@@ -15,13 +10,14 @@ export const configSchema = z.object({
 });
 export type Config = z.infer<typeof configSchema>;
 
-export interface Trait { c: string; e: number; p: number[] }
-interface Atelier { equipe: number; artistes: JoueurId[]; r: number; choix: [string, number][]; mot: string | null; base: number; traits: Trait[]; contrib: Record<JoueurId, number>; dernier: string }
+export interface Trait { c: string; e: number; p: number[]; t?: 'remplir' | 'plein' }
+export interface Prop { n: number; id: JoueurId; pseudo: string; texte: string }
+interface Atelier { equipe: number; artistes: JoueurId[]; r: number; choix: [string, number][]; mot: string | null; base: number; traits: Trait[]; contrib: Record<JoueurId, number>; dernier: string; refaits: Trait[]; props: Prop[]; changes: number; n: number }
 interface Etat { mode: string; cfg: Config; joueurs: Joueur[]; equipes: Record<JoueurId, number>; scores: Record<JoueurId, number>; scoresEq: number[]; manche: number; phase: 'jeu' | 'bilan' | 'fin'; ateliers: Atelier[]; trouves: JoueurId[]; bilan: string; rang: number[] }
 
 const norm = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]/g, '');
 const tirage = (rng: Rng): [string, number][] => [50, 100, 150].map((b) => [rng.tirer(MOTS[b]), b]);
-const atelier = (equipe: number, artistes: JoueurId[], rng: Rng): Atelier => ({ equipe, artistes, r: 0, choix: tirage(rng), mot: null, base: 0, traits: [], contrib: {}, dernier: '' });
+const atelier = (equipe: number, artistes: JoueurId[], rng: Rng): Atelier => ({ equipe, artistes, r: 0, choix: tirage(rng), mot: null, base: 0, traits: [], contrib: {}, dernier: '', refaits: [], props: [], changes: 0, n: 0 });
 const artiste = (a: Atelier) => a.artistes[a.r % a.artistes.length];
 
 function lancerManche(e: Etat, rng: Rng) {
@@ -103,7 +99,7 @@ export const esquisse: JeuModule<Etat, Config> = {
   attente(e) {
     if (e.phase === 'fin') return { attendus: [], dureeSecondes: null };
     const a = e.ateliers[0];
-    const duree = e.phase === 'bilan' ? 8 : e.mode === 'equipe' ? e.cfg.dureeEquipe * 60 : !a.mot ? 25 : e.mode === 'relais' ? Math.ceil(e.cfg.dureeManche / a.artistes.length) : e.cfg.dureeManche;
+    const duree = e.phase === 'bilan' ? 8 : e.mode === 'equipe' ? e.cfg.dureeEquipe * 60 : !a.mot ? 45 : e.mode === 'relais' ? Math.ceil(e.cfg.dureeManche / a.artistes.length) : e.cfg.dureeManche;
     return { attendus: e.joueurs.map((j) => j.id), dureeSecondes: duree };
   },
   valider(e, id, { id: act, valeur }): Validation {
@@ -111,10 +107,14 @@ export const esquisse: JeuModule<Etat, Config> = {
     if (e.phase !== 'jeu') return non;
     const a = atelierDe(e, id);
     if (act === 'choisir') return a && !a.mot && [0, 1, 2].includes(valeur as number) ? { ok: true } : non;
+    if (act === 'changer') return a && !a.mot && a.changes < 3 ? { ok: true } : non;
     if (act === 'passer' || act === 'effacer') return a?.mot ? { ok: true } : non;
+    if (act === 'annuler') return a?.traits.length ? { ok: true } : non;
+    if (act === 'retablir') return a?.refaits.length ? { ok: true } : non;
+    if (act === 'accepter' || act === 'refuser') return a?.props.some((x) => x.n === valeur && !e.trouves.includes(x.id)) ? { ok: true } : non;
     if (act === 'trait') {
       const v = valeur as Trait;
-      return a?.mot && a.traits.length < 150 && /^#[0-9a-f]{6}$/i.test(v?.c) && v.e > 0 && v.e <= 40 && Array.isArray(v.p) && v.p.length <= 240 && v.p.every((x) => Number.isInteger(x) && x >= 0 && x <= 1000) ? { ok: true } : non;
+      return a?.mot && a.traits.length < 150 && /^#[0-9a-f]{6}([0-9a-f]{2})?$/i.test(v?.c) && v.e > 0 && v.e <= 40 && [undefined, 'remplir', 'plein'].includes(v.t) && Array.isArray(v.p) && v.p.length <= 240 && v.p.every((x) => Number.isInteger(x) && x >= 0 && x <= 1000) ? { ok: true } : non;
     }
     return act === 'proposer' && typeof valeur === 'string' && valeur.length <= 40 && chercheur(e, id)?.mot && !e.trouves.includes(id) ? { ok: true } : non;
   },
@@ -128,14 +128,27 @@ export const esquisse: JeuModule<Etat, Config> = {
       return t(e, garder);
     }
     if (act === 'passer') Object.assign(a!, atelier(a!.equipe, a!.artistes, rng), { r: a!.r });
-    else if (act === 'effacer') a!.traits = [];
+    else if (act === 'effacer') { a!.traits = []; a!.refaits = []; }
+    else if (act === 'annuler') a!.refaits.push(a!.traits.pop()!);
+    else if (act === 'retablir') a!.traits.push(a!.refaits.pop()!);
+    else if (act === 'changer') { a!.choix = tirage(rng); a!.changes++; return t(e, true); }
+    else if (act === 'accepter' || act === 'refuser') {
+      const x = a!.props.find((y) => y.n === valeur)!;
+      a!.props = a!.props.filter((y) => y !== x);
+      if (act === 'accepter' && trouver(e, a!, x.id, rng)) { cloreManche(e); return t(e); }
+    }
     else if (act === 'trait') {
       const v = valeur as Trait;
-      a!.traits.push({ c: v.c, e: v.e, p: v.p });
+      a!.traits.push({ c: v.c, e: v.e, p: v.p, t: v.t });
+      a!.refaits = [];
       a!.contrib[id] = (a!.contrib[id] ?? 0) + v.p.length;
     } else {
       const c = chercheur(e, id)!;
-      if (norm(valeur as string) !== norm(c.mot!.split('|')[0])) c.dernier = `${e.joueurs.find((j) => j.id === id)!.pseudo} : ${valeur}`;
+      if (norm(valeur as string) !== norm(c.mot!.split('|')[0])) {
+        const pseudo = e.joueurs.find((j) => j.id === id)!.pseudo;
+        c.dernier = `${pseudo} : ${valeur}`;
+        c.props = [...c.props, { n: ++c.n, id, pseudo, texte: valeur as string }].slice(-6);
+      }
       else if (trouver(e, c, id, rng)) { cloreManche(e); return t(e); }
     }
     // « Passer » en classique ou relais : retour au choix, donc nouveau minuteur.
@@ -170,7 +183,7 @@ export const esquisse: JeuModule<Etat, Config> = {
     const pub = esquisse.vueConsole(e).donnees as { ateliers: unknown[] };
     return {
       ecran: e.phase, titre: e.phase === 'bilan' ? e.bilan : `${e.scores[id]} points`, secrets: [], actions: [],
-      donnees: { ...pub, atelier: pub.ateliers[e.ateliers.indexOf(a)], dessine: !!d, trouve: e.trouves.includes(id), mot: d?.mot?.split('|')[0], choix: d && !d.mot ? d.choix.map(([m, b]) => ({ mot: m.split('|')[0], theme: m.split('|')[1], base: b })) : null, ateliers: undefined },
+      donnees: { ...pub, atelier: pub.ateliers[e.ateliers.indexOf(a)], dessine: !!d, trouve: e.trouves.includes(id), mot: d?.mot?.split('|')[0], choix: d && !d.mot ? d.choix.map(([m, b]) => ({ mot: m.split('|')[0], theme: m.split('|')[1], definition: m.split('|')[2], base: b })) : null, definition: d?.mot?.split('|')[2], changes: d?.changes, props: d?.props.filter((x) => !e.trouves.includes(x.id)), annulable: !!d?.traits.length, retablissable: !!d?.refaits.length, ateliers: undefined },
     };
   },
   resultat(e) {

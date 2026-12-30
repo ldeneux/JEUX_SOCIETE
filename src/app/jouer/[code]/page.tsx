@@ -96,7 +96,7 @@ export default function Telephone() {
     return (
       <>
         <div className="fond leger" />
-        <main className="tel">
+        <main className="tel" style={{ maxWidth: (vue.donnees as { dessine?: boolean }).dessine ? 992 : undefined }}>
           <EsquisseJoueur code={code} vue={vue} secondes={secondes} />
         </main>
       </>
