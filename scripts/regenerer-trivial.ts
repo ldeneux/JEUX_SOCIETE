@@ -8,7 +8,7 @@ import { readdirSync, writeFileSync } from 'node:fs';
 import { EDITIONS_TR } from '../src/lib/jeux/trivial/editions';
 
 const DATA = 'src/lib/jeux/trivial/data';
-const ALIAS: Record<string, string> = { ecoplanete: 'eco-planete' };
+const ALIAS: Record<string, string> = { ecoplanete: 'eco-planete', faune: 'faune-sauvage' };
 
 const tous = readdirSync('lots').filter((f) => f.endsWith('.xlsx') && !f.startsWith('~$'));
 const groupes = new Map<string, string[]>();

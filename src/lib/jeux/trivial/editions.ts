@@ -30,7 +30,7 @@ export const EDITIONS_TR: { code: string; nom: string; categories: string[]; cou
   { code: 'age-or-jeu', nom: 'L’Âge d’or du jeu', categories: ['Jeux traditionnels & en bois', 'Société & plateau', 'Cartes, dés & jeux de rôle', 'Rétro & arcade', 'Gaming & esport', 'Jouets & culture pop'] },
   { code: 'halloween', nom: 'Halloween', categories: ['Monstres & créatures', 'Cinéma & séries frisson', 'Origines & traditions', 'Littérature & contes noirs', 'Sciences de la peur', 'Ambiances & pop culture'] },
   { code: 'faune-sauvage', nom: 'Faune & Mondes Sauvages', categories: ['Mammifères & savane', 'Océans & abysses', 'Oiseaux & rapaces', 'Insectes & micro-monde', 'Records & survie', 'Animaux mythiques & disparus'] },
-  { code: 'mythes-legendes', nom: 'Mythes, Légendes & Merveilles', categories: ['Mythologie grecque & romaine', 'Nordique, celte & arthurienne', 'Légendes du monde', 'Merveilles & cités perdues', 'Contes & folklore', 'Énigmes de l’Histoire'] },
+  { code: 'mythes-legendes', nom: 'Mythes, Légendes & Merveilles', categories: ['Mythologie grecque & romaine', 'Nordique, celte & arthurienne', 'Légendes du monde', 'Merveilles & cités perdues', 'Contes & folklore', 'Énigmes & mystères de l’Histoire'] },
   // Toutes les éditions réunies (voir gold.ts) : les noms doivent rester ceux des grands thèmes
   { code: 'gold', nom: 'Gold Edition', categories: ['Géographie & Monde', 'Histoire & Société', 'Sciences & Nature', 'Arts, Lettres & Culture', 'Sports', 'Divertissement & Fêtes'] },
 ];
