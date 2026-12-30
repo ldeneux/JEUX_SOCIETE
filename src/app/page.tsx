@@ -31,8 +31,8 @@ export default function Accueil() {
                 <h3>ESQUISSE</h3>
                 <p>Un trait, une idée : dessinez sur votre téléphone, les autres devinent.</p>
                 <div className="rang">
-                  <span className="puce">2–12 joueurs</span>
-                  <span className="puce">3 modes de jeu</span>
+                  <span className="puce">1–12 joueurs</span>
+                  <span className="puce">4 modes de jeu</span>
                 </div>
                 <div className="actions-jeu"><Link href="/console?jeu=esquisse" className="btn btn-or">Dessiner</Link></div>
               </div>

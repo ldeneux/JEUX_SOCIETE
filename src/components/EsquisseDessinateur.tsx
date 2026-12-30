@@ -23,7 +23,7 @@ const FORMES: [string, string, number[][]][] = [
   ['♡', 'Cœur', coeur], ['☁', 'Nuage', nuage], ['⬟', 'Pentagone plein', poly(5)],
 ];
 
-interface Donnees { atelier: { traits: Trait[] }; mot?: string; definition?: string; choix: { mot: string; theme: string; definition: string; base: number }[] | null; changes: number; props: Prop[]; annulable: boolean; retablissable: boolean }
+interface Donnees { mode: string; atelier: { traits: Trait[] }; mot?: string; definition?: string; choix: { mot: string; theme: string; definition: string; base: number }[] | null; changes: number; props: Prop[]; annulable: boolean; retablissable: boolean }
 
 export function Dessinateur({ d, secondes, envoyer, erreur }: { d: Donnees; secondes: number | null; envoyer: (id: string, valeur?: unknown) => void; erreur: string }) {
   const [couleur, setCouleur] = useState(COULEURS[0]);
@@ -68,6 +68,7 @@ export function Dessinateur({ d, secondes, envoyer, erreur }: { d: Donnees; seco
         ) : (
           <div style={{ display: 'flex', justifyContent: 'space-between', gap: 10, alignItems: 'center' }}>
             <div><strong style={{ fontSize: '1.25rem' }}>{d.mot}</strong> {secondes !== null && <span>({secondes} s)</span>}<div style={{ fontSize: '.85rem' }}>{d.definition}</div></div>
+            {d.mode === 'solo' && <button style={{ ...grand, background: '#d9f2e3', color: '#176b43' }} onClick={() => envoyer('fini')}>✓ J’ai fini</button>}
             <button style={grand} disabled={attente > 0 || (secondes ?? 99) <= 5} onClick={() => envoyer('passer')}>{attente > 0 ? `Passer (${attente})` : 'Passer'}</button>
           </div>
         )}

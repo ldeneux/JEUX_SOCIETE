@@ -1,0 +1,154 @@
+diff --git a/src/app/page.tsx b/src/app/page.tsx
+index acfdc15..6f48553 100644
+--- a/src/app/page.tsx
++++ b/src/app/page.tsx
+@@ -31,8 +31,8 @@ export default function Accueil() {
+                 <h3>ESQUISSE</h3>
+                 <p>Un trait, une idée : dessinez sur votre téléphone, les autres devinent.</p>
+                 <div className="rang">
+-                  <span className="puce">2–12 joueurs</span>
+-                  <span className="puce">3 modes de jeu</span>
++                  <span className="puce">1–12 joueurs</span>
++                  <span className="puce">4 modes de jeu</span>
+                 </div>
+                 <div className="actions-jeu"><Link href="/console?jeu=esquisse" className="btn btn-or">Dessiner</Link></div>
+               </div>
+diff --git a/src/components/EsquisseDessinateur.tsx b/src/components/EsquisseDessinateur.tsx
+index 4964ca2..d686adc 100644
+--- a/src/components/EsquisseDessinateur.tsx
++++ b/src/components/EsquisseDessinateur.tsx
+@@ -23,7 +23,7 @@ const FORMES: [string, string, number[][]][] = [
+   ['♡', 'Cœur', coeur], ['☁', 'Nuage', nuage], ['⬟', 'Pentagone plein', poly(5)],
+ ];
+ 
+-interface Donnees { atelier: { traits: Trait[] }; mot?: string; definition?: string; choix: { mot: string; theme: string; definition: string; base: number }[] | null; changes: number; props: Prop[]; annulable: boolean; retablissable: boolean }
++interface Donnees { mode: string; atelier: { traits: Trait[] }; mot?: string; definition?: string; choix: { mot: string; theme: string; definition: string; base: number }[] | null; changes: number; props: Prop[]; annulable: boolean; retablissable: boolean }
+ 
+ export function Dessinateur({ d, secondes, envoyer, erreur }: { d: Donnees; secondes: number | null; envoyer: (id: string, valeur?: unknown) => void; erreur: string }) {
+   const [couleur, setCouleur] = useState(COULEURS[0]);
+@@ -68,6 +68,7 @@ export function Dessinateur({ d, secondes, envoyer, erreur }: { d: Donnees; seco
+         ) : (
+           <div style={{ display: 'flex', justifyContent: 'space-between', gap: 10, alignItems: 'center' }}>
+             <div><strong style={{ fontSize: '1.25rem' }}>{d.mot}</strong> {secondes !== null && <span>({secondes} s)</span>}<div style={{ fontSize: '.85rem' }}>{d.definition}</div></div>
++            {d.mode === 'solo' && <button style={{ ...grand, background: '#d9f2e3', color: '#176b43' }} onClick={() => envoyer('fini')}>✓ J’ai fini</button>}
+             <button style={grand} disabled={attente > 0 || (secondes ?? 99) <= 5} onClick={() => envoyer('passer')}>{attente > 0 ? `Passer (${attente})` : 'Passer'}</button>
+           </div>
+         )}
+diff --git a/src/lib/jeux/esquisse/index.ts b/src/lib/jeux/esquisse/index.ts
+index cb3a553..eabeb61 100644
+--- a/src/lib/jeux/esquisse/index.ts
++++ b/src/lib/jeux/esquisse/index.ts
+@@ -76,8 +76,9 @@ const t = (etat: Etat, conserverEcheance = false): Transition<Etat> => ({ etat,
+ export const esquisse: JeuModule<Etat, Config> = {
+   manifeste: {
+     code: 'esquisse', nom: 'Esquisse', description: 'Un trait, une idée : dessinez, faites deviner.', visuel: '/jeux/esquisse.webp',
+-    joueurs: { min: 2, max: 12 }, dureeMinutes: 15,
++    joueurs: { min: 1, max: 12 }, dureeMinutes: 15,
+     modes: [
++      { code: 'solo', nom: 'Solo', description: 'Pour le plaisir : 5 mots à dessiner contre le chrono, sans adversaire.' },
+       { code: 'classique', nom: 'Classique', description: 'Un dessinateur, tous les autres devinent.' },
+       { code: 'relais', nom: 'Relais', description: 'Un dessin à plusieurs mains, le pot diminue à chaque relais (3 joueurs minimum).' },
+       { code: 'equipe', nom: 'Équipe', description: 'Bleus contre Verts, deux mots en même temps (4 joueurs minimum).' },
+@@ -91,7 +92,7 @@ export const esquisse: JeuModule<Etat, Config> = {
+   configSchema,
+   setup({ joueurs, mode, config, rng }) {
+     // Pas assez de joueurs pour le mode choisi : on joue en classique.
+-    const m = (mode === 'relais' && joueurs.length < 3) || (mode === 'equipe' && joueurs.length < 4) ? 'classique' : mode;
++    const m = joueurs.length < 2 ? 'solo' : mode === 'solo' || (mode === 'relais' && joueurs.length < 3) || (mode === 'equipe' && joueurs.length < 4) ? 'classique' : mode;
+     const e: Etat = { mode: m, cfg: config, joueurs, equipes: Object.fromEntries(joueurs.map((j, i) => [j.id, i % 2])), scores: Object.fromEntries(joueurs.map((j) => [j.id, 0])), scoresEq: [0, 0], manche: 0, phase: 'jeu', ateliers: [], trouves: [], bilan: '', rang: [] };
+     lancerManche(e, rng);
+     return t(e);
+@@ -107,6 +108,7 @@ export const esquisse: JeuModule<Etat, Config> = {
+     if (e.phase !== 'jeu') return non;
+     const a = atelierDe(e, id);
+     if (act === 'choisir') return a && !a.mot && [0, 1, 2].includes(valeur as number) ? { ok: true } : non;
++    if (act === 'fini') return e.mode === 'solo' && a?.mot ? { ok: true } : non;
+     if (act === 'changer') return a && !a.mot && a.changes < 3 ? { ok: true } : non;
+     if (act === 'passer' || act === 'effacer') return a?.mot ? { ok: true } : non;
+     if (act === 'annuler') return a?.traits.length ? { ok: true } : non;
+@@ -122,6 +124,7 @@ export const esquisse: JeuModule<Etat, Config> = {
+     const e = structuredClone(etat);
+     const a = atelierDe(e, id);
+     const garder = e.mode === 'equipe';
++    if (act === 'fini') { e.scores[id] += a!.base; cloreManche(e); return t(e); }
+     if (act === 'choisir') {
+       [a!.mot, a!.base] = a!.choix[valeur as number];
+       e.rang = [];
+@@ -160,7 +163,7 @@ export const esquisse: JeuModule<Etat, Config> = {
+     if (e.mode === 'equipe') e.phase = 'fin';
+     else if (e.phase === 'bilan') {
+       e.manche++;
+-      if (e.manche >= e.joueurs.length) e.phase = 'fin';
++      if (e.manche >= (e.mode === 'solo' ? 5 : e.joueurs.length)) e.phase = 'fin';
+       else lancerManche(e, rng);
+     } else if (!a.mot) { [a.mot, a.base] = a.choix[0]; e.rang = []; }
+     else if (e.mode === 'relais' && a.r + 1 < a.artistes.length) a.r++;
+@@ -191,6 +194,6 @@ export const esquisse: JeuModule<Etat, Config> = {
+     const max = Math.max(...Object.values(e.scores));
+     const eq = e.scoresEq[0] >= e.scoresEq[1] ? 0 : 1;
+     const vainqueurs = e.joueurs.map((j) => j.id).filter((i) => (e.mode === 'equipe' ? e.equipes[i] === eq : e.scores[i] === max));
+-    return { vainqueurs, titre: 'Partie terminée', resume: e.mode === 'equipe' ? `Bleus ${e.scoresEq[0]}, Verts ${e.scoresEq[1]}` : `Meilleur score : ${max} points`, stats: e.scores };
++    return { vainqueurs, titre: 'Partie terminée', resume: e.mode === 'solo' ? `Ton score : ${max} points` : e.mode === 'equipe' ? `Bleus ${e.scoresEq[0]}, Verts ${e.scoresEq[1]}` : `Meilleur score : ${max} points`, stats: e.scores };
+   },
+ };
+diff --git a/src/lib/jeux/esquisse/solo.test.ts b/src/lib/jeux/esquisse/solo.test.ts
+new file mode 100644
+index 0000000..5383b92
+--- /dev/null
++++ b/src/lib/jeux/esquisse/solo.test.ts
+@@ -0,0 +1,26 @@
++import { describe, expect, it } from 'vitest';
++import { creerRng } from '../contract';
++import { trivial } from '../trivial';
++import { configSchema, esquisse } from '.';
++
++const seul = [{ id: 'a', pseudo: 'a', place: 0 }];
++describe('mode solo', () => {
++  it('esquisse : 5 mots dessinés', () => {
++    const rng = creerRng('solo');
++    let e = esquisse.setup({ joueurs: seul, mode: 'solo', config: configSchema.parse({}), rng }).etat;
++    for (let i = 0; i < 20 && !esquisse.resultat(e); i++) {
++      for (const a of [{ id: 'choisir', valeur: 0 }, { id: 'fini', valeur: null }]) if (esquisse.valider(e, 'a', a).ok) e = esquisse.appliquer(e, 'a', a, rng).etat;
++      e = esquisse.avancer(e, rng).etat;
++    }
++    expect(e.scores.a).toBe(250);
++  });
++  it('trivial : une partie démarre et avance seul', () => {
++    const rng = creerRng('solo');
++    let e = trivial.setup({ joueurs: [{ ...seul[0], ia: true }], mode: 'solo', config: trivial.configSchema.parse({}), rng }).etat;
++    for (let i = 0; i < 2000 && !trivial.resultat(e); i++) {
++      const a = trivial.ia!(e, 'a', rng);
++      e = a && trivial.valider(e, 'a', a).ok ? trivial.appliquer(e, 'a', a, rng).etat : trivial.avancer(e, rng).etat;
++    }
++    expect(trivial.resultat(e)?.titre).toBe('Bravo a !');
++  });
++});
+diff --git a/src/lib/jeux/trivial/index.ts b/src/lib/jeux/trivial/index.ts
+index 73e6d97..a9326e6 100644
+--- a/src/lib/jeux/trivial/index.ts
++++ b/src/lib/jeux/trivial/index.ts
+@@ -22,9 +22,10 @@ const manifeste: Manifeste = {
+   famille: FAMILLE_TOUR_DES_AS,
+   description: 'Le quiz de la route : une question lue à voix haute, quatre choix, des thèmes pour tous les âges. Zéro malus, que du plaisir de savoir.',
+   visuel: '/cartes/fond.webp',
+-  joueurs: { min: 2, max: 8 },
++  joueurs: { min: 1, max: 8 },
+   dureeMinutes: 25,
+   modes: [
++    { code: 'solo', nom: 'Solo', description: 'Pour le plaisir : seul, à la conquête de vos parts, sans adversaire.' },
+     { code: 'adapte', nom: 'Adapté à chaque joueur', description: 'Chacun choisit sa tranche d’âge sur son téléphone et reçoit des questions à sa portée.' },
+     { code: 'commun', nom: 'Table commune', description: 'Mêmes tranches d’âge pour tout le monde (réglables dans les options).' },
+   ],
+diff --git a/src/lib/jeux/trivial/regles.ts b/src/lib/jeux/trivial/regles.ts
+index 3ffa188..76d4c30 100644
+--- a/src/lib/jeux/trivial/regles.ts
++++ b/src/lib/jeux/trivial/regles.ts
+@@ -196,7 +196,7 @@ function verifierFin(c: Ctx) {
+   const noms = vainqueurs.map((j) => j.pseudo).join(' & ');
+   const top = vainqueurs[0];
+   d.fin = {
+-    titre: vainqueurs.length > 1 ? `Égalité : ${noms}` : `${noms} gagne !`,
++    titre: d.joueurs.length === 1 ? `Bravo ${noms} !` : vainqueurs.length > 1 ? `Égalité : ${noms}` : `${noms} gagne !`,
+     resume: `${noms} : ${top.valides.length} thème${top.valides.length > 1 ? 's' : ''} validé${top.valides.length > 1 ? 's' : ''}, ${top.bonnes} bonne${top.bonnes > 1 ? 's' : ''} réponse${top.bonnes > 1 ? 's' : ''} sur ${top.posees}.`,
+     vainqueurs: vainqueurs.map((j) => j.id),
+     scores: [...d.joueurs].sort((a, b) => cle(b) - cle(a)).map((j) => ({ id: j.id, pseudo: j.pseudo, bonnes: j.bonnes, posees: j.posees, valides: j.valides.length })),

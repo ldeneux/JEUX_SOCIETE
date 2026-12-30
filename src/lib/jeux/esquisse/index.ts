@@ -76,8 +76,9 @@ const t = (etat: Etat, conserverEcheance = false): Transition<Etat> => ({ etat, 
 export const esquisse: JeuModule<Etat, Config> = {
   manifeste: {
     code: 'esquisse', nom: 'Esquisse', description: 'Un trait, une idée : dessinez, faites deviner.', visuel: '/jeux/esquisse.webp',
-    joueurs: { min: 2, max: 12 }, dureeMinutes: 15,
+    joueurs: { min: 1, max: 12 }, dureeMinutes: 15,
     modes: [
+      { code: 'solo', nom: 'Solo', description: 'Pour le plaisir : 5 mots à dessiner contre le chrono, sans adversaire.' },
       { code: 'classique', nom: 'Classique', description: 'Un dessinateur, tous les autres devinent.' },
       { code: 'relais', nom: 'Relais', description: 'Un dessin à plusieurs mains, le pot diminue à chaque relais (3 joueurs minimum).' },
       { code: 'equipe', nom: 'Équipe', description: 'Bleus contre Verts, deux mots en même temps (4 joueurs minimum).' },
@@ -91,7 +92,7 @@ export const esquisse: JeuModule<Etat, Config> = {
   configSchema,
   setup({ joueurs, mode, config, rng }) {
     // Pas assez de joueurs pour le mode choisi : on joue en classique.
-    const m = (mode === 'relais' && joueurs.length < 3) || (mode === 'equipe' && joueurs.length < 4) ? 'classique' : mode;
+    const m = joueurs.length < 2 ? 'solo' : mode === 'solo' || (mode === 'relais' && joueurs.length < 3) || (mode === 'equipe' && joueurs.length < 4) ? 'classique' : mode;
     const e: Etat = { mode: m, cfg: config, joueurs, equipes: Object.fromEntries(joueurs.map((j, i) => [j.id, i % 2])), scores: Object.fromEntries(joueurs.map((j) => [j.id, 0])), scoresEq: [0, 0], manche: 0, phase: 'jeu', ateliers: [], trouves: [], bilan: '', rang: [] };
     lancerManche(e, rng);
     return t(e);
@@ -107,6 +108,7 @@ export const esquisse: JeuModule<Etat, Config> = {
     if (e.phase !== 'jeu') return non;
     const a = atelierDe(e, id);
     if (act === 'choisir') return a && !a.mot && [0, 1, 2].includes(valeur as number) ? { ok: true } : non;
+    if (act === 'fini') return e.mode === 'solo' && a?.mot ? { ok: true } : non;
     if (act === 'changer') return a && !a.mot && a.changes < 3 ? { ok: true } : non;
     if (act === 'passer' || act === 'effacer') return a?.mot ? { ok: true } : non;
     if (act === 'annuler') return a?.traits.length ? { ok: true } : non;
@@ -122,6 +124,7 @@ export const esquisse: JeuModule<Etat, Config> = {
     const e = structuredClone(etat);
     const a = atelierDe(e, id);
     const garder = e.mode === 'equipe';
+    if (act === 'fini') { e.scores[id] += a!.base; cloreManche(e); return t(e); }
     if (act === 'choisir') {
       [a!.mot, a!.base] = a!.choix[valeur as number];
       e.rang = [];
@@ -160,7 +163,7 @@ export const esquisse: JeuModule<Etat, Config> = {
     if (e.mode === 'equipe') e.phase = 'fin';
     else if (e.phase === 'bilan') {
       e.manche++;
-      if (e.manche >= e.joueurs.length) e.phase = 'fin';
+      if (e.manche >= (e.mode === 'solo' ? 5 : e.joueurs.length)) e.phase = 'fin';
       else lancerManche(e, rng);
     } else if (!a.mot) { [a.mot, a.base] = a.choix[0]; e.rang = []; }
     else if (e.mode === 'relais' && a.r + 1 < a.artistes.length) a.r++;
@@ -191,6 +194,6 @@ export const esquisse: JeuModule<Etat, Config> = {
     const max = Math.max(...Object.values(e.scores));
     const eq = e.scoresEq[0] >= e.scoresEq[1] ? 0 : 1;
     const vainqueurs = e.joueurs.map((j) => j.id).filter((i) => (e.mode === 'equipe' ? e.equipes[i] === eq : e.scores[i] === max));
-    return { vainqueurs, titre: 'Partie terminée', resume: e.mode === 'equipe' ? `Bleus ${e.scoresEq[0]}, Verts ${e.scoresEq[1]}` : `Meilleur score : ${max} points`, stats: e.scores };
+    return { vainqueurs, titre: 'Partie terminée', resume: e.mode === 'solo' ? `Ton score : ${max} points` : e.mode === 'equipe' ? `Bleus ${e.scoresEq[0]}, Verts ${e.scoresEq[1]}` : `Meilleur score : ${max} points`, stats: e.scores };
   },
 };

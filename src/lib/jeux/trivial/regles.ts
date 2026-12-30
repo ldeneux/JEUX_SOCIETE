@@ -196,7 +196,7 @@ function verifierFin(c: Ctx) {
   const noms = vainqueurs.map((j) => j.pseudo).join(' & ');
   const top = vainqueurs[0];
   d.fin = {
-    titre: vainqueurs.length > 1 ? `Égalité : ${noms}` : `${noms} gagne !`,
+    titre: d.joueurs.length === 1 ? `Bravo ${noms} !` : vainqueurs.length > 1 ? `Égalité : ${noms}` : `${noms} gagne !`,
     resume: `${noms} : ${top.valides.length} thème${top.valides.length > 1 ? 's' : ''} validé${top.valides.length > 1 ? 's' : ''}, ${top.bonnes} bonne${top.bonnes > 1 ? 's' : ''} réponse${top.bonnes > 1 ? 's' : ''} sur ${top.posees}.`,
     vainqueurs: vainqueurs.map((j) => j.id),
     scores: [...d.joueurs].sort((a, b) => cle(b) - cle(a)).map((j) => ({ id: j.id, pseudo: j.pseudo, bonnes: j.bonnes, posees: j.posees, valides: j.valides.length })),

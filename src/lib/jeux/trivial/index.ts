@@ -22,9 +22,10 @@ const manifeste: Manifeste = {
   famille: FAMILLE_TOUR_DES_AS,
   description: 'Le quiz de la route : une question lue à voix haute, quatre choix, des thèmes pour tous les âges. Zéro malus, que du plaisir de savoir.',
   visuel: '/cartes/fond.webp',
-  joueurs: { min: 2, max: 8 },
+  joueurs: { min: 1, max: 8 },
   dureeMinutes: 25,
   modes: [
+    { code: 'solo', nom: 'Solo', description: 'Pour le plaisir : seul, à la conquête de vos parts, sans adversaire.' },
     { code: 'adapte', nom: 'Adapté à chaque joueur', description: 'Chacun choisit sa tranche d’âge sur son téléphone et reçoit des questions à sa portée.' },
     { code: 'commun', nom: 'Table commune', description: 'Mêmes tranches d’âge pour tout le monde (réglables dans les options).' },
   ],
