@@ -12,6 +12,7 @@ import { BANQUE_FAUNE_SAUVAGE } from './faune-sauvage';
 import { BANQUE_GASTRONOMIE } from './gastronomie';
 import { BANQUE_GES } from './grands-esprits';
 import { BANQUE_HARRY_POTTER } from './harry-potter';
+import { BANQUE_JUN } from './junior';
 import { BANQUE_MUS } from './musique';
 import { BANQUE_MYL } from './mythes-legendes';
 import { BANQUE_NATATION } from './natation';
@@ -21,5 +22,5 @@ import { BANQUE_SCIENCES_ET_VIE } from './sciences-et-vie';
 import { BANQUE_SPORT_JO } from './sport-jo';
 import { BANQUE_VOYAGES } from './voyages';
 
-export { BANQUE_AOR, BANQUE_ASTRONOMIE, BANQUE_BASKET, BANQUE_CIN, BANQUE_CLASSIQUE, BANQUE_COLLEGE, BANQUE_DIS, BANQUE_ECO_PLANETE, BANQUE_FAUNE_SAUVAGE, BANQUE_GASTRONOMIE, BANQUE_GES, BANQUE_HARRY_POTTER, BANQUE_MUS, BANQUE_MYL, BANQUE_NATATION, BANQUE_NOEL, BANQUE_RHONE_ALPES, BANQUE_SCIENCES_ET_VIE, BANQUE_SPORT_JO, BANQUE_VOYAGES };
-export const BANQUES: Record<string, Banque> = { 'age-or-jeu': BANQUE_AOR, 'astronomie': BANQUE_ASTRONOMIE, 'basket': BANQUE_BASKET, 'cinema-series': BANQUE_CIN, 'classique': BANQUE_CLASSIQUE, 'college': BANQUE_COLLEGE, 'disney-pixar': BANQUE_DIS, 'eco-planete': BANQUE_ECO_PLANETE, 'faune-sauvage': BANQUE_FAUNE_SAUVAGE, 'gastronomie': BANQUE_GASTRONOMIE, 'grands-esprits': BANQUE_GES, 'harry-potter': BANQUE_HARRY_POTTER, 'musique': BANQUE_MUS, 'mythes-legendes': BANQUE_MYL, 'natation': BANQUE_NATATION, 'noel': BANQUE_NOEL, 'rhone-alpes': BANQUE_RHONE_ALPES, 'sciences-et-vie': BANQUE_SCIENCES_ET_VIE, 'sport-jo': BANQUE_SPORT_JO, 'voyages': BANQUE_VOYAGES };
+export { BANQUE_AOR, BANQUE_ASTRONOMIE, BANQUE_BASKET, BANQUE_CIN, BANQUE_CLASSIQUE, BANQUE_COLLEGE, BANQUE_DIS, BANQUE_ECO_PLANETE, BANQUE_FAUNE_SAUVAGE, BANQUE_GASTRONOMIE, BANQUE_GES, BANQUE_HARRY_POTTER, BANQUE_JUN, BANQUE_MUS, BANQUE_MYL, BANQUE_NATATION, BANQUE_NOEL, BANQUE_RHONE_ALPES, BANQUE_SCIENCES_ET_VIE, BANQUE_SPORT_JO, BANQUE_VOYAGES };
+export const BANQUES: Record<string, Banque> = { 'age-or-jeu': BANQUE_AOR, 'astronomie': BANQUE_ASTRONOMIE, 'basket': BANQUE_BASKET, 'cinema-series': BANQUE_CIN, 'classique': BANQUE_CLASSIQUE, 'college': BANQUE_COLLEGE, 'disney-pixar': BANQUE_DIS, 'eco-planete': BANQUE_ECO_PLANETE, 'faune-sauvage': BANQUE_FAUNE_SAUVAGE, 'gastronomie': BANQUE_GASTRONOMIE, 'grands-esprits': BANQUE_GES, 'harry-potter': BANQUE_HARRY_POTTER, 'junior': BANQUE_JUN, 'musique': BANQUE_MUS, 'mythes-legendes': BANQUE_MYL, 'natation': BANQUE_NATATION, 'noel': BANQUE_NOEL, 'rhone-alpes': BANQUE_RHONE_ALPES, 'sciences-et-vie': BANQUE_SCIENCES_ET_VIE, 'sport-jo': BANQUE_SPORT_JO, 'voyages': BANQUE_VOYAGES };
