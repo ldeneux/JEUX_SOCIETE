@@ -5281,6 +5281,2646 @@ const Q1: QuestionTr[] = [
   ],
   "orale": "Ursula vante son contrat à Ariel.",
   "detail": "Le numéro montre comment la sorcière maquille un piège en service rendu."
+ },
+ {
+  "id": "DIS-GRA-041",
+  "theme": "TH_DIS_GRA",
+  "ages": [
+   "ENF"
+  ],
+  "difficulte": 1,
+  "question": "Dans « Cendrillon », à quelle heure le charme de la marraine prend-il fin ?",
+  "bonne": "À minuit",
+  "faux": [
+   "À midi",
+   "À six heures du matin",
+   "À neuf heures du soir"
+  ],
+  "explFaux": [
+   "Le bal a lieu le soir, bien après le milieu de journée.",
+   "La jeune fille doit partir bien avant l’aube.",
+   "Le bal commence à peine à cette heure."
+  ],
+  "orale": "Au douzième coup de minuit, tout redevient comme avant.",
+  "detail": "Le carrosse redevient citrouille et la robe redevient haillons ; seule la pantoufle de verre restée sur l’escalier échappe au retour à la normale."
+ },
+ {
+  "id": "DIS-GRA-042",
+  "theme": "TH_DIS_GRA",
+  "ages": [
+   "ENF"
+  ],
+  "difficulte": 1,
+  "question": "Dans « Dumbo », avec quelle partie de son corps l’éléphanteau parvient-il à voler ?",
+  "bonne": "Ses oreilles",
+  "faux": [
+   "Sa trompe",
+   "Sa queue",
+   "Ses pattes"
+  ],
+  "explFaux": [
+   "Elle lui sert à boire et à attraper.",
+   "Elle est bien trop petite.",
+   "Elles restent repliées pendant le vol."
+  ],
+  "orale": "Ses grandes oreilles deviennent des ailes.",
+  "detail": "Ce qui provoquait les moqueries devient son talent : Dumbo finit en vedette du cirque."
+ },
+ {
+  "id": "DIS-GRA-043",
+  "theme": "TH_DIS_GRA",
+  "ages": [
+   "PREADO"
+  ],
+  "difficulte": 1,
+  "question": "Dans « Winnie l’ourson », quelle nourriture Winnie adore-t-il ?",
+  "bonne": "Le miel",
+  "faux": [
+   "Les carottes",
+   "Les noisettes",
+   "Le fromage"
+  ],
+  "explFaux": [
+   "Elles font plutôt le bonheur de Coco Lapin.",
+   "Elles évoquent un écureuil.",
+   "C’est l’image traditionnelle des souris."
+  ],
+  "orale": "Winnie ne résiste jamais à un pot de miel.",
+  "detail": "Sa gourmandise le coince dans l’entrée du terrier de Coco Lapin, où il doit attendre de maigrir pour sortir."
+ },
+ {
+  "id": "DIS-GRA-044",
+  "theme": "TH_DIS_GRA",
+  "ages": [
+   "PREADO"
+  ],
+  "difficulte": 1,
+  "question": "Dans « La Belle et la Bête », quelle fleur enchantée mesure le temps qui reste à la Bête ?",
+  "bonne": "Une rose",
+  "faux": [
+   "Une tulipe",
+   "Un lys",
+   "Un tournesol"
+  ],
+  "explFaux": [
+   "Elle n’est pas la fleur du sortilège.",
+   "Il ne joue pas ce rôle dans le film.",
+   "Il n’apparaît pas sous la cloche de verre."
+  ],
+  "orale": "La Bête doit être aimée avant la chute du dernier pétale.",
+  "detail": "Gardée sous une cloche de verre dans l’aile ouest, la rose matérialise la malédiction lancée par une enchanteresse."
+ },
+ {
+  "id": "DIS-GRA-045",
+  "theme": "TH_DIS_GRA",
+  "ages": [
+   "ADO"
+  ],
+  "difficulte": 2,
+  "question": "Dans « Peter Pan », que faut-il avec des pensées joyeuses pour voler ?",
+  "bonne": "De la poussière de fée",
+  "faux": [
+   "Une cape rouge",
+   "Des ailes en papier",
+   "Un tapis volant"
+  ],
+  "explFaux": [
+   "Peter n’en a pas besoin.",
+   "Les enfants n’en fabriquent pas.",
+   "C’est un accessoire d’« Aladdin »."
+  ],
+  "orale": "La poussière de la fée Clochette permet de s’envoler.",
+  "detail": "Les enfants Darling s’élancent par la fenêtre, survolent Londres et passent devant l’horloge de Big Ben."
+ },
+ {
+  "id": "DIS-GRA-046",
+  "theme": "TH_DIS_GRA",
+  "ages": [
+   "ADO"
+  ],
+  "difficulte": 2,
+  "question": "Dans « Rox et Rouky », quel type d’animal est Rouky ?",
+  "bonne": "Un chien de chasse",
+  "faux": [
+   "Un renard",
+   "Un blaireau",
+   "Un ours"
+  ],
+  "explFaux": [
+   "C’est Rox qui en est un.",
+   "Un blaireau apparaît, mais ce n’est pas Rouky.",
+   "L’ours est la menace de la fin du film."
+  ],
+  "orale": "Rouky est dressé pour la chasse, alors que Rox est un renard.",
+  "detail": "Leur amitié d’enfance se heurte aux rôles qu’on leur impose ; l’histoire adapte, en l’adoucissant, un roman de Daniel P. Mannix."
+ },
+ {
+  "id": "DIS-GRA-047",
+  "theme": "TH_DIS_GRA",
+  "ages": [
+   "ADO"
+  ],
+  "difficulte": 3,
+  "question": "Quel film de 1950 a sauvé les finances du studio après les années de guerre ?",
+  "bonne": "Cendrillon",
+  "faux": [
+   "Bambi",
+   "Dumbo",
+   "Alice au pays des merveilles"
+  ],
+  "explFaux": [
+   "Il date de 1942, en pleine guerre.",
+   "Il date de 1941.",
+   "Sorti en 1951, il ne fut pas un grand succès."
+  ],
+  "orale": "Le succès de « Cendrillon » a relancé les longs métrages.",
+  "detail": "Pendant la décennie précédente, le studio avait surtout assemblé des courts métrages et travaillé pour l’effort de guerre."
+ },
+ {
+  "id": "DIS-GRA-048",
+  "theme": "TH_DIS_GRA",
+  "ages": [
+   "JEUNAD"
+  ],
+  "difficulte": 1,
+  "question": "Dans « La Belle au bois dormant », quel est le nom du prince ?",
+  "bonne": "Philippe",
+  "faux": [
+   "Éric",
+   "Naveen",
+   "Adam"
+  ],
+  "explFaux": [
+   "C’est le prince de « La Petite Sirène ».",
+   "C’est le prince changé en grenouille.",
+   "C’est le nom souvent donné à la Bête hors du film."
+  ],
+  "orale": "Le prince Philippe affronte le dragon pour réveiller Aurore.",
+  "detail": "Fiancé à Aurore depuis leur enfance, il la rencontre sans la reconnaître ; il est l’un des premiers princes Disney au rôle vraiment actif."
+ },
+ {
+  "id": "DIS-GRA-049",
+  "theme": "TH_DIS_GRA",
+  "ages": [
+   "JEUNAD"
+  ],
+  "difficulte": 3,
+  "question": "Quel film de 1959 fut tourné en format très large Super Technirama 70 ?",
+  "bonne": "La Belle au bois dormant",
+  "faux": [
+   "La Belle et le Clochard",
+   "Les 101 Dalmatiens",
+   "Blanche-Neige"
+  ],
+  "explFaux": [
+   "Sorti en 1955, il utilisait le CinemaScope.",
+   "Il n’a pas été produit dans ce format.",
+   "Il date de 1937, avant les écrans larges."
+  ],
+  "orale": "Ce format offrait une image très détaillée.",
+  "detail": "La production dura plusieurs années et coûta très cher ; le film ne fut vraiment réhabilité qu’avec ses ressorties."
+ },
+ {
+  "id": "DIS-GRA-050",
+  "theme": "TH_DIS_GRA",
+  "ages": [
+   "JEUNAD"
+  ],
+  "difficulte": 3,
+  "question": "Quelle technique, utilisée dans « Les 101 Dalmatiens », transfère les dessins sur les feuilles de celluloïd ?",
+  "bonne": "La xérographie",
+  "faux": [
+   "La rotoscopie",
+   "La stop-motion",
+   "La motion capture"
+  ],
+  "explFaux": [
+   "Elle consiste à décalquer des prises de vues réelles.",
+   "Elle anime des objets image par image.",
+   "Elle enregistre les mouvements d’un acteur avec des capteurs."
+  ],
+  "orale": "La photocopie électrostatique évitait l’encrage à la main.",
+  "detail": "Sans elle, dessiner des milliers de taches aurait coûté une fortune ; le procédé donne aussi au film son trait noir et nerveux."
+ },
+ {
+  "id": "DIS-GRA-051",
+  "theme": "TH_DIS_GRA",
+  "ages": [
+   "JEUNAD"
+  ],
+  "difficulte": 2,
+  "question": "Dans « Les Aristochats », à qui la vieille dame veut-elle laisser sa fortune ?",
+  "bonne": "À ses chats, puis à son majordome",
+  "faux": [
+   "À son neveu banquier",
+   "À un musée de Paris",
+   "Au chat de gouttière O’Malley"
+  ],
+  "explFaux": [
+   "Aucun neveu ne figure dans le testament.",
+   "Le testament ne prévoit pas cela.",
+   "Il ne fait pas encore partie de la famille."
+  ],
+  "orale": "Le majordome Edgar, héritier en second, veut écarter les chats.",
+  "detail": "Il les endort avec des somnifères et les abandonne à la campagne ; la fortune doit lui revenir seulement après eux."
+ },
+ {
+  "id": "DIS-GRA-052",
+  "theme": "TH_DIS_GRA",
+  "ages": [
+   "ADU"
+  ],
+  "difficulte": 2,
+  "question": "Quel film de 2002 remplace l’océan de « L’Île au trésor » par l’espace ?",
+  "bonne": "La Planète au trésor",
+  "faux": [
+   "Atlantide",
+   "Buzz l’Éclair",
+   "Chicken Little"
+  ],
+  "explFaux": [
+   "Il explore une cité sous la mer.",
+   "Ce film Pixar de 2022 n’adapte pas Stevenson.",
+   "Il raconte une invasion extraterrestre dans une petite ville."
+  ],
+  "orale": "Le roman de Stevenson devient une aventure spatiale.",
+  "detail": "John Silver y est un cyborg ; le mélange de dessin traditionnel et d’images de synthèse était ambitieux, mais le film fut un échec commercial."
+ },
+ {
+  "id": "DIS-GRA-053",
+  "theme": "TH_DIS_GRA",
+  "ages": [
+   "ADU"
+  ],
+  "difficulte": 3,
+  "question": "Quel film de 2003, l’un des derniers dessinés à la main de cette époque, montre un homme changé en ours ?",
+  "bonne": "Frère des ours",
+  "faux": [
+   "La ferme se rebelle",
+   "Lilo et Stitch",
+   "Bolt"
+  ],
+  "explFaux": [
+   "Ses héroïnes sont des vaches.",
+   "Il date de 2002 et ne comporte pas cette métamorphose.",
+   "C’est un film en images de synthèse avec un chien."
+  ],
+  "orale": "Kenai découvre le monde du point de vue de l’animal qu’il chassait.",
+  "detail": "L’image s’élargit et les couleurs changent au moment de la transformation, pour traduire son nouveau regard."
+ },
+ {
+  "id": "DIS-GRA-054",
+  "theme": "TH_DIS_GRA",
+  "ages": [
+   "ADU"
+  ],
+  "difficulte": 3,
+  "question": "Quel film de 2005 fut le premier long métrage du studio Disney entièrement en images de synthèse ?",
+  "bonne": "Chicken Little",
+  "faux": [
+   "Dinosaure",
+   "Toy Story",
+   "Raiponce"
+  ],
+  "explFaux": [
+   "Sorti en 2000, il mêlait synthèse et décors filmés.",
+   "Ce film de 1995 a été réalisé par Pixar.",
+   "Il date de 2010."
+  ],
+  "orale": "Le petit poulet annonce que le ciel lui tombe sur la tête.",
+  "detail": "Le studio cherchait alors à suivre le succès des films en 3D ; « Dinosaure » avait ouvert la voie avec des images composites."
+ },
+ {
+  "id": "DIS-GRA-055",
+  "theme": "TH_DIS_GRA",
+  "ages": [
+   "ADU"
+  ],
+  "difficulte": 2,
+  "question": "Quel film de 2009 a marqué un retour au dessin traditionnel ?",
+  "bonne": "La Princesse et la Grenouille",
+  "faux": [
+   "Raiponce",
+   "Volt",
+   "Les Mondes de Ralph"
+  ],
+  "explFaux": [
+   "Il est animé en images de synthèse.",
+   "Il est également en images de synthèse.",
+   "C’est un film de 2012 en 3D."
+  ],
+  "orale": "Il renoue avec le dessin à la main et la comédie musicale.",
+  "detail": "Réalisé par Ron Clements et John Musker, il se déroule à La Nouvelle-Orléans des années 1920, au son du jazz."
+ },
+ {
+  "id": "DIS-GRA-056",
+  "theme": "TH_DIS_GRA",
+  "ages": [
+   "ADU"
+  ],
+  "difficulte": 3,
+  "question": "Qui a réalisé avec Ron Clements « La Petite Sirène » et « Aladdin » ?",
+  "bonne": "John Musker",
+  "faux": [
+   "Gary Trousdale",
+   "Roger Allers",
+   "Chris Buck"
+  ],
+  "explFaux": [
+   "Il a coréalisé « La Belle et la Bête ».",
+   "Il a coréalisé « Le Roi lion ».",
+   "Il a coréalisé « Tarzan » et « La Reine des neiges »."
+  ],
+  "orale": "Clements et Musker forment l’un des duos majeurs du studio.",
+  "detail": "Ils ont aussi signé « Basil », « Hercule », « La Planète au trésor », « La Princesse et la Grenouille » et « Vaiana »."
+ },
+ {
+  "id": "DIS-GRA-057",
+  "theme": "TH_DIS_GRA",
+  "ages": [
+   "ADU"
+  ],
+  "difficulte": 3,
+  "question": "Quel film de 1991 utilisa le système numérique CAPS pour sa salle de bal ?",
+  "bonne": "La Belle et la Bête",
+  "faux": [
+   "Blanche-Neige",
+   "Le Livre de la jungle",
+   "Les Aristochats"
+  ],
+  "explFaux": [
+   "Aucun ordinateur n’existait alors pour cela.",
+   "Il fut réalisé sans outil numérique.",
+   "Ils datent de 1970."
+  ],
+  "orale": "Le système permettait de colorier et composer les images par ordinateur.",
+  "detail": "Développé avec Pixar, CAPS remplaçait peu à peu les feuilles de celluloïd ; « Bernard et Bianca au pays des kangourous » fut le premier long métrage entièrement traité ainsi."
+ },
+ {
+  "id": "DIS-GRA-058",
+  "theme": "TH_DIS_GRA",
+  "ages": [
+   "SEN"
+  ],
+  "difficulte": 2,
+  "question": "Dans « Bambi », quel grand personnage est le père du faon ?",
+  "bonne": "Le Grand Prince de la forêt",
+  "faux": [
+   "Le roi Stéphane",
+   "Mufasa",
+   "L’ami Hibou"
+  ],
+  "explFaux": [
+   "C’est le père d’Aurore.",
+   "C’est le père de Simba.",
+   "Il est un voisin bavard, pas le père."
+  ],
+  "orale": "Le Grand Prince veille de loin sur la forêt.",
+  "detail": "Figure majestueuse et discrète, il prend soin de Bambi après la disparition de sa mère, puis lui laisse sa place."
+ },
+ {
+  "id": "DIS-GRA-059",
+  "theme": "TH_DIS_GRA",
+  "ages": [
+   "SEN"
+  ],
+  "difficulte": 2,
+  "question": "Dans « Alice au pays des merveilles », quel personnage célèbre avec le Lièvre de Mars un « non-anniversaire » ?",
+  "bonne": "Le Chapelier fou",
+  "faux": [
+   "La Chenille",
+   "Le Morse",
+   "Le Lapin blanc"
+  ],
+  "explFaux": [
+   "Elle fume et pose des questions à Alice.",
+   "Il apparaît dans un récit avec le Charpentier.",
+   "Il est trop pressé pour présider le thé."
+  ],
+  "orale": "Il y a bien plus de non-anniversaires que d’anniversaires.",
+  "detail": "L’idée vient de « De l’autre côté du miroir » ; le film la place au milieu du thé le plus absurde du cinéma d’animation."
+ },
+ {
+  "id": "DIS-GRA-060",
+  "theme": "TH_DIS_GRA",
+  "ages": [
+   "SEN"
+  ],
+  "difficulte": 1,
+  "question": "Quel parc d’attractions Walt Disney a-t-il ouvert en Californie en 1955 ?",
+  "bonne": "Disneyland",
+  "faux": [
+   "Walt Disney World",
+   "Disneyland Paris",
+   "Epcot"
+  ],
+  "explFaux": [
+   "Il a ouvert en Floride en 1971.",
+   "Il a ouvert en 1992.",
+   "Ce parc de Floride date de 1982."
+  ],
+  "orale": "Disneyland a ouvert ses portes à Anaheim.",
+  "detail": "Walt voulait un lieu où parents et enfants s’amusent ensemble ; le jour d’ouverture, retransmis à la télévision, fut mouvementé."
+ },
+ {
+  "id": "DIS-HER-041",
+  "theme": "TH_DIS_HER",
+  "ages": [
+   "ENF"
+  ],
+  "difficulte": 1,
+  "question": "Quelle princesse a les cheveux blancs tressés et des pouvoirs de glace ?",
+  "bonne": "Elsa",
+  "faux": [
+   "Anna",
+   "Aurore",
+   "Raiponce"
+  ],
+  "explFaux": [
+   "C’est sa sœur, sans pouvoirs.",
+   "Elle a les cheveux blonds et pas de magie.",
+   "Sa magie vient de cheveux dorés."
+  ],
+  "orale": "Elsa peut créer de la neige et de la glace.",
+  "detail": "Elle cache longtemps son don, avant de l’accepter et de comprendre que l’amour l’aide à le maîtriser."
+ },
+ {
+  "id": "DIS-HER-042",
+  "theme": "TH_DIS_HER",
+  "ages": [
+   "ENF"
+  ],
+  "difficulte": 1,
+  "question": "Comment s’appelle le héros de « Tarzan » élevé par les gorilles ?",
+  "bonne": "Tarzan",
+  "faux": [
+   "Mowgli",
+   "Kerchak",
+   "Simba"
+  ],
+  "explFaux": [
+   "Lui est élevé par des loups.",
+   "C’est le chef des gorilles.",
+   "C’est un lionceau."
+  ],
+  "orale": "Tarzan grandit dans la jungle africaine.",
+  "detail": "Le personnage a été créé par le romancier américain Edgar Rice Burroughs en 1912, bien avant le film de 1999."
+ },
+ {
+  "id": "DIS-HER-043",
+  "theme": "TH_DIS_HER",
+  "ages": [
+   "PREADO"
+  ],
+  "difficulte": 1,
+  "question": "Dans « Vaiana », quel objet le demi-dieu Maui utilise-t-il pour se transformer ?",
+  "bonne": "Son hameçon magique",
+  "faux": [
+   "Une lampe",
+   "Une baguette",
+   "Un marteau"
+  ],
+  "explFaux": [
+   "C’est l’objet d’« Aladdin ».",
+   "Il n’en possède pas.",
+   "C’est l’arme d’autres dieux, dans d’autres récits."
+  ],
+  "orale": "Sans son hameçon, Maui perd ses métamorphoses.",
+  "detail": "Il le retrouve chez le crabe géant Tamatoa, amateur d’objets brillants."
+ },
+ {
+  "id": "DIS-HER-044",
+  "theme": "TH_DIS_HER",
+  "ages": [
+   "PREADO"
+  ],
+  "difficulte": 1,
+  "question": "Quel animal Mulan chevauche-t-elle pour partir à la guerre ?",
+  "bonne": "Un cheval, Khan",
+  "faux": [
+   "Un tigre, Rajah",
+   "Un renne, Sven",
+   "Un bœuf, Babe"
+  ],
+  "explFaux": [
+   "C’est le compagnon de Jasmine.",
+   "C’est l’ami de Kristoff.",
+   "Ce nom évoque un autre récit."
+  ],
+  "orale": "Khan est le fidèle cheval noir de Mulan.",
+  "detail": "Il l’accompagne de la maison familiale jusqu’au palais impérial, avec Mushu et le criquet porte-bonheur Cri-Kee."
+ },
+ {
+  "id": "DIS-HER-045",
+  "theme": "TH_DIS_HER",
+  "ages": [
+   "ADO"
+  ],
+  "difficulte": 1,
+  "question": "Dans « Raiponce », avec quel objet de cuisine l’héroïne se défend-elle ?",
+  "bonne": "Une poêle à frire",
+  "faux": [
+   "Un rouleau à pâtisserie",
+   "Une louche",
+   "Une marmite"
+  ],
+  "explFaux": [
+   "Il n’est pas son arme favorite.",
+   "Elle n’assomme pas Flynn avec.",
+   "Ce n’est pas l’objet célèbre du film."
+  ],
+  "orale": "Raiponce assomme Flynn avec une poêle.",
+  "detail": "L’accessoire devient un gag récurrent, adopté ensuite par les gardes du royaume."
+ },
+ {
+  "id": "DIS-HER-046",
+  "theme": "TH_DIS_HER",
+  "ages": [
+   "ADO"
+  ],
+  "difficulte": 2,
+  "question": "Dans « Raya et le Dernier Dragon », comment s’appelle la rivale de Raya ?",
+  "bonne": "Namaari",
+  "faux": [
+   "Sisu",
+   "Boun",
+   "Noi"
+  ],
+  "explFaux": [
+   "C’est la dragonne qui accompagne Raya.",
+   "C’est le jeune restaurateur.",
+   "C’est la petite voleuse."
+  ],
+  "orale": "Namaari, princesse de Croc, avait trahi la confiance de Raya.",
+  "detail": "Leur méfiance réciproque est au cœur du film : la réconciliation passe par un geste de confiance."
+ },
+ {
+  "id": "DIS-HER-047",
+  "theme": "TH_DIS_HER",
+  "ages": [
+   "ADO"
+  ],
+  "difficulte": 2,
+  "question": "Dans « Zootopie », de quelle petite ville vient Judy Hopps ?",
+  "bonne": "Bunnyburrow",
+  "faux": [
+   "Sahara Square",
+   "Tundratown",
+   "Little Rodentia"
+  ],
+  "explFaux": [
+   "C’est un quartier désertique de la ville.",
+   "C’est le quartier glacé de Zootopie.",
+   "C’est le quartier des petits rongeurs."
+  ],
+  "orale": "Judy quitte sa campagne pour devenir policière.",
+  "detail": "Fille de cultivateurs de carottes, elle est la première lapine à intégrer la police de la grande ville."
+ },
+ {
+  "id": "DIS-HER-048",
+  "theme": "TH_DIS_HER",
+  "ages": [
+   "JEUNAD"
+  ],
+  "difficulte": 2,
+  "question": "Dans « Kuzco », comment s’appelle le chef de village qui aide l’empereur ?",
+  "bonne": "Pacha",
+  "faux": [
+   "Kronk",
+   "Kuzco",
+   "Tipo"
+  ],
+  "explFaux": [
+   "C’est le serviteur d’Yzma.",
+   "C’est l’empereur changé en lama.",
+   "C’est le fils du chef."
+  ],
+  "orale": "Pacha aide l’empereur malgré son égoïsme.",
+  "detail": "Kuzco voulait raser sa maison pour construire une résidence d’été ; leur voyage change le regard du jeune souverain."
+ },
+ {
+  "id": "DIS-HER-049",
+  "theme": "TH_DIS_HER",
+  "ages": [
+   "JEUNAD"
+  ],
+  "difficulte": 3,
+  "question": "Dans « La Princesse et la Grenouille », quelle amie riche rêve d’épouser un prince ?",
+  "bonne": "Charlotte La Bouff",
+  "faux": [
+   "Mama Odie",
+   "Eudora",
+   "Georgia"
+  ],
+  "explFaux": [
+   "C’est la vieille magicienne du bayou.",
+   "C’est la mère de Tiana.",
+   "Ce n’est pas un personnage important de l’histoire."
+  ],
+  "orale": "Charlotte est l’amie d’enfance, exubérante et généreuse, de Tiana.",
+  "detail": "Elle pourrait être la rivale, mais se montre loyale et prête à aider Tiana à retrouver forme humaine."
+ },
+ {
+  "id": "DIS-HER-050",
+  "theme": "TH_DIS_HER",
+  "ages": [
+   "JEUNAD"
+  ],
+  "difficulte": 2,
+  "question": "Quel est le nom du royaume dirigé par la famille d’Elsa et Anna ?",
+  "bonne": "Arendelle",
+  "faux": [
+   "Corona",
+   "DunBroch",
+   "Agrabah"
+  ],
+  "explFaux": [
+   "C’est le royaume de Raiponce.",
+   "C’est le clan de Mérida.",
+   "C’est la cité de Jasmine."
+  ],
+  "orale": "Arendelle est un royaume de fjords.",
+  "detail": "Ses paysages et son architecture s’inspirent de la Norvège, que l’équipe artistique est allée visiter."
+ },
+ {
+  "id": "DIS-HER-051",
+  "theme": "TH_DIS_HER",
+  "ages": [
+   "JEUNAD"
+  ],
+  "difficulte": 2,
+  "question": "Comment s’appelle la grand-mère de Vaiana, dont l’esprit prend la forme d’une raie ?",
+  "bonne": "Tala",
+  "faux": [
+   "Sina",
+   "Te Kā",
+   "Matai"
+  ],
+  "explFaux": [
+   "C’est la mère de Vaiana.",
+   "C’est le monstre de lave.",
+   "C’est un personnage secondaire, pas la grand-mère."
+  ],
+  "orale": "Grand-mère Tala encourage Vaiana à écouter sa voix.",
+  "detail": "Gardienne des récits du peuple, elle raconte que ses ancêtres étaient de grands navigateurs."
+ },
+ {
+  "id": "DIS-HER-052",
+  "theme": "TH_DIS_HER",
+  "ages": [
+   "ADU"
+  ],
+  "difficulte": 3,
+  "question": "Dans « Hercule », qu’est-ce que Mégara a vendu à Hadès pour sauver un amoureux ?",
+  "bonne": "Son âme",
+  "faux": [
+   "Sa voix",
+   "Ses cheveux",
+   "Sa jeunesse"
+  ],
+  "explFaux": [
+   "C’est Ariel qui l’échange.",
+   "Mulan les coupe, mais ne les vend pas.",
+   "Aucun contrat de ce type dans le film."
+  ],
+  "orale": "Meg avait vendu son âme ; l’amoureux l’a quittée ensuite.",
+  "detail": "Liée à Hadès, elle doit découvrir le point faible d’Hercule avant de choisir de le protéger."
+ },
+ {
+  "id": "DIS-HER-053",
+  "theme": "TH_DIS_HER",
+  "ages": [
+   "ADU"
+  ],
+  "difficulte": 1,
+  "question": "Qui est le père de Simba ?",
+  "bonne": "Mufasa",
+  "faux": [
+   "Scar",
+   "Rafiki",
+   "Kovu"
+  ],
+  "explFaux": [
+   "C’est son oncle.",
+   "C’est le mandrill sage.",
+   "C’est un lion de la suite."
+  ],
+  "orale": "Mufasa apprend à Simba le cycle de la vie.",
+  "detail": "Dans la version originale, il a la voix grave de James Earl Jones, aussi connue pour Dark Vador."
+ },
+ {
+  "id": "DIS-HER-054",
+  "theme": "TH_DIS_HER",
+  "ages": [
+   "ADU"
+  ],
+  "difficulte": 2,
+  "question": "Dans « Aladdin », quel est le titre que porte le père de Jasmine ?",
+  "bonne": "Sultan",
+  "faux": [
+   "Pharaon",
+   "Tsar",
+   "Shah"
+  ],
+  "explFaux": [
+   "Ce titre désigne les rois d’Égypte antique.",
+   "C’était le titre des souverains russes.",
+   "Ce titre évoque la Perse, mais le film ne l’emploie pas."
+  ],
+  "orale": "Le Sultan d’Agrabah veut marier sa fille.",
+  "detail": "La loi exige qu’elle épouse un prince avant son prochain anniversaire ; à la fin, il décide de la changer."
+ },
+ {
+  "id": "DIS-HER-055",
+  "theme": "TH_DIS_HER",
+  "ages": [
+   "ADU"
+  ],
+  "difficulte": 2,
+  "question": "Comment s’appelle l’héroïne de « Wish : Asha et la bonne étoile » ?",
+  "bonne": "Asha",
+  "faux": [
+   "Mirabel",
+   "Raya",
+   "Luisa"
+  ],
+  "explFaux": [
+   "C’est l’héroïne d’« Encanto ».",
+   "C’est la guerrière de Kumandra.",
+   "C’est la sœur forte de Mirabel."
+  ],
+  "orale": "Asha affronte le roi Magnifico, qui garde les vœux de son peuple.",
+  "detail": "Sorti en 2023 pour le centenaire du studio, le film multiplie les clins d’œil aux classiques."
+ },
+ {
+  "id": "DIS-HER-056",
+  "theme": "TH_DIS_HER",
+  "ages": [
+   "ADU"
+  ],
+  "difficulte": 3,
+  "question": "Dans « Les Aventures de Bernard et Bianca au pays des kangourous », quel garçon les souris doivent-elles sauver ?",
+  "bonne": "Cody",
+  "faux": [
+   "Penny",
+   "Jake",
+   "Frank"
+  ],
+  "explFaux": [
+   "C’est la fillette du premier film.",
+   "C’est la souris kangourou qui guide les héros.",
+   "C’est le lézard à collerette."
+  ],
+  "orale": "Cody, ami d’un aigle géant, est enlevé par un braconnier.",
+  "detail": "Le film de 1990 est célèbre pour ses scènes de vol, parmi les premières à profiter du traitement numérique."
+ },
+ {
+  "id": "DIS-HER-057",
+  "theme": "TH_DIS_HER",
+  "ages": [
+   "ADU"
+  ],
+  "difficulte": 3,
+  "question": "Quel chevalier en herbe, gardien de cochons, est le héros de « Taram et le Chaudron magique » ?",
+  "bonne": "Taram",
+  "faux": [
+   "Gurgi",
+   "Ritournel",
+   "Dalben"
+  ],
+  "explFaux": [
+   "C’est la petite créature poilue qui l’accompagne.",
+   "C’est le barde un peu menteur.",
+   "C’est le vieux maître qui lui confie la truie."
+  ],
+  "orale": "Taram veille sur la truie Tirelire, capable de prédire l’avenir.",
+  "detail": "Rêvant de gloire guerrière, il apprend que le courage consiste d’abord à protéger ses amis."
+ },
+ {
+  "id": "DIS-HER-058",
+  "theme": "TH_DIS_HER",
+  "ages": [
+   "SEN"
+  ],
+  "difficulte": 2,
+  "question": "Dans « Lilo et Stitch », comment s’appelle le savant qui a créé Stitch ?",
+  "bonne": "Jumba",
+  "faux": [
+   "Pleakley",
+   "Gantu",
+   "Cobra Bubbles"
+  ],
+  "explFaux": [
+   "C’est l’agent à un œil qui l’accompagne.",
+   "C’est le capitaine lancé à sa poursuite.",
+   "C’est l’agent social qui suit la famille."
+  ],
+  "orale": "Le docteur Jumba Jookiba a créé l’expérience 626.",
+  "detail": "Stitch était programmé pour détruire ; la vie avec Lilo lui apprend ce qu’est une famille."
+ },
+ {
+  "id": "DIS-HER-059",
+  "theme": "TH_DIS_HER",
+  "ages": [
+   "SEN"
+  ],
+  "difficulte": 2,
+  "question": "Quel musicien squelette aide Miguel au pays des morts ?",
+  "bonne": "Héctor",
+  "faux": [
+   "Ernesto",
+   "Chicharrón",
+   "Julio"
+  ],
+  "explFaux": [
+   "C’est la vedette qui a menti.",
+   "C’est un vieil ami oublié.",
+   "C’est un ancêtre de la famille Rivera."
+  ],
+  "orale": "Héctor cherche à ne pas être oublié de sa fille.",
+  "detail": "La révélation de son lien avec Miguel renverse toute l’histoire ; sa fille est la grand-mère Coco."
+ },
+ {
+  "id": "DIS-HER-060",
+  "theme": "TH_DIS_HER",
+  "ages": [
+   "SEN"
+  ],
+  "difficulte": 3,
+  "question": "Quelle princesse Disney est la première à porter un pantalon comme tenue principale dans son film ?",
+  "bonne": "Jasmine",
+  "faux": [
+   "Blanche-Neige",
+   "Cendrillon",
+   "Aurore"
+  ],
+  "explFaux": [
+   "Elle porte une robe.",
+   "Elle porte des robes et un tablier.",
+   "Elle porte une robe tout au long du film."
+  ],
+  "orale": "Jasmine porte un ensemble bleu à pantalon bouffant.",
+  "detail": "La tenue rompait avec la silhouette des princesses précédentes, même si Jasmine porte aussi d’autres costumes."
+ },
+ {
+  "id": "DIS-PIX-041",
+  "theme": "TH_DIS_PIX",
+  "ages": [
+   "ENF"
+  ],
+  "difficulte": 1,
+  "question": "Dans « Cars », comment s’appelle la dépanneuse rouillée amie de Flash McQueen ?",
+  "bonne": "Martin",
+  "faux": [
+   "Doc",
+   "Sally",
+   "Luigi"
+  ],
+  "explFaux": [
+   "C’est le vieux juge champion.",
+   "C’est la voiture bleue avocate.",
+   "C’est le vendeur de pneus."
+  ],
+  "orale": "Martin est la dépanneuse la plus joyeuse de Radiator Springs.",
+  "detail": "Champion de la marche arrière, il a ensuite pris la vedette dans « Cars 2 », transformé en agent secret malgré lui."
+ },
+ {
+  "id": "DIS-PIX-042",
+  "theme": "TH_DIS_PIX",
+  "ages": [
+   "ENF"
+  ],
+  "difficulte": 1,
+  "question": "Dans « Monstres et Cie », combien d’yeux Bob Razowski a-t-il ?",
+  "bonne": "Un seul",
+  "faux": [
+   "Deux",
+   "Trois",
+   "Cinq"
+  ],
+  "explFaux": [
+   "Ce serait le cas d’un héros ordinaire.",
+   "Les jouets martiens de « Toy Story » en ont trois.",
+   "Aucun des deux héros n’en a autant."
+  ],
+  "orale": "Bob est une boule verte à un œil.",
+  "detail": "Sa tête ronde et son œil unique en font l’un des personnages les plus reconnaissables du studio."
+ },
+ {
+  "id": "DIS-PIX-043",
+  "theme": "TH_DIS_PIX",
+  "ages": [
+   "PREADO"
+  ],
+  "difficulte": 1,
+  "question": "Dans « Les Indestructibles », comment s’appelle le bébé de la famille Parr ?",
+  "bonne": "Jack-Jack",
+  "faux": [
+   "Flèche",
+   "Violette",
+   "Lucius"
+  ],
+  "explFaux": [
+   "C’est le fils très rapide.",
+   "C’est la fille invisible.",
+   "C’est l’ami Frozone."
+  ],
+  "orale": "Jack-Jack révèle une multitude de pouvoirs.",
+  "detail": "D’abord cru sans don, il peut s’enflammer, traverser les murs ou se transformer : ses parents découvrent tout dans la suite."
+ },
+ {
+  "id": "DIS-PIX-044",
+  "theme": "TH_DIS_PIX",
+  "ages": [
+   "PREADO"
+  ],
+  "difficulte": 2,
+  "question": "Dans « Toy Story », comment s’appelle le garçon voisin qui casse les jouets ?",
+  "bonne": "Sid",
+  "faux": [
+   "Andy",
+   "Al",
+   "Buster"
+  ],
+  "explFaux": [
+   "C’est le propriétaire de Woody.",
+   "C’est le collectionneur du deuxième film.",
+   "C’est le chien de la maison."
+  ],
+  "orale": "Sid torture les jouets jusqu’à ce qu’ils se révoltent.",
+  "detail": "Ses jouets bricolés, d’abord effrayants, se révèlent solidaires ; Sid réapparaît brièvement en éboueur dans le troisième film."
+ },
+ {
+  "id": "DIS-PIX-045",
+  "theme": "TH_DIS_PIX",
+  "ages": [
+   "ADO"
+  ],
+  "difficulte": 2,
+  "question": "Dans « Le Monde de Nemo », où le père de Nemo retrouve-t-il la trace de son fils ?",
+  "bonne": "À Sydney",
+  "faux": [
+   "À Miami",
+   "À Marseille",
+   "À Tokyo"
+  ],
+  "explFaux": [
+   "Le film ne se déroule pas en Floride.",
+   "La ville n’apparaît pas.",
+   "Nemo n’est pas emmené au Japon."
+  ],
+  "orale": "L’adresse sur le masque de plongée mène à Sydney.",
+  "detail": "« P. Sherman, 42 Wallaby Way » : Dory retient cette adresse, ce qui est un exploit pour elle."
+ },
+ {
+  "id": "DIS-PIX-046",
+  "theme": "TH_DIS_PIX",
+  "ages": [
+   "ADO"
+  ],
+  "difficulte": 2,
+  "question": "Dans « Vice-versa 2 », quelle nouvelle émotion orange prend les commandes ?",
+  "bonne": "Anxiété",
+  "faux": [
+   "Envie",
+   "Ennui",
+   "Embarras"
+  ],
+  "explFaux": [
+   "Elle est plus petite et turquoise.",
+   "C’est l’émotion violette affalée.",
+   "C’est le grand personnage rose."
+  ],
+  "orale": "Anxiété veut tout prévoir pour l’avenir de Riley.",
+  "detail": "Sorti en 2024, le film montre l’entrée dans l’adolescence et devint l’un des plus grands succès de l’histoire de l’animation."
+ },
+ {
+  "id": "DIS-PIX-047",
+  "theme": "TH_DIS_PIX",
+  "ages": [
+   "ADO"
+  ],
+  "difficulte": 2,
+  "question": "Dans « Coco », quelle fête permet aux défunts de revenir parmi les vivants ?",
+  "bonne": "Le jour des Morts",
+  "faux": [
+   "Le carnaval",
+   "La Saint-Jean",
+   "Noël"
+  ],
+  "explFaux": [
+   "Il n’a pas cette signification dans le film.",
+   "Elle célèbre l’été.",
+   "Le film ne se déroule pas à cette période."
+  ],
+  "orale": "Le Día de Muertos réunit les familles autour d’autels.",
+  "detail": "Des pétales d’œillets d’Inde tracent le pont entre les deux mondes, une image centrale du film."
+ },
+ {
+  "id": "DIS-PIX-048",
+  "theme": "TH_DIS_PIX",
+  "ages": [
+   "JEUNAD"
+  ],
+  "difficulte": 3,
+  "question": "Quel film Pixar de 2015 se déroule dans un monde où les dinosaures ont survécu ?",
+  "bonne": "Le Voyage d’Arlo",
+  "faux": [
+   "En avant",
+   "1001 Pattes",
+   "WALL-E"
+  ],
+  "explFaux": [
+   "Il se déroule dans un monde d’elfes.",
+   "Ses héros sont des insectes.",
+   "Il se passe sur une Terre abandonnée."
+  ],
+  "orale": "Arlo, jeune apatosaure, se lie avec un petit garçon sauvage.",
+  "detail": "Le point de départ est que l’astéroïde a manqué la Terre ; ce fut la première année où Pixar sortait deux films."
+ },
+ {
+  "id": "DIS-PIX-049",
+  "theme": "TH_DIS_PIX",
+  "ages": [
+   "JEUNAD"
+  ],
+  "difficulte": 2,
+  "question": "Dans « Soul », quel est le métier de Joe Gardner ?",
+  "bonne": "Professeur de musique et pianiste de jazz",
+  "faux": [
+   "Cuisinier dans un grand restaurant",
+   "Pilote de ligne",
+   "Dessinateur de bandes dessinées"
+  ],
+  "explFaux": [
+   "C’est le rêve de Rémy.",
+   "Il n’exerce pas ce métier.",
+   "Ce n’est pas son activité."
+  ],
+  "orale": "Joe rêve de jouer dans un quartet de jazz.",
+  "detail": "Sorti en 2020, c’est le premier long métrage Pixar avec un héros afro-américain ; Kemp Powers l’a coréalisé."
+ },
+ {
+  "id": "DIS-PIX-050",
+  "theme": "TH_DIS_PIX",
+  "ages": [
+   "JEUNAD"
+  ],
+  "difficulte": 3,
+  "question": "Qui a réalisé « Le Monde de Nemo » et « WALL-E » ?",
+  "bonne": "Andrew Stanton",
+  "faux": [
+   "Pete Docter",
+   "Brad Bird",
+   "Lee Unkrich"
+  ],
+  "explFaux": [
+   "Il a réalisé « Là-haut » et « Soul ».",
+   "Il a réalisé « Ratatouille ».",
+   "Il a réalisé « Coco »."
+  ],
+  "orale": "Andrew Stanton est un pilier de l’histoire de Pixar.",
+  "detail": "Ces deux films ont chacun remporté l’Oscar du meilleur film d’animation."
+ },
+ {
+  "id": "DIS-PIX-051",
+  "theme": "TH_DIS_PIX",
+  "ages": [
+   "JEUNAD"
+  ],
+  "difficulte": 2,
+  "question": "Quel personnage Pixar a la voix originale de Tom Hanks ?",
+  "bonne": "Woody",
+  "faux": [
+   "Buzz",
+   "Sulli",
+   "Marin"
+  ],
+  "explFaux": [
+   "Sa voix originale est celle de Tim Allen.",
+   "C’est John Goodman.",
+   "C’est Albert Brooks."
+  ],
+  "orale": "Tom Hanks double le cow-boy depuis 1995.",
+  "detail": "Son frère Jim Hanks prête souvent sa voix à Woody pour les jeux et les jouets dérivés."
+ },
+ {
+  "id": "DIS-PIX-052",
+  "theme": "TH_DIS_PIX",
+  "ages": [
+   "ADU"
+  ],
+  "difficulte": 3,
+  "question": "Dans « Toy Story 4 », avec quel couvert en plastique Bonnie fabrique-t-elle un nouveau jouet ?",
+  "bonne": "Une fourchette-cuillère",
+  "faux": [
+   "Une paille",
+   "Une assiette",
+   "Des baguettes"
+  ],
+  "explFaux": [
+   "Elle n’est pas la base de Fourchette.",
+   "Ce n’est pas un couvert.",
+   "Le jouet n’est pas fait ainsi."
+  ],
+  "orale": "Fourchette est persuadé d’être un déchet.",
+  "detail": "Woody doit le convaincre qu’il est devenu un jouet ; le personnage pose avec humour la question de ce qui donne vie."
+ },
+ {
+  "id": "DIS-PIX-053",
+  "theme": "TH_DIS_PIX",
+  "ages": [
+   "ADU"
+  ],
+  "difficulte": 3,
+  "question": "Quel court métrage Pixar montre un oiseau bécasseau qui apprend à ne plus craindre les vagues ?",
+  "bonne": "Piper",
+  "faux": [
+   "Bao",
+   "Lava",
+   "La Luna"
+  ],
+  "explFaux": [
+   "Il raconte une mère et un petit pain vivant.",
+   "C’est une histoire chantée de deux volcans.",
+   "Un enfant y découvre le métier familial sur la Lune."
+  ],
+  "orale": "« Piper » a reçu l’Oscar du meilleur court d’animation en 2017.",
+  "detail": "Son rendu du sable, des plumes et de l’eau est d’un réalisme saisissant."
+ },
+ {
+  "id": "DIS-PIX-054",
+  "theme": "TH_DIS_PIX",
+  "ages": [
+   "ADU"
+  ],
+  "difficulte": 3,
+  "question": "Quel court métrage Pixar de 2018 met en scène une mère et un petit pain à la vapeur vivant ?",
+  "bonne": "Bao",
+  "faux": [
+   "Piper",
+   "Sanjay et sa super équipe",
+   "Lou"
+  ],
+  "explFaux": [
+   "Son héros est un oiseau.",
+   "Il raconte un garçon et son père devant des divinités.",
+   "Il montre une créature dans la boîte d’objets trouvés."
+  ],
+  "orale": "La réalisatrice Domee Shi a obtenu un Oscar pour ce film.",
+  "detail": "Elle fut la première femme à réaliser seule un court métrage Pixar, avant de signer « Alerte rouge »."
+ },
+ {
+  "id": "DIS-PIX-055",
+  "theme": "TH_DIS_PIX",
+  "ages": [
+   "ADU"
+  ],
+  "difficulte": 3,
+  "question": "Dans quelle ville californienne se trouvent les studios Pixar ?",
+  "bonne": "Emeryville",
+  "faux": [
+   "Burbank",
+   "Anaheim",
+   "Palo Alto"
+  ],
+  "explFaux": [
+   "C’est la ville des studios Disney.",
+   "C’est la ville de Disneyland.",
+   "Ce n’est pas le siège actuel du studio."
+  ],
+  "orale": "Les studios sont installés près d’Oakland.",
+  "detail": "Le bâtiment principal, pensé avec Steve Jobs, réunit les services autour d’un grand atrium pour favoriser les rencontres."
+ },
+ {
+  "id": "DIS-PIX-056",
+  "theme": "TH_DIS_PIX",
+  "ages": [
+   "ADU"
+  ],
+  "difficulte": 2,
+  "question": "Quel chef cuisinier fantôme guide Rémy dans « Ratatouille » ?",
+  "bonne": "Auguste Gusteau",
+  "faux": [
+   "Skinner",
+   "Anton Ego",
+   "Alfredo Linguini"
+  ],
+  "explFaux": [
+   "C’est le chef qui lui succède et s’oppose aux héros.",
+   "C’est le critique.",
+   "C’est le jeune commis."
+  ],
+  "orale": "Gusteau répète que tout le monde peut cuisiner.",
+  "detail": "Rémy sait qu’il s’agit d’un fruit de son imagination, mais cette voix le pousse à oser."
+ },
+ {
+  "id": "DIS-PIX-057",
+  "theme": "TH_DIS_PIX",
+  "ages": [
+   "ADU"
+  ],
+  "difficulte": 2,
+  "question": "Dans « Les Indestructibles », quel héros maîtrise la glace ?",
+  "bonne": "Frozone",
+  "faux": [
+   "Syndrome",
+   "Gazerbeam",
+   "Dynaguy"
+  ],
+  "explFaux": [
+   "C’est l’adversaire inventeur.",
+   "C’est un héros disparu au regard laser.",
+   "C’est un héros évoqué pour son accident de cape."
+  ],
+  "orale": "Lucius Best est l’ami fidèle de M. Indestructible.",
+  "detail": "En version originale, il a la voix de Samuel L. Jackson."
+ },
+ {
+  "id": "DIS-PIX-058",
+  "theme": "TH_DIS_PIX",
+  "ages": [
+   "SEN"
+  ],
+  "difficulte": 2,
+  "question": "Dans « Rebelle », en quel animal les trois petits frères de Mérida sont-ils transformés ?",
+  "bonne": "En oursons",
+  "faux": [
+   "En chatons",
+   "En faons",
+   "En corbeaux"
+  ],
+  "explFaux": [
+   "Ce n’est pas l’effet du gâteau.",
+   "Le sortilège est lié aux ours.",
+   "Aucune métamorphose en oiseaux ici."
+  ],
+  "orale": "Harris, Hubert et Hamish mangent eux aussi le gâteau.",
+  "detail": "Les triplés, très turbulents, compliquent l’intrigue mais aident Mérida une fois devenus oursons."
+ },
+ {
+  "id": "DIS-PIX-059",
+  "theme": "TH_DIS_PIX",
+  "ages": [
+   "SEN"
+  ],
+  "difficulte": 1,
+  "question": "Quel film Pixar de 2023 suit la rencontre de Flam et Flack ?",
+  "bonne": "Élémentaire",
+  "faux": [
+   "Luca",
+   "Elio",
+   "Buzz l’Éclair"
+  ],
+  "explFaux": [
+   "Il date de 2021.",
+   "Il raconte un garçon projeté parmi des extraterrestres.",
+   "Il date de 2022."
+  ],
+  "orale": "Le feu et l’eau apprennent à vivre ensemble.",
+  "detail": "Après un démarrage timide en salles, le film a connu un succès durable grâce au bouche-à-oreille."
+ },
+ {
+  "id": "DIS-PIX-060",
+  "theme": "TH_DIS_PIX",
+  "ages": [
+   "SEN"
+  ],
+  "difficulte": 3,
+  "question": "Quel informaticien cofondateur a longtemps présidé Pixar ?",
+  "bonne": "Ed Catmull",
+  "faux": [
+   "Michael Eisner",
+   "Jeffrey Katzenberg",
+   "Roy Disney"
+  ],
+  "explFaux": [
+   "Il a dirigé Disney.",
+   "Il a cofondé DreamWorks.",
+   "C’était un dirigeant de la famille Disney."
+  ],
+  "orale": "Ed Catmull est un pionnier de l’image de synthèse.",
+  "detail": "Docteur en informatique, il a raconté la culture du studio dans « Creativity, Inc. » et a reçu le prix Turing en 2019."
+ },
+ {
+  "id": "DIS-MEC-041",
+  "theme": "TH_DIS_MEC",
+  "ages": [
+   "ENF"
+  ],
+  "difficulte": 1,
+  "question": "Quel pirate aux longues moustaches poursuit Peter Pan ?",
+  "bonne": "Capitaine Crochet",
+  "faux": [
+   "Monsieur Mouche",
+   "Barbe-Noire",
+   "Long John Silver"
+  ],
+  "explFaux": [
+   "C’est son second maladroit.",
+   "Ce pirate n’est pas l’ennemi de Peter dans le film.",
+   "Il vient de « L’Île au trésor »."
+  ],
+  "orale": "Le capitaine a un crochet à la place d’une main.",
+  "detail": "Il en veut à Peter Pan, qui a jeté sa main au crocodile ; depuis, le tic-tac du réveil avalé le terrifie."
+ },
+ {
+  "id": "DIS-MEC-042",
+  "theme": "TH_DIS_MEC",
+  "ages": [
+   "ENF"
+  ],
+  "difficulte": 1,
+  "question": "Dans « Blanche-Neige », à quel objet la Reine demande-t-elle qui est la plus belle ?",
+  "bonne": "Au miroir magique",
+  "faux": [
+   "À une boule de cristal",
+   "À un livre",
+   "À un puits"
+  ],
+  "explFaux": [
+   "Elle n’est pas l’objet de la célèbre question.",
+   "La Reine consulte des grimoires pour ses potions.",
+   "C’est Blanche-Neige qui chante près d’un puits."
+  ],
+  "orale": "Le miroir ne ment jamais.",
+  "detail": "Quand il répond que Blanche-Neige est plus belle, la jalousie de la Reine déclenche toute l’intrigue."
+ },
+ {
+  "id": "DIS-MEC-043",
+  "theme": "TH_DIS_MEC",
+  "ages": [
+   "PREADO"
+  ],
+  "difficulte": 2,
+  "question": "Quel méchant de « La Petite Sirène » change de forme pour épouser Éric ?",
+  "bonne": "Ursula, sous le nom de Vanessa",
+  "faux": [
+   "Flotsam, en prince",
+   "Triton, en marin",
+   "Sébastien, en servante"
+  ],
+  "explFaux": [
+   "Les murènes ne se transforment pas en humains.",
+   "Le père d’Ariel ne cherche pas ce mariage.",
+   "Le crabe reste un allié."
+  ],
+  "orale": "Ursula devient Vanessa et utilise la voix d’Ariel.",
+  "detail": "Elle ensorcelle Éric ; le mariage est interrompu par Ariel et ses amis animaux avant le coucher du soleil."
+ },
+ {
+  "id": "DIS-MEC-044",
+  "theme": "TH_DIS_MEC",
+  "ages": [
+   "PREADO"
+  ],
+  "difficulte": 2,
+  "question": "Dans « Aladdin », en quel reptile géant Jafar se transforme-t-il lors du combat final ?",
+  "bonne": "En serpent",
+  "faux": [
+   "En dragon",
+   "En crocodile",
+   "En lézard à collerette"
+  ],
+  "explFaux": [
+   "C’est Maléfique qui en devient un.",
+   "Il ne prend pas cette forme.",
+   "Ce n’est pas son apparence dans la bataille."
+  ],
+  "orale": "Jafar devient un énorme cobra.",
+  "detail": "Aladdin le pousse ensuite à vouloir devenir génie : il obtient la puissance, mais aussi la prison de la lampe."
+ },
+ {
+  "id": "DIS-MEC-045",
+  "theme": "TH_DIS_MEC",
+  "ages": [
+   "ADO"
+  ],
+  "difficulte": 2,
+  "question": "Quel est le sort de Gaston après son attaque sur les toits du château ?",
+  "bonne": "Il tombe dans le vide",
+  "faux": [
+   "Il devient une statue",
+   "Il est emprisonné au village",
+   "Il épouse une villageoise"
+  ],
+  "explFaux": [
+   "Le film ne le change pas en pierre.",
+   "Aucune arrestation n’a lieu.",
+   "Ce n’est pas la fin du film."
+  ],
+  "orale": "Après avoir frappé la Bête par traîtrise, Gaston chute.",
+  "detail": "La Bête l’avait pourtant épargné ; ce retour lâche entraîne sa perte et contraste avec la compassion du héros."
+ },
+ {
+  "id": "DIS-MEC-046",
+  "theme": "TH_DIS_MEC",
+  "ages": [
+   "ADO"
+  ],
+  "difficulte": 2,
+  "question": "Dans « Vaiana », qui est en réalité le monstre de lave Te Kā ?",
+  "bonne": "La déesse Te Fiti privée de son cœur",
+  "faux": [
+   "Maui transformé",
+   "La grand-mère Tala",
+   "Le crabe Tamatoa"
+  ],
+  "explFaux": [
+   "Il affronte le monstre.",
+   "Elle devient une raie.",
+   "Il vit dans le royaume des monstres."
+  ],
+  "orale": "Rendre le cœur révèle Te Fiti.",
+  "detail": "Vaiana comprend la vérité en voyant la spirale sur le torse de la créature, et l’approche sans combattre."
+ },
+ {
+  "id": "DIS-MEC-047",
+  "theme": "TH_DIS_MEC",
+  "ages": [
+   "ADO"
+  ],
+  "difficulte": 3,
+  "question": "Qui se cache sous le masque de Yokai dans « Les Nouveaux Héros » ?",
+  "bonne": "Le professeur Callaghan",
+  "faux": [
+   "Alistair Krei",
+   "Tadashi",
+   "Fred"
+  ],
+  "explFaux": [
+   "Cet industriel est soupçonné, mais n’est pas l’homme masqué.",
+   "C’est le frère de Hiro.",
+   "C’est un membre de l’équipe."
+  ],
+  "orale": "Yokai se révèle être Robert Callaghan, professeur admiré de Hiro.",
+  "detail": "Il veut venger sa fille, disparue lors d’une expérience menée par Krei."
+ },
+ {
+  "id": "DIS-MEC-048",
+  "theme": "TH_DIS_MEC",
+  "ages": [
+   "JEUNAD"
+  ],
+  "difficulte": 2,
+  "question": "Dans « Encanto », qu’est-ce qui menace vraiment la maison magique des Madrigal ?",
+  "bonne": "Les fissures nées des tensions familiales",
+  "faux": [
+   "Un sorcier voisin",
+   "Un tremblement de terre ordinaire",
+   "Des termites"
+  ],
+  "explFaux": [
+   "Le film n’a pas de méchant de ce type.",
+   "La cause est liée à la magie et à la famille.",
+   "Elles n’expliquent pas la perte des pouvoirs."
+  ],
+  "orale": "La pression mise sur chacun fragilise le foyer.",
+  "detail": "Le film choisit de ne pas avoir de véritable méchant : le conflit se résout par l’écoute, surtout entre Abuela et Mirabel."
+ },
+ {
+  "id": "DIS-MEC-049",
+  "theme": "TH_DIS_MEC",
+  "ages": [
+   "JEUNAD"
+  ],
+  "difficulte": 3,
+  "question": "Dans « Les Mondes de Ralph », quel ancien pilote se cache sous les traits du roi Sa Sucrerie ?",
+  "bonne": "Turbo",
+  "faux": [
+   "Sour Bill",
+   "Félix",
+   "Taffyta"
+  ],
+  "explFaux": [
+   "C’est le petit serviteur à la voix morne.",
+   "C’est le réparateur héroïque.",
+   "C’est une pilote rivale de Vanellope."
+  ],
+  "orale": "Sa Sucrerie est Turbo, ancienne vedette d’un jeu de course.",
+  "detail": "Jaloux d’être délaissé, il avait envahi d’autres jeux, puis modifié le code de « Sugar Rush » pour régner."
+ },
+ {
+  "id": "DIS-MEC-050",
+  "theme": "TH_DIS_MEC",
+  "ages": [
+   "JEUNAD"
+  ],
+  "difficulte": 2,
+  "question": "Dans « Coco », comment Ernesto a-t-il autrefois trahi son partenaire ?",
+  "bonne": "Il l’a empoisonné pour s’approprier ses chansons",
+  "faux": [
+   "Il l’a simplement quitté après une dispute",
+   "Il a vendu sa guitare",
+   "Il l’a dénoncé à la police"
+  ],
+  "explFaux": [
+   "La trahison est bien plus grave.",
+   "Ce n’est pas le crime révélé.",
+   "Le film ne le montre pas."
+  ],
+  "orale": "Ernesto a fait boire un poison à Héctor.",
+  "detail": "La révélation passe par une réplique de cinéma identique aux mots qu’il avait dits le soir du départ."
+ },
+ {
+  "id": "DIS-MEC-051",
+  "theme": "TH_DIS_MEC",
+  "ages": [
+   "JEUNAD"
+  ],
+  "difficulte": 3,
+  "question": "Quel robot pilote de bord refuse le retour sur Terre dans « WALL-E » ?",
+  "bonne": "AUTO",
+  "faux": [
+   "EVE",
+   "MO",
+   "GO-4"
+  ],
+  "explFaux": [
+   "Elle veut remettre la plante au capitaine.",
+   "C’est le petit robot nettoyeur.",
+   "C’est un assistant qui obéit au pilote, mais pas le pilote lui-même."
+  ],
+  "orale": "AUTO obéit à une directive secrète de ne pas rentrer.",
+  "detail": "Son œil rouge rappelle HAL 9000 de « 2001, l’Odyssée de l’espace »."
+ },
+ {
+  "id": "DIS-MEC-052",
+  "theme": "TH_DIS_MEC",
+  "ages": [
+   "ADU"
+  ],
+  "difficulte": 3,
+  "question": "Dans « Rebelle », qu’était l’ours Mor’du avant sa transformation ?",
+  "bonne": "Prince",
+  "faux": [
+   "Bûcheron",
+   "Sorcier",
+   "Chasseur"
+  ],
+  "explFaux": [
+   "La légende ne parle pas de ce métier.",
+   "Il n’a pas lancé le sort lui-même.",
+   "Il est devenu la bête chassée."
+  ],
+  "orale": "Mor’du était un prince avide de pouvoir.",
+  "detail": "Sa légende avertit Mérida de ce que peut coûter l’orgueil lorsqu’il divise une famille et un royaume."
+ },
+ {
+  "id": "DIS-MEC-053",
+  "theme": "TH_DIS_MEC",
+  "ages": [
+   "ADU"
+  ],
+  "difficulte": 2,
+  "question": "Quelle sorcière affronte Merlin dans un duel de métamorphoses ?",
+  "bonne": "Madame Mim",
+  "faux": [
+   "Maléfique",
+   "Yzma",
+   "Médusa"
+  ],
+  "explFaux": [
+   "Elle n’apparaît pas dans ce film.",
+   "Elle appartient à « Kuzco ».",
+   "Elle est la méchante de « Bernard et Bianca »."
+  ],
+  "orale": "Mim et Merlin se changent tour à tour en animaux.",
+  "detail": "Merlin l’emporte en devenant un microbe qui la rend malade : la science triomphe de la force."
+ },
+ {
+  "id": "DIS-MEC-054",
+  "theme": "TH_DIS_MEC",
+  "ages": [
+   "ADU"
+  ],
+  "difficulte": 2,
+  "question": "Quel chasseur, jamais montré à l’écran, sème le danger dans « Bambi » ?",
+  "bonne": "L’Homme",
+  "faux": [
+   "Ronno",
+   "Le loup",
+   "Le Grand Hibou"
+  ],
+  "explFaux": [
+   "C’est un jeune cerf rival.",
+   "Il n’est pas la menace principale du film.",
+   "C’est un ami de la forêt."
+  ],
+  "orale": "L’Homme reste invisible.",
+  "detail": "Sa présence est suggérée par la musique et les coups de feu ; il figure souvent dans les palmarès des plus grands méchants du cinéma."
+ },
+ {
+  "id": "DIS-MEC-055",
+  "theme": "TH_DIS_MEC",
+  "ages": [
+   "ADU"
+  ],
+  "difficulte": 3,
+  "question": "Comment s’appellent les deux chats siamois qui sèment le désordre dans « La Belle et le Clochard » ?",
+  "bonne": "Si et Am",
+  "faux": [
+   "Berlioz et Toulouse",
+   "Flotsam et Jetsam",
+   "Lucifer et Figaro"
+  ],
+  "explFaux": [
+   "Ce sont des chatons des « Aristochats ».",
+   "Ce sont des murènes.",
+   "Ils viennent de deux autres films."
+  ],
+  "orale": "Si et Am accompagnent la tante Sarah.",
+  "detail": "Ils saccagent le salon et font accuser Lady ; leurs caricatures sont aujourd’hui jugées stéréotypées."
+ },
+ {
+  "id": "DIS-MEC-056",
+  "theme": "TH_DIS_MEC",
+  "ages": [
+   "ADU"
+  ],
+  "difficulte": 3,
+  "question": "Quel braconnier australien poursuit Cody dans « Bernard et Bianca au pays des kangourous » ?",
+  "bonne": "McLeach",
+  "faux": [
+   "Clayton",
+   "Ratcliffe",
+   "Amos Slade"
+  ],
+  "explFaux": [
+   "Il chasse les gorilles dans « Tarzan ».",
+   "C’est un gouverneur en Virginie.",
+   "C’est le chasseur de « Rox et Rouky »."
+  ],
+  "orale": "Percival McLeach veut capturer l’aigle géant.",
+  "detail": "Il est accompagné de Joanna, une grosse lézarde voleuse d’œufs."
+ },
+ {
+  "id": "DIS-MEC-057",
+  "theme": "TH_DIS_MEC",
+  "ages": [
+   "ADU"
+  ],
+  "difficulte": 2,
+  "question": "Quel méchant de 1985 convoite le Chaudron noir ?",
+  "bonne": "Le Seigneur des Ténèbres",
+  "faux": [
+   "Shan Yu",
+   "Hadès",
+   "Le juge Frollo"
+  ],
+  "explFaux": [
+   "C’est le chef des Huns.",
+   "Il règne sur les Enfers d’« Hercule ».",
+   "Il agit à Paris."
+  ],
+  "orale": "Le Seigneur des Ténèbres veut lever une armée de morts.",
+  "detail": "Appelé « the Horned King » en anglais, il est l’un des méchants les plus effrayants du studio."
+ },
+ {
+  "id": "DIS-MEC-058",
+  "theme": "TH_DIS_MEC",
+  "ages": [
+   "SEN"
+  ],
+  "difficulte": 2,
+  "question": "Dans « La Reine des neiges », qui envoie des hommes tuer Elsa et convoite le commerce d’Arendelle ?",
+  "bonne": "Le duc de Weselton",
+  "faux": [
+   "Oaken",
+   "Pabbie",
+   "Kai"
+  ],
+  "explFaux": [
+   "C’est le commerçant du comptoir.",
+   "C’est le vieux troll bienveillant.",
+   "C’est un serviteur du château."
+  ],
+  "orale": "Le petit duc est obsédé par les richesses d’Arendelle.",
+  "detail": "Son nom est sans cesse mal prononcé ; à la fin, la reine rompt tout commerce avec lui."
+ },
+ {
+  "id": "DIS-MEC-059",
+  "theme": "TH_DIS_MEC",
+  "ages": [
+   "SEN"
+  ],
+  "difficulte": 2,
+  "question": "Quel maire lion de « Zootopie » finit en prison ?",
+  "bonne": "Lionheart",
+  "faux": [
+   "Mufasa",
+   "Bogo",
+   "Clawhauser"
+  ],
+  "explFaux": [
+   "Il appartient au « Roi lion ».",
+   "C’est le chef de la police.",
+   "C’est le guépard à l’accueil."
+  ],
+  "orale": "Le maire avait enfermé les disparus en secret.",
+  "detail": "Il n’est pas l’auteur du complot, mais il a caché la vérité pour protéger sa carrière."
+ },
+ {
+  "id": "DIS-MEC-060",
+  "theme": "TH_DIS_MEC",
+  "ages": [
+   "SEN"
+  ],
+  "difficulte": 2,
+  "question": "Quel roi de « Wish » garde les vœux de ses sujets ?",
+  "bonne": "Magnifico",
+  "faux": [
+   "Triton",
+   "Runeard",
+   "Fergus"
+  ],
+  "explFaux": [
+   "C’est le père d’Ariel.",
+   "C’est le grand-père d’Elsa et Anna.",
+   "C’est le père de Mérida."
+  ],
+  "orale": "Magnifico ne réalise que les vœux qui ne le menacent pas.",
+  "detail": "Il bascule dans la magie interdite ; c’est un retour au grand méchant assumé des classiques."
+ },
+ {
+  "id": "DIS-COM-041",
+  "theme": "TH_DIS_COM",
+  "ages": [
+   "ENF"
+  ],
+  "difficulte": 1,
+  "question": "Quel animal est Simba ?",
+  "bonne": "Un lion",
+  "faux": [
+   "Un tigre",
+   "Un léopard",
+   "Un guépard"
+  ],
+  "explFaux": [
+   "Shere Khan en est un.",
+   "Sabor en est une femelle.",
+   "Ce n’est pas le héros du film."
+  ],
+  "orale": "Simba est un lionceau qui devient roi.",
+  "detail": "Son nom signifie « lion » en swahili."
+ },
+ {
+  "id": "DIS-COM-042",
+  "theme": "TH_DIS_COM",
+  "ages": [
+   "ENF"
+  ],
+  "difficulte": 1,
+  "question": "Quel animal vert accompagne la princesse Tiana lorsqu’elle change de forme ?",
+  "bonne": "Une grenouille",
+  "faux": [
+   "Une tortue",
+   "Un lézard",
+   "Un crocodile"
+  ],
+  "explFaux": [
+   "Tiana ne prend pas cette forme.",
+   "Ce n’est pas la métamorphose du film.",
+   "Louis est un alligator, mais il n’est pas Tiana."
+  ],
+  "orale": "Tiana et Naveen deviennent des grenouilles.",
+  "detail": "Ils traversent le bayou avec Louis l’alligator et Ray la luciole."
+ },
+ {
+  "id": "DIS-COM-043",
+  "theme": "TH_DIS_COM",
+  "ages": [
+   "PREADO"
+  ],
+  "difficulte": 2,
+  "question": "Comment s’appelle l’alligator trompettiste ami de Tiana ?",
+  "bonne": "Louis",
+  "faux": [
+   "Tic-Tac",
+   "Brutus",
+   "Néron"
+  ],
+  "explFaux": [
+   "C’est le crocodile de « Peter Pan ».",
+   "C’est un crocodile de « Bernard et Bianca ».",
+   "C’est l’autre crocodile du même film."
+  ],
+  "orale": "Louis rêve de jouer dans un orchestre.",
+  "detail": "Son nom rend hommage au trompettiste Louis Armstrong."
+ },
+ {
+  "id": "DIS-COM-044",
+  "theme": "TH_DIS_COM",
+  "ages": [
+   "PREADO"
+  ],
+  "difficulte": 2,
+  "question": "Quel criquet porte-bonheur accompagne Mulan ?",
+  "bonne": "Cri-Kee",
+  "faux": [
+   "Jiminy",
+   "Ray",
+   "Heimlich"
+  ],
+  "explFaux": [
+   "C’est le compagnon de Pinocchio.",
+   "C’est une luciole.",
+   "C’est une chenille Pixar."
+  ],
+  "orale": "Cri-Kee est le criquet censé porter chance.",
+  "detail": "Offert par la grand-mère, il suit Mulan à la guerre avec Mushu."
+ },
+ {
+  "id": "DIS-COM-045",
+  "theme": "TH_DIS_COM",
+  "ages": [
+   "ADO"
+  ],
+  "difficulte": 2,
+  "question": "Quel sanglier chantant, ami de Timon, a des problèmes de gaz ?",
+  "bonne": "Pumbaa",
+  "faux": [
+   "Banzaï",
+   "Ed",
+   "Nuka"
+  ],
+  "explFaux": [
+   "C’est une hyène.",
+   "C’est la hyène qui ricane.",
+   "C’est un lion de la suite."
+  ],
+  "orale": "Pumbaa est un phacochère au grand cœur.",
+  "detail": "Son nom vient d’un mot swahili qui évoque la bêtise ou l’insouciance."
+ },
+ {
+  "id": "DIS-COM-046",
+  "theme": "TH_DIS_COM",
+  "ages": [
+   "ADO"
+  ],
+  "difficulte": 2,
+  "question": "Comment s’appelle le singe mandrill du « Roi lion » ?",
+  "bonne": "Rafiki",
+  "faux": [
+   "Abu",
+   "Louie",
+   "Terk"
+  ],
+  "explFaux": [
+   "C’est le singe d’Aladdin.",
+   "C’est le roi des singes de la jungle.",
+   "C’est une gorille."
+  ],
+  "orale": "Rafiki présente Simba aux animaux.",
+  "detail": "« Rafiki » veut dire « ami » en swahili ; il guide Simba adulte vers le souvenir de son père."
+ },
+ {
+  "id": "DIS-COM-047",
+  "theme": "TH_DIS_COM",
+  "ages": [
+   "ADO"
+  ],
+  "difficulte": 2,
+  "question": "Quel animal est Tantor, ami de Tarzan ?",
+  "bonne": "Un éléphant",
+  "faux": [
+   "Un rhinocéros",
+   "Un gorille",
+   "Une girafe"
+  ],
+  "explFaux": [
+   "Tantor n’en est pas un.",
+   "Terk en est un.",
+   "Aucun rôle de ce nom."
+  ],
+  "orale": "Tantor est un éléphant peureux.",
+  "detail": "Son nom vient des romans de Burroughs, où il désigne l’éléphant dans la langue des grands singes."
+ },
+ {
+  "id": "DIS-COM-048",
+  "theme": "TH_DIS_COM",
+  "ages": [
+   "JEUNAD"
+  ],
+  "difficulte": 3,
+  "question": "Comment s’appelle la monture roulante de Raya ?",
+  "bonne": "Tuk Tuk",
+  "faux": [
+   "Boun",
+   "Tong",
+   "Chai"
+  ],
+  "explFaux": [
+   "C’est un jeune garçon.",
+   "C’est un guerrier solitaire.",
+   "Ce n’est pas la monture de Raya."
+  ],
+  "orale": "Tuk Tuk sert de monture roulante à Raya.",
+  "detail": "Mélange imaginaire de cloporte et de tatou, il grandit avec sa maîtresse."
+ },
+ {
+  "id": "DIS-COM-049",
+  "theme": "TH_DIS_COM",
+  "ages": [
+   "JEUNAD"
+  ],
+  "difficulte": 3,
+  "question": "Dans « Aladdin », quel nom porte le compagnon volant d’Aladdin, tout en tissu ?",
+  "bonne": "Il n’a pas de nom propre : on l’appelle le Tapis",
+  "faux": [
+   "Aladin",
+   "Carpette",
+   "Génie"
+  ],
+  "explFaux": [
+   "C’est le nom du héros.",
+   "Ce surnom n’est pas utilisé comme nom officiel du personnage.",
+   "C’est un autre personnage."
+  ],
+  "orale": "Le Tapis volant s’exprime sans parole.",
+  "detail": "Animé à la main avec un motif généré par ordinateur, il joue aux échecs et encourage Aladdin."
+ },
+ {
+  "id": "DIS-COM-050",
+  "theme": "TH_DIS_COM",
+  "ages": [
+   "JEUNAD"
+  ],
+  "difficulte": 3,
+  "question": "Dans « La Belle et le Clochard », quel vieux limier ami de Lady a perdu son flair ?",
+  "bonne": "Trusty",
+  "faux": [
+   "Jock",
+   "Bull",
+   "Boris"
+  ],
+  "explFaux": [
+   "C’est le terrier écossais.",
+   "C’est le bouledogue de la fourrière.",
+   "C’est le lévrier russe de la fourrière."
+  ],
+  "orale": "Trusty est un vieux limier.",
+  "detail": "Il raconte sans cesse les exploits de son grand-père et retrouve son flair au moment crucial."
+ },
+ {
+  "id": "DIS-COM-051",
+  "theme": "TH_DIS_COM",
+  "ages": [
+   "JEUNAD"
+  ],
+  "difficulte": 2,
+  "question": "Quel chien vedette de télévision croit avoir des super-pouvoirs ?",
+  "bonne": "Volt",
+  "faux": [
+   "Dug",
+   "Percy",
+   "Dodger"
+  ],
+  "explFaux": [
+   "C’est le chien parlant de « Là-haut ».",
+   "C’est le carlin du gouverneur.",
+   "C’est le chien d’« Oliver et Compagnie »."
+  ],
+  "orale": "Volt joue les héros dans une série télévisée.",
+  "detail": "Perdu à l’autre bout du pays, il découvre qu’il est un chien ordinaire, avec le chat Mittens et le hamster Rhino."
+ },
+ {
+  "id": "DIS-COM-052",
+  "theme": "TH_DIS_COM",
+  "ages": [
+   "ADU"
+  ],
+  "difficulte": 2,
+  "question": "Quel hamster fan de télévision accompagne Volt ?",
+  "bonne": "Rhino",
+  "faux": [
+   "Mittens",
+   "Heihei",
+   "Gurgi"
+  ],
+  "explFaux": [
+   "C’est la chatte.",
+   "C’est un coq.",
+   "C’est une créature de « Taram »."
+  ],
+  "orale": "Rhino vit dans sa boule en plastique.",
+  "detail": "Admirateur inconditionnel, il pousse Volt à ne jamais renoncer."
+ },
+ {
+  "id": "DIS-COM-053",
+  "theme": "TH_DIS_COM",
+  "ages": [
+   "ADU"
+  ],
+  "difficulte": 3,
+  "question": "Dans « Oliver et Compagnie », comment s’appelle le chien débrouillard à lunettes de soleil ?",
+  "bonne": "Roublard",
+  "faux": [
+   "Tito",
+   "Einstein",
+   "Francis"
+  ],
+  "explFaux": [
+   "C’est le chihuahua bavard.",
+   "C’est le grand danois.",
+   "C’est le bouledogue amateur de théâtre."
+  ],
+  "orale": "Roublard prend Oliver sous son aile.",
+  "detail": "En version originale, il s’appelle Dodger, comme le « Fin Renard » du roman de Dickens."
+ },
+ {
+  "id": "DIS-COM-054",
+  "theme": "TH_DIS_COM",
+  "ages": [
+   "ADU"
+  ],
+  "difficulte": 2,
+  "question": "Quel pélican aide Marin et Dory dans « Le Monde de Nemo » ?",
+  "bonne": "Nigel",
+  "faux": [
+   "Orville",
+   "Kevin",
+   "Becky"
+  ],
+  "explFaux": [
+   "C’est un albatros.",
+   "C’est un grand oiseau de « Là-haut ».",
+   "C’est le plongeon étourdi du « Monde de Dory »."
+  ],
+  "orale": "Nigel connaît les poissons de l’aquarium.",
+  "detail": "Il les transporte dans son bec, hors d’atteinte des mouettes qui répètent « À moi ! »."
+ },
+ {
+  "id": "DIS-COM-055",
+  "theme": "TH_DIS_COM",
+  "ages": [
+   "ADU"
+  ],
+  "difficulte": 2,
+  "question": "Quelle pieuvre ronchonne aide Dory dans « Le Monde de Dory » ?",
+  "bonne": "Hank",
+  "faux": [
+   "Bailey",
+   "Destinée",
+   "Crush"
+  ],
+  "explFaux": [
+   "C’est le béluga.",
+   "C’est la requin-baleine.",
+   "C’est la tortue du premier film."
+  ],
+  "orale": "Hank a sept tentacules.",
+  "detail": "L’équipe d’animation en a retiré un parce que le huitième ne tenait pas dans le modèle : on parle de « septopus »."
+ },
+ {
+  "id": "DIS-COM-056",
+  "theme": "TH_DIS_COM",
+  "ages": [
+   "ADU"
+  ],
+  "difficulte": 1,
+  "question": "En quel animal l’empereur Kuzco est-il changé ?",
+  "bonne": "Un lama",
+  "faux": [
+   "Un chameau",
+   "Une chèvre",
+   "Un âne"
+  ],
+  "explFaux": [
+   "L’histoire se passe dans un empire inspiré des Andes.",
+   "Il ne devient pas une chèvre.",
+   "C’est le sort des enfants dans « Pinocchio »."
+  ],
+  "orale": "Kuzco est changé en lama.",
+  "detail": "Le lama, animal des Andes, convient au décor inspiré de la civilisation inca."
+ },
+ {
+  "id": "DIS-COM-057",
+  "theme": "TH_DIS_COM",
+  "ages": [
+   "ADU"
+  ],
+  "difficulte": 3,
+  "question": "Dans « Kuzco », comment s’appelle l’écureuil avec qui Kronk discute ?",
+  "bonne": "Bucky",
+  "faux": [
+   "Flash",
+   "Meeko",
+   "Archimède"
+  ],
+  "explFaux": [
+   "C’est un paresseux.",
+   "C’est un raton laveur.",
+   "C’est un hibou."
+  ],
+  "orale": "Kronk sait parler le langage des écureuils.",
+  "detail": "Bucky, vexé par Kuzco, se venge en refusant de l’aider."
+ },
+ {
+  "id": "DIS-COM-058",
+  "theme": "TH_DIS_COM",
+  "ages": [
+   "SEN"
+  ],
+  "difficulte": 3,
+  "question": "Quelle créature poilue et gourmande accompagne Taram ?",
+  "bonne": "Gurgi",
+  "faux": [
+   "Stitch",
+   "Olaf",
+   "Figment"
+  ],
+  "explFaux": [
+   "C’est l’expérience 626.",
+   "C’est un bonhomme de neige.",
+   "C’est un dragon des parcs."
+  ],
+  "orale": "Gurgi rêve de croquignoles et de pommes.",
+  "detail": "Sa loyauté se révèle dans un sacrifice courageux à la fin du film."
+ },
+ {
+  "id": "DIS-COM-059",
+  "theme": "TH_DIS_COM",
+  "ages": [
+   "SEN"
+  ],
+  "difficulte": 2,
+  "question": "Quel petit renard des sables de « Zootopie » passe pour un bébé ?",
+  "bonne": "Finnick",
+  "faux": [
+   "Nick",
+   "Gideon",
+   "Flash"
+  ],
+  "explFaux": [
+   "C’est son complice adulte.",
+   "C’est le renard de l’enfance de Judy.",
+   "C’est le paresseux."
+  ],
+  "orale": "Finnick est un fennec à la voix grave.",
+  "detail": "Nick le déguise en bébé éléphant pour monter son arnaque aux glaces."
+ },
+ {
+  "id": "DIS-COM-060",
+  "theme": "TH_DIS_COM",
+  "ages": [
+   "SEN"
+  ],
+  "difficulte": 3,
+  "question": "Quelle souris kangourou guide Bernard et Bianca en Australie ?",
+  "bonne": "Jake",
+  "faux": [
+   "Frank",
+   "Wilbur",
+   "Krebbs"
+  ],
+  "explFaux": [
+   "C’est un lézard.",
+   "C’est l’albatros.",
+   "C’est un koala captif."
+  ],
+  "orale": "Jake est une souris kangourou sûre d’elle.",
+  "detail": "Son charme rend Bernard un peu jaloux, au moment où celui-ci veut demander Bianca en mariage."
+ },
+ {
+  "id": "DIS-MUS-041",
+  "theme": "TH_DIS_MUS",
+  "ages": [
+   "ENF"
+  ],
+  "difficulte": 1,
+  "question": "Dans quel film entend-on « Sous l’océan » ?",
+  "bonne": "La Petite Sirène",
+  "faux": [
+   "Le Monde de Nemo",
+   "Vaiana",
+   "Luca"
+  ],
+  "explFaux": [
+   "Ce film Pixar n’a pas cette chanson.",
+   "Ses chansons sur la mer sont différentes.",
+   "Il utilise surtout des airs italiens."
+  ],
+  "orale": "Sébastien vante la vie sous les flots.",
+  "detail": "La chanson a obtenu l’Oscar en 1990."
+ },
+ {
+  "id": "DIS-MUS-042",
+  "theme": "TH_DIS_MUS",
+  "ages": [
+   "ENF"
+  ],
+  "difficulte": 1,
+  "question": "Qui chante « Le Bleu lumière » ?",
+  "bonne": "Vaiana",
+  "faux": [
+   "Elsa",
+   "Belle",
+   "Mulan"
+  ],
+  "explFaux": [
+   "Elle chante « Libérée, délivrée ».",
+   "Elle chante au village.",
+   "Elle chante « Réflexion »."
+  ],
+  "orale": "Vaiana chante son attirance pour l’horizon.",
+  "detail": "En anglais, la chanson s’appelle « How Far I’ll Go » et a été écrite par Lin-Manuel Miranda."
+ },
+ {
+  "id": "DIS-MUS-043",
+  "theme": "TH_DIS_MUS",
+  "ages": [
+   "PREADO"
+  ],
+  "difficulte": 2,
+  "question": "Quelle chanson Mulan chante-t-elle en se regardant et en se demandant qui elle est ?",
+  "bonne": "Réflexion",
+  "faux": [
+   "Partir là-bas",
+   "Je veux y croire",
+   "L’Air du vent"
+  ],
+  "explFaux": [
+   "C’est la chanson d’Ariel.",
+   "C’est celle de Raiponce et Flynn.",
+   "C’est celle de Pocahontas."
+  ],
+  "orale": "« Réflexion » exprime son décalage avec ce qu’on attend d’elle.",
+  "detail": "La version originale a lancé la carrière de Christina Aguilera."
+ },
+ {
+  "id": "DIS-MUS-044",
+  "theme": "TH_DIS_MUS",
+  "ages": [
+   "PREADO"
+  ],
+  "difficulte": 2,
+  "question": "Dans quel film Anna chante-t-elle « Je voudrais un bonhomme de neige » ?",
+  "bonne": "La Reine des neiges",
+  "faux": [
+   "Le Drôle Noël de Scrooge",
+   "Olaf et l’aventure de Noël",
+   "Volt"
+  ],
+  "explFaux": [
+   "Il n’a pas cette chanson.",
+   "C’est un court métrage dérivé, pas le film d’origine.",
+   "Aucune chanson de ce titre."
+  ],
+  "orale": "La chanson résume des années de séparation.",
+  "detail": "À travers une porte fermée, Anna appelle sa sœur, des jeux d’enfance jusqu’au deuil des parents."
+ },
+ {
+  "id": "DIS-MUS-045",
+  "theme": "TH_DIS_MUS",
+  "ages": [
+   "ADO"
+  ],
+  "difficulte": 2,
+  "question": "Qui chante en version originale « You’re Welcome » dans « Vaiana » ?",
+  "bonne": "Dwayne Johnson",
+  "faux": [
+   "Lin-Manuel Miranda",
+   "Jemaine Clement",
+   "Christopher Jackson"
+  ],
+  "explFaux": [
+   "Il a écrit la chanson et chante ailleurs dans le film.",
+   "Il chante « Shiny » pour Tamatoa.",
+   "Il chante pour le chef Tui."
+  ],
+  "orale": "L’acteur prête sa voix à Maui.",
+  "detail": "En français, la chanson s’appelle « Pour les hommes »."
+ },
+ {
+  "id": "DIS-MUS-046",
+  "theme": "TH_DIS_MUS",
+  "ages": [
+   "ADO"
+  ],
+  "difficulte": 3,
+  "question": "Quelle chanson de Luisa parle de la pression qu’elle subit dans « Encanto » ?",
+  "bonne": "Sous les apparences",
+  "faux": [
+   "Quoi d’autre ?",
+   "La Famille Madrigal",
+   "Deux Oruguitas"
+  ],
+  "explFaux": [
+   "C’est la chanson d’Isabela.",
+   "C’est l’ouverture présentée par Mirabel.",
+   "C’est la chanson émouvante d’Abuela et Pedro."
+  ],
+  "orale": "Luisa avoue craindre de ne plus être assez forte.",
+  "detail": "En anglais, le titre est « Surface Pressure » ; beaucoup d’aînés d’une fratrie s’y sont reconnus."
+ },
+ {
+  "id": "DIS-MUS-047",
+  "theme": "TH_DIS_MUS",
+  "ages": [
+   "ADO"
+  ],
+  "difficulte": 2,
+  "question": "Quelle chanson de « Hercule » parle du refus de Meg d’admettre son amour ?",
+  "bonne": "Jamais je n’avouerai",
+  "faux": [
+   "Le monde qui est le mien",
+   "De zéro en héros",
+   "Mon dernier espoir"
+  ],
+  "explFaux": [
+   "C’est le rêve d’Hercule.",
+   "Elle raconte ses exploits.",
+   "C’est la chanson de Phil."
+  ],
+  "orale": "Les Muses taquinent Meg pendant qu’elle résiste.",
+  "detail": "En anglais, « I Won’t Say I’m in Love » adopte le style des groupes féminins des années 1960."
+ },
+ {
+  "id": "DIS-MUS-048",
+  "theme": "TH_DIS_MUS",
+  "ages": [
+   "JEUNAD"
+  ],
+  "difficulte": 3,
+  "question": "Quelle chanson du « Roi lion » a remporté l’Oscar ?",
+  "bonne": "L’amour brille sous les étoiles",
+  "faux": [
+   "Hakuna Matata",
+   "L’Histoire de la vie",
+   "Soyez prêtes"
+  ],
+  "explFaux": [
+   "Elle fut nommée sans gagner.",
+   "Elle fut aussi nommée sans gagner.",
+   "Elle n’a pas été nommée."
+  ],
+  "orale": "« Can You Feel the Love Tonight » a valu l’Oscar à Elton John et Tim Rice.",
+  "detail": "Le film a aussi obtenu l’Oscar de la meilleure musique pour Hans Zimmer."
+ },
+ {
+  "id": "DIS-MUS-049",
+  "theme": "TH_DIS_MUS",
+  "ages": [
+   "JEUNAD"
+  ],
+  "difficulte": 3,
+  "question": "Quelle chanson d’« Aladdin » a obtenu l’Oscar de la meilleure chanson ?",
+  "bonne": "Ce rêve bleu",
+  "faux": [
+   "Prince Ali",
+   "Je suis ton meilleur ami",
+   "Nuits d’Arabie"
+  ],
+  "explFaux": [
+   "Elle n’a pas été primée.",
+   "Elle fut nommée sans gagner.",
+   "Elle n’a pas reçu ce prix."
+  ],
+  "orale": "« A Whole New World » a été récompensée en 1993.",
+  "detail": "La chanson d’Alan Menken et Tim Rice a aussi atteint la tête du classement américain."
+ },
+ {
+  "id": "DIS-MUS-050",
+  "theme": "TH_DIS_MUS",
+  "ages": [
+   "JEUNAD"
+  ],
+  "difficulte": 2,
+  "question": "Quelle chanson de « Toy Story 2 » évoque l’abandon de Jessie ?",
+  "bonne": "Quand elle m’aimait",
+  "faux": [
+   "Je suis ton ami",
+   "Étrange phénomène",
+   "Nobody’s Perfect"
+  ],
+  "explFaux": [
+   "C’est le thème de l’amitié de Woody.",
+   "Elle accompagne Buzz dans le premier film.",
+   "Ce n’est pas la chanson de Jessie."
+  ],
+  "orale": "La chanson raconte la vie de Jessie avec Emily.",
+  "detail": "Écrite par Randy Newman, elle est chantée en anglais par Sarah McLachlan."
+ },
+ {
+  "id": "DIS-MUS-051",
+  "theme": "TH_DIS_MUS",
+  "ages": [
+   "JEUNAD"
+  ],
+  "difficulte": 2,
+  "question": "Qui a composé la musique de « Ratatouille » et « Les Indestructibles » ?",
+  "bonne": "Michael Giacchino",
+  "faux": [
+   "Randy Newman",
+   "Thomas Newman",
+   "John Williams"
+  ],
+  "explFaux": [
+   "Il a signé « Toy Story » et « Cars ».",
+   "Il a signé « Le Monde de Nemo » et « WALL-E ».",
+   "Il n’a pas composé pour ces films."
+  ],
+  "orale": "Giacchino a débuté dans la musique de jeux vidéo et de séries.",
+  "detail": "Il a remporté un Oscar pour « Là-haut »."
+ },
+ {
+  "id": "DIS-MUS-052",
+  "theme": "TH_DIS_MUS",
+  "ages": [
+   "ADU"
+  ],
+  "difficulte": 3,
+  "question": "Quel compositeur de la famille Newman a signé « Le Monde de Nemo » et « WALL-E » ?",
+  "bonne": "Thomas Newman",
+  "faux": [
+   "Randy Newman",
+   "Alfred Newman",
+   "David Newman"
+  ],
+  "explFaux": [
+   "C’est son cousin, auteur de « Toy Story ».",
+   "C’était son père, compositeur de l’âge d’or d’Hollywood.",
+   "Il a composé pour d’autres films."
+  ],
+  "orale": "Thomas Newman est aussi l’auteur de la musique du « Monde de Dory ».",
+  "detail": "La famille Newman compte plusieurs générations de compositeurs de cinéma."
+ },
+ {
+  "id": "DIS-MUS-053",
+  "theme": "TH_DIS_MUS",
+  "ages": [
+   "ADU"
+  ],
+  "difficulte": 3,
+  "question": "Quel duo de compositeurs de « Soul » a obtenu l’Oscar avec Jon Batiste ?",
+  "bonne": "Trent Reznor et Atticus Ross",
+  "faux": [
+   "Les frères Sherman",
+   "Menken et Ashman",
+   "Les Daft Punk"
+  ],
+  "explFaux": [
+   "Ils ont travaillé au XXe siècle pour Disney.",
+   "Ashman est mort en 1991.",
+   "Ils ont composé pour « Tron : L’Héritage »."
+  ],
+  "orale": "Ils ont créé la musique du monde des âmes.",
+  "detail": "Jon Batiste a signé les passages de jazz situés à New York."
+ },
+ {
+  "id": "DIS-MUS-054",
+  "theme": "TH_DIS_MUS",
+  "ages": [
+   "ADU"
+  ],
+  "difficulte": 3,
+  "question": "Quelle chanson de « La Belle et le Clochard » accompagne le repas italien ?",
+  "bonne": "Bella Notte",
+  "faux": [
+   "La La Lu",
+   "He’s a Tramp",
+   "What Is a Baby"
+  ],
+  "explFaux": [
+   "C’est la berceuse pour le bébé.",
+   "C’est la chanson de Peg à la fourrière.",
+   "Elle évoque les interrogations de Lady."
+  ],
+  "orale": "Tony et Joe chantent « Bella Notte ».",
+  "detail": "La chanteuse Peggy Lee a coécrit les chansons et prêté sa voix à plusieurs personnages."
+ },
+ {
+  "id": "DIS-MUS-055",
+  "theme": "TH_DIS_MUS",
+  "ages": [
+   "ADU"
+  ],
+  "difficulte": 2,
+  "question": "Dans quel film chante-t-on « Sifflez en travaillant » ?",
+  "bonne": "Blanche-Neige et les Sept Nains",
+  "faux": [
+   "Pinocchio",
+   "Robin des Bois",
+   "Cendrillon"
+  ],
+  "explFaux": [
+   "On y siffle aussi sur les conseils de Jiminy, mais sous un autre titre.",
+   "Il s’ouvre sur un autre air sifflé.",
+   "Sa chanson de ménage est différente."
+  ],
+  "orale": "Blanche-Neige range la maison avec les animaux.",
+  "detail": "L’album du film fut l’un des premiers à être commercialisé comme bande originale."
+ },
+ {
+  "id": "DIS-MUS-056",
+  "theme": "TH_DIS_MUS",
+  "ages": [
+   "ADU"
+  ],
+  "difficulte": 2,
+  "question": "Quelle chanson de « La Belle et la Bête » voit Lumière accueillir Belle à table ?",
+  "bonne": "C’est la fête",
+  "faux": [
+   "Belle",
+   "Histoire éternelle",
+   "Je ne savais pas"
+  ],
+  "explFaux": [
+   "C’est l’ouverture au village.",
+   "Elle accompagne la danse.",
+   "C’est la chanson du rapprochement dans la neige."
+  ],
+  "orale": "Les objets offrent un spectacle à Belle.",
+  "detail": "La chanson était d’abord prévue pour Maurice ; elle fut déplacée pour accueillir Belle, plus logique dans le récit."
+ },
+ {
+  "id": "DIS-MUS-057",
+  "theme": "TH_DIS_MUS",
+  "ages": [
+   "ADU"
+  ],
+  "difficulte": 2,
+  "question": "Quelle chanson Miguel chante-t-il à son arrière-grand-mère à la fin de « Coco » ?",
+  "bonne": "Ne m’oublie pas",
+  "faux": [
+   "Un poco loco",
+   "La Llorona",
+   "Proud Corazón"
+  ],
+  "explFaux": [
+   "C’est le duo sur scène avec Héctor.",
+   "C’est le numéro d’Imelda.",
+   "C’est la fête finale."
+  ],
+  "orale": "La berceuse ravive la mémoire de Coco.",
+  "detail": "Les paroles, d’abord utilisées comme tube tapageur par Ernesto, retrouvent leur sens intime : un père à sa fille."
+ },
+ {
+  "id": "DIS-MUS-058",
+  "theme": "TH_DIS_MUS",
+  "ages": [
+   "SEN"
+  ],
+  "difficulte": 3,
+  "question": "Quelle chanson chante le crabe Tamatoa dans « Vaiana » ?",
+  "bonne": "Bling-bling",
+  "faux": [
+   "Pour les hommes",
+   "Notre terre",
+   "Je suis Vaiana"
+  ],
+  "explFaux": [
+   "C’est la chanson de Maui.",
+   "C’est la chanson du village.",
+   "C’est l’affirmation de l’héroïne."
+  ],
+  "orale": "Tamatoa célèbre tout ce qui brille.",
+  "detail": "Le numéro « Shiny » est un clin d’œil au style de David Bowie."
+ },
+ {
+  "id": "DIS-MUS-059",
+  "theme": "TH_DIS_MUS",
+  "ages": [
+   "SEN"
+  ],
+  "difficulte": 2,
+  "question": "Quelle chanson de Raiponce raconte son quotidien dans la tour ?",
+  "bonne": "Où est la vraie vie ?",
+  "faux": [
+   "J’ai un rêve",
+   "N’écoute que moi",
+   "Incantation de la fleur"
+  ],
+  "explFaux": [
+   "C’est la chanson des bandits de la taverne.",
+   "C’est la mise en garde de Gothel.",
+   "C’est la formule magique."
+  ],
+  "orale": "Raiponce passe en revue ses occupations.",
+  "detail": "En anglais, « When Will My Life Begin » annonce le désir de sortir qui lance l’aventure."
+ },
+ {
+  "id": "DIS-MUS-060",
+  "theme": "TH_DIS_MUS",
+  "ages": [
+   "SEN"
+  ],
+  "difficulte": 2,
+  "question": "Qui chante « Être un homme comme vous » dans « Le Livre de la jungle » ?",
+  "bonne": "Le Roi Louie",
+  "faux": [
+   "Baloo",
+   "Kaa",
+   "Shere Khan"
+  ],
+  "explFaux": [
+   "Il chante « Il en faut peu ».",
+   "Il chante « Aie confiance ».",
+   "Il ne chante pas ce titre."
+  ],
+  "orale": "Le Roi Louie veut apprendre le secret du feu.",
+  "detail": "Le chanteur et trompettiste Louis Prima lui prête sa voix en version originale."
  }
 ];
 
