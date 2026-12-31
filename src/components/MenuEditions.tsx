@@ -1,9 +1,33 @@
 'use client';
 import { useState } from 'react';
+import { avancement, objectifTheme, SANS_OBJECTIF } from '@/lib/objectifs';
 import styles from './MenuEditions.module.css';
 
 export interface Categorie { nom: string; couleur: string; total?: number; detail?: { libelle: string; n: number }[] }
 export interface ChoixEdition { valeur: string; libelle: string; image?: string; desactive?: boolean; categories?: Categorie[] }
+
+/** Au survol d'une vignette : questions du pack / objectif, puis une barre par thème à sa couleur. */
+function Avancement({ choix, classe }: { choix: ChoixEdition; classe: string }) {
+  const themes = choix.categories ?? [];
+  if (!themes.length || SANS_OBJECTIF.includes(choix.valeur)) return null;
+  const objectif = objectifTheme(choix.valeur, themes.map((t) => t.total ?? 0));
+  const total = themes.reduce((s, t) => s + (t.total ?? 0), 0);
+  return (
+    <div className={`${styles.bulle} ${classe}`} role="tooltip">
+      <strong>{choix.libelle}</strong>
+      <div>{total} / {objectif * themes.length} questions · objectif {objectif} par thème</div>
+      {themes.map((t) => {
+        const pc = avancement(t.total ?? 0, objectif);
+        return (
+          <div key={t.nom} className={styles.ligne}>
+            <span>{t.nom}</span><b>{pc} %</b>
+            <div className={styles.barre}><i style={{ width: `${pc}%`, background: t.couleur }} /></div>
+          </div>
+        );
+      })}
+    </div>
+  );
+}
 
 /** Galerie des éditions (6 par ligne) : les éditions sans question sont grisées et non cliquables. */
 export function MenuEditions({ choix, valeur, onChange }: { choix: ChoixEdition[]; valeur: string; onChange: (v: string) => void }) {
@@ -17,9 +41,11 @@ export function MenuEditions({ choix, valeur, onChange }: { choix: ChoixEdition[
     <div className={styles.menu}>
       <div className={styles.titre}><small>Édition</small> {actuel?.libelle}</div>
       <div className={styles.galerie} role="group" aria-label="Choix de l’édition">
-        {choix.map((c) => (
-          <button key={c.valeur} type="button" className={styles.tuile} disabled={c.desactive} aria-pressed={c.valeur === actuel?.valeur}
-            title={c.desactive ? `${c.libelle} : bientôt disponible` : c.libelle} onClick={() => onChange(c.valeur)}>
+        {choix.map((c, i) => (
+          // La case reçoit le survol même quand le bouton (édition sans question) est désactivé
+          <div key={c.valeur} className={styles.case}>
+          <button type="button" className={styles.tuile} disabled={c.desactive} aria-pressed={c.valeur === actuel?.valeur}
+            aria-label={c.desactive ? `${c.libelle} : bientôt disponible` : c.libelle} onClick={() => onChange(c.valeur)}>
             {sansImage.includes(c.valeur)
               ? <span className={styles.vide} aria-hidden="true">🎲</span>
               // eslint-disable-next-line @next/next/no-img-element
@@ -27,6 +53,8 @@ export function MenuEditions({ choix, valeur, onChange }: { choix: ChoixEdition[
                   onError={() => setSansImage((s) => (s.includes(c.valeur) ? s : [...s, c.valeur]))} />}
             <span className={styles.nom}>{c.libelle}</span>
           </button>
+          <Avancement choix={c} classe={`${i % 6 < 3 ? styles.gauche : styles.droite} ${i >= choix.length / 2 ? styles.dessus : styles.dessous}`} />
+          </div>
         ))}
       </div>
       <div className={styles.categories}>
