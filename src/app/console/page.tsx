@@ -105,8 +105,14 @@ export default function Console() {
     if (!jeu) return;
     setErreur(''); setOccupe(true);
     try {
-      const r = await appeler<{ code: string }>('/api/salons', { corps: { jeu: jeu.code, mode, options: { ...opts, ia } } });
-      router.push(`/console/${r.code}`);
+      const solo = mode === 'solo';
+      const r = await appeler<{ code: string }>('/api/salons', { corps: { jeu: jeu.code, mode, options: { ...opts, ia: solo ? 0 : ia } } });
+      if (solo) {
+        // Solo : comme en mode voiture, tout se joue sur cet écran, sans téléphone.
+        await appeler(`/api/salons/${r.code}/voiture`, { corps: { pseudos: ['Solo'] } });
+        await appeler(`/api/salons/${r.code}/demarrer`, { method: 'POST', corps: {} });
+      }
+      router.push(solo ? `/voiture/${r.code}` : `/console/${r.code}`);
     } catch (e) {
       setErreur((e as Error).message);
       setOccupe(false);
@@ -209,7 +215,7 @@ export default function Console() {
               ))}
             </details>
             {erreur && <div className="erreur">{erreur}</div>}
-            <button className="btn btn-or btn-bloc btn-grand" style={{ marginTop: '1rem' }} disabled={occupe} onClick={creer}>Ouvrir le salon</button>
+            <button className="btn btn-or btn-bloc btn-grand" style={{ marginTop: '1rem' }} disabled={occupe} onClick={creer}>{mode === 'solo' ? 'Jouer sur cet écran' : 'Ouvrir le salon'}</button>
           </div>
         )}
       </main>

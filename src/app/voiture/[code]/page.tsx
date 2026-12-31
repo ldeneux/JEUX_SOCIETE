@@ -6,6 +6,7 @@ import { appeler, choisirJoueur } from '@/lib/client/api';
 import { useCompteARebours, useSalon, useVue } from '@/lib/client/hooks';
 import { CartesConsole } from '@/components/cartes/CartesConsole';
 import { CartesJoueur } from '@/components/cartes/CartesJoueur';
+import { EsquisseJoueur } from '@/components/Esquisse';
 import { joueurAAfficher } from '@/lib/voiture';
 
 interface Passager { id: string; pseudo: string; version: number; vue: VueJoueur; attendu: boolean }
@@ -47,20 +48,24 @@ export default function PartieVoiture() {
   choisirJoueur(actif?.id ?? null);
   useEffect(() => () => choisirJoueur(null), []);
 
+  const solo = salon?.mode === 'solo';
+  const esquisse = salon?.jeu_code === 'esquisse';
+
   return (
     <main className="conteneur plateau">
       {erreur && <div className="erreur">{erreur}</div>}
-      {diff.vue && salon && <CartesConsole jeu={salon.jeu_code} vue={diff.vue} secondes={secondes} />}
+      {diff.vue && salon && !esquisse && <CartesConsole jeu={salon.jeu_code} vue={diff.vue} secondes={secondes} />}
       <div style={{ display: 'flex', flexWrap: 'wrap', gap: '.6rem', justifyContent: 'center', margin: '1rem 0' }}>
-        {joueurs.map((j) => (
+        {!solo && joueurs.map((j) => (
           <button key={j.id} className={`btn${j.id === actif?.id ? ' btn-or' : ''}`} style={{ minHeight: 56 }} onClick={() => setChoisi(j.id)}>
             {j.pseudo}{j.attendu ? ' ●' : ''}
           </button>
         ))}
       </div>
-      {actif?.attendu && <h2 style={{ textAlign: 'center' }} aria-live="polite">Au tour de {actif.pseudo}</h2>}
-      {actif && salon && <CartesJoueur key={actif.id} jeu={salon.jeu_code} code={code} vue={actif.vue} version={actif.version} />}
-      <button className="btn btn-bloc" style={{ marginTop: '1rem' }} onClick={() => router.push('/voiture')}>Changer de jeu</button>
+      {!solo && actif?.attendu && <h2 style={{ textAlign: 'center' }} aria-live="polite">Au tour de {actif.pseudo}</h2>}
+      {actif && esquisse && <div style={{ maxWidth: 992, margin: '0 auto' }}><EsquisseJoueur code={code} vue={actif.vue} secondes={secondes} /></div>}
+      {actif && salon && !esquisse && <CartesJoueur key={actif.id} jeu={salon.jeu_code} code={code} vue={actif.vue} version={actif.version} />}
+      <button className="btn btn-bloc" style={{ marginTop: '1rem' }} onClick={() => router.push(solo ? '/console' : '/voiture')}>Changer de jeu</button>
     </main>
   );
 }

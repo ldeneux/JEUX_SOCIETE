@@ -78,10 +78,10 @@ export const esquisse: JeuModule<Etat, Config> = {
     code: 'esquisse', nom: 'Esquisse', description: 'Un trait, une idée : dessinez, faites deviner.', visuel: '/jeux/esquisse.webp',
     joueurs: { min: 1, max: 12 }, dureeMinutes: 15,
     modes: [
-      { code: 'solo', nom: 'Solo', description: 'Pour le plaisir : 5 mots à dessiner contre le chrono, sans adversaire.' },
       { code: 'classique', nom: 'Classique', description: 'Un dessinateur, tous les autres devinent.' },
       { code: 'relais', nom: 'Relais', description: 'Un dessin à plusieurs mains, le pot diminue à chaque relais (3 joueurs minimum).' },
       { code: 'equipe', nom: 'Équipe', description: 'Bleus contre Verts, deux mots en même temps (4 joueurs minimum).' },
+      { code: 'solo', nom: 'Solo', description: 'Pour le plaisir : 5 mots à dessiner contre le chrono, sans adversaire.' },
     ],
     options: [
       { code: 'dureeManche', type: 'nombre', libelle: 'Durée d’une manche (s) : classique et relais', defaut: 80, min: 30, max: 180 },

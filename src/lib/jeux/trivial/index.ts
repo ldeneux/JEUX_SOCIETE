@@ -25,9 +25,9 @@ const manifeste: Manifeste = {
   joueurs: { min: 1, max: 8 },
   dureeMinutes: 25,
   modes: [
-    { code: 'solo', nom: 'Solo', description: 'Pour le plaisir : seul, à la conquête de vos parts, sans adversaire.' },
     { code: 'adapte', nom: 'Adapté à chaque joueur', description: 'Chacun choisit sa tranche d’âge sur son téléphone et reçoit des questions à sa portée.' },
     { code: 'commun', nom: 'Table commune', description: 'Mêmes tranches d’âge pour tout le monde (réglables dans les options).' },
+    { code: 'solo', nom: 'Solo', description: 'Pour le plaisir : seul, à la conquête de vos parts, sans adversaire.' },
   ],
   options: [
     { code: 'edition', type: 'choix', libelle: 'Édition', defaut: 'classique', choix: EDITIONS_TR.map((e) => ({ valeur: e.code, libelle: e.nom, image: `/jeux/editions/${e.code}.webp`, desactive: !editionJouable(e.code), categories: categoriesDe(e.code).map((c) => ({ ...c, ...repartitionTheme(e.code, c.nom) })) })) },

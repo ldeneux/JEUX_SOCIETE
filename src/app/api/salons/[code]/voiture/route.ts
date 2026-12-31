@@ -10,7 +10,7 @@ async function salonHote(req: Request, params: Params['params']) {
   const user = await utilisateur(req, sb);
   const salon = await salonParCode(sb, (await params).code);
   if (salon.hote_id !== user.id) throw new ErreurHttp(403, 'Réservé à l’hôte');
-  if (!JEUX_VOITURE.includes(salon.jeu_code)) throw new ErreurHttp(400, 'Jeu indisponible en mode voiture');
+  if (salon.mode !== 'solo' && !JEUX_VOITURE.includes(salon.jeu_code)) throw new ErreurHttp(400, 'Jeu indisponible en mode voiture');
   return { sb, salon };
 }
 
