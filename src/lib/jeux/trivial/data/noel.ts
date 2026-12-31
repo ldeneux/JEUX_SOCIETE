@@ -8449,11 +8449,2654 @@ const Q1: QuestionTr[] = [
   ],
   "orale": "Le roman paraît en 1938.",
   "detail": ""
+ },
+ {
+  "id": "NOE-TRA-301",
+  "theme": "TH_NOE_TRA",
+  "ages": [
+   "ENF"
+  ],
+  "difficulte": 1,
+  "question": "Quel objet à secouer, rempli d’eau, fait tomber de la fausse neige ?",
+  "bonne": "La boule à neige",
+  "faux": [
+   "Le sablier",
+   "Le kaléidoscope",
+   "La lanterne magique"
+  ],
+  "explFaux": [
+   "Il mesure le temps.",
+   "Il montre des motifs colorés.",
+   "Elle projette des images."
+  ],
+  "orale": "Un petit paysage s’y cache souvent.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-TRA-302",
+  "theme": "TH_NOE_TRA",
+  "ages": [
+   "ENF"
+  ],
+  "difficulte": 1,
+  "question": "Où accroche-t-on traditionnellement les chaussettes de Noël ?",
+  "bonne": "À la cheminée",
+  "faux": [
+   "Au réfrigérateur",
+   "Sous la douche",
+   "Dans le garage"
+  ],
+  "explFaux": [
+   "On n’y met pas les chaussettes.",
+   "Elles y seraient mouillées.",
+   "Ce n’est pas la coutume."
+  ],
+  "orale": "Le Père Noël est censé passer par là.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-TRA-303",
+  "theme": "TH_NOE_TRA",
+  "ages": [
+   "PREADO"
+  ],
+  "difficulte": 1,
+  "question": "Avec quoi fabrique-t-on souvent de petites étoiles de Noël à l’école ?",
+  "bonne": "Du papier plié et découpé",
+  "faux": [
+   "Du béton",
+   "Du verre pilé",
+   "Du goudron"
+  ],
+  "explFaux": [
+   "Il est trop lourd.",
+   "Il serait dangereux.",
+   "Il sert aux routes."
+  ],
+  "orale": "Des ciseaux et un peu de colle suffisent.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-TRA-304",
+  "theme": "TH_NOE_TRA",
+  "ages": [
+   "PREADO"
+  ],
+  "difficulte": 1,
+  "question": "Quel objet compte les jours avec de petites fenêtres à ouvrir ?",
+  "bonne": "Le calendrier de l’Avent",
+  "faux": [
+   "L’almanach des marées",
+   "Le sablier",
+   "Le métronome"
+  ],
+  "explFaux": [
+   "Il indique les marées.",
+   "Il n’a pas de fenêtres.",
+   "Il donne le tempo."
+  ],
+  "orale": "On y trouve souvent un chocolat.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-TRA-305",
+  "theme": "TH_NOE_TRA",
+  "ages": [
+   "ADO"
+  ],
+  "difficulte": 2,
+  "question": "Quels animaux entourent traditionnellement l’Enfant Jésus dans la crèche ?",
+  "bonne": "L’âne et le bœuf",
+  "faux": [
+   "Le chat et le chien",
+   "Le lion et le tigre",
+   "La poule et le renard"
+  ],
+  "explFaux": [
+   "Ce ne sont pas eux.",
+   "Ils vivent dans la savane ou la jungle.",
+   "Ce couple n’y figure pas."
+  ],
+  "orale": "Les évangiles ne les citent pourtant pas.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-TRA-306",
+  "theme": "TH_NOE_TRA",
+  "ages": [
+   "ADO"
+  ],
+  "difficulte": 2,
+  "question": "Combien de bougies compte une couronne de l’Avent classique ?",
+  "bonne": "Quatre",
+  "faux": [
+   "Deux",
+   "Sept",
+   "Douze"
+  ],
+  "explFaux": [
+   "Il y a plus de dimanches.",
+   "C’est le chandelier d’une autre tradition.",
+   "C’est le nombre de mois ou d’apôtres."
+  ],
+  "orale": "Une par dimanche avant Noël.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-TRA-307",
+  "theme": "TH_NOE_TRA",
+  "ages": [
+   "ADO"
+  ],
+  "difficulte": 2,
+  "question": "Que met-on souvent aux fenêtres pour les décorer, en bombe ou au pochoir ?",
+  "bonne": "De la fausse neige",
+  "faux": [
+   "De la peinture de route",
+   "Du plâtre épais",
+   "De la cire à parquet"
+  ],
+  "explFaux": [
+   "Elle sert à la chaussée.",
+   "Il ne se vaporise pas ainsi.",
+   "Elle sert au sol."
+  ],
+  "orale": "Elle s’enlève avec un chiffon humide.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-TRA-308",
+  "theme": "TH_NOE_TRA",
+  "ages": [
+   "JEUNAD"
+  ],
+  "difficulte": 2,
+  "question": "Combien y a-t-il de dimanches dans l’Avent ?",
+  "bonne": "Quatre",
+  "faux": [
+   "Deux",
+   "Trois",
+   "Six"
+  ],
+  "explFaux": [
+   "Il y en a davantage.",
+   "Il en manque un.",
+   "C’est l’usage du rite ambrosien, pas l’usage romain."
+  ],
+  "orale": "Le premier tombe entre le 27 novembre et le 3 décembre.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-TRA-309",
+  "theme": "TH_NOE_TRA",
+  "ages": [
+   "JEUNAD"
+  ],
+  "difficulte": 2,
+  "question": "Dans quel évangile, avec Matthieu, trouve-t-on le récit de la naissance de Jésus ?",
+  "bonne": "Luc",
+  "faux": [
+   "Marc",
+   "Jean",
+   "Thomas"
+  ],
+  "explFaux": [
+   "Il commence au baptême.",
+   "Il commence par le Verbe, sans récit de naissance.",
+   "C’est un texte non retenu dans le canon."
+  ],
+  "orale": "Luc raconte la visite des bergers.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-TRA-310",
+  "theme": "TH_NOE_TRA",
+  "ages": [
+   "JEUNAD"
+  ],
+  "difficulte": 2,
+  "question": "Selon le récit, où les bergers apprennent-ils la naissance ?",
+  "bonne": "Dans les champs, par un ange",
+  "faux": [
+   "Au marché, par un soldat",
+   "Au temple, par un prêtre",
+   "Au port, par un pêcheur"
+  ],
+  "explFaux": [
+   "Il n’y a pas de soldat messager.",
+   "Ce n’est pas le récit.",
+   "Il n’y a pas de port."
+  ],
+  "orale": "C’est dans l’évangile de Luc.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-TRA-311",
+  "theme": "TH_NOE_TRA",
+  "ages": [
+   "JEUNAD"
+  ],
+  "difficulte": 2,
+  "question": "Que signifie le mot « Avent » ?",
+  "bonne": "La venue",
+  "faux": [
+   "L’attente du printemps",
+   "La neige",
+   "Le partage du pain"
+  ],
+  "explFaux": [
+   "Ce n’est pas le sens.",
+   "Ce n’est pas l’étymologie.",
+   "Ce n’est pas cela."
+  ],
+  "orale": "Du latin adventus.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-TRA-312",
+  "theme": "TH_NOE_TRA",
+  "ages": [
+   "ADU"
+  ],
+  "difficulte": 3,
+  "question": "Quelle petite ville de Saxe a donné son nom aux étoiles de l’Avent des frères moraves ?",
+  "bonne": "Herrnhut",
+  "faux": [
+   "Meissen",
+   "Pirna",
+   "Görlitz"
+  ],
+  "explFaux": [
+   "Elle est connue pour sa porcelaine.",
+   "Les étoiles ne portent pas son nom.",
+   "Ni le sien."
+  ],
+  "orale": "La communauté morave les y a popularisées.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-TRA-313",
+  "theme": "TH_NOE_TRA",
+  "ages": [
+   "ADU"
+  ],
+  "difficulte": 2,
+  "question": "Quel pays d’Europe a vu naître les boules de sapin en verre soufflé à Lauscha ?",
+  "bonne": "L’Allemagne",
+  "faux": [
+   "L’Espagne",
+   "La Suède",
+   "La Grèce"
+  ],
+  "explFaux": [
+   "Lauscha n’y est pas.",
+   "Ni là.",
+   "Ni là non plus."
+  ],
+  "orale": "Lauscha est en Thuringe.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-TRA-314",
+  "theme": "TH_NOE_TRA",
+  "ages": [
+   "ADU"
+  ],
+  "difficulte": 2,
+  "question": "Quel village verrier de Moselle est lié à la légende de la boule de Noël de 1858 ?",
+  "bonne": "Meisenthal",
+  "faux": [
+   "Baccarat",
+   "Daum",
+   "Saint-Louis-lès-Bitche"
+  ],
+  "explFaux": [
+   "Elle est en Meurthe-et-Moselle, célèbre pour le cristal.",
+   "C’est le nom d’une manufacture de Nancy.",
+   "Ce n’est pas le village de la légende."
+  ],
+  "orale": "La sécheresse aurait privé le sapin de pommes.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-TRA-315",
+  "theme": "TH_NOE_TRA",
+  "ages": [
+   "ADU"
+  ],
+  "difficulte": 3,
+  "question": "Quel inventeur associé à Edison a présenté un sapin à lumières électriques en 1882 ?",
+  "bonne": "Edward Johnson",
+  "faux": [
+   "Nikola Tesla",
+   "Graham Bell",
+   "George Westinghouse"
+  ],
+  "explFaux": [
+   "Il n’est pas connu pour cela.",
+   "Il a inventé le téléphone.",
+   "Il a défendu le courant alternatif."
+  ],
+  "orale": "Son sapin portait des ampoules colorées.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-TRA-316",
+  "theme": "TH_NOE_TRA",
+  "ages": [
+   "ADU"
+  ],
+  "difficulte": 2,
+  "question": "Comment appelle-t-on le troisième dimanche de l’Avent ?",
+  "bonne": "Gaudete",
+  "faux": [
+   "Laetare",
+   "Quasimodo",
+   "Rameaux"
+  ],
+  "explFaux": [
+   "C’est un dimanche de Carême.",
+   "Il suit Pâques.",
+   "Il précède Pâques."
+  ],
+  "orale": "Le rose peut alors remplacer le violet.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-TRA-317",
+  "theme": "TH_NOE_TRA",
+  "ages": [
+   "ADU"
+  ],
+  "difficulte": 2,
+  "question": "En quelle année Coca-Cola confie-t-il à Haddon Sundblom ses publicités avec le Père Noël ?",
+  "bonne": "1931",
+  "faux": [
+   "1901",
+   "1958",
+   "1975"
+  ],
+  "explFaux": [
+   "C’est trop tôt.",
+   "C’est bien après le début.",
+   "C’est beaucoup trop tard."
+  ],
+  "orale": "Le Père Noël en rouge existait déjà avant.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-TRA-318",
+  "theme": "TH_NOE_TRA",
+  "ages": [
+   "SEN"
+  ],
+  "difficulte": 3,
+  "question": "Quelle couleur liturgique est utilisée à la messe de Noël ?",
+  "bonne": "Le blanc",
+  "faux": [
+   "Le violet",
+   "Le vert",
+   "Le noir"
+  ],
+  "explFaux": [
+   "Il est pour l’Avent.",
+   "C’est le temps ordinaire.",
+   "Il n’est pas utilisé à cette fête."
+  ],
+  "orale": "Le doré est aussi admis.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-TRA-319",
+  "theme": "TH_NOE_TRA",
+  "ages": [
+   "SEN"
+  ],
+  "difficulte": 2,
+  "question": "Quel nom porte en anglais le tube surprise que l’on tire à deux à table ?",
+  "bonne": "Christmas cracker",
+  "faux": [
+   "Christmas stocking",
+   "Christmas pudding",
+   "Christmas carol"
+  ],
+  "explFaux": [
+   "C’est la chaussette.",
+   "C’est un dessert.",
+   "C’est un chant."
+  ],
+  "orale": "Tom Smith, confiseur londonien, l’a popularisé au XIXe siècle.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-TRA-320",
+  "theme": "TH_NOE_TRA",
+  "ages": [
+   "SEN"
+  ],
+  "difficulte": 2,
+  "question": "Quel anthropologue a écrit « Le Père Noël supplicié » ?",
+  "bonne": "Claude Lévi-Strauss",
+  "faux": [
+   "Marcel Mauss",
+   "Émile Durkheim",
+   "Pierre Bourdieu"
+  ],
+  "explFaux": [
+   "Il a écrit sur le don.",
+   "Il est sociologue d’avant.",
+   "Il a écrit sur d’autres sujets."
+  ],
+  "orale": "L’article paraît en 1952.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-MON-301",
+  "theme": "TH_NOE_MON",
+  "ages": [
+   "ENF"
+  ],
+  "difficulte": 1,
+  "question": "Quel continent presque entièrement gelé entoure le pôle Sud ?",
+  "bonne": "L’Antarctique",
+  "faux": [
+   "L’Arctique",
+   "L’Afrique",
+   "L’Océanie"
+  ],
+  "explFaux": [
+   "C’est un océan au pôle Nord.",
+   "Elle est surtout chaude.",
+   "Elle est surtout tempérée ou chaude."
+  ],
+  "orale": "Des scientifiques y fêtent Noël en plein été.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-MON-302",
+  "theme": "TH_NOE_MON",
+  "ages": [
+   "ENF"
+  ],
+  "difficulte": 1,
+  "question": "Quel pays nordique dit « God Jul » pour Joyeux Noël, avec le drapeau bleu à croix jaune ?",
+  "bonne": "La Suède",
+  "faux": [
+   "La Finlande",
+   "L’Islande",
+   "Le Danemark"
+  ],
+  "explFaux": [
+   "Son drapeau est blanc à croix bleue.",
+   "Son drapeau est bleu à croix rouge et blanche.",
+   "Son drapeau est rouge à croix blanche."
+  ],
+  "orale": "La formule existe aussi en norvégien.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-MON-303",
+  "theme": "TH_NOE_MON",
+  "ages": [
+   "PREADO"
+  ],
+  "difficulte": 1,
+  "question": "Quel pays au drapeau à feuille d’érable fête Noël souvent sous la neige ?",
+  "bonne": "Le Canada",
+  "faux": [
+   "Le Brésil",
+   "L’Égypte",
+   "L’Indonésie"
+  ],
+  "explFaux": [
+   "Il y fait chaud.",
+   "La neige y est rare.",
+   "C’est un pays tropical."
+  ],
+  "orale": "La feuille d’érable est son emblème.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-MON-304",
+  "theme": "TH_NOE_MON",
+  "ages": [
+   "PREADO"
+  ],
+  "difficulte": 1,
+  "question": "En Chine, quel fruit offre-t-on parfois la veille de Noël à cause d’un jeu de mots ?",
+  "bonne": "La pomme",
+  "faux": [
+   "La banane",
+   "Le kiwi",
+   "La mangue"
+  ],
+  "explFaux": [
+   "Son nom ne crée pas ce jeu.",
+   "Ni le sien.",
+   "Ni celui-ci."
+  ],
+  "orale": "Pomme évoque « paix » en mandarin.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-MON-305",
+  "theme": "TH_NOE_MON",
+  "ages": [
+   "ADO"
+  ],
+  "difficulte": 2,
+  "question": "En Islande, que reçoit dans sa chaussure un enfant pas sage ?",
+  "bonne": "Une pomme de terre",
+  "faux": [
+   "Un diamant",
+   "Un poney",
+   "Un livre d’or"
+  ],
+  "explFaux": [
+   "Ce n’est pas une punition.",
+   "Il ne tiendrait pas dans la chaussure.",
+   "Ce n’est pas l’usage."
+  ],
+  "orale": "La chaussure est posée à la fenêtre.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-MON-306",
+  "theme": "TH_NOE_MON",
+  "ages": [
+   "ADO"
+  ],
+  "difficulte": 2,
+  "question": "Au Japon, quelle chaîne de restauration rapide est associée au repas de Noël ?",
+  "bonne": "KFC",
+  "faux": [
+   "McDonald’s",
+   "Subway",
+   "Pizza Hut"
+  ],
+  "explFaux": [
+   "Elle n’est pas la tradition célèbre.",
+   "Ni elle.",
+   "Ni elle non plus."
+  ],
+  "orale": "La campagne date des années 1970.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-MON-307",
+  "theme": "TH_NOE_MON",
+  "ages": [
+   "ADO"
+  ],
+  "difficulte": 2,
+  "question": "Quelle ville d’Allemagne accueille le Striezelmarkt, l’un des plus anciens marchés ?",
+  "bonne": "Dresde",
+  "faux": [
+   "Leipzig",
+   "Stuttgart",
+   "Aix-la-Chapelle"
+  ],
+  "explFaux": [
+   "Son marché porte un autre nom.",
+   "Ni le sien.",
+   "Ni celui-ci."
+  ],
+  "orale": "Il est attesté dès 1434.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-MON-308",
+  "theme": "TH_NOE_MON",
+  "ages": [
+   "JEUNAD"
+  ],
+  "difficulte": 2,
+  "question": "Quel marché de Noël de Vienne est installé devant l’hôtel de ville ?",
+  "bonne": "Celui de la Rathausplatz",
+  "faux": [
+   "Celui du Prater",
+   "Celui de la gare de Lyon",
+   "Celui de Trafalgar"
+  ],
+  "explFaux": [
+   "C’est un parc d’attractions.",
+   "Elle est à Paris.",
+   "C’est à Londres."
+  ],
+  "orale": "Rathaus signifie hôtel de ville.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-MON-309",
+  "theme": "TH_NOE_MON",
+  "ages": [
+   "JEUNAD"
+  ],
+  "difficulte": 2,
+  "question": "En Suède, que représentent les « julbockar » en paille ?",
+  "bonne": "Des boucs",
+  "faux": [
+   "Des chouettes",
+   "Des baleines",
+   "Des ours"
+  ],
+  "explFaux": [
+   "Ce n’est pas l’animal.",
+   "Ce n’est pas cela.",
+   "Ni celui-ci."
+  ],
+  "orale": "La ville de Gävle en dresse un géant.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-MON-310",
+  "theme": "TH_NOE_MON",
+  "ages": [
+   "JEUNAD"
+  ],
+  "difficulte": 2,
+  "question": "Quelle ville suédoise est célèbre pour son bouc géant, parfois incendié ?",
+  "bonne": "Gävle",
+  "faux": [
+   "Uppsala",
+   "Malmö",
+   "Göteborg"
+  ],
+  "explFaux": [
+   "Elle n’a pas cette tradition célèbre.",
+   "Ni elle.",
+   "Ni elle non plus."
+  ],
+  "orale": "La tradition date de 1966.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-MON-311",
+  "theme": "TH_NOE_MON",
+  "ages": [
+   "JEUNAD"
+  ],
+  "difficulte": 2,
+  "question": "En Catalogne, quel petit personnage accroupi place-t-on discrètement dans la crèche ?",
+  "bonne": "Le caganer",
+  "faux": [
+   "Le ravi",
+   "Le meunier",
+   "Le tambourinaire"
+  ],
+  "explFaux": [
+   "C’est un santon provençal émerveillé.",
+   "Il porte des sacs.",
+   "Il joue de la musique."
+  ],
+  "orale": "Il est censé porter bonheur et fertilité.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-MON-312",
+  "theme": "TH_NOE_MON",
+  "ages": [
+   "ADU"
+  ],
+  "difficulte": 3,
+  "question": "En Italie, quel art de la crèche est célèbre dans la rue San Gregorio Armeno ?",
+  "bonne": "À Naples",
+  "faux": [
+   "À Milan",
+   "À Turin",
+   "À Venise"
+  ],
+  "explFaux": [
+   "La rue n’y est pas.",
+   "Ni là.",
+   "Ni là non plus."
+  ],
+  "orale": "Les artisans y ajoutent même des célébrités.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-MON-313",
+  "theme": "TH_NOE_MON",
+  "ages": [
+   "ADU"
+  ],
+  "difficulte": 2,
+  "question": "Aux Pays-Bas, comment s’appellent les biscuits épicés de la Saint-Nicolas ?",
+  "bonne": "Les speculaas",
+  "faux": [
+   "Les madeleines",
+   "Les financiers",
+   "Les canelés"
+  ],
+  "explFaux": [
+   "Elles sont lorraines.",
+   "Ils sont parisiens.",
+   "Ils sont bordelais."
+  ],
+  "orale": "Les pepernoten sont aussi distribués.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-MON-314",
+  "theme": "TH_NOE_MON",
+  "ages": [
+   "ADU"
+  ],
+  "difficulte": 2,
+  "question": "En Russie soviétique, à quelle fête le sapin et le Père Gel ont-ils été principalement rattachés ?",
+  "bonne": "Le Nouvel An",
+  "faux": [
+   "La fête du travail",
+   "Pâques",
+   "La fête des moissons"
+  ],
+  "explFaux": [
+   "Elle a lieu le 1er mai.",
+   "C’est une fête religieuse.",
+   "Elle a lieu en été."
+  ],
+  "orale": "La coutume reste très vivante.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-MON-315",
+  "theme": "TH_NOE_MON",
+  "ages": [
+   "ADU"
+  ],
+  "difficulte": 3,
+  "question": "Dans quel pays la fête de Junkanoo défile-t-elle en costumes le 26 décembre ?",
+  "bonne": "Aux Bahamas",
+  "faux": [
+   "En Norvège",
+   "Au Népal",
+   "En Autriche"
+  ],
+  "explFaux": [
+   "Ce n’est pas sa tradition.",
+   "Ni la sienne.",
+   "Ni celle-ci."
+  ],
+  "orale": "Les costumes sont faits de papier découpé.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-MON-316",
+  "theme": "TH_NOE_MON",
+  "ages": [
+   "ADU"
+  ],
+  "difficulte": 2,
+  "question": "En Inde, dans quelle région à forte présence chrétienne Noël est-il très festif ?",
+  "bonne": "À Goa",
+  "faux": [
+   "Au Ladakh",
+   "Au Rajasthan",
+   "Au Cachemire"
+  ],
+  "explFaux": [
+   "Elle est surtout bouddhiste et musulmane.",
+   "Elle est surtout hindoue.",
+   "Elle est surtout musulmane."
+  ],
+  "orale": "L’héritage portugais y est fort.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-MON-317",
+  "theme": "TH_NOE_MON",
+  "ages": [
+   "ADU"
+  ],
+  "difficulte": 2,
+  "question": "Au Mexique, comment s’appellent les lanternes de sacs en papier avec une bougie ?",
+  "bonne": "Les luminarias ou farolitos",
+  "faux": [
+   "Les parols",
+   "Les diyas",
+   "Les julbockar"
+  ],
+  "explFaux": [
+   "Ils sont philippins.",
+   "Elles sont indiennes.",
+   "Ce sont des boucs suédois."
+  ],
+  "orale": "On les aligne aussi au Nouveau-Mexique.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-MON-318",
+  "theme": "TH_NOE_MON",
+  "ages": [
+   "SEN"
+  ],
+  "difficulte": 3,
+  "question": "Quel empereur fit bâtir la première basilique de la Nativité ?",
+  "bonne": "Constantin",
+  "faux": [
+   "Justinien",
+   "Charlemagne",
+   "Hadrien"
+  ],
+  "explFaux": [
+   "Il l’a reconstruite au VIe siècle.",
+   "Il est bien plus tardif.",
+   "Il est antérieur et païen."
+  ],
+  "orale": "Sa mère Hélène y est associée.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-MON-319",
+  "theme": "TH_NOE_MON",
+  "ages": [
+   "SEN"
+  ],
+  "difficulte": 2,
+  "question": "Quelle île du Pacifique, au nom de fête, appartient aux Kiribati ?",
+  "bonne": "Kiritimati",
+  "faux": [
+   "Rapa Nui",
+   "Bora-Bora",
+   "Guam"
+  ],
+  "explFaux": [
+   "C’est l’île de Pâques.",
+   "Elle est en Polynésie française.",
+   "C’est un territoire américain."
+  ],
+  "orale": "Kiritimati correspond à « Christmas » en gilbertin.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-MON-320",
+  "theme": "TH_NOE_MON",
+  "ages": [
+   "SEN"
+  ],
+  "difficulte": 2,
+  "question": "Quel navigateur passa Noël 1777 près de l’île qu’il baptisa Christmas Island ?",
+  "bonne": "James Cook",
+  "faux": [
+   "Magellan",
+   "Tasman",
+   "Bougainville"
+  ],
+  "explFaux": [
+   "Il est mort en 1521.",
+   "Il vivait au XVIIe siècle.",
+   "Il n’a pas nommé cette île ainsi."
+  ],
+  "orale": "C’est l’actuelle Kiritimati.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-REP-301",
+  "theme": "TH_NOE_REP",
+  "ages": [
+   "ENF"
+  ],
+  "difficulte": 1,
+  "question": "Quel fruit à coque casse-t-on avec un casse-noix ?",
+  "bonne": "La noix",
+  "faux": [
+   "La fraise",
+   "La clémentine",
+   "La banane"
+  ],
+  "explFaux": [
+   "Elle n’a pas de coque.",
+   "Elle se pèle à la main.",
+   "Elle aussi."
+  ],
+  "orale": "Elle fait partie des mendiants.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-REP-302",
+  "theme": "TH_NOE_REP",
+  "ages": [
+   "ENF"
+  ],
+  "difficulte": 1,
+  "question": "Quelle boisson sans alcool pétille souvent pour les enfants à la fête ?",
+  "bonne": "Le jus de pomme pétillant",
+  "faux": [
+   "Le vin chaud",
+   "Le porto",
+   "Le cognac"
+  ],
+  "explFaux": [
+   "Il contient de l’alcool.",
+   "C’est un vin muté.",
+   "C’est une eau-de-vie."
+  ],
+  "orale": "Il imite la fête des grands.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-REP-303",
+  "theme": "TH_NOE_REP",
+  "ages": [
+   "PREADO"
+  ],
+  "difficulte": 1,
+  "question": "Que met-on souvent sur un toast de fête, rose et crémeux, à base d’œufs de poisson ?",
+  "bonne": "Le tarama",
+  "faux": [
+   "La confiture",
+   "Le miel",
+   "La compote"
+  ],
+  "explFaux": [
+   "Elle est sucrée.",
+   "Il est sucré.",
+   "Elle est aux fruits."
+  ],
+  "orale": "Sa couleur vive vient souvent d’un colorant.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-REP-304",
+  "theme": "TH_NOE_REP",
+  "ages": [
+   "PREADO"
+  ],
+  "difficulte": 1,
+  "question": "Quel chocolat fourré de ganache offre-t-on en boîte ?",
+  "bonne": "La truffe en chocolat",
+  "faux": [
+   "La meringue",
+   "Le macaron salé",
+   "Le cornichon"
+  ],
+  "explFaux": [
+   "Elle est à base de blanc d’œuf.",
+   "Il n’est pas au chocolat ici.",
+   "C’est un condiment."
+  ],
+  "orale": "Son nom vient de sa ressemblance avec le champignon.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-REP-305",
+  "theme": "TH_NOE_REP",
+  "ages": [
+   "ADO"
+  ],
+  "difficulte": 2,
+  "question": "Quels sont les quatre « mendiants » des treize desserts ?",
+  "bonne": "Figues, raisins secs, amandes et noix ou noisettes",
+  "faux": [
+   "Pommes, poires, prunes et pêches",
+   "Nougat, calisson, chocolat et dragée",
+   "Orange, citron, datte et kiwi"
+  ],
+  "explFaux": [
+   "Ce sont des fruits frais.",
+   "Ce sont des confiseries.",
+   "Ce ne sont pas eux."
+  ],
+  "orale": "Ils évoquent les robes des ordres mendiants.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-REP-306",
+  "theme": "TH_NOE_REP",
+  "ages": [
+   "ADO"
+  ],
+  "difficulte": 2,
+  "question": "Quelle poudre blanche saupoudre-t-on pour imiter la neige sur les gâteaux ?",
+  "bonne": "Le sucre glace",
+  "faux": [
+   "Le sel fin",
+   "La farine de maïs crue",
+   "Le bicarbonate"
+  ],
+  "explFaux": [
+   "Il serait salé.",
+   "Elle n’est pas sucrée ni agréable.",
+   "Il est amer."
+  ],
+  "orale": "Il est très finement moulu.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-REP-307",
+  "theme": "TH_NOE_REP",
+  "ages": [
+   "ADO"
+  ],
+  "difficulte": 2,
+  "question": "De quelle partie de la vanille tire-t-on les graines parfumées ?",
+  "bonne": "La gousse",
+  "faux": [
+   "La feuille",
+   "La racine",
+   "L’écorce"
+  ],
+  "explFaux": [
+   "Elle n’est pas utilisée ainsi.",
+   "Ni elle.",
+   "C’est plutôt la cannelle."
+  ],
+  "orale": "La vanille est une orchidée.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-REP-308",
+  "theme": "TH_NOE_REP",
+  "ages": [
+   "JEUNAD"
+  ],
+  "difficulte": 2,
+  "question": "D’où vient la cannelle ?",
+  "bonne": "De l’écorce d’un arbre",
+  "faux": [
+   "D’une graine de fleur",
+   "D’une racine",
+   "D’un champignon"
+  ],
+  "explFaux": [
+   "Ce n’est pas une graine.",
+   "C’est plutôt le gingembre pour le rhizome.",
+   "Ce n’est pas un champignon."
+  ],
+  "orale": "Elle parfume le vin chaud.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-REP-309",
+  "theme": "TH_NOE_REP",
+  "ages": [
+   "JEUNAD"
+  ],
+  "difficulte": 2,
+  "question": "Quelle épice en forme de clou est un bouton floral séché ?",
+  "bonne": "Le clou de girofle",
+  "faux": [
+   "La noix de muscade",
+   "La cardamome",
+   "L’anis étoilé"
+  ],
+  "explFaux": [
+   "C’est une graine.",
+   "Ce sont des capsules.",
+   "C’est un fruit."
+  ],
+  "orale": "On le pique souvent dans une orange.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-REP-310",
+  "theme": "TH_NOE_REP",
+  "ages": [
+   "JEUNAD"
+  ],
+  "difficulte": 2,
+  "question": "Quel procédé rend le chocolat brillant et cassant ?",
+  "bonne": "Le tempérage",
+  "faux": [
+   "La fermentation",
+   "La torréfaction",
+   "Le conchage"
+  ],
+  "explFaux": [
+   "Elle agit sur les fèves.",
+   "Elle grille les fèves.",
+   "Il affine la texture par brassage."
+  ],
+  "orale": "On contrôle les températures du beurre de cacao.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-REP-311",
+  "theme": "TH_NOE_REP",
+  "ages": [
+   "JEUNAD"
+  ],
+  "difficulte": 2,
+  "question": "Quelle confiserie est une amande enrobée de sucre dur ?",
+  "bonne": "La dragée",
+  "faux": [
+   "Le calisson",
+   "La guimauve",
+   "Le caramel"
+  ],
+  "explFaux": [
+   "Il est à base de melon confit.",
+   "Elle n’a pas d’amande.",
+   "Il est mou ou dur sans amande par défaut."
+  ],
+  "orale": "Verdun en est une ville réputée.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-REP-312",
+  "theme": "TH_NOE_REP",
+  "ages": [
+   "ADU"
+  ],
+  "difficulte": 3,
+  "question": "De quelle région vient la volaille « de Bresse », reine des tables de fête ?",
+  "bonne": "La Bresse, entre Ain, Saône-et-Loire et Jura",
+  "faux": [
+   "La Beauce",
+   "La Camargue",
+   "La Sologne"
+  ],
+  "explFaux": [
+   "C’est une plaine à blé.",
+   "Elle est connue pour le riz et les taureaux.",
+   "Elle est connue pour le gibier."
+  ],
+  "orale": "Ses pattes bleues la distinguent.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-REP-313",
+  "theme": "TH_NOE_REP",
+  "ages": [
+   "ADU"
+  ],
+  "difficulte": 2,
+  "question": "Qu’est-ce qu’un chapon ?",
+  "bonne": "Un coq castré et engraissé",
+  "faux": [
+   "Une jeune dinde",
+   "Une oie sauvage",
+   "Un canard de Barbarie"
+  ],
+  "explFaux": [
+   "Ce n’est pas une dinde.",
+   "Ce n’est pas une oie.",
+   "Ce n’est pas un canard."
+  ],
+  "orale": "Sa chair est très moelleuse.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-REP-314",
+  "theme": "TH_NOE_REP",
+  "ages": [
+   "ADU"
+  ],
+  "difficulte": 2,
+  "question": "Quelle farce de fête contient souvent des bolets très parfumés ?",
+  "bonne": "Une farce aux cèpes",
+  "faux": [
+   "Une farce aux algues",
+   "Une farce aux radis",
+   "Une farce au concombre"
+  ],
+  "explFaux": [
+   "Elles ne sont pas des champignons.",
+   "Ce n’est pas un champignon.",
+   "Ce n’est pas un champignon non plus."
+  ],
+  "orale": "Le cèpe est un bolet.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-REP-315",
+  "theme": "TH_NOE_REP",
+  "ages": [
+   "ADU"
+  ],
+  "difficulte": 3,
+  "question": "Quel vin doux du Portugal accompagne souvent desserts et fromages ?",
+  "bonne": "Le porto",
+  "faux": [
+   "Le xérès",
+   "Le marsala",
+   "Le tokaji"
+  ],
+  "explFaux": [
+   "Il est espagnol.",
+   "Il est sicilien.",
+   "Il est hongrois."
+  ],
+  "orale": "Il est produit dans la vallée du Douro.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-REP-316",
+  "theme": "TH_NOE_REP",
+  "ages": [
+   "ADU"
+  ],
+  "difficulte": 2,
+  "question": "Quelle boisson aux œufs, au lait et à la muscade est très américaine à Noël ?",
+  "bonne": "Le lait de poule, ou eggnog",
+  "faux": [
+   "La piña colada",
+   "La sangria",
+   "Le mojito"
+  ],
+  "explFaux": [
+   "Il est à l’ananas.",
+   "Elle est au vin et aux fruits.",
+   "Il est à la menthe."
+  ],
+  "orale": "Elle se boit avec ou sans rhum.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-REP-317",
+  "theme": "TH_NOE_REP",
+  "ages": [
+   "ADU"
+  ],
+  "difficulte": 2,
+  "question": "Quelle poudre fait lever de nombreux gâteaux ?",
+  "bonne": "La levure chimique",
+  "faux": [
+   "La gélatine",
+   "La fécule seule",
+   "Le sucre vanillé"
+  ],
+  "explFaux": [
+   "Elle gélifie.",
+   "Elle épaissit.",
+   "Il parfume."
+  ],
+  "orale": "Elle libère du gaz à la cuisson.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-REP-318",
+  "theme": "TH_NOE_REP",
+  "ages": [
+   "SEN"
+  ],
+  "difficulte": 3,
+  "question": "Quel dessert à la meringue est prisé à Noël en Australie et Nouvelle-Zélande ?",
+  "bonne": "La pavlova",
+  "faux": [
+   "La forêt-noire",
+   "Le strudel",
+   "La charlotte russe"
+  ],
+  "explFaux": [
+   "Elle vient d’Allemagne.",
+   "Il est autrichien.",
+   "Elle n’est pas la spécialité locale."
+  ],
+  "orale": "Elle porte le nom d’une danseuse.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-REP-319",
+  "theme": "TH_NOE_REP",
+  "ages": [
+   "SEN"
+  ],
+  "difficulte": 2,
+  "question": "Quel gâteau roulé, en anglais, désigne la bûche ?",
+  "bonne": "Yule log cake",
+  "faux": [
+   "Angel cake",
+   "Pound cake",
+   "Carrot cake"
+  ],
+  "explFaux": [
+   "C’est un gâteau très aérien.",
+   "C’est un quatre-quarts.",
+   "Il est aux carottes."
+  ],
+  "orale": "La forme imite la bûche brûlée autrefois.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-REP-320",
+  "theme": "TH_NOE_REP",
+  "ages": [
+   "SEN"
+  ],
+  "difficulte": 2,
+  "question": "Quelle spécialité de Sienne aux fruits confits et épices est dense et ancienne ?",
+  "bonne": "Le panforte",
+  "faux": [
+   "Le tiramisu",
+   "La panna cotta",
+   "Le cannolo"
+  ],
+  "explFaux": [
+   "Il est au café.",
+   "Elle est à la crème.",
+   "Il est sicilien."
+  ],
+  "orale": "Son nom signifie « pain fort ».",
+  "detail": ""
+ },
+ {
+  "id": "NOE-CHA-301",
+  "theme": "TH_NOE_CHA",
+  "ages": [
+   "ENF"
+  ],
+  "difficulte": 1,
+  "question": "Quel petit instrument métallique fait « gling gling » ?",
+  "bonne": "Le grelot",
+  "faux": [
+   "Le tambour",
+   "La contrebasse",
+   "Le tuba"
+  ],
+  "explFaux": [
+   "Il fait un son sourd.",
+   "Elle est à cordes.",
+   "C’est un gros cuivre."
+  ],
+  "orale": "On en met sur les attelages.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-CHA-302",
+  "theme": "TH_NOE_CHA",
+  "ages": [
+   "ENF"
+  ],
+  "difficulte": 1,
+  "question": "Qui dirige une chorale ?",
+  "bonne": "Le chef de chœur",
+  "faux": [
+   "Le chef de gare",
+   "Le chef de cuisine",
+   "Le chef d’escale"
+  ],
+  "explFaux": [
+   "Il travaille au chemin de fer.",
+   "Il dirige une cuisine.",
+   "Il travaille à l’aéroport."
+  ],
+  "orale": "Il donne le tempo avec ses gestes.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-CHA-303",
+  "theme": "TH_NOE_CHA",
+  "ages": [
+   "PREADO"
+  ],
+  "difficulte": 1,
+  "question": "Quel instrument à tuyaux accompagne souvent les chants à l’église ?",
+  "bonne": "L’orgue",
+  "faux": [
+   "La cornemuse",
+   "La flûte de pan",
+   "L’harmonica"
+  ],
+  "explFaux": [
+   "Elle a une poche d’air.",
+   "Elle n’est pas l’instrument d’église habituel.",
+   "C’est un petit instrument."
+  ],
+  "orale": "Il peut avoir des milliers de tuyaux.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-CHA-304",
+  "theme": "TH_NOE_CHA",
+  "ages": [
+   "PREADO"
+  ],
+  "difficulte": 1,
+  "question": "Quel petit soldat du chant joue « pa ra pa pam pam » ?",
+  "bonne": "Le petit tambour",
+  "faux": [
+   "Le petit trompettiste",
+   "Le petit violoniste",
+   "Le petit flûtiste"
+  ],
+  "explFaux": [
+   "Ce n’est pas ce son.",
+   "Ni celui-ci.",
+   "Ni celui-là."
+  ],
+  "orale": "La chanson est « L’Enfant au tambour ».",
+  "detail": ""
+ },
+ {
+  "id": "NOE-CHA-305",
+  "theme": "TH_NOE_CHA",
+  "ages": [
+   "ADO"
+  ],
+  "difficulte": 2,
+  "question": "Quelle chanson invite à laisser tomber la neige : « Let It … » ?",
+  "bonne": "Snow",
+  "faux": [
+   "Rain",
+   "Be",
+   "Go"
+  ],
+  "explFaux": [
+   "C’est la pluie.",
+   "C’est une chanson des Beatles.",
+   "C’est un titre de La Reine des neiges."
+  ],
+  "orale": "La chanson date de 1945.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-CHA-306",
+  "theme": "TH_NOE_CHA",
+  "ages": [
+   "ADO"
+  ],
+  "difficulte": 2,
+  "question": "Qui a écrit la musique de « Let It Snow! » avec des paroles de Sammy Cahn ?",
+  "bonne": "Jule Styne",
+  "faux": [
+   "Irving Berlin",
+   "Johnny Marks",
+   "Leroy Anderson"
+  ],
+  "explFaux": [
+   "Il a écrit « White Christmas ».",
+   "Il a écrit « Rudolph ».",
+   "Il a écrit « Sleigh Ride »."
+  ],
+  "orale": "La chanson fut écrite lors d’un été chaud.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-CHA-307",
+  "theme": "TH_NOE_CHA",
+  "ages": [
+   "ADO"
+  ],
+  "difficulte": 2,
+  "question": "Qui a composé « Sleigh Ride » ?",
+  "bonne": "Leroy Anderson",
+  "faux": [
+   "Aaron Copland",
+   "Glenn Miller",
+   "Duke Ellington"
+  ],
+  "explFaux": [
+   "Il n’en est pas l’auteur.",
+   "Il dirigeait un orchestre.",
+   "Il est un grand nom du jazz."
+  ],
+  "orale": "La version d’origine est instrumentale.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-CHA-308",
+  "theme": "TH_NOE_CHA",
+  "ages": [
+   "JEUNAD"
+  ],
+  "difficulte": 2,
+  "question": "Qui a écrit la chanson « Rudolph the Red-Nosed Reindeer » ?",
+  "bonne": "Johnny Marks",
+  "faux": [
+   "Robert May",
+   "Gene Autry",
+   "Sammy Cahn"
+  ],
+  "explFaux": [
+   "Il a créé le personnage, en livret.",
+   "Il en fut l’interprète célèbre.",
+   "Il a écrit d’autres paroles."
+  ],
+  "orale": "Marks était le beau-frère de Robert May.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-CHA-309",
+  "theme": "TH_NOE_CHA",
+  "ages": [
+   "JEUNAD"
+  ],
+  "difficulte": 2,
+  "question": "Pour quelle enseigne Robert May créa-t-il le renne Rudolph en 1939 ?",
+  "bonne": "Montgomery Ward",
+  "faux": [
+   "Macy’s",
+   "Sears",
+   "Woolworth"
+  ],
+  "explFaux": [
+   "Il n’y travaillait pas.",
+   "Ni là.",
+   "Ni là non plus."
+  ],
+  "orale": "C’était un livret offert aux clients.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-CHA-310",
+  "theme": "TH_NOE_CHA",
+  "ages": [
+   "JEUNAD"
+  ],
+  "difficulte": 2,
+  "question": "Qui chante « Blue Christmas » dans une version célèbre de 1957 ?",
+  "bonne": "Elvis Presley",
+  "faux": [
+   "Roy Orbison",
+   "Johnny Cash",
+   "Ray Charles"
+  ],
+  "explFaux": [
+   "Ce n’est pas sa version célèbre.",
+   "Ni la sienne.",
+   "Ni celle-ci."
+  ],
+  "orale": "La chanson existait avant lui.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-CHA-311",
+  "theme": "TH_NOE_CHA",
+  "ages": [
+   "JEUNAD"
+  ],
+  "difficulte": 2,
+  "question": "Qui a chanté « Run Rudolph Run » en 1958 ?",
+  "bonne": "Chuck Berry",
+  "faux": [
+   "Little Richard",
+   "Jerry Lee Lewis",
+   "Fats Domino"
+  ],
+  "explFaux": [
+   "Il n’en est pas l’interprète d’origine.",
+   "Ni lui.",
+   "Ni lui non plus."
+  ],
+  "orale": "Le riff rappelle ses grands titres.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-CHA-312",
+  "theme": "TH_NOE_CHA",
+  "ages": [
+   "ADU"
+  ],
+  "difficulte": 3,
+  "question": "Quel groupe californien a chanté « Little Saint Nick » ?",
+  "bonne": "The Beach Boys",
+  "faux": [
+   "The Eagles",
+   "The Doors",
+   "The Byrds"
+  ],
+  "explFaux": [
+   "Ce n’est pas leur titre.",
+   "Ni le leur.",
+   "Ni celui-ci."
+  ],
+  "orale": "Le traîneau y est traité comme un bolide.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-CHA-313",
+  "theme": "TH_NOE_CHA",
+  "ages": [
+   "ADU"
+  ],
+  "difficulte": 2,
+  "question": "Qui chante « Step into Christmas » (1973) ?",
+  "bonne": "Elton John",
+  "faux": [
+   "David Bowie",
+   "Rod Stewart",
+   "Cat Stevens"
+  ],
+  "explFaux": [
+   "Il a chanté avec Bing Crosby un autre titre.",
+   "Ce n’est pas lui.",
+   "Ni lui."
+  ],
+  "orale": "La chanson a un son très années 1970.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-CHA-314",
+  "theme": "TH_NOE_CHA",
+  "ages": [
+   "ADU"
+  ],
+  "difficulte": 2,
+  "question": "Avec qui David Bowie a-t-il chanté « Peace on Earth / Little Drummer Boy » ?",
+  "bonne": "Bing Crosby",
+  "faux": [
+   "Frank Sinatra",
+   "Freddie Mercury",
+   "Tom Jones"
+  ],
+  "explFaux": [
+   "Ce n’est pas lui.",
+   "Il a chanté « Under Pressure ».",
+   "Ni lui."
+  ],
+  "orale": "L’enregistrement date de 1977.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-CHA-315",
+  "theme": "TH_NOE_CHA",
+  "ages": [
+   "ADU"
+  ],
+  "difficulte": 3,
+  "question": "Qui a chanté « 2000 Miles », souvent diffusé à Noël ?",
+  "bonne": "The Pretenders",
+  "faux": [
+   "Blondie",
+   "The Cure",
+   "Eurythmics"
+  ],
+  "explFaux": [
+   "Ce n’est pas leur titre.",
+   "Ni le leur.",
+   "Ni celui-ci."
+  ],
+  "orale": "Chrissie Hynde en est la voix.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-CHA-316",
+  "theme": "TH_NOE_CHA",
+  "ages": [
+   "ADU"
+  ],
+  "difficulte": 2,
+  "question": "Quel groupe suédois a chanté « Happy New Year », diffusé en fin d’année ?",
+  "bonne": "ABBA",
+  "faux": [
+   "Roxette",
+   "Europe",
+   "Ace of Base"
+  ],
+  "explFaux": [
+   "Ce n’est pas leur titre.",
+   "Ni le leur.",
+   "Ni celui-ci."
+  ],
+  "orale": "La chanson paraît en 1980.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-CHA-317",
+  "theme": "TH_NOE_CHA",
+  "ages": [
+   "ADU"
+  ],
+  "difficulte": 2,
+  "question": "Quel est le titre français habituel de « White Christmas » ?",
+  "bonne": "Noël blanc",
+  "faux": [
+   "Douce France",
+   "La Mer",
+   "Les Feuilles mortes"
+  ],
+  "explFaux": [
+   "C’est une chanson de Trenet.",
+   "C’en est une aussi.",
+   "C’est de Prévert et Kosma."
+  ],
+  "orale": "Le titre traduit directement l’idée.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-CHA-318",
+  "theme": "TH_NOE_CHA",
+  "ages": [
+   "SEN"
+  ],
+  "difficulte": 3,
+  "question": "Quel compositeur baroque français a écrit une « Messe de minuit pour Noël » ?",
+  "bonne": "Marc-Antoine Charpentier",
+  "faux": [
+   "Jean-Philippe Rameau",
+   "Jean-Baptiste Lully",
+   "François Couperin"
+  ],
+  "explFaux": [
+   "Il est connu pour ses opéras.",
+   "Il est au service du roi pour la scène.",
+   "Il est connu pour le clavecin."
+  ],
+  "orale": "Elle reprend des airs de noëls populaires.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-CHA-319",
+  "theme": "TH_NOE_CHA",
+  "ages": [
+   "SEN"
+  ],
+  "difficulte": 2,
+  "question": "Qui a mis en musique « In the Bleak Midwinter » dans la version hymnique célèbre de 1906 ?",
+  "bonne": "Gustav Holst",
+  "faux": [
+   "Ralph Vaughan Williams",
+   "John Rutter",
+   "William Walton"
+  ],
+  "explFaux": [
+   "Il n’est pas l’auteur de cette mélodie.",
+   "Il est plus tardif.",
+   "Il n’en est pas l’auteur."
+  ],
+  "orale": "Le poème est de Christina Rossetti.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-CHA-320",
+  "theme": "TH_NOE_CHA",
+  "ages": [
+   "SEN"
+  ],
+  "difficulte": 2,
+  "question": "Quel chant anglais évoque un roi de Bohême sorti le jour de la Saint-Étienne ?",
+  "bonne": "Good King Wenceslas",
+  "faux": [
+   "God Rest Ye Merry",
+   "Ding Dong Merrily",
+   "I Saw Three Ships"
+  ],
+  "explFaux": [
+   "Il commence autrement.",
+   "Il célèbre les cloches.",
+   "Il parle de navires."
+  ],
+  "orale": "Saint Étienne est fêté le 26 décembre.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-FIL-301",
+  "theme": "TH_NOE_FIL",
+  "ages": [
+   "ENF"
+  ],
+  "difficulte": 1,
+  "question": "Quel film d’animation met en scène une fillette, Anna, partie chercher sa sœur dans la neige ?",
+  "bonne": "La Reine des neiges",
+  "faux": [
+   "Rebelle",
+   "Vaiana",
+   "Raiponce"
+  ],
+  "explFaux": [
+   "Elle se passe en Écosse.",
+   "Elle se passe sur l’océan.",
+   "Elle parle d’une tour."
+  ],
+  "orale": "Elsa s’est réfugiée dans son palais de glace.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-FIL-302",
+  "theme": "TH_NOE_FIL",
+  "ages": [
+   "ENF"
+  ],
+  "difficulte": 1,
+  "question": "Comment s’appelle le renne de Kristoff dans « La Reine des neiges » ?",
+  "bonne": "Sven",
+  "faux": [
+   "Rudolph",
+   "Bruno",
+   "Maximus"
+  ],
+  "explFaux": [
+   "C’est le renne au nez rouge.",
+   "Ce n’est pas son nom.",
+   "C’est le cheval de Raiponce."
+  ],
+  "orale": "Il adore les carottes.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-FIL-303",
+  "theme": "TH_NOE_FIL",
+  "ages": [
+   "PREADO"
+  ],
+  "difficulte": 1,
+  "question": "Dans « Les Cinq Légendes », quel personnage souffle la glace et la neige ?",
+  "bonne": "Jack Frost",
+  "faux": [
+   "Nord",
+   "Sable",
+   "Pitch"
+  ],
+  "explFaux": [
+   "C’est le Père Noël.",
+   "C’est le marchand de sable.",
+   "C’est le croque-mitaine."
+  ],
+  "orale": "Il porte un bâton.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-FIL-304",
+  "theme": "TH_NOE_FIL",
+  "ages": [
+   "PREADO"
+  ],
+  "difficulte": 1,
+  "question": "Dans « Maman, j’ai raté l’avion ! », quelle ville française la famille rejoint-elle ?",
+  "bonne": "Paris",
+  "faux": [
+   "Lyon",
+   "Nice",
+   "Marseille"
+  ],
+  "explFaux": [
+   "Ce n’est pas la destination.",
+   "Ni celle-ci.",
+   "Ni celle-là."
+  ],
+  "orale": "La mère traverse ensuite l’océan pour rentrer.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-FIL-305",
+  "theme": "TH_NOE_FIL",
+  "ages": [
+   "ADO"
+  ],
+  "difficulte": 2,
+  "question": "Qui compose la musique de « Maman, j’ai raté l’avion ! » ?",
+  "bonne": "John Williams",
+  "faux": [
+   "Hans Zimmer",
+   "Danny Elfman",
+   "Alan Silvestri"
+  ],
+  "explFaux": [
+   "Il n’en est pas l’auteur.",
+   "Il a fait Edward aux mains d’argent.",
+   "Il a fait Le Pôle Express."
+  ],
+  "orale": "Il a aussi signé Harry Potter.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-FIL-306",
+  "theme": "TH_NOE_FIL",
+  "ages": [
+   "ADO"
+  ],
+  "difficulte": 2,
+  "question": "Qui compose la musique de « L’Étrange Noël de monsieur Jack » ?",
+  "bonne": "Danny Elfman",
+  "faux": [
+   "John Williams",
+   "Howard Shore",
+   "James Horner"
+  ],
+  "explFaux": [
+   "Il n’en est pas l’auteur.",
+   "Il a fait Le Seigneur des anneaux.",
+   "Il a fait Titanic."
+  ],
+  "orale": "Elfman prête aussi sa voix chantée à Jack.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-FIL-307",
+  "theme": "TH_NOE_FIL",
+  "ages": [
+   "ADO"
+  ],
+  "difficulte": 2,
+  "question": "Quel studio a produit « Mission : Noël » avec Sony ?",
+  "bonne": "Aardman",
+  "faux": [
+   "Pixar",
+   "Ghibli",
+   "Illumination"
+  ],
+  "explFaux": [
+   "Il n’a pas produit ce film.",
+   "Il est japonais.",
+   "Il a créé les Minions."
+  ],
+  "orale": "Aardman est connu pour Wallace et Gromit.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-FIL-308",
+  "theme": "TH_NOE_FIL",
+  "ages": [
+   "JEUNAD"
+  ],
+  "difficulte": 2,
+  "question": "Qui prête sa voix anglaise au Grinch dans le film d’animation de 2018 ?",
+  "bonne": "Benedict Cumberbatch",
+  "faux": [
+   "Jim Carrey",
+   "Tom Hiddleston",
+   "Hugh Jackman"
+  ],
+  "explFaux": [
+   "Il a joué le Grinch en 2000.",
+   "Ce n’est pas lui.",
+   "Ni lui."
+  ],
+  "orale": "Le film est produit par Illumination.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-FIL-309",
+  "theme": "TH_NOE_FIL",
+  "ages": [
+   "JEUNAD"
+  ],
+  "difficulte": 2,
+  "question": "Dans « Super Noël » (1994), comment s’appelle le héros joué par Tim Allen ?",
+  "bonne": "Scott Calvin",
+  "faux": [
+   "Neil Miller",
+   "Bernard",
+   "Charlie"
+  ],
+  "explFaux": [
+   "C’est le beau-père.",
+   "C’est le chef des elfes.",
+   "C’est son fils."
+  ],
+  "orale": "Une clause l’oblige à remplacer le Père Noël.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-FIL-310",
+  "theme": "TH_NOE_FIL",
+  "ages": [
+   "JEUNAD"
+  ],
+  "difficulte": 2,
+  "question": "Dans « Elf », d’où vient Buddy avant d’arriver à New York ?",
+  "bonne": "Du pôle Nord",
+  "faux": [
+   "De Laponie suédoise",
+   "Du Canada",
+   "D’Alaska"
+  ],
+  "explFaux": [
+   "Le film ne le situe pas là.",
+   "Ni là.",
+   "Ni là non plus."
+  ],
+  "orale": "Il a été élevé par les lutins.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-FIL-311",
+  "theme": "TH_NOE_FIL",
+  "ages": [
+   "JEUNAD"
+  ],
+  "difficulte": 2,
+  "question": "Dans « The Holiday », quel acteur joue Graham ?",
+  "bonne": "Jude Law",
+  "faux": [
+   "Jack Black",
+   "Hugh Grant",
+   "Colin Firth"
+  ],
+  "explFaux": [
+   "Il joue Miles.",
+   "Il n’est pas dans ce film.",
+   "Ni lui."
+  ],
+  "orale": "Graham est le frère d’Iris.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-FIL-312",
+  "theme": "TH_NOE_FIL",
+  "ages": [
+   "ADU"
+  ],
+  "difficulte": 3,
+  "question": "Qui a écrit et réalisé « Love Actually » ?",
+  "bonne": "Richard Curtis",
+  "faux": [
+   "Roger Michell",
+   "Nancy Meyers",
+   "Stephen Frears"
+  ],
+  "explFaux": [
+   "Il a réalisé Coup de foudre à Notting Hill.",
+   "Elle a fait The Holiday.",
+   "Il n’en est pas l’auteur."
+  ],
+  "orale": "Il a aussi écrit Quatre mariages.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-FIL-313",
+  "theme": "TH_NOE_FIL",
+  "ages": [
+   "ADU"
+  ],
+  "difficulte": 2,
+  "question": "Dans « Le Journal de Bridget Jones », que porte Mark Darcy à la fête du Nouvel An ?",
+  "bonne": "Un pull avec un renne",
+  "faux": [
+   "Un kilt",
+   "Un costume de Père Noël",
+   "Une toge"
+  ],
+  "explFaux": [
+   "Il n’en porte pas.",
+   "Ce n’est pas la scène.",
+   "Ce n’est pas cela."
+  ],
+  "orale": "Le pull est un cadeau de sa mère.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-FIL-314",
+  "theme": "TH_NOE_FIL",
+  "ages": [
+   "ADU"
+  ],
+  "difficulte": 2,
+  "question": "Dans « La vie est belle » de Capra, comment s’appelle l’épouse de George ?",
+  "bonne": "Mary",
+  "faux": [
+   "Violet",
+   "Zuzu",
+   "Ruth"
+  ],
+  "explFaux": [
+   "C’est une autre femme de la ville.",
+   "C’est leur fille.",
+   "C’est un autre personnage."
+  ],
+  "orale": "Donna Reed tient le rôle.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-FIL-315",
+  "theme": "TH_NOE_FIL",
+  "ages": [
+   "ADU"
+  ],
+  "difficulte": 3,
+  "question": "Dans « Le Miracle de la 34e rue », pour quel grand magasin Kris Kringle travaille-t-il ?",
+  "bonne": "Macy’s",
+  "faux": [
+   "Harrods",
+   "Bloomingdale’s",
+   "Printemps"
+  ],
+  "explFaux": [
+   "Il est à Londres.",
+   "Ce n’est pas celui du film.",
+   "Il est à Paris."
+  ],
+  "orale": "Un procès doit dire s’il est le vrai Père Noël.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-FIL-316",
+  "theme": "TH_NOE_FIL",
+  "ages": [
+   "ADU"
+  ],
+  "difficulte": 2,
+  "question": "Quel acteur chante dans « Holiday Inn » (1942), où l’on découvre « White Christmas » ?",
+  "bonne": "Bing Crosby",
+  "faux": [
+   "Gene Kelly",
+   "Frank Sinatra",
+   "Dean Martin"
+  ],
+  "explFaux": [
+   "Il est surtout danseur et n’y joue pas.",
+   "Il n’en est pas.",
+   "Ni lui."
+  ],
+  "orale": "Fred Astaire partage l’affiche.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-FIL-317",
+  "theme": "TH_NOE_FIL",
+  "ages": [
+   "ADU"
+  ],
+  "difficulte": 2,
+  "question": "Quel film de 1954 porte le titre « Noël blanc » en français ?",
+  "bonne": "White Christmas",
+  "faux": [
+   "Holiday Inn",
+   "Meet Me in St. Louis",
+   "Easter Parade"
+  ],
+  "explFaux": [
+   "Il date de 1942.",
+   "Il date de 1944.",
+   "Il évoque Pâques."
+  ],
+  "orale": "Michael Curtiz le réalise.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-FIL-318",
+  "theme": "TH_NOE_FIL",
+  "ages": [
+   "SEN"
+  ],
+  "difficulte": 3,
+  "question": "Dans « Die Hard », quel est le métier de John McClane ?",
+  "bonne": "Policier",
+  "faux": [
+   "Pompier",
+   "Pilote",
+   "Avocat"
+  ],
+  "explFaux": [
+   "Ce n’est pas son métier.",
+   "Ni celui-ci.",
+   "Ni celui-là."
+  ],
+  "orale": "Il vient de New York voir sa femme.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-FIL-319",
+  "theme": "TH_NOE_FIL",
+  "ages": [
+   "SEN"
+  ],
+  "difficulte": 2,
+  "question": "Quel méchant Alan Rickman incarne-t-il dans « Piège de cristal » ?",
+  "bonne": "Hans Gruber",
+  "faux": [
+   "Karl Stromberg",
+   "Simon Gruber",
+   "Max Zorin"
+  ],
+  "explFaux": [
+   "C’est un méchant de James Bond.",
+   "C’est son frère dans le troisième film.",
+   "C’est un autre méchant de Bond."
+  ],
+  "orale": "Ce fut son premier grand rôle au cinéma.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-FIL-320",
+  "theme": "TH_NOE_FIL",
+  "ages": [
+   "SEN"
+  ],
+  "difficulte": 2,
+  "question": "Dans « Le père Noël est une ordure », en quoi Félix est-il déguisé ?",
+  "bonne": "En Père Noël",
+  "faux": [
+   "En lutin",
+   "En renne",
+   "En bonhomme de neige"
+  ],
+  "explFaux": [
+   "Ce n’est pas son costume.",
+   "Ni celui-ci.",
+   "Ni celui-là."
+  ],
+  "orale": "Gérard Jugnot tient le rôle.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-CON-301",
+  "theme": "TH_NOE_CON",
+  "ages": [
+   "ENF"
+  ],
+  "difficulte": 1,
+  "question": "Quelle créature de neige fond quand revient le printemps ?",
+  "bonne": "Le bonhomme de neige",
+  "faux": [
+   "Le dragon",
+   "Le phénix",
+   "Le troll"
+  ],
+  "explFaux": [
+   "Il crache du feu.",
+   "Il renaît de ses cendres.",
+   "Il craint plutôt le soleil selon les légendes."
+  ],
+  "orale": "La chaleur le transforme en flaque.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-CON-302",
+  "theme": "TH_NOE_CON",
+  "ages": [
+   "ENF"
+  ],
+  "difficulte": 1,
+  "question": "Où les contes placent-ils souvent la maison du Père Noël ?",
+  "bonne": "Au pôle Nord ou en Laponie",
+  "faux": [
+   "Au Sahara",
+   "En Amazonie",
+   "Sur un volcan"
+  ],
+  "explFaux": [
+   "Il y fait très chaud.",
+   "C’est une forêt tropicale.",
+   "La neige n’y tient pas ainsi."
+  ],
+  "orale": "Rovaniemi se présente comme sa ville.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-CON-303",
+  "theme": "TH_NOE_CON",
+  "ages": [
+   "PREADO"
+  ],
+  "difficulte": 1,
+  "question": "Comment s’appelle souvent l’épouse du Père Noël ?",
+  "bonne": "La Mère Noël",
+  "faux": [
+   "La Fée Clochette",
+   "La Reine des neiges",
+   "La Belle au bois"
+  ],
+  "explFaux": [
+   "Elle accompagne Peter Pan.",
+   "C’est un autre conte.",
+   "Elle dort cent ans."
+  ],
+  "orale": "Elle apparaît dans des récits du XIXe siècle.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-CON-304",
+  "theme": "TH_NOE_CON",
+  "ages": [
+   "PREADO"
+  ],
+  "difficulte": 1,
+  "question": "Que mange le Père Noël selon la coutume anglophone quand on lui laisse un en-cas ?",
+  "bonne": "Des biscuits",
+  "faux": [
+   "Des huîtres",
+   "De la choucroute",
+   "Des sardines"
+  ],
+  "explFaux": [
+   "Elles ne sont pas l’usage.",
+   "Ce n’est pas la coutume.",
+   "Ni celles-ci."
+  ],
+  "orale": "Un verre de lait les accompagne.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-CON-305",
+  "theme": "TH_NOE_CON",
+  "ages": [
+   "ADO"
+  ],
+  "difficulte": 2,
+  "question": "Dans la légende de saint Nicolas, que donne-t-il à un père pauvre pour ses filles ?",
+  "bonne": "De l’or pour leur dot",
+  "faux": [
+   "Un cheval",
+   "Un moulin",
+   "Des livres"
+  ],
+  "explFaux": [
+   "Ce n’est pas le récit.",
+   "Ni cela.",
+   "Ni cela non plus."
+  ],
+  "orale": "Ce geste inspire les cadeaux secrets.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-CON-306",
+  "theme": "TH_NOE_CON",
+  "ages": [
+   "ADO"
+  ],
+  "difficulte": 2,
+  "question": "Dans « La Petite Fille aux allumettes », quel soir se passe l’histoire ?",
+  "bonne": "Le soir du Nouvel An",
+  "faux": [
+   "Le soir de Pâques",
+   "La Saint-Jean",
+   "La Toussaint"
+  ],
+  "explFaux": [
+   "C’est au printemps.",
+   "C’est en été.",
+   "C’est en novembre."
+  ],
+  "orale": "Andersen publie ce conte en 1845.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-CON-307",
+  "theme": "TH_NOE_CON",
+  "ages": [
+   "ADO"
+  ],
+  "difficulte": 2,
+  "question": "Dans le conte de Dickens, quel esprit montre à Scrooge son enfance ?",
+  "bonne": "L’esprit des Noëls passés",
+  "faux": [
+   "L’esprit du Noël présent",
+   "L’esprit des Noëls à venir",
+   "Le spectre de Marley"
+  ],
+  "explFaux": [
+   "Il montre les fêtes du jour.",
+   "Il montre l’avenir sombre.",
+   "Il annonce les visites."
+  ],
+  "orale": "Scrooge y revoit sa jeunesse.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-CON-308",
+  "theme": "TH_NOE_CON",
+  "ages": [
+   "JEUNAD"
+  ],
+  "difficulte": 2,
+  "question": "Quel esprit est muet et encapuchonné dans « Un chant de Noël » ?",
+  "bonne": "L’esprit des Noëls à venir",
+  "faux": [
+   "L’esprit du Noël présent",
+   "L’esprit des Noëls passés",
+   "Marley"
+  ],
+  "explFaux": [
+   "Il est jovial et bavard.",
+   "Il ressemble à une flamme.",
+   "Il parle et porte des chaînes."
+  ],
+  "orale": "Il désigne la tombe de Scrooge.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-CON-309",
+  "theme": "TH_NOE_CON",
+  "ages": [
+   "JEUNAD"
+  ],
+  "difficulte": 2,
+  "question": "En quelle année Dickens a-t-il publié « Un chant de Noël » ?",
+  "bonne": "1843",
+  "faux": [
+   "1812",
+   "1870",
+   "1901"
+  ],
+  "explFaux": [
+   "C’est son année de naissance.",
+   "C’est l’année de sa mort.",
+   "Il était mort depuis longtemps."
+  ],
+  "orale": "Le livre fut un succès immédiat.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-CON-310",
+  "theme": "TH_NOE_CON",
+  "ages": [
+   "JEUNAD"
+  ],
+  "difficulte": 2,
+  "question": "Dans « Casse-Noisette », quel ennemi le héros doit-il vaincre ?",
+  "bonne": "Le Roi des souris",
+  "faux": [
+   "Le roi des trolls",
+   "Le dragon vert",
+   "Le loup"
+  ],
+  "explFaux": [
+   "Il n’est pas dans le conte.",
+   "Ni lui.",
+   "Ni lui non plus."
+  ],
+  "orale": "Chez Hoffmann, il a sept têtes.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-CON-311",
+  "theme": "TH_NOE_CON",
+  "ages": [
+   "JEUNAD"
+  ],
+  "difficulte": 2,
+  "question": "Qui offre le casse-noisette à la jeune héroïne du ballet ?",
+  "bonne": "Son parrain Drosselmeyer",
+  "faux": [
+   "Le Père Noël",
+   "Son professeur de danse",
+   "La Fée Dragée"
+  ],
+  "explFaux": [
+   "Il n’est pas dans le ballet.",
+   "Ce n’est pas un personnage clé.",
+   "Elle apparaît plus tard."
+  ],
+  "orale": "Il est horloger et un peu magicien.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-CON-312",
+  "theme": "TH_NOE_CON",
+  "ages": [
+   "ADU"
+  ],
+  "difficulte": 3,
+  "question": "Quel écrivain britannique a créé le personnage de Tiny Tim ?",
+  "bonne": "Charles Dickens",
+  "faux": [
+   "J. R. R. Tolkien",
+   "C. S. Lewis",
+   "Roald Dahl"
+  ],
+  "explFaux": [
+   "Il a écrit d’autres lettres de Noël.",
+   "Il a créé Narnia.",
+   "Il a créé Charlie."
+  ],
+  "orale": "L’enfant appartient à la famille Cratchit.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-CON-313",
+  "theme": "TH_NOE_CON",
+  "ages": [
+   "ADU"
+  ],
+  "difficulte": 2,
+  "question": "Dans les « Lettres » de Tolkien, quel animal est l’assistant du Père Noël ?",
+  "bonne": "Un ours polaire",
+  "faux": [
+   "Un pingouin",
+   "Un morse",
+   "Un renard roux"
+  ],
+  "explFaux": [
+   "Il n’est pas l’assistant principal.",
+   "Ni lui.",
+   "Ni lui non plus."
+  ],
+  "orale": "Ses maladresses provoquent des catastrophes.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-CON-314",
+  "theme": "TH_NOE_CON",
+  "ages": [
+   "ADU"
+  ],
+  "difficulte": 2,
+  "question": "Dans le folklore islandais, quel grand chat menace ceux sans vêtement neuf ?",
+  "bonne": "Le chat de Noël",
+  "faux": [
+   "Le chat du Cheshire",
+   "Le Chat botté",
+   "Grosminet"
+  ],
+  "explFaux": [
+   "Il est au pays des merveilles.",
+   "C’est un héros de Perrault.",
+   "C’est un personnage de dessin animé."
+  ],
+  "orale": "On l’appelle Jólakötturinn.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-CON-315",
+  "theme": "TH_NOE_CON",
+  "ages": [
+   "ADU"
+  ],
+  "difficulte": 3,
+  "question": "Quelle créature grecque espiègle apparaît, dit-on, pendant les douze jours ?",
+  "bonne": "Les kallikantzaroi",
+  "faux": [
+   "Les cyclopes",
+   "Les centaures",
+   "Les sirènes"
+  ],
+  "explFaux": [
+   "Ils sont forgerons ou bergers géants.",
+   "Ils sont mi-hommes mi-chevaux.",
+   "Elles chantent en mer."
+  ],
+  "orale": "L’Épiphanie les chasse sous terre.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-CON-316",
+  "theme": "TH_NOE_CON",
+  "ages": [
+   "ADU"
+  ],
+  "difficulte": 2,
+  "question": "En Allemagne, qui est Knecht Ruprecht ?",
+  "bonne": "Le compagnon de saint Nicolas",
+  "faux": [
+   "Un roi mage",
+   "Un marchand de sapins",
+   "Un chef des lutins polaires"
+  ],
+  "explFaux": [
+   "Il n’est pas un mage.",
+   "Ce n’est pas son rôle.",
+   "Il n’appartient pas à ce récit."
+  ],
+  "orale": "Il porte souvent un sac et une verge.",
+  "detail": ""
+ }
+];
+
+const Q2: QuestionTr[] = [
+ {
+  "id": "NOE-CON-317",
+  "theme": "TH_NOE_CON",
+  "ages": [
+   "ADU"
+  ],
+  "difficulte": 2,
+  "question": "Quelle légende dit que les animaux parlent à un moment précis ?",
+  "bonne": "La nuit de Noël à minuit",
+  "faux": [
+   "Le matin de Pâques",
+   "Le soir de la Saint-Jean à midi",
+   "Le jour de la Toussaint à l’aube"
+  ],
+  "explFaux": [
+   "Ce n’est pas la croyance citée.",
+   "Ni celle-ci.",
+   "Ni celle-là."
+  ],
+  "orale": "La croyance est répandue dans les campagnes d’Europe.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-CON-318",
+  "theme": "TH_NOE_CON",
+  "ages": [
+   "SEN"
+  ],
+  "difficulte": 3,
+  "question": "Que raconte une légende bretonne sur la nuit de Noël ?",
+  "bonne": "Les menhirs qui se déplacent à minuit",
+  "faux": [
+   "Les dolmens qui chantent à Pâques",
+   "Les calvaires qui volent en été",
+   "Les phares qui marchent en mai"
+  ],
+  "explFaux": [
+   "Ce n’est pas la légende.",
+   "Ni celle-ci.",
+   "Ni celle-là."
+  ],
+  "orale": "Malheur à l’imprudent quand les pierres reviennent.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-CON-319",
+  "theme": "TH_NOE_CON",
+  "ages": [
+   "SEN"
+  ],
+  "difficulte": 2,
+  "question": "Quel conte d’Andersen raconte la vie d’un bonhomme de neige épris d’un poêle ?",
+  "bonne": "Le Bonhomme de neige",
+  "faux": [
+   "Le Sapin",
+   "La Reine des neiges",
+   "Les Cygnes sauvages"
+  ],
+  "explFaux": [
+   "Il parle d’un arbre.",
+   "Il parle de Gerda et Kay.",
+   "Il parle de onze frères."
+  ],
+  "orale": "Il découvre qu’un tisonnier était en lui.",
+  "detail": ""
+ },
+ {
+  "id": "NOE-CON-320",
+  "theme": "TH_NOE_CON",
+  "ages": [
+   "SEN"
+  ],
+  "difficulte": 2,
+  "question": "Quel auteur américain a raconté des Noëls anglais dans « The Sketch Book » ?",
+  "bonne": "Washington Irving",
+  "faux": [
+   "Herman Melville",
+   "Nathaniel Hawthorne",
+   "Mark Twain"
+  ],
+  "explFaux": [
+   "Il a écrit Moby Dick.",
+   "Il a écrit La Lettre écarlate.",
+   "Il a écrit Tom Sawyer."
+  ],
+  "orale": "Il a contribué à raviver les coutumes de Noël.",
+  "detail": ""
  }
 ];
 
 export const BANQUE_NOEL: Banque = {
  edition: {"id":"ED_NOE","nom":"Noël"},
  themes: [{"id":"TH_NOE_CHA","nom":"Chants de Noël","emoji":"🎶","couleur":"#a855f7"},{"id":"TH_NOE_CON","nom":"Contes & légendes","emoji":"📖","couleur":"#f97316"},{"id":"TH_NOE_FIL","nom":"Films de Noël","emoji":"🎬","couleur":"#22c55e"},{"id":"TH_NOE_MON","nom":"Noël dans le monde","emoji":"🌍","couleur":"#ec4899"},{"id":"TH_NOE_REP","nom":"Repas de fête","emoji":"🍽️","couleur":"#facc15"},{"id":"TH_NOE_TRA","nom":"Traditions","emoji":"🎄","couleur":"#3b82f6"}],
- questions: [...Q1],
+ questions: [...Q1, ...Q2],
 };

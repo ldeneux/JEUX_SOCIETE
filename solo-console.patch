@@ -1,0 +1,116 @@
+diff --git a/src/app/api/salons/[code]/voiture/route.ts b/src/app/api/salons/[code]/voiture/route.ts
+index 382257e..4292d57 100644
+--- a/src/app/api/salons/[code]/voiture/route.ts
++++ b/src/app/api/salons/[code]/voiture/route.ts
+@@ -10,7 +10,7 @@ async function salonHote(req: Request, params: Params['params']) {
+   const user = await utilisateur(req, sb);
+   const salon = await salonParCode(sb, (await params).code);
+   if (salon.hote_id !== user.id) throw new ErreurHttp(403, 'Réservé à l’hôte');
+-  if (!JEUX_VOITURE.includes(salon.jeu_code)) throw new ErreurHttp(400, 'Jeu indisponible en mode voiture');
++  if (salon.mode !== 'solo' && !JEUX_VOITURE.includes(salon.jeu_code)) throw new ErreurHttp(400, 'Jeu indisponible en mode voiture');
+   return { sb, salon };
+ }
+ 
+diff --git a/src/app/console/page.tsx b/src/app/console/page.tsx
+index 8bf9544..bd9a3db 100644
+--- a/src/app/console/page.tsx
++++ b/src/app/console/page.tsx
+@@ -105,8 +105,14 @@ export default function Console() {
+     if (!jeu) return;
+     setErreur(''); setOccupe(true);
+     try {
+-      const r = await appeler<{ code: string }>('/api/salons', { corps: { jeu: jeu.code, mode, options: { ...opts, ia } } });
+-      router.push(`/console/${r.code}`);
++      const solo = mode === 'solo';
++      const r = await appeler<{ code: string }>('/api/salons', { corps: { jeu: jeu.code, mode, options: { ...opts, ia: solo ? 0 : ia } } });
++      if (solo) {
++        // Solo : comme en mode voiture, tout se joue sur cet écran, sans téléphone.
++        await appeler(`/api/salons/${r.code}/voiture`, { corps: { pseudos: ['Solo'] } });
++        await appeler(`/api/salons/${r.code}/demarrer`, { method: 'POST', corps: {} });
++      }
++      router.push(solo ? `/voiture/${r.code}` : `/console/${r.code}`);
+     } catch (e) {
+       setErreur((e as Error).message);
+       setOccupe(false);
+@@ -209,7 +215,7 @@ export default function Console() {
+               ))}
+             </details>
+             {erreur && <div className="erreur">{erreur}</div>}
+-            <button className="btn btn-or btn-bloc btn-grand" style={{ marginTop: '1rem' }} disabled={occupe} onClick={creer}>Ouvrir le salon</button>
++            <button className="btn btn-or btn-bloc btn-grand" style={{ marginTop: '1rem' }} disabled={occupe} onClick={creer}>{mode === 'solo' ? 'Jouer sur cet écran' : 'Ouvrir le salon'}</button>
+           </div>
+         )}
+       </main>
+diff --git a/src/app/voiture/[code]/page.tsx b/src/app/voiture/[code]/page.tsx
+index db28d1f..aba7386 100644
+--- a/src/app/voiture/[code]/page.tsx
++++ b/src/app/voiture/[code]/page.tsx
+@@ -6,6 +6,7 @@ import { appeler, choisirJoueur } from '@/lib/client/api';
+ import { useCompteARebours, useSalon, useVue } from '@/lib/client/hooks';
+ import { CartesConsole } from '@/components/cartes/CartesConsole';
+ import { CartesJoueur } from '@/components/cartes/CartesJoueur';
++import { EsquisseJoueur } from '@/components/Esquisse';
+ import { joueurAAfficher } from '@/lib/voiture';
+ 
+ interface Passager { id: string; pseudo: string; version: number; vue: VueJoueur; attendu: boolean }
+@@ -47,20 +48,24 @@ export default function PartieVoiture() {
+   choisirJoueur(actif?.id ?? null);
+   useEffect(() => () => choisirJoueur(null), []);
+ 
++  const solo = salon?.mode === 'solo';
++  const esquisse = salon?.jeu_code === 'esquisse';
++
+   return (
+     <main className="conteneur plateau">
+       {erreur && <div className="erreur">{erreur}</div>}
+-      {diff.vue && salon && <CartesConsole jeu={salon.jeu_code} vue={diff.vue} secondes={secondes} />}
++      {diff.vue && salon && !esquisse && <CartesConsole jeu={salon.jeu_code} vue={diff.vue} secondes={secondes} />}
+       <div style={{ display: 'flex', flexWrap: 'wrap', gap: '.6rem', justifyContent: 'center', margin: '1rem 0' }}>
+-        {joueurs.map((j) => (
++        {!solo && joueurs.map((j) => (
+           <button key={j.id} className={`btn${j.id === actif?.id ? ' btn-or' : ''}`} style={{ minHeight: 56 }} onClick={() => setChoisi(j.id)}>
+             {j.pseudo}{j.attendu ? ' ●' : ''}
+           </button>
+         ))}
+       </div>
+-      {actif?.attendu && <h2 style={{ textAlign: 'center' }} aria-live="polite">Au tour de {actif.pseudo}</h2>}
+-      {actif && salon && <CartesJoueur key={actif.id} jeu={salon.jeu_code} code={code} vue={actif.vue} version={actif.version} />}
+-      <button className="btn btn-bloc" style={{ marginTop: '1rem' }} onClick={() => router.push('/voiture')}>Changer de jeu</button>
++      {!solo && actif?.attendu && <h2 style={{ textAlign: 'center' }} aria-live="polite">Au tour de {actif.pseudo}</h2>}
++      {actif && esquisse && <div style={{ maxWidth: 992, margin: '0 auto' }}><EsquisseJoueur code={code} vue={actif.vue} secondes={secondes} /></div>}
++      {actif && salon && !esquisse && <CartesJoueur key={actif.id} jeu={salon.jeu_code} code={code} vue={actif.vue} version={actif.version} />}
++      <button className="btn btn-bloc" style={{ marginTop: '1rem' }} onClick={() => router.push(solo ? '/console' : '/voiture')}>Changer de jeu</button>
+     </main>
+   );
+ }
+diff --git a/src/lib/jeux/esquisse/index.ts b/src/lib/jeux/esquisse/index.ts
+index eabeb61..cc56a7a 100644
+--- a/src/lib/jeux/esquisse/index.ts
++++ b/src/lib/jeux/esquisse/index.ts
+@@ -78,10 +78,10 @@ export const esquisse: JeuModule<Etat, Config> = {
+     code: 'esquisse', nom: 'Esquisse', description: 'Un trait, une idée : dessinez, faites deviner.', visuel: '/jeux/esquisse.webp',
+     joueurs: { min: 1, max: 12 }, dureeMinutes: 15,
+     modes: [
+-      { code: 'solo', nom: 'Solo', description: 'Pour le plaisir : 5 mots à dessiner contre le chrono, sans adversaire.' },
+       { code: 'classique', nom: 'Classique', description: 'Un dessinateur, tous les autres devinent.' },
+       { code: 'relais', nom: 'Relais', description: 'Un dessin à plusieurs mains, le pot diminue à chaque relais (3 joueurs minimum).' },
+       { code: 'equipe', nom: 'Équipe', description: 'Bleus contre Verts, deux mots en même temps (4 joueurs minimum).' },
++      { code: 'solo', nom: 'Solo', description: 'Pour le plaisir : 5 mots à dessiner contre le chrono, sans adversaire.' },
+     ],
+     options: [
+       { code: 'dureeManche', type: 'nombre', libelle: 'Durée d’une manche (s) : classique et relais', defaut: 80, min: 30, max: 180 },
+diff --git a/src/lib/jeux/trivial/index.ts b/src/lib/jeux/trivial/index.ts
+index a9326e6..872cc08 100644
+--- a/src/lib/jeux/trivial/index.ts
++++ b/src/lib/jeux/trivial/index.ts
+@@ -25,9 +25,9 @@ const manifeste: Manifeste = {
+   joueurs: { min: 1, max: 8 },
+   dureeMinutes: 25,
+   modes: [
+-    { code: 'solo', nom: 'Solo', description: 'Pour le plaisir : seul, à la conquête de vos parts, sans adversaire.' },
+     { code: 'adapte', nom: 'Adapté à chaque joueur', description: 'Chacun choisit sa tranche d’âge sur son téléphone et reçoit des questions à sa portée.' },
+     { code: 'commun', nom: 'Table commune', description: 'Mêmes tranches d’âge pour tout le monde (réglables dans les options).' },
++    { code: 'solo', nom: 'Solo', description: 'Pour le plaisir : seul, à la conquête de vos parts, sans adversaire.' },
+   ],
+   options: [
+     { code: 'edition', type: 'choix', libelle: 'Édition', defaut: 'classique', choix: EDITIONS_TR.map((e) => ({ valeur: e.code, libelle: e.nom, image: `/jeux/editions/${e.code}.webp`, desactive: !editionJouable(e.code), categories: categoriesDe(e.code).map((c) => ({ ...c, ...repartitionTheme(e.code, c.nom) })) })) },
